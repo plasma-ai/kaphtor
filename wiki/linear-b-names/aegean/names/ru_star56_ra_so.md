@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/aegean/names/ru_star56_ra_so
 title: "ru-*56-ra-so"
-desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -σσος shepherd name containing Linear…. Aegean, Probable."
+desc: "Linear B male personal name at Knossos: Knossos man's name in -so, no Semitic source found. Aegean, Probable."
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ru-*56-ra-so"
@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # ru-*56-ra-so
@@ -22,7 +22,7 @@ updated: 2026-12-28T03:50:10Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Knossian Pre-Greek -σσος shepherd name containing Linear A–inherited sign \*56** · Knossos shepherd's personal name at pa-i-to (KN Da 1172.B, Hand 117)
+**Knossos man's name in -so, no Semitic source found** · Knossos shepherd's personal name at pa-i-to (KN Da 1172.B, Hand 117)
 
 | Field | Value |
 |---|---|
@@ -33,7 +33,7 @@ updated: 2026-12-28T03:50:10Z
 | Greek certainty | Footnote only |
 | Greek candidates | Λυπά, Λύπραισος, Παυσίλυσος, αἴσα, λυπρός, ραισος, φαίω, Ἀγόραισος |
 | Consonantal skeleton | `r-*56-r-s` |
-| Root or stratum | Pre-Greek / Minoan -σσος suffixal series with sign \*56 |
+| Root or stratum | ru-\*56-ra- + -so, unexplained |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 | Undeciphered signs | \*56 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |

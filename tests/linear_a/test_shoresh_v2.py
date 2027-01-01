@@ -18,6 +18,7 @@ Attribution: di Mino
 """
 from __future__ import annotations
 
+import argparse
 import itertools
 import json
 import math
@@ -465,3 +466,40 @@ def test_is_gold_atoms_enforces_union_guard_under_conventional_values():
     is_gold_word, is_gold_atoms = build_gold_guard(gold_path)
     assert is_gold_word("KU-JU-SO") is True
     assert is_gold_atoms(parse_word("KU-JU-SO", conventional=True)) is True
+
+
+@pytest.mark.parametrize("gold_at", ["none", "test_word", "decoy"])
+def test_a8_runs_and_leaves_gold_words_out(monkeypatch, gold_at):
+    """A8 calibration must run to the end, and must score no gold-set word, drawn or decoy."""
+    from tools.linear_a.validation import shoresh_v2_checks as checks
+
+    gold = parse_word("KU-JU-SO")
+    draw = checks.generate_null_t
+
+    def planted(tmpl, pos_model, n, seed, label):
+        draws, meta = draw(tmpl, pos_model, n, seed, label)
+        is_test_pool = label.startswith("A8_TEST_")
+        if gold_at == ("test_word" if is_test_pool else "decoy"):
+            draws = [gold] * len(draws)
+        return draws, meta
+
+    scored = []
+    score = ShoreshV2._family_info_bits_unchecked
+
+    def spy(self, family, atoms, *args, **kwargs):
+        scored.append(atoms)
+        return score(self, family, atoms, *args, **kwargs)
+
+    segs, prov = tokenize_source_form("karmu", family="semitic")
+    row = ("ba_attested", "x:krm", "Test", "karmu", "vineyard", PROV_ATTESTED, "bare", syllabify_source(segs, prov), 1.0)
+    spaces = {f: compile_family_space(f, [row], stratum_scope="ba_attested") for f in checks.FAMILIES}
+
+    monkeypatch.setattr(checks, "load_cv_spaces", lambda *args, **kwargs: (spaces, {}))
+    monkeypatch.setattr(checks, "generate_null_t", planted)
+    monkeypatch.setattr(ShoreshV2, "_family_info_bits_unchecked", spy)
+    args = argparse.Namespace(index=str(checks.DEFAULT_CV_INDEX), stratum="ba_attested", draws=2, n_null=3, seed=1)
+    out = checks.run_a8(args)
+
+    assert gold not in scored
+    n_semitic = out["pooled_families"]["semitic"]["n"]
+    assert n_semitic > 0 if gold_at == "none" else n_semitic == 0

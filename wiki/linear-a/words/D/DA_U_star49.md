@@ -51,6 +51,6 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-Retained candidate Dawmi, 'the enduring one.' The reading depends on syllabic \*49=/mi/ and U≈/w/. Official \*49 semantics remain PALM/TREE, with TAMIR its candidate Semitic lexical name; DA-U-PALM/TREE remains an unresolved alternative.
+Retained candidate Dawmi, 'the enduring one.' The reading depends on syllabic \*49=/mi/ or rounded /mʷi/, and U≈/w/. Official \*49 semantics remain PALM/TREE, with TAMIR its candidate Semitic lexical name; DA-U-PALM/TREE remains an unresolved alternative.
 
 <!-- END kaphtor:record -->

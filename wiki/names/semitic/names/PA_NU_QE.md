@@ -8,7 +8,7 @@ form: "PA-NU-QE"
 reading: "Panūq"
 attestations: ["ZA14"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # PA-NU-QE
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-ZA 14 .4 PA-NU-QE 2, after TU-MI-TI-ZA-SE 45 and before JA-WI\[, a recipient among names (GORILA III 181). panūq, a qatūl passive of √p-n-q 'pamper, indulge' on primary values (Heb. pānaq, BDB 819; Syr. paneq 'pamper', Payne Smith 451). Rival: the Amorite name Banuq, BA-NU-KU-UM (Gelb no. 1132), which reads PA as ba. One witness.
+ZA 14 .4 PA-NU-QE 2, after TU-MI-TI-ZA-SE 45 and before JA-WI\[, a recipient among names (GORILA III 181). panūq, a qatūl passive of √p-n-q 'pamper, indulge' on primary values (Heb. pānaq, BDB 819; Syr. paneq 'pamper', Payne Smith 451). Rival: the Amorite name Banuq, BA-NU-KU-UM and BA-NU-KA-AN (Gelb 1980, nos. 1132, 1131), which reads PA as ba. One witness.
 
 ## As a name
 
@@ -47,7 +47,6 @@ ZA 14 .4 PA-NU-QE 2, a recipient (GORILA III 181). Panūq 'Pampered', √p-n-q (
 | Language | Comparison |
 |---|---|
 | Hebrew | pānaq 'indulge' (BDB 819) |
-| Amorite | BANUQ-UM, BA-NU-KU-UM, and BANUQ-AN, BA-NU-KA-AN (Gelb 1980 nos. 1132, 1131), rival |
 
 ## Attestations
 

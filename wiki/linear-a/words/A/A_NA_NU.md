@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Ḥanānu"
 attestations: ["HTZb159"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:24Z
 ---
 
 # A-NA-NU
@@ -41,20 +41,20 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-Owner/recipient name on a painted pithos, base of A-NA-NU-SI-JA-SE (HT Zb 159). -SI-JA-SE is the vessel-label adjectival formation shared with KI-TA-NA-SI-JA-SE (PE Zb 3). Gelb 1980 reads the same spelling, A-NA-NU-UM-DINGIR, as ḤANAN-UM+ʾIL (Add. 476a), beside the Amorite Ḥanan- names (nos. 475–478); Ugarit has Ḫananu, Kinlaw's spelling (Kinlaw 1967, 55). The A-sign in Gelb's spelling writes ḥ and ʿ alike; at Ugarit the name is alphabetic ḥnn (II), syllabic ḫa-na-(an-)nu (DULAT 361; Watson 1995, 229). Rival: ʿAnānu 'cloud', and Neh 10:27 has ʿĀnān beside Ḥānān. See A-NA-NE.
+Owner/recipient name on a painted pithos, base of A-NA-NU-SI-JA-SE (HT Zb 159). -SI-JA-SE is the vessel-label adjectival formation shared with KI-TA-NA-SI-JA-SE (PE Zb 3). Gelb 1980 reads the same spelling, A-NA-NU-UM-DINGIR, as ḤANAN-UM+ʾIL (Add. 476a), beside the Amorite Ḥanan- names (nos. 475–478); Ugarit has Ḫananu, Kinlaw's spelling (Kinlaw 1967, 55). The A-sign in Gelb's spelling writes ḥ and ʿ alike; at Ugarit the name is alphabetic ḥnn (II), syllabic ḫa-na-(an-)nu (DULAT 361; Watson 1995, 229), and Taymanitic has the name ḥnn 'grace, compassion' or '(DN) has been gracious' (Al-Jallad 2026b, 43). Rival: ʿAnānu 'cloud', Hebrew עָנָן ʿānān, and Neh 10:27 has the name ʿĀnān (HALOT 858) beside Ḥānān. See A-NA-NE.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Amorite | A-NA-NU-UM-DINGIR, read ḤANAN-UM+ʾIL (Gelb 1980, Add. 476a), and Ḥanan-a, Ḥanan-at-um, Ḥanan-im (Gelb, AS 21, nos. 475–478) |
-| Ugarit | Ḫananu (Kinlaw 1967, 55); alphabetic ḥnn (II) PN, syll. ḫa-na-(an-)nu (DULAT 361) |
+| Ugarit | Ḫananu (Kinlaw 1967, 55) |
+| Ugaritic | ḥnn (II) PN, syll. ḫa-na-(an-)nu (DULAT 361) |
 | Hebrew | biblical PN חָנָן (Ḥānān, Neh 10:27; HALOT 335) |
-| Hebrew (rival) | עָנָן (ʿānān) 'cloud', biblical PN עָנָן (ʿĀnān, Neh 10:27; HALOT 858) |
 
 ### Source
 
-di Mino; Gelb 1980; Kinlaw 1967; DULAT; Watson 1995
+di Mino; Gelb 1980; Kinlaw 1967; DULAT; Watson 1995; Al-Jallad 2026b
 
 ## Attestations
 

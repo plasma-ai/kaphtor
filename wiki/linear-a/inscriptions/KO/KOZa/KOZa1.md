@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["A-TA-I-*301-WA-JA", "DU-*314-RE", "I-DA-A", "I-PI-NA-MA", "SI-RU-TE", "TU-RU-SA", "U-NA", "U-NA-KA-NA-SI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T00:14:59Z
 ---
 
 # KOZa1
@@ -30,7 +30,9 @@ updated: 2026-10-24T16:17:50Z
 | Findspot |  |
 | Support | Stone vessel |
 | Period | LMIB |
-| Scribe |  |
+| Scribe | [[wiki/linear-a/by_scribe\|IO Scribe A]] (?) |
+| Scribe source | Godart and Sacconi 2025, 50 |
+| Scribe disputed by | Karetsou, Godart and Olivier 1985, 125–126 |
 | Edition | GORILA 4 |
 | Series | KOZa |
 | Images | © École Française d'Athènes |

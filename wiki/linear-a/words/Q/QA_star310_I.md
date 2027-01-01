@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "qaynī"
 attestations: ["HT8a", "HT8b", "HT85b", "HT122a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:31Z
 ---
 
 # QA-*310-I
@@ -47,9 +47,11 @@ Four Haghia Triada lists: HT 8a, HT 8b, HT 85b, the last of its roster of single
 
 | Language | Comparison |
 |---|---|
-| Sabaic | qyn 'administrator, governor,' including an administrator of a god or king (Biella 1982, 454) |
 | Arabic | qayn 'smith' (HALOT 1097) |
-| Aramaic | Palmyrene qynyʾ 'smiths', workers of gold and silver (CIS ii 3945), Hatran qyny (DNWSI 1009); Jewish Aramaic qênāʾâ 'metal-worker, smith'; Syriac qaynāyā 'smith, goldsmith' (HALOT 1097) |
+| Palmyrene | qynyʾ 'smiths', workers of gold and silver (CIS ii 3945; DNWSI 1009) |
+| Hatran | qyny (DNWSI 1009) |
+| Judaic Aramaic | qênāʾâ 'metal-worker, smith' (HALOT 1097) |
+| Syriac | qaynāyā 'smith, goldsmith' (HALOT 1097) |
 | Hebrew | Qayin and Tubal-Qayin, names; qênî 'Kenite' (HALOT 1097) |
 
 ### Source

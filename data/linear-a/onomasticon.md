@@ -5,13 +5,14 @@ desc: One entry per Linear A name, toponym, theonym, gentilic or title, with its
 tags: [data, linear-a, onomasticon]
 license: CC BY 4.0
 created: 2026-10-22T18:14:10Z
-updated: 2026-10-22T18:14:10Z
+updated: 2027-01-02T15:42:34Z
 ---
 
 `onomasticon.json` holds `schema_version`, `description`, the closed lists `affiliation_classes`, `types` and
 `provenance_levels`, `stats` (counts by type, affiliation, family and provenance) and `entries`, a list keyed by `token`. It
-holds names only: a word the lexicon reads as a commodity, a verb or a phrase has no entry here. 11 entries carry no
-reading: groups the documents set as personal names, affiliation `unknown`. Readings are di Mino's unless the note names another scholar.
+holds names only: a word the lexicon reads as a commodity, a verb or a phrase has no entry here. 13 entries have the
+affiliation `unknown`: 11 with no reading, groups the documents set as personal names, and 2 with a reading whose
+language is not known. Readings are di Mino's unless the note names another scholar.
 
 | Field | Content |
 | --- | --- |
@@ -22,7 +23,7 @@ reading: groups the documents set as personal names, affiliation `unknown`. Read
 | `language_family` | the family over `affiliation`: `Semitic` (semitic), `Hurro-Urartian` (hurrian), `Egyptian`, `Indo-European` (indo_european), `Sumerian` (sumerian: KU-PA₃-PA₃ Kubaba), or under `anatolian` the origin, as in the lexicon; null for `aegean` and `unknown`; `stats.by_family` counts it, with null as `unassigned` |
 | `affiliation_evidence` | what sets the affiliation: `lexicon_reading`, `contact_hit` or `none` |
 | `lexicon_ref` | the lexicon entry that reads the name, or the base word of a derived form, where there is one |
-| `reading`, `meaning` | the lexicon's reading and sense, copied onto the entry; null on an entry with no lexicon link (affiliation `unknown`) |
+| `reading`, `meaning` | the lexicon's reading and sense, copied onto the entry; null on an entry with no lexicon link |
 | `contact_ref` | the id of the contact-language record the name matches (`am_gelb_n_04148`, `ug_dulat_0229`) |
 | `frequency`, `attestations`, `sites`, `cross_site` | occurrences, inscription ids (always a list), site names, and whether it crosses sites |
 | `genre_supports` | occurrences by kind of object (`Tablet`, `Roundel`, `Stone vessel`…) |
@@ -37,8 +38,9 @@ reading: groups the documents set as personal names, affiliation `unknown`. Read
 The tiers are those of the lexicon: CONFIRMED, PROBABLE, CANDIDATE and SPECULATIVE. An entry's affiliation follows
 the language layer of its lexicon reading and never stands above that reading's tier. The lexicon layer
 `Aegean` gives `aegean`: a name read through a Linear B name or place cognate or an Egyptian Keftiu-name list,
-with no Semitic root. An entry with no reading is `unknown`; `stats.by_affiliation.unknown` counts those entries by the state of their witnesses (intact, fragmentary,
-edge-damaged, no witness).
+with no Semitic root. An entry with no reading is `unknown`, and so is one under the lexicon layer `Unknown`;
+`stats.by_affiliation.unknown` counts both by the state of their witnesses (intact, fragmentary, edge-damaged, no
+witness).
 
 Inscription ids match [corpus.json](corpus.json) and [translations.json](translations.json), and `lexicon_ref`
 matches `word` in [lexicon.json](lexicon.json). A word read only on broken groups appears here while the lexicon

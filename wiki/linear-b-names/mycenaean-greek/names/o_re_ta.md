@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/o_re_ta
 title: "o-re-ta"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ὀρέστης, ὅρος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Orestās, Ὀρέστης. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "o-re-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # o-re-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ὀρέστης, ὅρος) · `𐀃𐀩𐀲`.
+**Orestās, Ὀρέστης** · Man's name, 'mountain man' · `𐀃𐀩𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Ὀρέστης, ὅρος) · `𐀃𐀩𐀲
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ὀρέστης, ὅρος |
 | Consonantal skeleton | `r-t` |
+| Root or stratum | Greek ὄρος 'mountain' + -tās |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+An officer of the coast guard at Pylos (PY An 657). The name is that of Agamemnon's son.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 999 |
 | Nakassis 2013 | #570, p. 327, certain |
 | Ventris & Chadwick 1956 | p. 422, Appendix II: Index of Personal Names |
+| Literature | DMic II 48; Killen 2024, 999; Nakassis 2013, 327 |
 
 <!-- END kaphtor:record -->

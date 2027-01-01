@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.2
 reading: "Katir-Addu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:20Z
 ---
 
 # QE-TI-RA-DU
@@ -46,8 +46,6 @@ HT 58 .1 QẸ-TI-RA-DU · VIR+\[?\]\[, heading an issue of oils and olives; QE i
 | Language | Comparison |
 |---|---|
 | Amorite | ka-ti-ri kātirī 'my guardian', Alalakh VII (AT 37:12; Gelb 1980, no. 4002; Buck 2018, 341); -Haddu as -ra-du after r: Am-ma-ra-du, Ša-am-ma-ra-du, Ši-im-ma-ra-du (Gelb 1980, nos. 721, 5767, 5871) |
-| Akkadian (rival) | rēdû (rādiu) 'soldier, bailiff', receiving rations (CAD R 246–48) |
-| Hurrian (rival) | Kattiri, ka-ti-ri at Alalakh VII (Monti 2017, 475) |
 
 ### Source
 

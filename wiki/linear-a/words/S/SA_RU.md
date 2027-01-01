@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "śaʿru"
 attestations: ["HT86a", "HT86b", "HT95a", "HT95b", "HT94b", "HT123+124a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T04:30:33Z
 ---
 
 # SA-RU
@@ -49,7 +49,7 @@ HT 86a (A-KA-RU · KU-NI-SU GRA+K+L2 20, SA-RU 20, DI-DE-RU 20, QA-RA₂-WA 10),
 |---|---|
 | Hebrew | śəʿōrâ 'barley' (HALOT 1345) |
 | Ugaritic | šʿrm 'barley' (DULAT 787) |
-| Aramaic | Old Aramaic šʿrh, pl. šʿrn 'barley' (HALOT 1345) |
+| Old Aramaic | šʿrh, pl. šʿrn 'barley' (HALOT 1345) |
 | Sabaic | s²ʿr 'barley' (HALOT 1345) |
 | Arabic | šaʿīr 'barley' (HALOT 1345) |
 
@@ -93,7 +93,7 @@ di Mino; Woudhuizen 2016
 
 ### Note
 
-Reading from the lexicon (di Mino).
+šarru 'king', one r for two and no -m, as Ur III Ša-ru-ba-ni beside Ša-ru-um-ba-ni (Gelb 1957, 288).
 
 ### Co-occurring lexicon words
 

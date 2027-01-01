@@ -1,8 +1,8 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pa_ko_we
 title: "pa-ko-we"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: φακρόειν, σφάκος). Mycenaean Greek."
-tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
+desc: "Linear B uncertain name at Pylos: sphakowen 'scented with sage'. Mycenaean Greek, Probable."
+tags: ["linear-b-names", "mycenaean-greek", "uncertain-name"]
 kind: "lb_name"
 form: "pa-ko-we"
 language_affiliation: "mycenaean_greek"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pa-ko-we
@@ -22,18 +22,22 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: φακρόειν, σφάκος) · `𐀞𐀒𐀸`.
+**sphakowen 'scented with sage'** · 'Scented with sage', of oil · `𐀞𐀒𐀸`
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
-| Gender | Male |
+| Kind | [[wiki/linear-b-names/guide/kinds/uncertain\|Uncertain name]] |
 | Linear B script | `𐀞𐀒𐀸` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
 | Standing | Probable |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | φακρόειν, σφάκος |
 | Consonantal skeleton | `p-k-w` |
+| Root or stratum | Greek σφάκος 'sage' + -went- 'having' |
+
+## Note
+
+An adjective of perfumed oil at Pylos (PY Fr 1200, 1202, 1217), not a name.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. pa-ko-we; Vol. II, p. 76 |
 | Killen 2024 | Glossary, p. 1003 |
 | linearb.xyz | sage |
+| Literature | DMic II 76; Killen 2024, 1003 |
 
 <!-- END kaphtor:record -->

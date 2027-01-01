@@ -8,7 +8,7 @@ form: "O-SU-QA-RE"
 reading: "ʾō Sōkar"
 attestations: ["TLZa1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:26Z
 ---
 
 # O-SU-QA-RE
@@ -27,7 +27,7 @@ updated: 2026-12-13T14:34:21Z
 | Reading | ʾō Sōkar |
 | Meaning | O Sokar (Egyptian Skr 𓊃𓎡𓂋𓅆) |
 | Language layer | [[wiki/names/egyptian/_index\|Egyptian]] |
-| Root | [[wiki/names/egyptian/roots/s-k-r\|s-k-r]] |
+| Root | [[wiki/names/egyptian/roots/zkr-sokar\|zkr 'Sokar']] |
 | Reading's standing | CANDIDATE |
 | Standing as a divine name | CANDIDATE |
 | Standing of the layer | CANDIDATE (lexicon_reading) |

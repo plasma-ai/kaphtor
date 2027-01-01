@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ke_re_te_u
 title: "ke-re-te-u"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Κρηθεύς, Κρησίω). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Krētheus. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ke-re-te-u"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ke-re-te-u
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Κρηθεύς, Κρησίω, Κρητά, Χρησίω) · `𐀐𐀩𐀳𐀄`.
+**Krētheus (Κρηθεύς)** · Man's name · `𐀐𐀩𐀳𐀄`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Κρηθεύς, Κρησίω, Κρητά, Χ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Κρηθεύς, Κρησίω, Κρητά, Χρησίω |
 | Consonantal skeleton | `k-r-t` |
+| Root or stratum | Greek name in -eus, base without an agreed etymology |
+
+## Note
+
+A landholder at Pylos (PY Ea 59, Ea 304). The name is Homeric, Odyssey 11.237.
 
 ## Compared forms
 
@@ -74,5 +79,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 973 |
 | Nakassis 2013 | #375, p. 285, certain |
 | Ventris & Chadwick 1956 | p. 420, Appendix II: Index of Personal Names |
+| Literature | DMic I 348; DMic Supl. 167; Killen 2024, 973; Nakassis 2013, 285 |
 
 <!-- END kaphtor:record -->

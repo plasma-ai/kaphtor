@@ -8,7 +8,7 @@ form: "QE-PU"
 reading: "qēpu"
 attestations: ["HT9a", "HT9b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T15:37:00Z
 ---
 
 # QE-PU
@@ -32,7 +32,7 @@ updated: 2026-11-11T23:39:03Z
 | Reading's standing | SPECULATIVE |
 | Standing as a title | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; CAD Q |
+| Source | di Mino; CAD Q; Pagan 1998 |
 
 ## Note
 
@@ -48,6 +48,7 @@ Roster +numeral. Rival: the personal name Qīpu.
 |---|---|
 | Akkadian | qīpu (qēpu) s. 'official; administrator of a region, a city, a temple', from MB on, Ass. qēpu, lex. LÚ qe-e-pu (CAD Q 264); qīpu adj. 'trustworthy, trusted (person)' (CAD Q 263); qiāpu 'to believe, trust' |
 | Nuzi | QĪPU, Ki-pu, slave of the palace (Gelb, Purves, and MacRae 1943, 88) |
+| Eblaite | gi-bu₁₄ qīpu 'trustworthy', PN (Pagan 1998, row 2027) |
 
 ## Attestations
 

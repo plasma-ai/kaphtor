@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/po_mi_ni_jo
 title: "po-mi-ni-jo"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Ποιμνίων, Ποιμένιος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Poimniōn or Poimnios. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "po-mi-ni-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # po-mi-ni-jo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ποιμνίων, Ποιμένιος, Ποίμνιος, Ποιμένος) · `𐀡𐀖𐀛𐀍`.
+**Poimniōn or Poimnios** · Man's name · `𐀡𐀖𐀛𐀍`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Ποιμνίων, Ποιμένιος, Ποί
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ποιμνίων, Ποιμένιος, Ποίμνιος, Ποιμένος, Ποιμνίνος, ζησιμνων, ποίμνη, ποιμήν |
 | Consonantal skeleton | `p-m-n-y` |
+| Root or stratum | Greek ποίμνη 'flock' |
+
+## Note
+
+One of a list of men at Knossos (KN V 503). The spelling allows either ending.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. po-mi-ni-jo; Vol. II, p. 137 |
 | Killen 2024 | Glossary, p. 1012 |
 | Ventris & Chadwick 1956 | p. 423, Appendix II: Index of Personal Names |
+| Literature | DMic II 137; Killen 2024, 1012 |
 
 <!-- END kaphtor:record -->

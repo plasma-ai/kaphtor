@@ -2,7 +2,7 @@
 name: wiki/linear-a/inscriptions/ZA/ZA
 desc: "Inscriptions from Zakros, series ZA."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:29:41Z
+updated: 2027-01-01T23:54:53Z
 ---
 
 # wiki/linear-a/inscriptions/ZA/ZA
@@ -11,7 +11,7 @@ updated: 2026-12-07T02:29:41Z
 
 [[wiki/linear-a/inscriptions/ZA/ZA/ZA10a|ZA10a]]: Tablet, Zakros, LMIB. Translation: incomplete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/ZA/ZA/ZA10b|ZA10b]]: Tablet, Zakros, LMIB. Translation: incomplete (SPECULATIVE).
+[[wiki/linear-a/inscriptions/ZA/ZA/ZA10b|ZA10b]]: Tablet, Zakros, LMIB. Translation: complete (SPECULATIVE).
 
 [[wiki/linear-a/inscriptions/ZA/ZA/ZA11a|ZA11a]]: Tablet, Zakros, LMIB. Translation: incomplete (SPECULATIVE).
 
@@ -39,9 +39,9 @@ updated: 2026-12-07T02:29:41Z
 
 [[wiki/linear-a/inscriptions/ZA/ZA/ZA19|ZA19]]: Tablet, Zakros, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/ZA/ZA/ZA1a|ZA1a]]: Tablet, Zakros, LMIB. Translation: complete (SPECULATIVE).
+[[wiki/linear-a/inscriptions/ZA/ZA/ZA1a|ZA1a]]: Tablet, Zakros, LMI. Translation: complete (SPECULATIVE).
 
-[[wiki/linear-a/inscriptions/ZA/ZA/ZA1b|ZA1b]]: Tablet, Zakros, LMIB. Translation: none.
+[[wiki/linear-a/inscriptions/ZA/ZA/ZA1b|ZA1b]]: Tablet, Zakros, LMI. Translation: none.
 
 [[wiki/linear-a/inscriptions/ZA/ZA/ZA20|ZA20]]: Tablet, Zakros, LMIB. Translation: incomplete (SPECULATIVE).
 

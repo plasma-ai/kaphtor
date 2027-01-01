@@ -236,9 +236,9 @@
 <circle cx="382.0" cy="244.7" r="2.1" fill="#e8e4dc"/>
 <circle cx="451.8" cy="298.7" r="2.1" fill="#e8e4dc"/>
 <circle cx="363.6" cy="306.1" r="2.1" fill="#e8e4dc"/>
-<circle cx="423.8" cy="240.9" r="2.1" fill="#87bfab"/>
-<circle cx="423.5" cy="329.9" r="2.1" fill="#87bfab"/>
-<circle cx="363.5" cy="263.9" r="2.1" fill="#87bfab"/>
+<circle cx="423.8" cy="240.9" r="2.1" fill="#e8e4dc"/>
+<circle cx="423.5" cy="329.9" r="2.1" fill="#e8e4dc"/>
+<circle cx="363.5" cy="263.9" r="2.1" fill="#e8e4dc"/>
 <circle cx="452.5" cy="272.0" r="2.1" fill="#87bfab"/>
 <circle cx="381.2" cy="326.3" r="2.1" fill="#87bfab"/>
 <circle cx="397.1" cy="237.8" r="2.1" fill="#87bfab"/>
@@ -258,23 +258,23 @@
 <circle cx="452.0" cy="305.7" r="2.1" fill="#87bfab"/>
 <circle cx="358.8" cy="301.1" r="2.1" fill="#87bfab"/>
 <circle cx="430.8" cy="241.4" r="2.1" fill="#87bfab"/>
-<circle cx="418.0" cy="334.3" r="2.1" fill="#d69897"/>
-<circle cx="364.6" cy="256.9" r="2.1" fill="#d69897"/>
+<circle cx="418.0" cy="334.3" r="2.1" fill="#87bfab"/>
+<circle cx="364.6" cy="256.9" r="2.1" fill="#87bfab"/>
 <circle cx="456.4" cy="277.9" r="2.1" fill="#d69897"/>
 <circle cx="374.3" cy="324.6" r="2.1" fill="#d69897"/>
 <circle cx="403.4" cy="234.5" r="2.1" fill="#d69897"/>
 <circle cx="442.9" cy="320.8" r="2.1" fill="#d69897"/>
 <circle cx="355.3" cy="283.8" r="2.1" fill="#d69897"/>
 <circle cx="445.1" cy="251.8" r="2.1" fill="#d69897"/>
-<circle cx="400.4" cy="336.2" r="2.1" fill="#89afd6"/>
-<circle cx="376.3" cy="243.5" r="2.1" fill="#89afd6"/>
+<circle cx="400.4" cy="336.2" r="2.1" fill="#d69897"/>
+<circle cx="376.3" cy="243.5" r="2.1" fill="#d69897"/>
 <circle cx="456.8" cy="295.7" r="2.1" fill="#89afd6"/>
 <circle cx="362.0" cy="311.7" r="2.1" fill="#89afd6"/>
 <circle cx="421.3" cy="235.7" r="2.1" fill="#89afd6"/>
 <circle cx="428.9" cy="332.0" r="2.1" fill="#89afd6"/>
-<circle cx="358.0" cy="266.0" r="2.1" fill="#b499c1"/>
-<circle cx="455.1" cy="266.8" r="2.1" fill="#aebf92"/>
-<circle cx="382.8" cy="331.9" r="2.1" fill="#d5a77b"/>
+<circle cx="358.0" cy="266.0" r="2.1" fill="#aebf92"/>
+<circle cx="455.1" cy="266.8" r="2.1" fill="#d5a77b"/>
+<circle cx="382.8" cy="331.9" r="2.1" fill="#c9c27e"/>
 <circle cx="392.1" cy="234.8" r="2.1" fill="#77777c"/>
 <circle cx="451.0" cy="312.9" r="2.1" fill="#77777c"/>
 <circle cx="354.7" cy="295.0" r="2.1" fill="#77777c"/>
@@ -324,12 +324,12 @@
 <circle cx="850.6" cy="270.3" r="2.1" fill="#e8e4dc"/>
 <circle cx="829.3" cy="305.2" r="2.1" fill="#e8e4dc"/>
 <circle cx="821.3" cy="264.6" r="2.1" fill="#e8e4dc"/>
-<circle cx="855.1" cy="289.5" r="2.1" fill="#87bfab"/>
-<circle cx="812.9" cy="293.9" r="2.1" fill="#d69897"/>
+<circle cx="855.1" cy="289.5" r="2.1" fill="#e8e4dc"/>
+<circle cx="812.9" cy="293.9" r="2.1" fill="#87bfab"/>
 <circle cx="841.3" cy="261.8" r="2.1" fill="#d69897"/>
 <circle cx="842.1" cy="305.2" r="2.1" fill="#d69897"/>
 <circle cx="811.8" cy="273.3" r="2.1" fill="#d69897"/>
-<circle cx="856.1" cy="276.4" r="2.1" fill="#89afd6"/>
+<circle cx="856.1" cy="276.4" r="2.1" fill="#d69897"/>
 <circle cx="821.0" cy="304.3" r="2.1" fill="#89afd6"/>
 <circle cx="190.9" cy="127.4" r="2.1" fill="#e8e4dc"/>
 <circle cx="185.3" cy="130.3" r="2.1" fill="#e8e4dc"/>
@@ -353,8 +353,8 @@
 <circle cx="187.7" cy="142.7" r="2.1" fill="#87bfab"/>
 <circle cx="178.4" cy="115.4" r="2.1" fill="#87bfab"/>
 <circle cx="204.4" cy="129.6" r="2.1" fill="#87bfab"/>
-<circle cx="174.9" cy="136.8" r="2.1" fill="#87bfab"/>
-<circle cx="192.1" cy="111.0" r="2.1" fill="#89afd6"/>
+<circle cx="174.9" cy="136.8" r="2.1" fill="#89afd6"/>
+<circle cx="192.1" cy="111.0" r="2.1" fill="#c9c27e"/>
 <circle cx="842.5" cy="227.8" r="2.1" fill="#e8e4dc"/>
 <circle cx="836.9" cy="230.6" r="2.1" fill="#e8e4dc"/>
 <circle cx="840.6" cy="222.3" r="2.1" fill="#e8e4dc"/>
@@ -465,19 +465,19 @@
 <text x="497.0" y="217.7" fill="#ffffff" fill-opacity="0.66" stroke="#0f1012" stroke-width="3" stroke-opacity="0.85" paint-order="stroke" stroke-linejoin="round" font-size="12.5" font-weight="400" text-anchor="middle">Iouktas <tspan fill-opacity="0.55">3</tspan></text>
 <text x="511.7" y="344.4" fill="#ffffff" fill-opacity="0.66" stroke="#0f1012" stroke-width="3" stroke-opacity="0.85" paint-order="stroke" stroke-linejoin="round" font-size="12.5" font-weight="400" text-anchor="start">Kophinas <tspan fill-opacity="0.55">3</tspan></text>
 <circle cx="30" cy="432" r="4" fill="#e8e4dc"/>
-<text x="40" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Semitic 324</text>
+<text x="40" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Semitic 328</text>
 <circle cx="134.3" cy="432" r="4" fill="#87bfab"/>
-<text x="144.3" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Hurrian 38</text>
+<text x="144.3" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Hurrian 36</text>
 <circle cx="231.3" cy="432" r="4" fill="#d69897"/>
 <text x="241.3" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Egyptian 12</text>
 <circle cx="335.6" cy="432" r="4" fill="#89afd6"/>
-<text x="345.6" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Aegean 9</text>
-<circle cx="418.0" cy="432" r="4" fill="#b499c1"/>
-<text x="428.0" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Anatolian 1</text>
-<circle cx="522.3" cy="432" r="4" fill="#aebf92"/>
-<text x="532.3" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Indo-European 2</text>
-<circle cx="655.8" cy="432" r="4" fill="#d5a77b"/>
-<text x="665.8" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Sumerian 1</text>
-<circle cx="752.8" cy="432" r="4" fill="#77777c"/>
-<text x="762.8" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Unread 11</text>
+<text x="345.6" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Aegean 6</text>
+<circle cx="418.0" cy="432" r="4" fill="#aebf92"/>
+<text x="428.0" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Indo-European 2</text>
+<circle cx="551.5" cy="432" r="4" fill="#d5a77b"/>
+<text x="561.5" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Sumerian 1</text>
+<circle cx="648.5" cy="432" r="4" fill="#c9c27e"/>
+<text x="658.5" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Language unknown 2</text>
+<circle cx="803.9" cy="432" r="4" fill="#77777c"/>
+<text x="813.9" y="436" fill="#ffffff" fill-opacity="0.8" font-size="13">Unread 11</text>
 </svg>

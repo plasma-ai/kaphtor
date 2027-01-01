@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "ikkara"
 attestations: ["HT25a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:36:43Z
 ---
 
 # I-KI-RA
@@ -50,10 +50,11 @@ HT 25a .5, a personnel list: I-KI-RA 1, whole as written; the lower-left margin 
 | Akkadian | ikkaru 'plowman, farmer, farm bailiff' (CAD I/J 49) |
 | Hebrew | ʾikkār 'farmer, agricultural worker', bōšû ʾikkārîm 'the farmers were ashamed' (Jer 14:4; HALOT 47) |
 | Syriac | ʾakkārā 'farmer' (HALOT 47) |
+| Eblaite | in-gàr ʾinkar 'farmer', PN (Pagan 1998, row 3087) |
 
 ### Source
 
-di Mino; CAD I/J; HALOT
+di Mino; CAD I/J; HALOT; Pagan 1998
 
 ## Attestations
 

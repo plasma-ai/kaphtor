@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-25T21:45:24Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-02T04:50:49Z
 ---
 
 # su-ma-no
@@ -52,7 +52,7 @@ Ebla su-ma-nu and Amorite SU-MA-AN are whole names. No Late Bronze Age witness i
 | Semitic | ša-mu-nu | weak | RS 17.426, PRU 6 no. 51 rev. 9, ORACC P503681 t.e. 1. DULAT 817 šmn (IV) | di Mino (corpus evaluation) | The syllabic witness has a then u, the reverse of su-ma-. Alphabetic šmn masks that difference. |
 | Egyptian context | šmn | control | PNM v6 attestation 67147372, Barracco 16, Ahmose | di Mino (corpus evaluation) | An Egyptian male name yields a similar consonantal sequence. No vowels or specific contact link decide the comparison. |
 | Eblaite | su-ma-nu | candidate | Pagan 1998, no. 4289, šum-ānu | di Mino | A whole personal name, 'posterity'. All the vowels agree. |
-| Linear A | JA-SU-MA-TU | control | di Mino, data/linear-a/lexicon.json s.v. JA-SU-MA-TU | di Mino | The same noun in a divine name, not a man's. Project reading (CANDIDATE, theonym): yā Šumāt—O Šumāt! (di Mino, data/linear-a/lexicon.json s.v. JA-SU-MA-TU) |
+| Linear A | JA-SU-MA-TU | control | di Mino, data/linear-a/lexicon.json s.v. JA-SU-MA-TU | di Mino | The same noun in a divine name, not a man's. Project reading (CANDIDATE, theonym): yā Šumātu—O Šumātu! (di Mino, data/linear-a/lexicon.json s.v. JA-SU-MA-TU) |
 
 ## Attestations (DAMOS)
 

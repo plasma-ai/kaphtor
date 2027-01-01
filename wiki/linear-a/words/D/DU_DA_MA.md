@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "Dūdāma"
 attestations: ["HT6b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:25Z
 ---
 
 # DU-DA-MA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 6b .4 DU-DA-MA 66, the largest entry in a list of names, on a face written over an erasure; DU-DA-MA itself shows no undertext (GORILA I 13). dū-dā-ma, the vowels of Heb. dûdāʾîm 'love-apples', √d-w-d 'beloved', + -ma as in the Amorite name DA-DU-MA, Dawdu-ma (Gelb 1980, no. 1433). One attestation. See TA-DI. Rival: the Aegean name of the Keftiu board and Linear B di-du-me.
+HT 6b .4 DU-DA-MA 66, the largest entry in a list of names, on a face written over an erasure; DU-DA-MA itself shows no undertext (GORILA I 13). dū-dā-ma, the vowels of Heb. dûdāʾîm 'love-apples', √d-w-d 'beloved', + -ma as in the Amorite name DA-DU-MA, Dawdu-ma (Gelb 1980, no. 1433). Ebla names have the stem with its u, du-da-sa dūdā-ša 'her beloved', and the emphatic -ma, da-da-ma-lum 'god is truly beloved' (Pagan 1998, rows 1662, 1400). One attestation. See TA-DI. Rival: the Aegean name of the Keftiu board and Linear B di-du-me (KN L 588), di-du-mo (KN X 5751, MY Oe 129) (Dautais and Gabolde 2025, Table 1).
 
 ### Cognates
 
@@ -50,11 +50,10 @@ HT 6b .4 DU-DA-MA 66, the largest entry in a list of names, on a face written ov
 | Hebrew | dûdāʾîm 'mandrakes, love-apples' (Gen 30:14; Song 7:14), the u-ā form of √d-w-d |
 | Amorite | DAWD-U\*MA, DA-DU-MA (Gelb 1980, no. 1433); DAWD-A (no. 1413) |
 | Egyptian | {d-j}-d-ȝ-d-ȝ-m{a}, an 'Aegean' beneficiary of a wine account, BM EA 5647 v. I 3a (Dautais & Gabolde 2025, 14–15); Schneider reads it Semitic \*Mudādum 'Beloved' (apud Dautais & Gabolde 2025, 14) |
-| Linear B | di-du-me (KN L 588), di-du-mo (KN X 5751, MY Oe 129) (Dautais & Gabolde 2025, Table 1) |
 
 ### Source
 
-di Mino; Dautais & Gabolde 2025, 14–15; Gelb 1980
+di Mino; Dautais & Gabolde 2025, 14–15; Gelb 1980; Pagan 1998
 
 ## Attestations
 
@@ -83,7 +82,7 @@ di Mino; Dautais & Gabolde 2025, 14–15; Gelb 1980
 
 ### Note
 
-Dūdāma 'Beloved', √d-w-d + -ma, as the Amorite DA-DU-MA (Gelb 1980, no. 1433); the d-d-m name of the Keftiu board and Linear B di-du-me. Rival: the Aegean name of the Keftiu board and Linear B di-du-me.
+Dūdāma 'Beloved', √d-w-d + -ma, as the Amorite DA-DU-MA (Gelb 1980, no. 1433) and the Ebla names du-da-sa and da-da-ma-lum (Pagan 1998, rows 1662, 1400); the d-d-m name of the Keftiu board and Linear B di-du-me. Rival: the Aegean name of the Keftiu board and Linear B di-du-me.
 
 ### Co-occurring lexicon words
 

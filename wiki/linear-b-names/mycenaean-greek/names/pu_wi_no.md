@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pu_wi_no
 title: "pu-wi-no"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Πύρρινος, Πυρ). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Purwinos, Πύρρινος. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pu-wi-no"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pu-wi-no
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Πύρρινος, Πυρ, Πύρ, νος) · `𐀢𐀹𐀜`.
+**Purwinos, Πύρρινος** · Man's name · `𐀢𐀹𐀜`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Πύρρινος, Πυρ, Πύρ, νος) ·
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Πύρρινος, Πυρ, Πύρ, νος, πυρρός, πύρρος, ρένος |
 | Consonantal skeleton | `p-w-n` |
+| Root or stratum | Greek πυρρός 'flame-red', from \*purwos, + -inos |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+A herder at Pylos (PY Cn 131, Cn 655). DMic has the reading as unanimous.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1017 |
 | Nakassis 2013 | #685, p. 354, certain |
 | Ventris & Chadwick 1956 | p. 424, Appendix II: Index of Personal Names |
+| Literature | DMic II 176; Killen 2024, 1017; Nakassis 2013, 354 |
 
 <!-- END kaphtor:record -->

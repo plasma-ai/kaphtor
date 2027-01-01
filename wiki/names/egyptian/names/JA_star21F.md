@@ -8,7 +8,7 @@ form: "JA-*21F"
 reading: "Iaḥ"
 attestations: ["HT28a", "HT28b"]
 created: 2026-12-29T14:25:48Z
-updated: 2026-12-30T20:00:34Z
+updated: 2027-01-02T04:37:26Z
 ---
 
 # JA-*21F
@@ -27,7 +27,7 @@ updated: 2026-12-30T20:00:34Z
 | Reading | Iaḥ |
 | Meaning | Iah, the Egyptian moon god, receiving goods beside Baʿal on HT28b |
 | Language layer | [[wiki/names/egyptian/_index\|Egyptian]] |
-| Root | [[wiki/names/egyptian/roots/jayinhh\|jꜥḥ]] |
+| Root | [[wiki/names/egyptian/roots/jayinhh-moon\|jꜥḥ 'moon']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a divine name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Redis"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:21Z
 ---
 
 # RE-DI-SE
@@ -33,7 +33,7 @@ updated: 2026-10-24T16:17:50Z
 |---|---|
 | Reading | Redis |
 | Meaning | Redis (Egyptian personal name rdj⸗s), 'the one she has given' |
-| Root | rdj |
+| Root | rdj 'to give' (Egyptian) |
 | Language layer | Middle Egyptian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |
@@ -47,7 +47,6 @@ HT 85b .4 RE-DI-SE 1, eighth of eleven single-unit entries under KI-KI-RA-JA ·,
 | Language | Comparison |
 |---|---|
 | Egyptian | rdj⸗s, r:D37-s, r:di s, m. and f., 11th Dyn. to SIP (PNM: Cairo CG 23045, Louvre C 31, Berlin ÄM 1190, RILN 10); sꜣt-rdj⸗s, rdj⸗s-n⸗j |
-| Safaitic | rds PN, Ar. radasa 'to stone, break' (Harding 1971, 275) |
 
 ### Source
 

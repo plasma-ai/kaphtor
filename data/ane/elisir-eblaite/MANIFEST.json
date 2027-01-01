@@ -1,27 +1,28 @@
 {
-  "generated_at": "2026-10-28T21:34:15+00:00",
-  "source_dir": "elisir-gitlab-44ca50fc",
+  "generated_at": "2027-01-01T01:05:16+00:00",
+  "source_dir": "elisir-gitlab-23823a3b",
   "source_url": "https://gitlab.com/erica-scarpa/elisir",
-  "source_commit": "44ca50fccc542832fed4a69c9b13f22fe5078d42",
+  "source_commit": "23823a3bdcfb051cb8798e93cc3bcf3834176151",
   "source_sha256": {
-    "words.jsonld": "224a20b98fc226ba6995f84013112366df637000383f70102c675517d06f80cb",
-    "forms.jsonld": "48d5ef43800cbbb9cceea62f8f5218c695b6a201ee1f695b8663b04cc7643a57",
-    "senses.jsonld": "0724208eb3da4c157d8f4a851df1823e1551999bd35f40d595b086b96882040f",
-    "translations.jsonld": "ad51adb956e66822c0605242d2e2263b5119248af32d801defad5ea7da429512",
-    "roots.jsonld": "39012fe9ad5b1ac8a045785a4c42d1837d5b34452c1a105a3f788ca341cb2f81"
+    "words.jsonld": "2733a9a67bd625dc26812865126f9b8bc45a4bcfcfe4540bd07f459ca2fd6b30",
+    "forms.jsonld": "9213e4839e11cd2b19bd033c124b2f5a1eb6ae1dc94178c2877e0d3ad86bcf1b",
+    "senses.jsonld": "347bcd9a7492463c6e6fbfad9ee82ecd1bbae7ee7c77f25abf5a3765d6f0af52",
+    "translations.jsonld": "05f819ab0c5c189da1b4475257c5bd119d219d59e432c2f44bfd4d72f3554bde",
+    "roots.jsonld": "91d9712049665514af7481068a933bd4469f74e65c648d6f9ff7e6eadb55bbd0"
   },
   "related_doi": "10.5281/zenodo.17051643",
-  "lexical_entries": 45,
-  "indexed_lexical_entries": 37,
-  "draft_entries_not_indexed": 8,
+  "lexical_entries": 51,
+  "indexed_lexical_entries": 31,
+  "draft_entries_not_indexed": 20,
+  "forms_count": 113,
   "entries_with_root": 10,
-  "entries_with_attestations": 20,
+  "entries_with_attestations": 19,
   "scope_note": "A growing release of selected entries, not a comprehensive Eblaite lexicon.",
   "license": "CC BY 4.0",
   "outputs": {
     "records.jsonl": {
-      "rows": 37,
-      "sha256": "d6dd3954f2a6b8a36cbd95742f5c89d565e9f1e81b9529d10e72a601cd9d56d5"
+      "rows": 31,
+      "sha256": "49df31ecb7fce2712d4faa320511754b12d15e4da47ebf358fd916c093a9b73a"
     }
   }
 }

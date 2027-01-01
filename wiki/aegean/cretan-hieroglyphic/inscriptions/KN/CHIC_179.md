@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_179
 title: "CHIC_179—Sealing #179"
-desc: "Cretan Hieroglyphic inscription CHIC_179 (Scellé (I)), Knossos, MM II."
+desc: "Cretan Hieroglyphic inscription CHIC_179 (Scellé (I)), Knossos, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_179"
 site: "Knossos"
-period: "MM II"
+period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-28T22:03:11Z
+updated: 2026-12-31T04:02:06Z
 ---
 
 # CHIC_179—Sealing #179
@@ -32,7 +32,6 @@ updated: 2026-12-28T22:03:11Z
 | Material | clay |
 | Site | Knossos |
 | Site code | KN |
-| Date | MM II |
 | Museum | HM 372 |
 | CMS reference | CMS II, 8, 29 |
 | Edition / page ref | 219 |
@@ -58,7 +57,7 @@ updated: 2026-12-28T22:03:11Z
 | Focus sequence | 1: 042-019 \| / 2: 019-095\[ |
 | Words | A-SA-SA-RA-NE |
 | Gloss | Yasharan, 'the upright one' (a-sa \| sa-ra-\[ne\], Yaššarān) |
-| Notes | The Archanes formula in two lines, broken after 095, where 052 is restored. CHIC prints 095 in italics, as doubtful. |
+| Notes | The Archanes formula in two lines, broken after 095, where 052 is restored. CHIC prints 095 in italics, as doubtful, and Jasink (2011, 133 n. 20) finds the signs very doubtful. |
 
 ## Lexicon entries attested
 

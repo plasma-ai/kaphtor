@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/T/TE_KI
 title: "TE-KI"
-desc: "Tegi: Tegi 'Beautiful' (personal name; Hurrian tagi/tegi 'beautiful'). Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "personal_name"]
+desc: "Tegi: Tegi 'Beautiful' (personal name; Hurrian tagi/tegi 'beautiful'). Lexicon, CANDIDATE (tier 2)."
+tags: ["linear-a", "word", "tier-2", "personal_name"]
 kind: "word"
 form: "TE-KI"
 datasets: ["lexicon", "onomasticon"]
 attestations: ["HT13", "HT122a"]
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.3
+tier: 2
+confidence: "CANDIDATE"
+confidence_score: 0.4
 reading: "Tegi"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:11:19Z
 ---
 
 # TE-KI
@@ -27,7 +27,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.30
+**CANDIDATE**, tier 2 of 4, score 0.40
 
 | Field | Value |
 |---|---|
@@ -63,15 +63,15 @@ di Mino; Laroche 1980; Monti 2017; Hess 1993; Peruzzi 1957
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT13\|HT13]] | Tegi | personal name 'Beautiful', 27½; Hurrian tegi | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Tegi | Tegi, 'Beautiful' (personal name), with 2 | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT13\|HT13]] | Tegi | personal name 'Beautiful', 27½; Hurrian tegi | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Tegi | Tegi, 'Beautiful' (personal name), with 2 | CANDIDATE |
 
 ## Onomasticon
 
 | Field | Value |
 |---|---|
-| Type | personal name (SPECULATIVE) |
-| Affiliation | hurrian (SPECULATIVE) |
+| Type | personal name (CANDIDATE) |
+| Affiliation | hurrian (CANDIDATE) |
 | Evidence | lexicon_reading |
 | Entry | manual |
 | Occurrences | 2 in 2 documents |

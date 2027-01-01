@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # da-na-mo
@@ -40,6 +40,10 @@ updated: 2026-12-28T03:50:10Z
 
 Anchored by the Knossian da-na- onomastic base and Jiménez Delgado's (2024:445) Pre-Greek -mo series, with zero Greek etymology (DMic I:156; Killen 2024).
 
+## Rival readings
+
+- Rival: the personal name Da.na.mu in an Ur III text, its language open
+
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
@@ -47,8 +51,7 @@ Anchored by the Knossian da-na- onomastic base and Jiménez Delgado's (2024:445)
 | Linear B, Knossos and Pylos | da-na / \]da-na-ro / da-na-ko | candidate | KN E 847.2, DAMOS 780; KN Ce 152.4, As(2) 1516.3, DAMOS 145, 1352; KN Dd 5174.B, DAMOS 1683; PY An 209.7, DAMOS 4337. DMic I 155–156; Killen 2024, 942; Jiménez Delgado 2024, 445 | Jiménez Delgado 2024, 445; collation by di Mino | KN E 847.2 has da-na-mo before LUNA 1 GRA 11\[ in the same slot where line 1 records collector genitive a-no-qo-ta-o, supporting Godart's personal-name analysis (DMic I 156; Killen 2024, 942). Beside Knossian da-na, \]da-na-ro, and Pylian da-na-ko, this form shows a recurring da-na- base inside the Pre-Greek -mo series (Jiménez Delgado 2024, 445). |
 | Linear B, Knossos | da-na-jo | control | KN E 847.2, DAMOS 780; KN Db 1324.B, DAMOS 1222. DMic I 155–156; Killen 2024, 942 | Killen 2024, 942; collation by di Mino | Rival: Killen (2024, 942) queries Danaios (cf. Δαναός) for Hand 117's flock keeper da-na-jo at su-ki-ri-ta. Even if Greek Δαναός underlies that derivative, no Greek suffix -mo accounts for da-na-mo. |
 | Linear A | DA-NA-TU | weak | KN E 847.2, DAMOS 780; ARKH 6.1, GORILA III 10. Linear A onomasticon and lexicon s.v. DA-NA-TU | di Mino | ARKH 6.1 opens with DA-NA-TU · KU, sharing initial DA-NA- against da-na-mo. Final -TU disagrees with -mo, while under the reading dānatu the dental is a Semitic feminine suffix rather than an Aegean ending. Project reading (SPECULATIVE, personal_name): dānatu—personal name (f.), 'she who judges' (di Mino, data/linear-a/onomasticon.json s.v. DA-NA-TU, data/lexicon.json s.v. DA-NA-TU) |
-| Sumerian / Amorite onomastic context | Da.na.mu / dānum | weak | KN E 847.2, DAMOS 780. ORACC epsd2/admin/ur3 s.v. Da.na.mu\[00\]PN; ARM 22 327 apud Buck 2018, 327; cf. Ugaritic adnnʿm, Watson 1990, 114 | di Mino (corpus evaluation) | Ur III administrative tablets attest a personal name Da.na.mu, and ARM 22 327 has Amorite dānum (Buck 2018, 327). Both forms predate Knossos by centuries without a Cretan bridge, while Ugaritic adnnʿm and adnʿm (Watson 1990, 114) are unrelated compounds opening with adn 'lord'. |
-| Ugaritic | a-da-nu-um-mi | rejected | KN E 847.2. DMic I 156. Killen 2024, 942. RS 16.262 rev. 1, 2, 5, ORACC P503467. Watson 1990, 114, adnnʿm and adnʿm. DULAT 20–21 | di Mino | Watson compares the syllabic name with adnnʿm. Removing the opening vowel of ʾadn and changing both following vowels lacks support. Local da-na- names are closer. |
+| Ur III texts | Da.na.mu | speculative | ORACC P275210, 34 | di Mino | Rival: a personal name on one tablet. It gives all three signs, with o for u, and nothing is supplied. Its language is open. |
 
 ## Attestations (DAMOS)
 

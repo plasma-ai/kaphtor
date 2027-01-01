@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Kariru"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:28Z
 ---
 
 # KA-RE-RO
@@ -40,15 +40,13 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT Wc 3003, a roundel (HM 77), KA-RE-RO alone, all three signs whole and undotted, no ideogram (GORILA II 72). Nuzi Qa-ri-ru, Ka-ri-ru(m), Qa-ri-ri, at least six men (NPN 80); Gelb gives root qrr, cf. Qar-ru-ru (NPN 322), Purves a Hurrian kar- (NPN 223). Sign for sign, RE for ri. A word alone on a roundel as ZU-DI-RA on HT Wc 3011 and PA-SE-JA on HT Wc 3002. Rival: \*ka/irr- 'ram' (#2220; Ug. kr, DULAT 449), the roundel's commodity, with the r written twice. One witness.
+HT Wc 3003, a roundel (HM 77), KA-RE-RO alone, all three signs whole and undotted, no ideogram (GORILA II 72). Nuzi Qa-ri-ru, Ka-ri-ru(m), Qa-ri-ri, at least six men (NPN 80); Gelb gives root qrr, cf. Qar-ru-ru (NPN 322), Purves a Hurrian kar- (NPN 223). Sign for sign, RE for ri. A word alone on a roundel as ZU-DI-RA on HT Wc 3011 and PA-SE-JA on HT Wc 3002. Rival: \*ka/irr- 'ram' (#2220; Ug. kr, DULAT 449), the roundel's commodity, with the r written twice. Rival analysis of the name: 'H. if formed on kar' (NPN 223). One witness.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Akkadian | Nuzi Qa-ri-ru, Ka-ri-ru, Ka-ri-ru(m), Qa-ri-ri (NPN 80), 'Root qrr, "to burn"? Cf. Qar-ru-ru' (NPN 322) |
-| Hurrian | 'H. if formed on kar' (NPN 223), the rival analysis |
-| Ugaritic | kr 'ram' (DULAT 449; semitic_roots no. 2220), the rival |
 
 ### Source
 

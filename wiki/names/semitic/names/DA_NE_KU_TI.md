@@ -8,7 +8,7 @@ form: "DA-NE-KU-TI"
 reading: "Ḏā-naquddi"
 attestations: ["HT117a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # DA-NE-KU-TI
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-HT 117a .8–9 DA-NE-KU-TI 1, after DA-MI-NU 1 and before KI-DA-RO 1, in the second list headed SA-TA (GORILA I 197). ḏā 'the one of', as in DA-MI-NU, + naquddi, genitive of naqudd- 'speckled', Jacob's flock (Gen 30:32), TI writing di: 'He of the speckled (flock)'. KU-TI answers to -qudd-, as Hebrew nəquddîm (Gen 30:39; HALOT 719); Safaitic has the name Nqd (Harding 1971, 597). DA-MI-NU beside it answers to LB da-mi-ni-jo, a shepherd at Knossos. Rivals: nāqidi 'herdsman' (Ebla na-gi-du-um, GlOS 2, 92), as Ugaritic nqdm 'chief shepherds' with the same d in ksp d … nqdm (KTU 4.369:2–8; DULAT 253), whose a-i vowels miss NE-KU; DA-NE + KU-TI, neither part attested alone.
+HT 117a .8–9 DA-NE-KU-TI 1, after DA-MI-NU 1 and before KI-DA-RO 1, in the second list headed SA-TA (GORILA I 197). ḏā 'the one of', as in DA-MI-NU, + naquddi, genitive of naqudd- 'speckled', Jacob's flock (Gen 30:32), TI writing di: 'He of the speckled (flock)'. KU-TI answers to -qudd-, as Hebrew nəquddîm (Gen 30:39; HALOT 719); Safaitic has the name Nqd (Harding 1971, 597). DA-MI-NU beside it answers to LB da-mi-ni-jo, a collector at Knossos. Rivals: nāqidi 'herdsman' (Ebla na-gi-du-um, GlOS 2, 92), as Heb. nōqēd (נֹקֵד) 'sheep-breeder', of Mesha (2 Kgs 3:4), and Ugaritic nqd 'head shepherd' (DULAT 630), pl. nqdm with the same d in ksp d … nqdm 'silver of the head shepherds' (KTU 4.369:2–8; DULAT 253), syll. mu-qa-dī 'grazing rights' (PRU 6 116; UVST NQD¹), whose a-i vowels miss NE-KU; DA-NE + KU-TI, neither part attested alone.
 
 ## As a name
 
@@ -46,8 +46,7 @@ HT 117a .8–9, after DA-MI-NU 1 in the SA-TA list (GORILA I 197). ḏā 'the on
 
 | Language | Comparison |
 |---|---|
-| Ugaritic | ksp d nqdm 'silver of the head shepherds' (KTU 4.369:8); nqd 'head shepherd' (DULAT 630); syll. mu-qa-dī 'grazing rights' (PRU 6 116; UVST NQD¹) |
-| Hebrew | nōqēd נֹקֵד 'sheep-breeder', of Mesha (2 Kgs 3:4); nāqōd נָקֹד 'speckled' (Gen 30:32) |
+| Hebrew | nāqōd נָקֹד 'speckled' (Gen 30:32) |
 
 ## Attestations
 

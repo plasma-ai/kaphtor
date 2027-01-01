@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "qarēt-"
 attestations: ["HT132"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:31Z
 ---
 
 # QA-RE-TO
@@ -41,16 +41,14 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-HT 132: QA-RE-TO · \*21F 27, ewes, between A-SE · A319 5 and PA₃ · \*305 1. qarēt- 'banquet', √q-r-y 'invite', Akk. qarētu beside qerītu (CAD Q 240): 27 ewes for the feast, as Akkadian attests sheep of the banquet, immeri qerēti (Hh. XIII 115). QA-RE writes qarē-; the final -TO is unexplained. Rival: qart 'town', Ug. qrt /qarītu/ (Huehnergard 2012, 44), polyglot qa-ri-t\[u₄\] (GlOS 1, 354), Phoenician qrt as in Melqart, and the Ugaritic town qrt, \*Qarātu (DULAT 703; Astour 1995, 68), a place as the source or destination of the ewes; RE is then a vowel the word lacks. One attestation.
+HT 132: QA-RE-TO · \*21F 27, ewes, between A-SE · A319 5 and PA₃ · \*305 1. qarēt- 'banquet', √q-r-y 'invite', Akk. qarētu beside qerītu (CAD Q 240): 27 ewes for the feast, as Akkadian attests sheep of the banquet, immeri qerēti (Hh. XIII 115). QA-RE writes qarē-; the final -TO is unexplained. Rival: qart 'town', Ug. qrt /qarītu/ (Huehnergard 2012, 44), polyglot qa-ri-t\[u₄\] (GlOS 1, 354), Hebrew qeret (Prov 9:3; HALOT 1149), Phoenician qrt (Krahmalkov 2000, 433) as in Melqart, and the Ugaritic town qrt, \*Qarātu, URU qa-ra-tu/te/ti (DULAT 703), Qar(a)tu in the Transoronte (Astour 1995, 68), a place as the source or destination of the ewes; RE is then a vowel the word lacks. One attestation.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Akkadian | qerītu (qerētu, qarītu, qarētu) 'banquet, festival'; sheep of the banquet, immeri qerēti (Hh. XIII 115; CAD Q 240–41) |
-| Ugaritic | qrt (II), 'banquet' for Trujillo (KTU 1.23:3; DULAT 702–3); the rival: qrt (I) 'city' (DULAT 702), qrt (III), a town, \*Qarātu, URU qa-ra-tu/te/ti (DULAT 703), Qar(a)tu in the Transoronte (Astour 1995, 68) |
-| Phoenician | qrt 'city' (Krahmalkov 433), the rival |
-| Hebrew | qeret 'city', mərōmê qāret, Prov 9:3 (HALOT 1149), the rival |
+| Ugaritic | qrt (II), 'banquet' for Trujillo (KTU 1.23:3; DULAT 702–3) |
 
 ### Source
 

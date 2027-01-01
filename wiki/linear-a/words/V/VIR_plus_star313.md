@@ -12,7 +12,7 @@ confidence_score: 0.85
 reading: null
 attestations: ["HT89", "HT100", "HT94a", "HT127b", "KH7a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:35Z
 ---
 
 # VIR+*313
@@ -38,15 +38,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 89, HT 94a, HT 100, HT 127b and KH 7a: VIR marks a human referent, and the counts make VIR+\*313 a class of men: on HT 89 VIR+\*313a 13 stands in the total 23+22+24+13+5, KU-RO 87, and on HT 100 VIR+\*313a 16 is counted in KU-RO 97. Three palaeographic variants stand in comparable lists: VIR+\*313a (A570) on HT 89 and HT 100, VIR+\*313b (A571) on HT 94a and KH 7a, VIR+\*313c (A572) on HT 127b. No phonetic complement fixes \*313. Rival: \*rāqiḥū 'perfumers', √r-q-ḥ: Ug. rqḥ 'perfumer' (DULAT 734), Akk. raqqu 'oil presser, perfume maker' (CAD R 173), Heb. rōqēaḥ 'ointment-mixer' (HALOT 1290), which rests on co-occurrence with aromatics. CYP and the other aromatics are not confined to these tablets, and on HT 89 CYP follows the personnel total, in a separate section.
-
-### Cognates
-
-| Language | Comparison |
-|---|---|
-| Akkadian | raqqu (rāqu) "oil presser, perfume maker" (CAD R 173) |
-| Hebrew | rōqēaḥ (רֹקֵחַ) "perfumer, apothecary" (BDB 955); riqḥāh "spice mixture" |
-| Ugaritic | rqḥ (I) "perfumer, druggist" (DULAT 734); Ebla /rāqihum/, ra-gi-um (VE 892, apud DULAT 734) |
+HT 89, HT 94a, HT 100, HT 127b and KH 7a: VIR marks a human referent, and the counts make VIR+\*313 a class of men: on HT 89 VIR+\*313a 13 stands in the total 23+22+24+13+5, KU-RO 87, and on HT 100 VIR+\*313a 16 is counted in KU-RO 97. Three palaeographic variants stand in comparable lists: VIR+\*313a (A570) on HT 89 and HT 100, VIR+\*313b (A571) on HT 94a and KH 7a, VIR+\*313c (A572) on HT 127b. No phonetic complement fixes \*313. Rival: \*rāqiḥū 'perfumers', √r-q-ḥ: Ug. rqḥ 'perfumer, druggist' (DULAT 734), Ebla /rāqihum/, ra-gi-um (VE 892, apud DULAT 734), Akk. raqqu (rāqu) 'oil presser, perfume maker' (CAD R 173), Heb. rōqēaḥ (רֹקֵחַ) 'ointment-mixer' (HALOT 1290; BDB 955) and riqḥāh 'spice mixture', which rests on co-occurrence with aromatics. CYP and the other aromatics are not confined to these tablets, and on HT 89 CYP follows the personnel total, in a separate section.
 
 ### Source
 

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "ʾAkkata"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:11:12Z
 ---
 
 # A-KA-TA
@@ -47,12 +47,13 @@ KN 32a .2 A-KA-TA, whole at the left edge, broken after (GORILA I 264–65). Sig
 | Language | Comparison |
 |---|---|
 | Amorite | ʾAKK-AT-UM, A-KA-TUM (Gelb 1980 no. 329); fem. ʾAKK-AT-IJA (nos. 327–28); ʾAKK-ATAN-UM, A-KA-TA-A-NU-UM (no. 326) |
-| Mari | a-ka-tum, a woman musician (FM IV, 261) |
 | Linear B | a-ka-ta-jo, a man's name (PY Eo 269, KN Dv 1331; DMic I 34) |
+| Mari | a-ka-tum, a woman musician (FM IV, 261) |
+| Eblaite | a-ga-da, PN (ARET 12, 814; EbDA) |
 
 ### Source
 
-di Mino; Gelb 1980; FM IV; DMic
+di Mino; Gelb 1980; FM IV; EbDA; DMic
 
 ## Attestations
 

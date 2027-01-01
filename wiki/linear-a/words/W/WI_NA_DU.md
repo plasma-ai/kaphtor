@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Winadu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T15:36:50Z
 ---
 
 # WI-NA-DU
@@ -81,6 +81,6 @@ Linear B wi-na-to, a place, KN As 604.2–3: \*Ϝίνατος, Ἴνατος on 
 
 ### Co-occurring lexicon words
 
-Readings from the lexicon as it stands: [[wiki/linear-a/words/A/A_RA_U_DA|A-RA-U-DA]] ʾArwada, [[wiki/linear-a/words/K/KU_PA_ZU|KU-PA-ZU]] Kapizzi.
+Readings from the lexicon as it stands: [[wiki/linear-a/words/A/A_RA_U_DA|A-RA-U-DA]] ʾArwada, [[wiki/linear-a/words/K/KU_PA_ZU|KU-PA-ZU]] Kubazu.
 
 <!-- END kaphtor:record -->

@@ -41,7 +41,7 @@ updated: 2026-11-08T17:23:00Z
 
 ### Note
 
-KN Zf 13, signs 7–8. PI writes b, as A-PA-KI ʾabkī 'I weep' (KN Zb 40) writes the root with PA. With PA-JA-TA: bikē bayta 'weeping in the house'; at Ugarit the women mourners come into the dead man's palace (KTU 1.19 IV 9–10). Rivals: pīka 'your mouth'; pak 'flask'. One attestation.
+KN Zf 13, signs 7–8. PI writes b, as A-PA-KI ʾabkī 'I weep' (KN Zb 40) writes the root with PA; Ebla has da-ba-ga /tabkay/ 'you had lamented' (Catagnoti 2012, 193). With PA-JA-TA: bikē bayta 'weeping in the house'; at Ugarit the women mourners come into the dead man's palace (KTU 1.19 IV 9–10). Rivals: pīka 'your mouth'; pak 'flask'. One attestation.
 
 ### Cognates
 
@@ -53,7 +53,7 @@ KN Zf 13, signs 7–8. PI writes b, as A-PA-KI ʾabkī 'I weep' (KN Zb 40) write
 
 ### Source
 
-di Mino; DULAT; HALOT; CAD B
+di Mino; DULAT; HALOT; CAD B; Catagnoti 2012
 
 ## Attestations
 

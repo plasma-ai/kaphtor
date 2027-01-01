@@ -10,7 +10,7 @@ sign_number: "AB60"
 status: "conventional"
 value: "ra"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:05:08Z
+updated: 2027-01-02T15:11:11Z
 ---
 
 # RA
@@ -57,7 +57,7 @@ Petrakis and Salgarella (2026, 32, after Docs, 43, 67–70) ask, with 'the highe
 | [[wiki/linear-a/words/star/star47_NU_RA_JA\|\*47-NU-RA-JA]] | Šū-nūraya | SPECULATIVE |
 | [[wiki/linear-a/words/star/star301_U_RA\|\*301-U-RA]] | naura | CANDIDATE |
 | [[wiki/linear-a/words/star/star324_DI_RA\|\*324-DI-RA]] | ṯadira | SPECULATIVE |
-| [[wiki/linear-a/words/star/star401_plus_RA\|\*401+RA]] | raqḥ | SPECULATIVE |
+| [[wiki/linear-a/words/star/star401_plus_RA\|\*401+RA]] | raqḥ | CANDIDATE |
 | [[wiki/linear-a/words/A/A_DA_RA\|A-DA-RA]] | ʾadra | SPECULATIVE |
 | [[wiki/linear-a/words/A/A_PA_RA_NE\|A-PA-RA-NE]] | ʿAbrān | CANDIDATE |
 | [[wiki/linear-a/words/A/A_RA_JU\|A-RA-JU]] | ʾArāyu | SPECULATIVE |

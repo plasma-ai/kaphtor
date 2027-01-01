@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ta-u-pa-du-we
@@ -37,6 +37,10 @@ updated: 2026-12-17T21:48:24Z
 ## Note
 
 Combines Knossian -du-we toponymic morphology (si-ja-du-we, o-du-we) with Cretan ta-u- (ta-u-na-so) on KN E 843A.4 with zero Greek etymology (DMic II:322; DMic Supl. 2020:347).
+
+## Rival readings
+
+- Rival: Ṭabtu, a town in the Alalakh texts, ᵘʳᵘṬab-tu₃-we (AlT 161:7, RGTC 12/2, 297), which leaves u unexplained
 
 ## Compared forms
 

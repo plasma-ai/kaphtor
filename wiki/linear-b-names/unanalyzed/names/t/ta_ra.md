@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:51Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # ta-ra
@@ -34,6 +34,12 @@ Male personal name (Footnote only).
 | Greek candidates | Ταλλία, οὖρα |
 | Consonantal skeleton | `t-r` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear A | TA-RA | weak | HT 89 | di Mino | Read ṯa(ġ)ra 'gatekeepers', a class of five people. At Knossos ta-ra is one man, beside the titles 'priest' and 'shepherd' (Am 821). The two signs agree, but the Linear A word is not a name. |
 
 ## Linear A counterpart
 

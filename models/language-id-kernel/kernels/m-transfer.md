@@ -1,10 +1,10 @@
 ---
 name: models/language-id-kernel/kernels/m-transfer
 title: "Test M: Cross-Domain Posterior Transfer & Dictionary-Free QAP"
-desc: "Prospectively specified Tamburini-style Bayesian posterior transfer from Test J anchors to equal-capacity Test F'' ligatures with exact 40,320 left/right grids, conditional domain shuffles, mandatory training-concept refits, LODO audit, and a zero-anchor permute-then-residualize QAP companion."
+desc: "Cross-domain posterior transfer from Test J's anchors to Test F″'s ligatures, a dictionary-free QAP companion, and a retrospective comparison of the predictive lead across five target families under four nulls."
 tags: [linear-a, kernel-m, transfer, qap, conditional]
 created: 2026-12-21T12:20:00Z
-updated: 2026-12-21T12:20:00Z
+updated: 2027-01-01T20:03:18Z
 ---
 
 # Test M: Cross-Domain Posterior Transfer & Dictionary-Free QAP
@@ -19,12 +19,14 @@ updated: 2026-12-21T12:20:00Z
 - **Unit Test:** `models/language-id-kernel/tests/test_transfer_m.py`
 - **Pinned Ledger:** `runs/transfer-m-2026-12-21.json` (`sha256: 6c9dcca8dfc44af25496e44932b330f6985841332007ec8101c8450f69213072`)
 - **Channel Classification:**
-  - **Part 1 (M3 Posterior Transfer):** **Conditional supporting evidence** *(overlaps Tests J and F″; never statistically independent of them)*
+  - **Part 1 (M3 Posterior Transfer):** Conditional on J and F″. The original result fails the eleven-test correction. The retrospective margin also fails.
   - **Part 2 (`--qap` Dictionary-Free QAP):** **Exploratory diagnostic** *(zero dictionaries, zero anchors, zero `{J, W, Q, Z}`)*
 - **Commands:**
   - Full run (M3 transfer + LODO + QAP): `uv run --no-sync python models/language-id-kernel/transfer_m.py --all`
   - Byte-for-byte ledger verification: `uv run --no-sync python models/language-id-kernel/transfer_m.py --check models/language-id-kernel/runs/transfer-m-2026-12-21.json`
   - Dictionary-free QAP companion alone: `uv run --no-sync python models/language-id-kernel/transfer_m.py --qap`
+  - Linear B prediction check alone: `uv run --no-sync python models/language-id-kernel/transfer_m.py --margins --calibration-only`
+  - Retrospective comparison with counts and input hashes: `uv run --no-sync python models/language-id-kernel/transfer_m.py --margins`
 
 ## 2. Method & Statistics
 
@@ -36,7 +38,7 @@ $$P(\pi \mid \mathcal{A}, L_{\text{src}}) = \frac{\exp(\mathrm{LL}_{L_{\text{src
 
 For 1-syllable ligatures, the expectation over all $8! = 40{,}320$ permutations reduces exactly (to machine precision) to the Frobenius inner product $\langle Q - \tfrac{1}{8}\mathbf{1}\mathbf{1}^T, W \rangle_F$, where $Q[c, c'] = \sum_{\pi: \pi(c)=c'} P(\pi)$ is the exact $8 \times 8$ doubly stochastic marginal posterior. Two-syllable ligatures (`SUS+SI+RE` in `FULL_36`) are evaluated via their exact $8 \times 8$ ordered-pair marginals.
 
-Four orthogonal nulls plus two mandatory hostility checks are enforced on every transfer:
+Four required nulls plus two mandatory hostility checks are enforced on every transfer:
 1. **Exact left `40,320` grid permutation (`p_left`):** Permutes target consonant outputs ($\tau \circ \pi$).
 2. **Exact right `40,320` grid permutation (`p_right`):** Permutes source anchor inputs ($\pi \circ \tau$).
 3. **Conditional domain-assignment shuffle (`p_dom`, `25,000` draws):** Shuffles 1-syllable commodity domains preserving domain multiplicities and prohibiting duplicate `(adjunct, domain)` assignments.
@@ -95,9 +97,30 @@ Independent control audits (`482` non-Semitic draws at `n = 505` and `n = 106`, 
 | `LA_VOT_116` | **`ba_semitic`** (`+0.313`, `+0.212`) | `0.01411` / `0.07252` | **`ba_semitic`** (`+0.224`, `+0.196`) | `0.00809` / `0.22066` |
 | `LA_VOT_NOTOPO` (`106`) | **`ba_semitic`** (`+0.325`, `+0.217`) | `0.01230` / `0.07051` | **`ba_semitic`** (`+0.238`, `+0.170`) | `0.01319` / `0.27964` |
 
+### Retrospective comparison within Part 1
+
+The five-family comparison builds on calibration methods developed by [@Dionysus8535](https://github.com/Dionysus8535).
+
+The original score averages log probabilities. The predictive comparison averages the probabilities over the fitted maps first, then takes the log for each ligature. Each of the five targets receives the same map distribution, learned on the source anchors alone. Subtract the log prediction under uniform maps for that target and sum over ligatures. The statistic is the Semitic transfer gain less the largest rival gain, with Greek as the positive target on Linear B. The gain comparison is conditional on the source. It cannot establish language identity.
+
+Use the original `CLEAN_7`, Akkadian source, `ULTRA_29`, β = 6 and seed 20261221. For each common draw compare the observed lead with the largest gain minus the second largest among all five targets, allowing any winner. Count ties. Enumerations include the identity and use k/B. Samples use (k + 1)/(B + 1). Keep the largest of the four tails. A positive gain and a positive absolute score over uniform signs are also required. Report every domain omission and flag any change of winner. The Bronze Age Semitic source remains a sensitivity analysis.
+
+On Linear B, all four original tails were below 0.05 even for both wrong targets. The revised Greek gain leads Hurrian by 1.951 nats (largest p = 0.03472). Both Semitic controls have negative margins. This single calibration checks specificity only on these data.
+
+| Required null | Original gain | Predictive lead |
+| --- | ---: | ---: |
+| Left grid | 69/40,320 | 3,009/40,320 |
+| Right grid | 73/40,320 | 1,922/40,320 |
+| Domain, 25,000 accepted draws | 633 exceedances, p = 0.02536 | 2,920 exceedances, p = 0.11684 |
+| Training labels | 9/210 | 34/210 |
+| Largest p | 0.04286 | 0.16190 |
+| BH / BY over eleven | 0.0943 / 0.2848 | 0.2968 / 0.8964 if substituted |
+
+On Linear A the gain is +3.873 nats for Semitic and +2.379 for Hurrian. The +1.494 lead survives all eight omissions, narrowing to +0.431 without oil. The 19 additions alone give a +0.196 lead but a negative absolute score against uniform signs. The predictive comparison remains inconclusive. The original ledger, the [suite table](../multiple-testing.md) and the QAP companion remain unchanged. These observations have already been examined.
+
 ## 5. Honest Scope & Qualifications
 
-1. **M3 is Conditional Supporting Evidence, not an independent proof:** Its inputs overlap Tests J (`LA_VESSEL_CLEAN_7`/`8`) and F″ (`ULTRA_29`/`FULL_36`), so its `p`-values are never combined with J or F. On `akkadian → semitic`, all four nulls (`p_left`, `p_right`, `p_dom`, and exact `p_train = 0.033–0.048`) pass simultaneously across `CLEAN_7 → ULTRA_29`, `CLEAN_7 → STRICT_26`, and `CLEAN_8 → ULTRA_29`, while `ba_sem_admin → semitic` clears `p_left`, `p_right`, and `p_dom` (`0.021–0.047`) but misses `p_train` (`0.107–0.238`).
+1. **Shared inputs.** M3 reuses J’s anchors and F″’s ligatures. Its nominal tails do not provide independent confirmation. The original Akkadian result clears four nominal thresholds on three overlapping samples. The Bronze Age Semitic source misses the training-label threshold on each.
 2. **Three explicit limitations in M3:** (a) **OIL dependence** (dropping `OIL` lifts `p_dom` to `0.246–0.256`), (b) **Linear B cross-family leakage** (`LB greek → semitic` also yields `p_dom = 0.00488`, showing that shared consonant-grid structure across LB/Semitic reduces strict cross-family exclusivity), and (c) epigraphic sensitivity (`KN Zc 7` writes `A-KA-NU-ZA-TI` continuously).
 3. **Dictionary-free QAP (`--qap`) is Exploratory:** `ba_semitic` ranks `#1` across all five Linear A slices (including toponym-free votives) under both conventions with `0/482` Semitic FP, yet full-corpus 7-family `p_max_margin` remains `0.129–0.141` (`LA_NON_HT` is null at `0.88–0.97`, and dropping `D` flips the winner).
 4. **Layer-1 vs. Layer-2 framing (Huehnergard 2005, 2019):** As in [[models/language-id-kernel/kernels/j-auto-anchors|Test J §6d]], M3 evaluates **Layer-1 family-level correspondence** (where 2nd-millennium Akkadian / Bronze Age Semitic preserves the archaic Proto-Semitic `/a, i, u/` vocalism and case-vowel structure expected of a c. 2000–1450 BCE Semitic language); internal Central Semitic subgrouping innovations (`*yaqtulu`, `tG`, `*š > *h`) remain Layer-2 philological diagnostics outside M3's scope.

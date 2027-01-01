@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a3_ki_si_jo
 title: "a3-ki-si-jo"
-desc: "Linear B male personal name at Knossos: *Aigisios / *Aigisiōn. Mycenaean Greek, Probable."
+desc: "Linear B male personal name at Knossos: *Aigisios / *Aigisiōn. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a3-ki-si-jo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a3-ki-si-jo
@@ -30,14 +30,14 @@ updated: 2026-12-17T21:48:24Z
 | Gender | Male |
 | Linear B script | `𐁁𐀑𐀯𐀍` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-s-y` |
 | Root or stratum | Greek αἰγίς / αἴξ (\*aig-) + -ios / -iōn |
 
 ## Note
 
-DMic I:136 records Ruijgh's and Georgiev's Greek reading \*Αἰγίσιος, reinforced by co-occurring a₃-ki-po (\*Αἰγίπως) on KN U 4478.9.
+DMic I:136 records Ruijgh's and Georgiev's Greek reading \*Αἰγίσιος, reinforced by co-occurring a₃-ki-po (\*Αἰγίπως) on KN U 4478.9. Killen gives no reading.
 
 ## Rival readings
 
@@ -48,8 +48,8 @@ DMic I:136 records Ruijgh's and Georgiev's Greek reading \*Αἰγίσιος, re
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Greek | \*Αἰγίσιος | candidate | KN U 4478.3, DAMOS 1547. DMic I 136 and n. 2 (citing Georgiev, Lexique s.v. and Ruijgh, Études 154, 161–162). Docs. 414 (?Aixios?). Killen 2024 p. 940 | Georgiev and Ruijgh via DMic I 136 | Ruijgh and Georgiev read \*Αἰγίσιος, or patronymic -ίων (DMic I 136), while Ventris and Chadwick query Aixios (Docs. 414). That Greek derivation accounts directly for both the opening diphthong a₃ (ai-) and the -i-jo (-ios) suffix. |
-| Mycenaean Greek | a₃-ki-po | control | KN U 4478.9, DAMOS 1547. DMic I 136. Killen 2024 p. 940 | di Mino (corpus evaluation), following DMic and Killen | Six lines below a₃-ki-si-jo on the same Knossos tablet U 4478 stands a₃-ki-po (\*Αἰγίπως, cf. αἰγίπους), part of a wider Greek a₃-ki- onomastic group alongside a₃-ki-wa-ro (PY Es 644.5, DAMOS 4586) and a₃-ki-wa-to (KN Uf(3) 987, DAMOS 904). Co-occurrence on U 4478 anchors a₃-ki-si-jo inside Greek morphology. |
-| Hurrian personal name in Amarna Akkadian | ¹a-ki-iz-zi | rejected | EA 52:2, 53:2, 54:2, 55:2, 57:2, Hess 1993 no. 17 pp. 27–28 (PDF 43–44). Compare Nuzi HSS 15 237:10 via Hess p. 28 | di Mino (corpus evaluation), on the Hurrian stem in Hess 1993 | Hess (1993, p. 28) analyzes the name of Akizzi, ruler of Qaṭna, as Hurrian ag- ‘guide, lead’ plus bound morpheme -zzi. Linking it to a₃-ki-si-jo requires ignoring the initial diphthong a₃ (ai-), stripping the -jo suffix, and mapping geminate -zz- onto -s-, all despite the transparent Greek reading \*Αἰγίσιος already in DMic I 136. |
+| Mycenaean Greek | a₃-ki-po | control | KN U 4478.9, DAMOS 1547. DMic I 136. Killen 2024 p. 940 | di Mino, following DMic and Killen | Six lines below a₃-ki-si-jo on the same Knossos tablet U 4478 stands a₃-ki-po (\*Αἰγίπως, cf. αἰγίπους), part of a wider Greek a₃-ki- onomastic group alongside a₃-ki-wa-ro (PY Es 644.5, DAMOS 4586) and a₃-ki-wa-to (KN Uf(3) 987, DAMOS 904). Co-occurrence on U 4478 anchors a₃-ki-si-jo inside Greek morphology. |
+| Hurrian personal name in Amarna Akkadian | ¹a-ki-iz-zi | weak | EA 52:2, 53:2, 54:2, 55:2, 57:2, Hess 1993 no. 17 pp. 27–28. Compare Nuzi HSS 15 237:10 via Hess p. 28 | di Mino, on the Hurrian stem in Hess 1993 | Akizzi, ruler of Qaṭna. Hess (1993, 28) has the name as Hurrian ag- 'guide, lead' with -zzi. The opening diphthong of a₃-ki-si-jo is unexplained. |
 
 ## Attestations (DAMOS)
 

@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/M
 desc: "Words whose first sign begins with M."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:06:02Z
+updated: 2027-01-02T15:11:15Z
 ---
 
 # wiki/linear-a/words/M
@@ -11,7 +11,7 @@ updated: 2026-12-08T14:06:02Z
 
 [[wiki/linear-a/words/M/MA|MA]]: maru: wool: MA-RU written by its first sign. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/M/MA_DI|MA_DI]]: Maʾdi: place name: a unit of men and livestock in the HT rosters. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/M/MA_DI|MA_DI]]: Maʾdi: place name: a unit of men and livestock in the HT rosters. Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/M/MA_I|MA_I]]: Unread (role only): personal name; 1 occurrence(s).
 
@@ -21,7 +21,7 @@ updated: 2026-12-08T14:06:02Z
 
 [[wiki/linear-a/words/M/MA_KA_I_SE|MA_KA_I_SE]]: Makī-se: personal name: Makī with the Zakros -SE; Amorite maqīm 'Established'. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/M/MA_KA_I_TA|MA_KA_I_TA]]: Makīt: personal name (f.), the feminine of Makī (MA-KA-I-SE). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/M/MA_KA_I_TA|MA_KA_I_TA]]: Makīt: personal name (f.), the feminine of Makī (MA-KA-I-SE). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/M/MA_KA_RI_TE|MA_KA_RI_TE]]: makkārītu: merchants (heading of a roster of men). Lexicon, CANDIDATE (tier 2).
 
@@ -31,7 +31,7 @@ updated: 2026-12-08T14:06:02Z
 
 [[wiki/linear-a/words/M/MA_RE_RI_MI_DE|MA_RE_RI_MI_DE]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/M/MA_RI|MA_RI]]: Mari: Mari (place name; Linear B ma-ri). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/M/MA_RI|MA_RI]]: Mari: Mari, 'lord' (place name; Linear B ma-ri). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/M/MA_RI_RE_I|MA_RI_RE_I]]: marīrēy: myrrh (the bitter resin). Lexicon, CANDIDATE (tier 2).
 

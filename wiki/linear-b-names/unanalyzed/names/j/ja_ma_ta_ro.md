@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T19:33:56Z
 ---
 
 # ja-ma-ta-ro
@@ -38,7 +38,7 @@ Personal name (No Greek etymology).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek context | \[•\]-ma-ta-ro\[ | held | KN Xe 7437.1, DAMOS 2389. KT VI 328 via DMic Supl. 2020 s.v. \]-ma-ta-ro\[. KN V(3) 655.2, DAMOS 596 | di Mino (corpus evaluation), following KT VI | Both ja and si have been considered for the damaged opening on Xe 7437. V 655 itself ends in a break after ro. The uncertain second occurrence stays distinct. |
-| Aegean | ja-ma-ra | control | KN V(3) 503.2 and V(3) 655.2, DAMOS 465 and 596, hand 115 | di Mino (corpus evaluation) | The same hand writes both ja-ma- openings in personnel contexts. The different endings cannot be equated on this evidence. |
+| Linear B | ja-ma-ra | control | KN V(3) 503.2 and V(3) 655.2, DAMOS 465 and 596, hand 115 | di Mino (corpus evaluation) | The same hand writes both ja-ma- openings in personnel contexts. The different endings cannot be equated on this evidence. |
 
 ## Attestations (DAMOS)
 

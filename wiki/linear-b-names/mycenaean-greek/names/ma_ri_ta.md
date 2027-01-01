@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ma_ri_ta
 title: "ma-ri-ta"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Μαλίτης, Μαλιγέρι). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Malitās. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ma-ri-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ma-ri-ta
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Μαλίτης, Μαλιγέρι, Μαλλός) · `𐀔𐀪𐀲`.
+**Malitās (Μαλίτης)** · Man's name · `𐀔𐀪𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Μαλίτης, Μαλιγέρι, Μαλλό
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Μαλίτης, Μαλιγέρι, Μαλλός |
 | Consonantal skeleton | `m-r-t` |
+| Root or stratum | Greek name in -itās |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 832). DMic has the reading as unanimous.
 
 ## Linear A counterpart
 
@@ -80,5 +85,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. ma-ri-ta; Vol. I, p. 426 |
 | Killen 2024 | Glossary, p. 986 |
 | Nakassis 2013 | #473, p. 307, certain |
+| Literature | DMic I 426; Killen 2024, 986; Nakassis 2013, 307 |
 
 <!-- END kaphtor:record -->

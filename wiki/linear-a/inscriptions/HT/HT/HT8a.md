@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["JE-DI", "KI-RE-TA-NA", "OLE+KI", "PA₃-KA-RA-TI", "QA-*310-I", "SI-KI-RA", "TE-*301"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T23:54:53Z
 ---
 
 # HT8a
@@ -31,6 +31,9 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 2]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 83: 2 HT |
+| Scribe agreed by | Raison and Pope 1971, in Packard 1974, 65 |
+| Scribe disputed by | Montecchi 2019, 68 (hand 2.bis) |
 | Scribe in GORILA V | 2 HT |
 | Edition | GORILA 1 |
 | Series | HT |
@@ -65,21 +68,21 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> The Idaean (JE-DI): KI-oil 10. Baqarāti 1½; PA 3½; Tēnā ('Fig') 2; Qaynī ¾; Śikira ('Hired') ¼; Kretan ½.
+> The Idaean (JE-DI): genuine oil (OLE+KI) 10. Baqarāti 1½; PA 3½; Tēnā ('Fig') 2; Qaynī ¾; Śikira ('Hired') ¼; Kretan ½.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/J/JE_DI\|JE-DI]] | yedī | the Idaean (gentilic, transaction header); rival yēdīʿ 'He knows' (personal name) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/P/PA3_KA_RA_TI\|PA₃-KA-RA-TI]] | baqarāti | cattle, heifers (fem. pl.) | CONFIRMED | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/P/PA3_KA_RA_TI\|PA₃-KA-RA-TI]] | baqarāti | cattle, heifers (fem. pl.) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/P/PA\|PA]] | ba/pa | abbreviation (sub-category) | SPECULATIVE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/T/TE_star301\|TE-\*301]] | Tēnā | 'Fig', personal name; recipient of KI-oil 2 | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/T/TE_star301\|TE-\*301]] | Tēnā | 'Fig', personal name; recipient of genuine oil 2 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/Q/QA_star310_I\|QA-\*310-I]] | qaynī | the smith or administrator | PROBABLE | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/S/SI_KI_RA\|SI-KI-RA]] | Śikira | personal name, 'Hired' (√ś-k-r); recipient of KI-oil ¼; rival šēkār 'strong drink' | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/S/SI_KI_RA\|SI-KI-RA]] | Śikira | personal name, 'Hired' (√ś-k-r); recipient of genuine oil ¼; rival šēkār 'strong drink' | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/K/KI_RE_TA_NA\|KI-RE-TA-NA]] | Kretan | the Cretan (gentilic) | CONFIRMED | CONFIRMED (lexicon) |
 
 ### Notes
 
-KI-oil (OLE+KI) list headed JE-DI; each of the six entries takes a quantity as a recipient, and QA-\*310-I receives again on HT8b. TE-\*301 is the name Tēnā 'Fig', also a recipient on HT98a.
+Genuine-oil (OLE+KI) list headed JE-DI; each of the six entries takes a quantity as a recipient, and QA-\*310-I receives again on HT8b. TE-\*301 is the name Tēnā 'Fig', also a recipient on HT98a.
 
 ### Source
 

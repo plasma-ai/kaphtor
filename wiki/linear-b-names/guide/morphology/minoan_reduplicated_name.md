@@ -5,7 +5,7 @@ desc: "Reduplicated personal names typical of the Minoan-Cretan onomastic stratu
 tags: ["linear-b-names", "morphology"]
 kind: "lb_guide"
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # Minoan reduplicated names
@@ -20,9 +20,9 @@ Reduplicated personal names typical of the Minoan-Cretan onomastic stratum. (5 a
 
 | Name | Proposal or Greek comparison | Layer | Sites | Greek certainty |
 |---|---|---|---|---|
-| [[wiki/linear-b-names/aegean/names/di_de_ro\|di-de-ro]] | Thematized Minoan MN corresponding to Linear A DI-DE-RU (HT 86a, 95a/b) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
-| [[wiki/linear-b-names/aegean/names/qa_qa_ro\|qa-qa-ro]] | Thematized Minoan MN corresponding to Linear A QA-QA-RU (HT 93a, 118, 122b) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
-| [[wiki/linear-b-names/aegean/names/sa_sa_jo\|sa-sa-jo]] | Pre-Greek reduplicated personal name (\*Σασαῖος, cf. Σάσανδα and Knossian sa-sa-wo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
+| [[wiki/linear-b-names/semitic/names/di_de_ro\|di-de-ro]] | ʾAddīr- + Greek -os, the Minoan word DI-DE-RU | [[wiki/linear-b-names/semitic/_index\|Semitic]] | KN | Footnote only |
+| [[wiki/linear-b-names/semitic/names/qa_qa_ro\|qa-qa-ro]] | Qaqqaros, the Ebla name ga-ga-lum, qaqqarum, with Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | KN | Footnote only |
+| [[wiki/linear-b-names/semitic/names/sa_sa_jo\|sa-sa-jo]] | Sāsaios, on Semitic Sāsu | [[wiki/linear-b-names/semitic/_index\|Semitic]] | KN | Footnote only |
 | [[wiki/linear-b-names/aegean/names/ta_ta_ta\|ta-ta-ta]] | Minoan triplicated/reduplicated personal name (cf. Linear A TA-TA on KH 7a.3) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | No Greek etymology |
-| [[wiki/linear-b-names/mycenaean-greek/names/wo_wo\|wo-wo]] | ὅρος, οὖρος, ὄρρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY, KN | Unhedged Greek |
+| [[wiki/linear-b-names/mycenaean-greek/names/wo_wo\|wo-wo]] | worwos 'boundary', ὅρος | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY, KN | Unhedged Greek |
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "nīb"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:17Z
 ---
 
 # NI-PI
@@ -48,7 +48,7 @@ KN Wc 26, a roundel (CMS X 120): RU-JA Ruya on face a, NI-PI on face b, intact a
 | Language | Comparison |
 |---|---|
 | Hebrew | nîḇ, ketiv nôḇ 'fruit': nîḇ śᵉpātayim 'fruit of the lips', Is 57:19 (HALOT 696) |
-| Jewish Aramaic | nôḇāʾ 'fruit' (HALOT 696) |
+| Judaic Aramaic | nôḇāʾ 'fruit' (HALOT 696) |
 
 ### Source
 

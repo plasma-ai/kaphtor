@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["DA-QE-RA", "DA-TA-RA", "DI-NE", "KA-PA", "KA-PA-QE", "MA-ZU", "NI", "O-RA₂", "O-RA₂-DI-NE", "PI-TA-JA", "QE-PI-TA", "TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-29T14:25:40Z
+updated: 2027-01-01T01:19:53Z
 ---
 
 # HT6a
@@ -31,6 +31,9 @@ updated: 2026-12-29T14:25:40Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 17]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 83: 17 HT (a, b.1-3) ; 18 HT (b. 4-6) |
+| Scribe agreed by | Montecchi 2019, 68 |
+| Scribe disputed by | Raison and Pope 1971, in Packard 1974, 65 (hand (xii)) |
 | Scribe in GORILA V | 17 HT (a, b.1-3) ; 18 HT (b. 4-6) |
 | Edition | GORILA 1 |
 | Series | HT |

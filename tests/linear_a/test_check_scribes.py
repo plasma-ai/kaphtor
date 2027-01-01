@@ -88,8 +88,50 @@ def test_a_part_beside_no_scribe_is_reported():
     assert out == ['IOZa2: scribe_part stands beside no scribe']
 
 
+def test_a_source_beside_no_scribe_is_reported():
+    out = check_scribes.problems(corpus(IOZa2={'scribe': '', 'scribe_source': 'Godart and Sacconi 2025, 50'}), REGISTRY)
+    assert out == ['IOZa2: scribe_source stands beside no scribe']
+
+
+def test_agreement_and_dispute_are_lists_of_citations_beside_a_scribe():
+    cites = {'scribe_agrees': ['Montecchi 2019, 68'], 'scribe_disputes': ['Raison and Pope 1971, in Packard 1974, 66 (hand x)']}
+    assert check_scribes.problems(corpus(HT85a={'scribe': 'HT Scribe 9', **cites}), REGISTRY) == []
+    out = check_scribes.problems(corpus(IOZa2={'scribe': '', **cites}), REGISTRY)
+    assert out == ['IOZa2: scribe_agrees stands beside no scribe', 'IOZa2: scribe_disputes stands beside no scribe']
+
+
+def test_agreement_not_written_as_a_list_of_citations_is_reported():
+    for bad in ('Montecchi 2019, 68', [], [''], [68]):
+        out = check_scribes.problems(corpus(HT85a={'scribe': 'HT Scribe 9', 'scribe_agrees': bad}), REGISTRY)
+        assert out == ['HT85a: scribe_agrees must be a list of citations']
+
+
+IO_A = {'site': 'Iouktas', 'class': 'Za', 'numbering': 'none', 'source': 'x'}
+TWO_SITES = {'IOZa2': {'scribe': 'IO Scribe A'}, 'KOZa1': {'scribe': 'IO Scribe A'}}
+
+
+def test_a_scribe_who_wrote_at_a_second_site_needs_that_site_in_also_at():
+    allowed = dict(REGISTRY, **{'IO Scribe A': dict(IO_A, also_at=['KO'])})
+    assert check_scribes.problems(corpus(**TWO_SITES), allowed) == []
+    out = check_scribes.problems(corpus(**TWO_SITES), dict(REGISTRY, **{'IO Scribe A': IO_A}))
+    assert out == ['KOZa1: scribe "IO Scribe A" does not open with the record\'s site code']
+
+
+def test_a_source_that_is_not_a_citation_is_reported():
+    for bad in ('', ' ', None, ['GORILA V, 90']):
+        out = check_scribes.problems(corpus(HT85a={'scribe': 'HT Scribe 9', 'scribe_source': bad}), REGISTRY)
+        assert out == ['HT85a: scribe_source must be a citation']
+
+
+def test_also_at_not_written_as_a_list_of_site_codes_is_reported():
+    for bad in ('KO', [], [''], [4]):
+        out = check_scribes.problems(corpus(**TWO_SITES), dict(REGISTRY, **{'IO Scribe A': dict(IO_A, also_at=bad)}))
+        assert 'scribes.json: "IO Scribe A": also_at must be a list of site codes' in out
+
+
 @pytest.mark.data
 def test_the_shipped_corpus_agrees_with_the_shipped_registry():
     corpus = json.loads((LINEAR_A_DATA / "corpus.json").read_text(encoding="utf-8"))
     registry = json.loads((LINEAR_A_DATA / "scribes.json").read_text(encoding="utf-8"))["scribes"]
     assert check_scribes.problems(corpus, registry) == []
+    assert [n for n, rec in corpus.items() if rec.get("scribe") and not rec.get("scribe_source")] == []

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Wild-rēmti"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T15:36:50Z
 ---
 
 # WI-RA-RE-MI-TE
@@ -50,10 +50,11 @@ ZA 9 .6 WI-RA-RE-MI-TE \*21F 1, the last entry, a recipient of one ewe after \[�
 | Arabic | walad, wuld, wild, wald, each sing. and pl., masc. and fem., 'a child, son, daughter, youngling, or young one … of any kind' (Lane 2966); al-wild, bi-l-kasr, ka-l-walad lughatan 'wild, with i, is a dialect form of walad' (Lisān al-ʿArab III 467) |
 | Akkadian | ildu (wildu, weldu, mildu) 'offspring, progeny': wi-il-di-ša 'her offspring' (CT 8 25a:16, OB); wi-li-id bilim 'the progeny of the cattle' (YOS 10 35:31, OB); per hundred ewes 66⅔ mi-il-du (PBS 2/1 145:6f., NB); construct wilid bītim 'house-born slave' (VAS 16 4:25, OB) (CAD I/J 71). rīmtu 'wild cow', fem. of rī/ēmu; in personal names fRīmtum (OB, MB), Ištar-rīmti-ilī, Aja-rīmti-ilāti, and as a cow's name (CAD R 358–359) |
 | Ugaritic | rủm 'wild bull': k ỉbr l bʕl yld w rủm l rkb ʕrpt 'because to Baal a bull has been born, a wild bull to the Charioteer of the clouds' (KTU 1.10 III 36; DULAT 712) |
+| Eblaite | rí-in-du rīntu 'wild cow', PN (Pagan 1998, row 4025; GlOS 2, 148) |
 
 ### Source
 
-di Mino; Lane; Lisān al-ʿArab; CAD I/J; CAD R; DULAT
+di Mino; Lane; Lisān al-ʿArab; CAD I/J; CAD R; DULAT; Pagan 1998; GlOS 2
 
 ## Attestations
 

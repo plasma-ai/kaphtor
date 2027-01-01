@@ -12,7 +12,7 @@ tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.2
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T04:30:32Z
 ---
 
 # RU-JA
@@ -48,7 +48,8 @@ KN Wc 26, a roundel: RU-JA on face a and NI-PI nīb 'fruit' on face b, one disc 
 | Language | Comparison |
 |---|---|
 | Ugaritic | rwy PN, bn rwy, etym. unc. (DULAT 738) |
-| Amorite | ia-ar-wi-um, \|r-w-y\| 'to be well watered'; ru₂-ya \|rôya / rūya\| in an Egyptian place name (GlOS 2, 178) |
+| Amorite | ia-ar-wi-um, \|r-w-y\| 'to be well watered' (GlOS 2, 178) |
+| Egyptian | ru₂-ya \|rôya / rūya\|, in a place name (GlOS 2, 178) |
 | Linear A | RU-JA-TA-DI Ruya-dādī |
 
 ### Source

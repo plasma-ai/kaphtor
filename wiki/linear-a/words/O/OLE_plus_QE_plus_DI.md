@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: null
 attestations: ["HT121"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:18Z
 ---
 
 # OLE+QE+DI
@@ -32,6 +32,7 @@ updated: 2026-10-24T16:17:50Z
 | Field | Value |
 |---|---|
 | Meaning | oil with flour and honey, a compound (A623) |
+| Root | q-m-ḥ + d-š-p |
 | Proto-Semitic | \*ḳamḥ- (#1613) + \*dVbš- (#2737) |
 | Language layer | Semitic |
 | Tags | commodity, foodstuff, hapax, ligature, logogram, oil |
@@ -39,11 +40,11 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 121 KI-RI-TA₂ OLE+QE+DI 10, heading the list, once. SigLA catalogs the sign as the single logogram A623; GORILA reads the ligature OLE+QE+DI. QE writes the qē- of qēmu 'flour', as in GRA+QE, and DI the di- of dišpu 'honey' (CAD D 161), as in OLE+DI: oil, flour and honey, as סֹלֶת וָשֶׁמֶן וּדְבַשׁ (Ezek 16:19). DI+QE on HT 101 joins flour and honey. Weak point: GORILA reads a ligature, SigLA the single sign A623.
+HT 121 KI-RI-TA₂ OLE+QE+DI 10, heading the list, once. SigLA catalogs the sign as the single logogram A623; GORILA reads the ligature OLE+QE+DI. QE writes the qē- of qēmu 'flour', as in GRA+QE, and DI the di- of dišpu 'honey' (CAD D 161), as in OLE+DI: oil, flour and honey, as סֹלֶת וָשֶׁמֶן וּדְבַשׁ (Ezek 16:19). DI+QE on HT 101 joins flour and honey, and a Mari record of provisions has flour, cake, oil and honey together (ARMT 12 679:6; CAD M/1 34). Weak point: GORILA reads a ligature, SigLA the single sign A623.
 
 ### Source
 
-di Mino; GORILA I; SigLA; CAD D; CAD Q
+di Mino; GORILA I; SigLA; CAD D; CAD M/1; CAD Q
 
 ## Attestations
 
@@ -55,6 +56,6 @@ di Mino; GORILA I; SigLA; CAD D; CAD Q
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT121\|HT121]] | A623 (OLE+QE+DI) | compound oil category; perhaps honeyed or syrup-infused | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT121\|HT121]] | A623 (OLE+QE+DI) | oil with flour and honey, a compound | SPECULATIVE |
 
 <!-- END kaphtor:record -->

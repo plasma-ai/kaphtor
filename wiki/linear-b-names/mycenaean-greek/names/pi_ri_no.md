@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pi_ri_no
 title: "pi-ri-no"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Φιλίνος, Φιλίνιος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Philīnos, Φιλῖνος. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pi-ri-no"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pi-ri-no
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Φιλίνος, Φιλίνιος, πρίνιος, φίλος) · `𐀠𐀪𐀜`.
+**Philīnos, Φιλῖνος** · Man's name · `𐀠𐀪𐀜`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: Φιλίνος, Φιλίνιος, πρίνι
 | Gender | Male |
 | Linear B script | `𐀠𐀪𐀜` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Φιλίνος, Φιλίνιος, πρίνιος, φίλος |
 | Consonantal skeleton | `p-r-n` |
+| Root or stratum | Greek φίλος 'dear' + -īnos |
+
+## Note
+
+One of a list of men at Knossos (KN As 1516). Killen queries the reading.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. pi-ri-no; Vol. II, p. 125 |
 | Killen 2024 | Glossary, p. 1010 |
 | Ventris & Chadwick 1956 | p. 423, Appendix II: Index of Personal Names |
+| Literature | DMic II 125; Killen 2024, 1010 |
 
 <!-- END kaphtor:record -->

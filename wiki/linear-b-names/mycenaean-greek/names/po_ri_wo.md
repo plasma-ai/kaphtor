@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/po_ri_wo
 title: "po-ri-wo"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Πόλιος, Πόλιρος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Poliwos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "po-ri-wo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # po-ri-wo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Πόλιος, Πόλιρος, πολίος) · `𐀡𐀪𐀺`.
+**Poliwos** · Man's name, 'grey-haired' · `𐀡𐀪𐀺`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: Πόλιος, Πόλιρος, πολίος) 
 | Gender | Male |
 | Linear B script | `𐀡𐀪𐀺` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Πόλιος, Πόλιρος, πολίος |
 | Consonantal skeleton | `p-r-w` |
+| Root or stratum | Greek πολιός 'grey' |
+
+## Note
+
+A man with goats at Knossos (KN C 911). The adjective is po-ri-wa, of cloth. Killen queries the name.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. po-ri-wo; Vol. II, p. 144 |
 | Killen 2024 | Glossary, p. 1013 |
 | Ventris & Chadwick 1956 | p. 423, Appendix II: Index of Personal Names |
+| Literature | DMic II 144; Killen 2024, 1013 |
 
 <!-- END kaphtor:record -->

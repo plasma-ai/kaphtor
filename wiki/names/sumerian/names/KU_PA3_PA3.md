@@ -8,7 +8,7 @@ form: "KU-PA₃-PA₃"
 reading: "Kubaba"
 attestations: ["HT88"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-30T14:52:38Z
+updated: 2027-01-02T04:30:45Z
 ---
 
 # KU-PA₃-PA₃
@@ -57,13 +57,15 @@ Kubaba sign for sign. At PA₃'s alternate value p the word is Ku-pa-pa, the usu
 | Akkadian | awat Kubaba ša šarrūtam iṣbatu 'the case of Kubaba, who assumed the kingship', an Old Babylonian omen (CAD Ṣ 32); ᵈNIN ku-ba-ba GAŠAN KUR.URU kar-ga-miš 'Lady Kubaba, Lady of the land of Carchemish', RS 17.146:50–52 (DULAT 208); ᵈku₃-KA₂ 'Kubaba, the god\[dess of\] Carchemish' (SAA 2 6:469) |
 | Old Assyrian | Kubabat, ku-ba-ba-at, with the Semitic feminine -t, in the pantheon of Kaneš (Haas 1994, 384, 406, 614); PNN Ṣilli-Kubabat at Kaneš, Ummi-Kubabat at Aššur (CDLI P357798, P360824) |
 | Amorite | Kupapa, fem. DN (Gelb 1980, 23); the women's names AL-LI-KU-PA-PA at Alalakh and ḪA-LI₂-KU-BA-BA at Mari (Gelb 1980, nos. 708, 2094); Mari ḫa-ià-ku-ba-ba 'Kubaba is alive' (Weeden 2009, 96 n. 118) |
-| Ugaritic | kbby PN (KTU 4.659:7; DULAT 419), syllabic {f}ku-ba-ba, daughter of Takan and wife of Arḫalba, king of Ugarit, RS 16.144:6 (Kinlaw 1967, 74); Hurrian kbbd 'for Kubaba' (KTU 1.116:23; Pardee 2002, 94–95) |
-| Hurrian | Kubaba, ᵈKu-pa-pa, gen. Ku-ba-ba-be at Emar, dir. kbb-d at Ugarit, with Adamma and Ḫašuntarḫi in the divine lists of Kizzuwatna (Laroche 1980, 150); Alalakh fKubaba-danni (AT 364:7; Draffkorn 1959, 39) |
+| Ugaritic | kbby PN (KTU 4.659:7; DULAT 419), syllabic {f}ku-ba-ba, daughter of Takan and wife of Arḫalba, king of Ugarit, RS 16.144:6 (Kinlaw 1967, 74) |
+| Hurrian | Kubaba, ᵈKu-pa-pa, gen. Ku-ba-ba-be at Emar, dir. kbb-d at Ugarit, with Adamma and Ḫašuntarḫi in the divine lists of Kizzuwatna (Laroche 1980, 150); kbbd 'for Kubaba' (KTU 1.116:23; Pardee 2002, 94–95); Alalakh fKubaba-danni (AT 364:7; Draffkorn 1959, 39) |
 | Hittite | ᵈKu-pa-pa, ᵈKu-pa-a-pa, ᵈᴹᵁᴺᵁˢKu-pa-a-pa-aš, once ᵈKu-ba-ba, KUB 17.20 iii 10 (van Gessel 1998, 264–266); with Adamma in the circle of Ḫebat (Haas 1994, 407) |
 | Luwian | the 'Queen' of Carchemish, her name written with rhombus, bird and vessel (Haas 1994, 406) |
 | Egyptian | kpp, Kupapa, in the Keftiu spell of the London Medical Papyrus (F. G. Gordon 1932, 67) |
 | Aramaic | kbbh, KAI 278, Hierapolis in Cilicia (Brown 1995, 328) |
-| Greek | Κυβήβη (Hdt. 5.102.1), Κυβέλη; Lydian Kuvava, Old Phrygian Matar Kubileya (Beekes 2010, 794) |
+| Greek | Κυβήβη (Hdt. 5.102.1), Κυβέλη (Beekes 2010, 794) |
+| Lydian | Kuvava (Beekes 2010, 794) |
+| Old Phrygian | Matar Kubileya (Beekes 2010, 794) |
 
 ## Attestations
 

@@ -987,7 +987,28 @@ def test_an_inscription_page_gives_the_doubt_the_parts_and_the_gorila_cell(data)
     _, doubted = render.doc_page(m, "ZA1")
     assert f"| Scribe | [[{ledger}\\|ZA Scribe 1]] (?) |" in doubted and "Scribe in GORILA V" not in doubted
     _, none = render.doc_page(m, "HT154a")
-    assert "| Scribe |  |" in none
+    assert "| Scribe |  |" in none and "Scribe source" not in none
+
+
+def test_an_inscription_page_gives_the_source_of_the_scribe_and_the_record_s_own_source_first(data):
+    render = views("render")
+    m = with_scribes(data)
+    assert "| Scribe source | GORILA V, p. 113 |" in render.doc_page(m, "ZA1")[1]
+    assert "| Scribe source | Younger 2023 |" in render.doc_page(m, "HT9b")[1]
+    m.corpus["ZA1"]["scribe_source"] = "Godart and Sacconi 2025, 51–52"
+    own = render.doc_page(m, "ZA1")[1]
+    assert "| Scribe source | Godart and Sacconi 2025, 51–52 |" in own and "GORILA V, p. 113" not in own
+
+
+def test_an_inscription_page_lists_who_agrees_with_the_scribe_and_who_disputes_it(data):
+    render = views("render")
+    m = with_scribes(data)
+    assert "Scribe agreed" not in render.doc_page(m, "ZA1")[1] and "Scribe disputed" not in render.doc_page(m, "ZA1")[1]
+    m.corpus["ZA1"] |= {"scribe_agrees": ["Montecchi 2019, 68", "Schoep 2002, 169"], "scribe_disputes": ["Palaima 1994, 327"]}
+    page = render.doc_page(m, "ZA1")[1]
+    source, agrees, disputed = (page.index(row) for row in (
+        "| Scribe source |", "| Scribe agreed by | Montecchi 2019, 68; Schoep 2002, 169 |", "| Scribe disputed by | Palaima 1994, 327 |"))
+    assert source < agrees < disputed
 
 
 def test_a_scribe_is_plain_text_where_the_registry_is_not_in_the_folder(data):

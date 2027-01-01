@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/o_po_ro_me_no
 title: "o-po-ro-me-no"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: ὄπλομαι, Ὀπλομενός). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Hoplomenos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "o-po-ro-me-no"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # o-po-ro-me-no
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: ὄπλομαι, Ὀπλομενός, ὁπλομενός, ὄπλεσθαι) · `𐀃𐀡𐀫𐀕𐀜`.
+**Hoplomenos** · Man's name, 'who makes ready' · `𐀃𐀡𐀫𐀕𐀜`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: ὄπλομαι, Ὀπλομενός, ὁπ�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | ὄπλομαι, Ὀπλομενός, ὁπλομενός, ὄπλεσθαι |
 | Consonantal skeleton | `p-r-m-n` |
+| Root or stratum | Greek ὅπλομαι 'prepare', participle |
+
+## Note
+
+A landholder who gives grain to Poseidon at Pylos (PY Es 644, 647, 650).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -66,5 +71,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 998 |
 | Nakassis 2013 | #566, p. 327, certain |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 45; Killen 2024, 998; Nakassis 2013, 327 |
 
 <!-- END kaphtor:record -->

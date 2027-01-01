@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 115b KU-RU-MA · I ½, in a list of small quantities (PA-RA-NE ½, DU-PA₃-NA 1, \*306-TU-JA 1). kurma or gurma 'vineyard': Heb. kerem (HALOT 498), Ug. krm (DULAT 451); a place, or a name drawn from it, as KU-RA-MU Kurmu.
+HT 115b KU-RU-MA · I ½, in a list of small quantities (PA-RA-NE ½, DU-PA₃-NA 1, \*306-TU-JA 1). kurma or gurma 'vineyard': Heb. kerem (HALOT 498), Ug. krm (DULAT 451); a place, or a name drawn from it, as KU-RA-MU Kurmu and the Ebla name gar₃-mu karmu 'vineyard' (Pagan 1998, row 1991).
 
 ### Cognates
 
@@ -53,7 +53,7 @@ HT 115b KU-RU-MA · I ½, in a list of small quantities (PA-RA-NE ½, DU-PA₃-N
 
 ### Source
 
-di Mino; HALOT; DULAT
+di Mino; HALOT; DULAT; Pagan 1998
 
 ## Attestations
 

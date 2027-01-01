@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2026-12-30T23:27:01Z
 ---
 
 # ru-sa-ma
@@ -39,6 +39,7 @@ Female personal name (No Greek etymology) · `𐀬𐀭𐀔`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Ugaritic | lsm | weak | DULAT 499–500. CAD L 104 | di Mino | 'Swift', Akkadian lasāmu 'to run'. No name of this root has the vowels u and a. |
 | Linear A | RU-SA | speculative | KN Ln 1568.3b, DAMOS 1395; HT 96a.3, GORILA I 157; BM EA 5647 r. I 7. Dautais and Gabolde 2025, 14–15; Linear A onomasticon and lexicon s.v. RU-SA | di Mino (corpus evaluation) | Haghia Triada tablet HT 96a.3 has intact RU-SA 4, matching Knossian weaver ru-sa-ma's opening two signs while echoing Keftiu rw-sȝ on BM EA 5647 (Dautais and Gabolde 2025, 14–15). Whether -ma extends a Cretan base ru-sa- stays unproved, and Linear B ru-si (Λύσις) competes for rw-sȝ. Project reading (SPECULATIVE, personal_name): Rusa—personal name; compare Egyptian rw-sȝ, one of the 'names of Crete' on BM EA 5647 (di Mino, data/linear-a/onomasticon.json s.v. RU-SA, data/lexicon.json s.v. RU-SA) |
 | Linear B, Knossos | si-ja-ma / ru-na-mo | control | KN Ln 1568.3b, DAMOS 1395; KN As(3) 1520.B.2, DAMOS 1356; KN Da 1098.B, 1277, DAMOS 1005, 1176. DMic II 271; Jiménez Delgado 2024, 445 n. 30 | Jiménez Delgado 2024, 445 n. 30 | Jiménez Delgado (2024, 445 n. 30) joins feminine ru-sa-ma with masculine si-ja-ma (KN As(3) 1520.B.2, formerly V 1526.2) as Pre-Greek -ma formations related to the -mo series, citing Linear A TU-JU-MA (HT 117a.3–4) and KU-RA-MU (HT 117a.2–3). Hand 103 lists ru-sa-ma beside non-Greek weavers \*56-po-so, wa-wa-ka, ru-nu, and ma-tu-we on KN Ln 1568. |
 

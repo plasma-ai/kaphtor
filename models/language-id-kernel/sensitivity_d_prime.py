@@ -1,11 +1,11 @@
 """Exploratory Post-Registration Sensitivity Study for Hypothetical Kernel D'.
 
 Evaluates expanded pre-linguistic anchor tiers (n = 8 -> 13, zero KA-PA inflation; plus
-an explicitly quarantined HT 140 KA-PA comparison row) using anchors_d.py's 100% FROZEN
-pre-registered SYNSETS, cv_distance, and beta=6.0 scoring.
+an explicitly quarantined HT 140 KA-PA comparison row) using anchors_d.py's own SYNSETS,
+cv_distance, and beta=6.0 scoring, with no entry of its own.
 
-NEVER alters anchors_d.py or SIGNATURE.txt. Reproduces runs/kernel-d-sensitivity-2026-11-27.json
-bit-for-bit on a fresh clone.
+Reads anchors_d.py and SIGNATURE.txt, and never writes them. Reproduces
+runs/kernel-d-sensitivity-2026-11-27.json bit-for-bit on a fresh clone (--check).
 
 Attribution: di Mino
 """
@@ -184,7 +184,7 @@ def run_all(n_perm: int = 10000, seed: int = 20261122, beta: float = 6.0) -> dic
             "n_perm": n_perm,
             "seed": seed,
             "beta": beta,
-            "frozen_synsets": True,
+            "synsets": "anchors_d.SYNSETS",
             "pa3_fold_rule": "PA3 -> ('P', 'a') only on tiers with pa3_folded=true (opaque in signs-a5-proposed.json §15 ruling 3)",
             "anchors_d_sha256": _sha256(ANCHORS_D_PATH),
             "signature_sha256": _sha256(SIGNATURE) if SIGNATURE.is_file() else None,
@@ -194,11 +194,12 @@ def run_all(n_perm: int = 10000, seed: int = 20261122, beta: float = 6.0) -> dic
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Exploratory Kernel D' sensitivity ladder (frozen anchors_d synsets).")
+    ap = argparse.ArgumentParser(description="Exploratory Kernel D' sensitivity ladder (anchors_d synsets).")
     ap.add_argument("--n-perm", type=int, default=10000)
     ap.add_argument("--seed", type=int, default=20261122)
     ap.add_argument("--beta", type=float, default=6.0)
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--check", type=Path, help="Verify bit-for-bit reproducibility against an existing JSON ledger.")
     args = ap.parse_args()
 
     if not SIGNATURE.is_file():
@@ -206,11 +207,18 @@ def main() -> int:
         return 2
 
     res = run_all(n_perm=args.n_perm, seed=args.seed, beta=args.beta)
+    rendered = json.dumps(res, indent=2) + "\n"
+    if args.check:
+        if rendered != args.check.read_text(encoding="utf-8"):
+            print(f"DRIFT: reproduced output differs from {args.check}", file=sys.stderr)
+            return 1
+        print(f"OK: {args.check} reproduced bit-for-bit.")
+        return 0
     if args.json:
-        print(json.dumps(res, indent=2))
+        print(rendered, end="")
         return 0
 
-    print(f"=== Hypothetical Kernel D' Sensitivity Study (B={args.n_perm}, seed={args.seed}, frozen anchors_d SYNSETS) ===")
+    print(f"=== Hypothetical Kernel D' Sensitivity Study (B={args.n_perm}, seed={args.seed}, anchors_d SYNSETS) ===")
     for name, t in res["tiers"].items():
         s = t["languages"]["semitic"]
         ru = t["languages"][t["runner_up"]]

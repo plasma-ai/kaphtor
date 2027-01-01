@@ -41,7 +41,7 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-HT 20 (GORILA I 37): PA-RO-SU · heads six fraction entries (KU-MA-JU ¼, QE-KU-RE · DI ½, \*22M ⅛, SA-RE-JU ⅛, WA ¼, \*188+KU ½). The same scribe's HT 16 has the same layout under KA-KU-PA ·, a party, so the heading gives the recipient. Parʿōš 'flea', the clan of Ezra 2:3 (HALOT 971), the Ugaritic name prġṯ 'Flea' (DULAT 669; Watson 1990, 124 n. 78); RO writes rʿō with ʿ lost, and SU writes the Canaanite š from \*ṯ, as Pu-ra-gu-uš at Late Bronze Taanach (Benz 1972, 395), where Ugaritic preserves ṯ. Rival: parsu 'portion, dry measure' (Ug. prs, DULAT 671), under which RO remains unexplained. HT 104 .3–4 has the name again with TI after it, PA-RO-SU-TI 29, the corrected reading of GORILA's PA-DA-SU-TI (I 171; Schoep 2002, 47). See PA-RO-SU-TI.
+HT 20 (GORILA I 37): PA-RO-SU · heads six fraction entries (KU-MA-JU ¼, QE-KU-RE · DI ½, \*22M ⅛, SA-RE-JU ⅛, WA ¼, \*188+KU ½). The same scribe's HT 16 has the same layout under KA-KU-PA ·, a party, so the heading gives the recipient. Parʿōš 'flea', the clan of Ezra 2:3 (HALOT 971), the Ugaritic name prġṯ 'Flea' (DULAT 669; Watson 1990, 124 n. 78); RO writes rʿō with ʿ lost, and SU writes the Canaanite š from \*ṯ, as Pu-ra-gu-uš at Late Bronze Taanach (Benz 1972, 395), where Ugaritic preserves ṯ. The bare animal name is already a personal name in Old Akkadian, Bir₅-ḫa-šum, under pirḫašum 'flea' (Gelb 1957, 217), and at Ebla, bur-ḫa-aš₂ (Pagan 1998, row 1351). Rival: parsu 'portion, dry measure' (Ug. prs, DULAT 671), under which RO remains unexplained. HT 104 .3–4 has the name again with TI after it, PA-RO-SU-TI 29, the corrected reading of GORILA's PA-DA-SU-TI (I 171; Schoep 2002, 47). See PA-RO-SU-TI.
 
 ### Cognates
 
@@ -56,7 +56,7 @@ HT 20 (GORILA I 37): PA-RO-SU · heads six fraction entries (KU-MA-JU ¼, QE-KU-
 
 ### Source
 
-di Mino; HALOT; DULAT; Benz 1972; CAD P; GORILA I; Schoep 2002; Watson 1990; Gelb 1980
+di Mino; HALOT; DULAT; Benz 1972; CAD P; GORILA I; Schoep 2002; Watson 1990; Gelb 1980; Gelb 1957; Pagan 1998
 
 ## Attestations
 
@@ -85,6 +85,6 @@ di Mino; HALOT; DULAT; Benz 1972; CAD P; GORILA I; Schoep 2002; Watson 1990; Gel
 
 ### Note
 
-HT 20 (GORILA I 37): heads a fraction list, the party slot of the same scribe's HT 16 (KA-KU-PA). RO writes rʿō with ʿ lost. Rival: parsu, a dry measure (Ug. prs), which the slot does not support. Hebrew clan Parʿōš (Ezra 2:3); Phoenician PRʿŠ 'Flea' (Benz 1972, 395); Amorite purʿušum 'flea' (Gelb 1980, glossary).
+HT 20 (GORILA I 37): heads a fraction list, the party slot of the same scribe's HT 16 (KA-KU-PA). RO writes rʿō with ʿ lost. Rival: parsu, a dry measure (Ug. prs), which the slot does not support. Hebrew clan Parʿōš (Ezra 2:3); Phoenician PRʿŠ 'Flea' (Benz 1972, 395); Amorite purʿušum 'flea' (Gelb 1980, glossary); the Old Akkadian name Bir₅-ḫa-šum 'flea' (Gelb 1957, 217).
 
 <!-- END kaphtor:record -->

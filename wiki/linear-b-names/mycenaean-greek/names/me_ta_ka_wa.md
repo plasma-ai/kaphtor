@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/me_ta_ka_wa
 title: "me-ta-ka-wa"
-desc: "Linear B female personal name at Pylos (Unhedged Greek: Μετακάλ, καλγαίς). Mycenaean Greek."
+desc: "Linear B female personal name at Pylos: Metakalwā. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "me-ta-ka-wa"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # me-ta-ka-wa
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Female personal name (Unhedged Greek: Μετακάλ, καλγαίς, μετά) · `𐀕𐀲𐀏𐀷`.
+**Metakalwā** · Woman's name · `𐀕𐀲𐀏𐀷`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Female personal name (Unhedged Greek: Μετακάλ, καλγαίς, μετά) 
 | Gender | Female |
 | Linear B script | `𐀕𐀲𐀏𐀷` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Μετακάλ, καλγαίς, μετά |
 | Consonantal skeleton | `m-t-k-w` |
+| Root or stratum | Greek μετά + καλϝός 'beautiful' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+A woman at Pylos to whom men are assigned (PY An 1281). Killen queries the reading.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -65,5 +70,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. me-ta-ka-wa; Vol. I, p. 442 |
 | Killen 2024 | Glossary, p. 988 |
 | Nakassis 2013 | #492, p. 311, probable |
+| Literature | DMic I 442; Killen 2024, 988; Nakassis 2013, 311 |
 
 <!-- END kaphtor:record -->

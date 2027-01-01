@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-26T04:17:13Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-02T15:36:52Z
 ---
 
 # sa-me-ti-jo
@@ -49,7 +49,7 @@ A man at Knossos, listed with a qa-si-re-wi-ja and vessels. The spelling has e w
 |---|---|---|---|---|---|
 | Greek / Pre-Greek proposal | \*Σαμίνθιος / Σάμινθος | speculative | KN K(1) 875.5, DAMOS 806 (Hand 102a). Georgiev, Lexique s.v.; Landau, Namen 126, 163 n. 1, 218, 229; Doria, Avviamento 245; all via DMic II 278 n. 1. Thuc. 5.58. Beekes, EDG 147, 1304. Killen 2024, 719, 1029 | Georgiev and Landau via DMic II 278 n. 1 | Landau reads \*Σαμίνθιος and Georgiev \*Σαμίνθος (DMic II 278 n. 1), an ethnic personal name from the Argolic Pre-Greek -νθ- toponym Σάμινθος (beside Pre-Greek σάμος/Σάμη, Beekes, EDG 1304). Medial -me- writes /e/ rather than expected /i/, Doria prefers Sa-me-τιος, and Killen (2024, 719, 1029) leaves sa-me-ti-jo unglossed. |
 | Linear B, Knossos | sa-me / \]sa-me-u\[ | control | KN K(1) 875.5, DAMOS 806. KN Bk 805.1, DAMOS 738; KN X 38, DAMOS 35; KN L(3) 455.2, DAMOS 423. Risch, Tractata Myc. 289 via DMic II 278 | Risch via DMic II 278 | Risch groups sa-me-ti-jo with Knossian \]ṣạ-me (Bk 805.1), sa-me\[ (X 38), and \]sa-me-u\[ (L(3) 455.2, cf. Theban sa-me-we), isolating a recurring Aegean stem sa-me- extended by -ti-jo (-tios/-tiōn). On KN K(1) 875, sa-me-ti-jo heads a qa-si-re-wi-ja vessel entry directly beside Cretan/Aegean names wi-na-jo and i-da-i-jo. |
-| Linear A | SA-MA-TI | weak | KN K(1) 875.5, DAMOS 806. HT 39.3, GORILA I 75 | di Mino | Stripped of -jo, sa-me-ti-jo agrees with Haghia Triada SA-MA-TI only in the consonants s-m-t. Medial -a- in SA-MA-TI diverges from Knossian -e-, and SA-MA-TI lacks the -jo derivation. Project reading (SPECULATIVE, personal_name): Ṣamidi—personal name, 'Harnessed'; cf. Amorite Ṣamidum (di Mino, data/linear-a/onomasticon.json s.v. SA-MA-TI, data/lexicon.json s.v. SA-MA-TI) |
+| Linear A | SA-MA-TI | weak | KN K(1) 875.5, DAMOS 806. HT 39.3, GORILA I 75 | di Mino | Stripped of -jo, sa-me-ti-jo agrees with Haghia Triada SA-MA-TI only in the consonants s-m-t. Medial -a- in SA-MA-TI diverges from Knossian -e-, and SA-MA-TI lacks the -jo derivation. Project reading (SPECULATIVE, personal_name): Sāmti—personal name, 'Red' (di Mino, data/linear-a/onomasticon.json s.v. SA-MA-TI, data/lexicon.json s.v. SA-MA-TI) |
 | Hurrian name list, Alalakh VII | ša-ma-ti-aš\[-x\] | weak | Monti 2017, 482 s.v. Šamatiaš | di Mino | Rival: Šamatiaš, broken at the end. It has a for e. |
 
 ## Attestations (DAMOS)

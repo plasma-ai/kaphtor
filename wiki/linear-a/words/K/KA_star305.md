@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "ka-ḏā"
 attestations: ["HT9b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:36:44Z
 ---
 
 # KA-*305
@@ -41,19 +41,19 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 9b .2 KA-\*305 ·, unnumbered, below the ruling, over a roster that repeats the names of HT 9a in whole units (KU-RO 24); \*305 drawn whole at the edge of worn surface, undotted (GORILA I 19). k 'like, as' (DULAT 415) with the demonstrative ḏā 'this' (Heb. zeh, Ug. d, Arb. ḏā; HALOT 264), as Arb. kaḏā 'like this, thus' (Lane 948): a ditto heading over the repeated roster. The ḏ- demonstrative is a West Semitic innovation. One attestation. See DU.
+HT 9b .2 KA-\*305 ·, unnumbered, below the ruling, over a roster that repeats the names of HT 9a in whole units (KU-RO 24); \*305 drawn whole at the edge of worn surface, undotted (GORILA I 19). k 'like, as' (DULAT 415) with the demonstrative ḏā 'this' (Heb. zeh, Ug. d, Arb. ḏā; HALOT 264), as Arb. kaḏā 'like this, thus' (Lane 948): a ditto heading over the repeated roster. The Ebla texts have ga-da 'likewise' (GlOS 1, 357), of another root. The ḏ- demonstrative is a West Semitic innovation. One attestation. See DU.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Arabic | kaḏā 'like this, thus' (Lane 948) |
-| Hebrew | zeh 'this', with Ug. d and Arb. ḏā (HALOT 264) |
-| Ugaritic | k 'like, as' (DULAT 415) |
+| Arabic | kaḏā 'like this, thus' (Lane 948); ḏā 'this' (HALOT 264) |
+| Hebrew | zeh 'this' (HALOT 264) |
+| Ugaritic | k 'like, as' (DULAT 415); d, compared with Hebrew zeh (HALOT 264) |
 
 ### Source
 
-di Mino
+di Mino; HALOT; DULAT; Lane; GlOS 1
 
 ## Attestations
 

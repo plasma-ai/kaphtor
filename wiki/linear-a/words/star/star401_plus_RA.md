@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/star/star401_plus_RA
 title: "*401+RA"
-desc: "raqḥ: spiced ointment (*401 with RA). Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "aromatic", "commodity", "ligature", "logogram", "oil"]
+desc: "raqḥ: spiced ointment (*401 with RA). Lexicon, CANDIDATE (tier 2)."
+tags: ["linear-a", "word", "tier-2", "aromatic", "commodity", "ligature", "logogram", "oil"]
 kind: "word"
 form: "*401+RA"
 datasets: ["lexicon"]
 attestations: ["KH31", "KH91", "KNZg57a", "MI2"]
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.35
+tier: 2
+confidence: "CANDIDATE"
+confidence_score: 0.4
 reading: "raqḥ"
 created: 2026-11-20T22:04:27Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T15:11:20Z
 ---
 
 # *401+RA
@@ -27,7 +27,7 @@ updated: 2026-12-08T00:04:16Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.35
+**CANDIDATE**, tier 2 of 4, score 0.40
 
 | Field | Value |
 |---|---|
@@ -78,7 +78,7 @@ di Mino; GORILA III; GORILA V; Hogan 2019; Schoep 2002; Salgarella 2020; Kanta e
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KH/KH/KH91\|KH91]] | raqḥ | spiced ointment (\*401 with RA) | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57a\|KNZg57a]] | raqḥ | spiced ointment (\*401 with RA) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH91\|KH91]] | raqḥ | spiced ointment (\*401 with RA) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/KN/KNZg/KNZg57a\|KNZg57a]] | raqḥ | spiced ointment (\*401 with RA) | CANDIDATE |
 
 <!-- END kaphtor:record -->

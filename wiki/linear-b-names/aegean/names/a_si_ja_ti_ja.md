@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # a-si-ja-ti-ja
@@ -43,6 +43,7 @@ Major Further Province (pe-ra-a-ko-ra-i-jo) district of Pylos (PY Jn 829.16, On 
 ## Rival readings
 
 - Rival: Arcadian toponym Ἀσέα / Greek \*Ἀσιάτιος (DMic I:109–110)
+- Rival: the mountain Aššiyatta of the Hittite texts, with Greek -iā
 
 ## Compared forms
 
@@ -52,6 +53,7 @@ Major Further Province (pe-ra-a-ko-ra-i-jo) district of Pylos (PY Jn 829.16, On 
 | Mycenaean Greek context | a-\[•\]-ta₂ (a-\[sja\]-ta₂) | held | PY Ma 397.1, DAMOS 4738. DMic I 24, 109 n. 5; Killen 2024 p. 935 | Lejeune, Mém. III p. 183; Heubeck, Coll. Myc. p. 255 via DMic | On PY Ma 397.1, scribe 2 enters a-\[•\]-ta2 in the Further Province taxation slot otherwise held by a-si-ja-ti-ja, with ta2 writing /tja/ (Heubeck, apud DMic I 24). Because the damaged medial sign stays unidentified, this graphic equation remains separate from intact a-si-ja-ti-ja. |
 | Greek | Ἀσέα / \*Ἀσιάτιος | speculative | DMic I 109 n. 4, citing Luria 1955; Pugliese Carratelli 1958; Doria, Toponomastica p. 97; Ruijgh, Études p. 178 n. 406 | Luria, Pugliese Carratelli and Doria via DMic, with Ruijgh’s critique | Several scholars connect a-si-ja-ti-ja to Arcadian Ἀσέα or a substrate base \*Asiat- extended by Greek -iā, reading \*Asiatia (DMic I 109–110). Ruijgh (Études, 178 n. 406) challenges deriving a Messenian district name directly from Arcadian Ἀσέα, leaving the base stem unetymologized. |
 | Anatolian / Mycenaean Greek context | a-si-wi-ja / KUR URU Aššuwa | control | PY Fr(1) 1206 (po-ti-ni-ja a-si-wi-ja), DAMOS 4635; KUB 23.11 ii 13′–37′. Killen 2024 p. 935; Gális 2026 pp. 105–107 | di Mino (corpus evaluation), separating \*Aswiā from a-si-ja-ti-ja | Pylian a-si-wi-ja (\*Aswiā, cf. Homeric Ἀσίω and Hittite Aššuwa; Gális 2026, 105–107) has explicit -w- before -i-. By contrast, a-si-ja-ti-ja has no -w-, carries a -ti-ja suffix, and designates a Messenian Further Province district, keeping the two stems separate despite surface resemblance. |
+| Hittite texts | Aššiyatta | speculative | LAMAN 517. KUB 20.44, 10′. As a god's name, KBo 15.65+ 13′ | di Mino | Rival: the name of a mountain, with the Greek ending -iā. Every sign agrees and no letter is supplied. Nothing but the sound connects it with Messenia, and its language is open. |
 
 ## Attestations (DAMOS)
 

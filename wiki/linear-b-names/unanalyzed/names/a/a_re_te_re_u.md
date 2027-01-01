@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-re-te-re-u
@@ -38,8 +38,6 @@ Personal name (No Greek etymology).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Knossos broken reading | \]a-re-te-re-u\[ | control | KN As(1) 5557.2 (Hand 103). DMic I 102. Killen 2024, 934 | Aura Jorro (DMic I 102); Killen 2024, 934 | Hand 103's surviving line reads \]1̣\[ \]a-re-te-re-u\[ beneath \] VIR 2\[, broken on the right and preceded by a gap. Aura Jorro (DMic I 102) treats the token as a possible masculine personal name in -eus if complete and discards older readings based on obsolete a-re-te-re-qe\[. |
-| Greek proposal | \*ἀλετρεύς | rejected | Lejeune, Mém. II 209–210 via DMic I 102 nn. 2–3 | Lejeune via DMic I 102 n. 2 | Earlier attempts to read an occupational noun \*ἀλετρεύς 'miller' (cf. ἀλετρεύω) face formal and contextual objections documented by Lejeune (Mém. II 210), compounded by the uncertain word boundaries on KN As(1) 5557.2. |
-| Amorite personal name | AR-RU-UT-RUM | rejected | Gelb 1980 (AS 21), no. 911 (TCL I 109:8) | di Mino | A name in Gelb's Amorite index shares the prefix r-t-r, but the comparison drops final -um, mismatches the medial e-vowels, and leaves both the Greek-type -e-u ending and right break unexplained. |
 
 ## Attestations (DAMOS)
 

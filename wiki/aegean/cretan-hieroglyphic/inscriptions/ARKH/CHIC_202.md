@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_202
 title: "CHIC_202—Discoid seal #202"
-desc: "Cretan Hieroglyphic inscription CHIC_202 (Discoïde (S)), Archanes (Phourni), date unspecified."
+desc: "Cretan Hieroglyphic inscription CHIC_202 (Discoïde (S)), Archanes (Phourni), MM I A."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "arkh"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_202"
 site: "Archanes (Phourni)"
-period: null
+period: "MM I A"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-29T14:25:45Z
+updated: 2026-12-31T04:13:45Z
 ---
 
 # CHIC_202—Discoid seal #202
@@ -29,9 +29,10 @@ updated: 2026-12-29T14:25:45Z
 | Common name | Discoid seal #202 |
 | Object type | Discoïde (S) |
 | Category / layer | sceaux |
-| Material | Ivoire |
+| Material | Os |
 | Site | Archanes (Phourni) |
 | Site code | ARKH |
+| Date | MM I A |
 | Museum | HM 2245 |
 | CMS reference | CMS II, 1, 394 |
 | Edition / page ref | CMS II, 1, 394. |

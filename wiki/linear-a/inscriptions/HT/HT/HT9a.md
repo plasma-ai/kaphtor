@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*306-TU", "*324-DI-RA", "A-RU", "DI-NA-U", "KU-RO", "PA-DE", "QE-PU", "SA-RO", "TA-I", "TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:10:59Z
 ---
 
 # HT9a
@@ -75,7 +75,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/S/SA_RO\|SA-RO]] | šarr | the king's account (heading) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/T/TE\|TE]] | terûmā | contribution (abbreviation) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/V/VIN\|VIN]] | wayn | wine | PROBABLE | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/P/PA_DE\|PA-DE]] | Padī | personal name (cf. Padi of Ekron) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/P/PA_DE\|PA-DE]] | Padī | personal name (cf. Padi of Ekron) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star306_TU\|\*306-TU]] | ʿAttu | personal name (cf. Hebrew ʿAttay; \*306 = ʿa) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/D/DI_NA_U\|DI-NA-U]] | Dīnāyu | personal name: hypocoristic of a √d-y-n name ('Judge') | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/Q/QE_PU\|QE-PU]] | qēpu | official, commissioner; rival: the personal name Qīpu | SPECULATIVE | SPECULATIVE (lexicon) |

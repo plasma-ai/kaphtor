@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_268
 title: "CHIC_268—Three-sided prism #268"
-desc: "Cretan Hieroglyphic inscription CHIC_268 (Prisme à 3 faces (S)), Lakonia (Crete), MM II."
+desc: "Cretan Hieroglyphic inscription CHIC_268 (Prisme à 3 faces (S)), Lakonia (Crete), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_268"
 site: "Lakonia (Crete)"
-period: "MM II"
+period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-30T15:25:41Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_268—Three-sided prism #268
@@ -32,7 +32,6 @@ updated: 2026-12-30T15:25:41Z
 | Material | Jaspe vert |
 | Site | Lakonia (Crete) |
 | Site code | LAKONIA |
-| Date | MM II |
 | Museum | HM/Coll. G. 3580 |
 | CMS reference | CMS III, • |
 | Edition / page ref | CMS III, •. |

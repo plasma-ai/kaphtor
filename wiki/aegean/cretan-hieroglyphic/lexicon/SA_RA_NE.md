@@ -12,7 +12,7 @@ reading: "-šarān"
 attestations: 10
 status: "CANDIDATE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-28T22:03:10Z
+updated: 2026-12-31T04:02:06Z
 ---
 
 # SA-RA-NE (019-095-052)
@@ -57,7 +57,7 @@ updated: 2026-12-28T22:03:10Z
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_202\|CHIC_202]] | Archanes (Phourni) |  |  | β | `019-095-052` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_203\|CHIC_203]] | Knossos |  |  | β | `019-095-052` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_205\|CHIC_205]] | Crete (exact provenance unrecorded) |  |  | α2 | `019-095-052` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_251\|CHIC_251]] | Archanes (Phourni) |  |  | alpha | `019-095-052` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/CHIC_251\|CHIC_251]] | Phourne (?), Mirabello |  |  | alpha | `019-095-052` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_252\|CHIC_252]] | Archanes (Phourni) |  |  | alpha | `019-095-052` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_292\|CHIC_292]] | Gouves |  |  | gamma | `019-095-052` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_313\|CHIC_313]] | Moni Odigitria |  |  | beta | `019-095-052` |

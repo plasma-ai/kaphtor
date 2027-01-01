@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "corpus_id": "cdli-ebla-oakk",
+  "generated_at": "2027-01-01T03:27:34+00:00",
+  "license": "Public domain (CDLI terms of use)",
+  "license_url": "https://cdli.earth/terms-of-use",
+  "attribution": "Cuneiform Digital Library Initiative (CDLI) Contributors and original text editions.",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "bulk_catalogue_mirror": false,
+    "scope": "Targeted Public Domain CDLI ATF transliteration slices for Ebla, Old Akkadian, and Mari plus CDLI Generated Token Lists (periods 9 and 10). Transliterations, textual annotations, and individual artefact records are Public Domain under CDLI Terms of Use; no bulk CDLI catalogue mirror is redistributed. Period-10 Old Akkadian mixes Sumerian (sux) and Akkadian (akk) and must never be treated as an unfiltered Akkadian language corpus."
+  },
+  "summary": {
+    "ebla_atf_blocks": 1618,
+    "ebla_qeb_blocks": 1359,
+    "ebla_qeb_admin_blocks": 1326,
+    "ebla_oracc_dcclt_overlap_blocks": 5,
+    "old_akkadian_atf_blocks": 8454,
+    "old_akkadian_akk_blocks": 1509,
+    "old_akkadian_sux_blocks": 5923,
+    "old_akkadian_akk_admin_blocks": 957,
+    "old_akkadian_akk_admin_catalogue_agree_blocks": 234,
+    "old_akkadian_oracc_epsd2_overlap_blocks": 5453,
+    "mari_atf_blocks": 2214,
+    "token_list_rows": 41947
+  },
+  "outputs": {
+    "ebla_atf.jsonl": {
+      "rows": 1618,
+      "bytes": 4286292,
+      "sha256": "279aa871408117114f95bb932c794ac90a3fb1d73828d46c9743781784dcaf4a"
+    },
+    "old_akkadian_atf.jsonl": {
+      "rows": 8454,
+      "bytes": 11154017,
+      "sha256": "6ad67610c63a1fa81b003d8d42cf1073cc264070fa7708ecfbf93dc0bfe1fc27"
+    },
+    "mari_atf.jsonl": {
+      "rows": 2214,
+      "bytes": 3815689,
+      "sha256": "02f534fda54207a69da383ede835e360741a9e102416a9606938bc3fa87f2129"
+    },
+    "cdli_token_lists.jsonl": {
+      "rows": 41947,
+      "bytes": 13789791,
+      "sha256": "596f0f17aae77214c0617a5c9c58e857c620bec6f5ff2389e91e578d5b71fbca"
+    }
+  }
+}

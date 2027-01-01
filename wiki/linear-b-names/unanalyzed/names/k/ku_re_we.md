@@ -8,10 +8,10 @@ form: "ku-re-we"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:44Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # ku-re-we
@@ -34,6 +34,13 @@ Ethnonym (Hedged Greek: Κύρος, Σκύρηρες, Σκύρος, γυρέω) 
 | Greek candidates | Κύρος, Σκύρηρες, Σκύρος, γυρέω, γυρήρες, κυρέω, κυρήρες, κύριος |
 | Consonantal skeleton | `k-r-w` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]], [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]], [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek | \*Σκυλῆϝες | weak | PY An 519, An 654, Cn 3, Ma 90, KN B 164. DMic I 406 | Risch in DMic I 406 n. 4 | From σκῦλον 'spoils' or σκύλος 'hide'. DMic finds none of the etymologies convincing and has the word as probably a tribal or ethnic name. |
+| Greek | \*Σκυρῆϝες | weak | PY An 519, An 654, Cn 3, Ma 90, KN B 164. DMic I 406 | Mühlestein in DMic I 406 n. 7 | An ethnic from the island Σκῦρος, with no parallel in later Greek. |
 
 ## Attestations (DAMOS)
 

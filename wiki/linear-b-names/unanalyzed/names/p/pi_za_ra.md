@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:47Z
+updated: 2026-12-30T23:27:01Z
 ---
 
 # pi-za-ra
@@ -38,6 +38,7 @@ Male personal name (No Greek etymology) · `𐀠𐀼𐀨`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Eblaite | PI-za-ru₁₂ | weak | ARET 8 534 (EbDA) | di Mino | A man, and elsewhere a place. Pagan reads the first sign wa, with a query. |
 | Ugarit, syllabic personal name | pa-zi-ra | weak | KN X 1801.1. DMic II 131. Killen 2024, 1011. RS 16.150 obv. 5 (ORACC P503394) | di Mino | The Ugarit male name has a-i where the Knossian text has i-a. The signs give no reason to transpose the vowels. Even the Knossian name category is uncertain. |
 | Egyptian in Amarna syllabic writing | pi-iš-ia-ri | weak | KN X 1801.1. DMic II 131. Killen 2024, 1011. EA 162:71. Hess 1993 no. 131 | di Mino | The comparison requires za for iš-ia and final ra for ri. The initial syllable alone has little weight. |
 | Hittite archive | Piššuri | weak | KN X 1801.1. DMic II 131. Killen 2024, 1011. KBo 55.18 iv 7′ (HPN 0.1 no. 1992) | di Mino | The medial sibilant and the vowels of -šuri remain unexplained. |

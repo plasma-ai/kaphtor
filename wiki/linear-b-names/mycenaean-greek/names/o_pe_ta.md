@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/o_pe_ta
 title: "o-pe-ta"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Ὀφέλτας, ὀφέλ). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Opheltās. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "o-pe-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # o-pe-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ὀφέλτας, ὀφέλ, ὀφέλος, ὀφέλτος) · `𐀃𐀟𐀲`.
+**Opheltās** · Man's name · `𐀃𐀟𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Ὀφέλτας, ὀφέλ, ὀφέλος, �
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ὀφέλτας, ὀφέλ, ὀφέλος, ὀφέλτος, ὀφέλτοφόδος, ὀφέλω |
 | Consonantal skeleton | `p-t` |
+| Root or stratum | Greek ὀφέλλω 'increase' + -tās |
+
+## Note
+
+One of a list of men at Knossos (KN Bk 799). Ὀφέλτας is a later Greek name.
 
 ## Attestations (DAMOS)
 
@@ -56,5 +61,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. o-pe-ta; p. 249; modification |
 | Killen 2024 | Glossary, p. 997 |
 | Ventris & Chadwick 1956 | p. 422, Appendix II: Index of Personal Names |
+| Literature | DMic II 36; DMic Supl. 249; Killen 2024, 997 |
 
 <!-- END kaphtor:record -->

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/me_ra_to
 title: "me-ra-to"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Μέλανθος, μέλας). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Melanthos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "me-ra-to"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # me-ra-to
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Μέλανθος, μέλας) · `𐀕𐀨𐀵`.
+**Melanthos (Μέλανθος)** · Man's name · `𐀕𐀨𐀵`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Μέλανθος, μέλας) · `𐀕𐀨�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Μέλανθος, μέλας |
 | Consonantal skeleton | `m-r-t` |
+| Root or stratum | Greek μέλας 'black' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 832). In Greek legend a Melanthos of Pylos became king of Athens (Herodotus 5.65).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. me-ra-to; Vol. I, p. 437 |
 | Killen 2024 | Glossary, p. 988 |
 | Nakassis 2013 | #488, p. 310, certain |
+| Literature | DMic I 437; Killen 2024, 988; Nakassis 2013, 310 |
 
 <!-- END kaphtor:record -->

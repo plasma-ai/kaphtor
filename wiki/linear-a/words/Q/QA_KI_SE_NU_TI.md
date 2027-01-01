@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Kakki-šenuti"
 attestations: ["CRZf1", "KNWb33"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:20Z
 ---
 
 # QA-KI-SE-NU-TI
@@ -33,6 +33,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Reading | Kakki-šenuti |
 | Meaning | personal name, the Hurrian name Kakki-šenni with Semitic -u and the name suffix -ti |
+| Root | kakk- + šēna 'brother' (Hurrian) |
 | Language layer | Hurrian |
 | Tags | personal_name |
 | Semantic field | personal_name |

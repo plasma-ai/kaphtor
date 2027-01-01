@@ -12,7 +12,7 @@ confidence_score: 0.2
 reading: "śṭ-"
 attestations: ["LMP-Spell33"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:21Z
 ---
 
 # S3T
@@ -47,7 +47,7 @@ London Medical Papyrus (BM 10059), Spell 33: s-t, the second group of the spell,
 
 | Language | Comparison |
 |---|---|
-| Hebrew | śṭh 'to deviate, turn aside' (HALOT 1316); śwṭ 'to turn away' (HALOT 1312); rival śəʾēt II 'spot, blemish on the skin' (Lev 13:2; HALOT 1301) |
+| Hebrew | śṭh 'to deviate, turn aside' (HALOT 1316); śwṭ 'to turn away' (HALOT 1312) |
 | Geʿez | taśaṭya 'deviate from the right path, be led astray'; śaṭyat 'misleading (n.)' (LGz. 538) |
 | Syriac | sṭā 'to turn aside, depart, apostatize' (Payne Smith 372; HALOT 1316) |
 

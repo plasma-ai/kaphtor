@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/aegean/names/ta_de_so
 title: "ta-de-so"
-desc: "Linear B male personal name at Knossos, Thebes: Cretan Pre-Greek -σσος pastoral personal name. Aegean, Probable."
+desc: "Linear B male personal name at Knossos, Thebes: Cretan man's name in -so, no Semitic source found. Aegean, Probable."
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ta-de-so"
@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # ta-de-so
@@ -22,7 +22,7 @@ updated: 2026-12-17T21:48:24Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Cretan Pre-Greek -σσος pastoral personal name (KN 5× + TH Z 869; cf. ta-mi-de-so, ta-di-\*22-so)** · Knossos and West Cretan stirrup-jar personal name (KN As 604.2, De 1409.B, Df 1285.B, V 655.3, TH Z 869) · `𐀲𐀆𐀰`
+**Cretan man's name in -so, no Semitic source found (cf. ta-mi-de-so, ta-di-\*22-so)** · Knossos and West Cretan stirrup-jar personal name (KN As 604.2, De 1409.B, Df 1285.B, V 655.3, TH Z 869) · `𐀲𐀆𐀰`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,7 @@ updated: 2026-12-17T21:48:24Z
 | Greek certainty | Hedged Greek |
 | Greek candidates | Τάρδησος |
 | Consonantal skeleton | `t-d-s` |
-| Root or stratum | Pre-Greek / Minoan -σσος personal-name cluster |
+| Root or stratum | ta-de- + -so, unexplained |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 

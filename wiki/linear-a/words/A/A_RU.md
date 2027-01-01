@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Ḫaru"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-03T19:34:22Z
+updated: 2027-01-02T04:37:12Z
 ---
 
 # A-RU
@@ -33,20 +33,20 @@ updated: 2026-12-03T19:34:22Z
 |---|---|
 | Reading | Ḫaru |
 | Meaning | Ḫaru (Hurrian personal name) |
+| Root | ḫaru (Hurrian name element) |
 | Language layer | Hurrian |
 | Tags | personal_name |
 | Semantic field | personal_name |
 
 ### Note
 
-HT 9a A-RU 4¼, the last recipient of the wine list under SA-RO · TE · VIN, before KU-RO 31¾; HT 49a A-RU 1 in a name list with TU-SU-PU₂ Tešub. ḫa-ru sign for sign, ḫ unwritten as in E-PA-TU Ḫebat: the Nuzi name Ḫa-a-ru (NPN 55), an element NPN refers to ḫar, 'H.? Anatolian?' (NPN 214). Rival: the Eblaite name ha-ru₁₂ ḫayru 'excellent' (Pagan 1998, row 2259), which needs the coda y unwritten.
+HT 9a A-RU 4¼, the last recipient of the wine list under SA-RO · TE · VIN, before KU-RO 31¾; HT 49a A-RU 1 in a name list with TU-SU-PU₂ Tešub. ḫa-ru sign for sign, ḫ unwritten as in E-PA-TU Ḫebat: the Nuzi name Ḫa-a-ru (NPN 55), an element NPN refers to ḫar, 'H.? Anatolian?' (NPN 214). Rival: the Eblaite name ha-ru₁₂ ḫayru 'excellent' (Pagan 1998, row 2259), \*ḫVyVr- 'be favourable' (semitic_roots no. 988), which needs the coda y unwritten.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Hurrian | Nuzi Ḫa-a-ru, \[Ḫa\]-a-ru(m), f. of Alkiya (NPN 55); element ḫaru, cross-referred to ḫar 'H.? Anatolian?', with Ḫa-ru-se-en-ni at Ras Shamra (NPN 214) |
-| Eblaite | ha-ru₁₂ ḫayru 'excellent', the rival (Pagan 1998, row 2259); \*ḫVyVr- 'be favourable' (semitic_roots no. 988) |
 
 ### Source
 

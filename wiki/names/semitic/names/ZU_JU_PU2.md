@@ -8,7 +8,7 @@ form: "ZU-JU-PU₂"
 reading: "ṯulpu"
 attestations: ["HT25a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # ZU-JU-PU₂
@@ -48,7 +48,6 @@ HT 25a .3–4 TU-QE-NU / ZU-JU-PU₂ 1, the trade after the name (GORILA I 44–
 |---|---|
 | Ugaritic | ṯlb 'flute', b knr w b ṯlb 'with the lyre and the flute' (KTU 1.108:4; DULAT 892) |
 | Akkadian | šulpu 'stalk, a flute or other reed instrument'; ša šulpi 'a reed-instrument player' (CAD Š/3 256–57) |
-| Hurrian | tlby, syll. tu-ul-bi-ia, PN (DULAT 856), rival |
 
 ## Attestations
 

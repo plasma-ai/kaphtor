@@ -475,11 +475,16 @@ def cmd_scribe(args: argparse.Namespace) -> None:
             print(f"\n{len(rows)} scribes, {len({n for lab in labels for n in index[lab]})} records")
         return
     label, names = labels[0], index[labels[0]]
+    path = LINEAR_A_DATA / "scribes.json"
+    registry = json.loads(path.read_text(encoding="utf-8"))["scribes"] if path.exists() else {}
     docs = [{"record": n, "doubt": scribes.doubtful(corpus[n], label), "site": corpus[n].get("site", ""),
              "findspot": corpus[n].get("findspot", ""), "support": corpus[n].get("support", ""),
              "period": corpus[n].get("context", ""), "gorila_v": corpus[n].get("scribe_gorila", ""),
              "part": scribes.scribe_part(corpus[n], label),
-             "other_scribes": [x for x in scribes.labels(corpus[n]) if x != label]} for n in names]
+             "other_scribes": [x for x in scribes.labels(corpus[n]) if x != label],
+             "source": scribes.scribe_source(corpus[n], label, registry),
+             "agrees": scribes.scribe_cites(corpus[n], label, "scribe_agrees"),
+             "disputes": scribes.scribe_cites(corpus[n], label, "scribe_disputes")} for n in names]
     shared = scribes.scribe_shared_words(corpus, names)
     if as_json:
         print(json.dumps({"scribe": label, "documents": docs,
@@ -492,6 +497,11 @@ def cmd_scribe(args: argparse.Namespace) -> None:
         print(f"{d['record']:16s} | {'?' if d['doubt'] else ' '} | {d['support'][:14]:14s} | {d['period'][:10]:10s} | {d['findspot']}"
               + (f"  [{d['part'] or 'part'}; also {', '.join(d['other_scribes'])}]" if d["other_scribes"] else "")
               + (f"  [GORILA V: {d['gorila_v']}]" if d["gorila_v"] else ""))
+    for source in dict.fromkeys(d["source"] for d in docs if d["source"]):
+        print(f"\nSource: {source} ({', '.join(d['record'] for d in docs if d['source'] == source)})")
+    for head, field in (("Agrees", "agrees"), ("Disputes", "disputes")):
+        for cite in dict.fromkeys(c for d in docs for c in d[field]):
+            print(f"\n{head}: {cite} ({', '.join(d['record'] for d in docs if cite in d[field])})")
     if shared:
         print("\nWords on two or more of these records:")
         for w, where in shared[:40]:

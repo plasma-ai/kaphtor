@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/T/TE_TU
 title: "TE-TU"
-desc: "Tetu: personal name; Ugaritic tt, syllabic te-et-te, tu-tu. Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "loanword", "personal_name"]
+desc: "Tetu: personal name; Ugaritic tt, syllabic te-et-te, tu-tu. Lexicon, CANDIDATE (tier 2)."
+tags: ["linear-a", "word", "tier-2", "loanword", "personal_name"]
 kind: "word"
 form: "TE-TU"
 datasets: ["lexicon", "onomasticon"]
 attestations: ["HT7a", "HT13", "HT85b"]
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.3
+tier: 2
+confidence: "CANDIDATE"
+confidence_score: 0.4
 reading: "Tetu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T15:11:19Z
 ---
 
 # TE-TU
@@ -27,7 +27,7 @@ updated: 2026-12-08T14:15:03Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.30
+**CANDIDATE**, tier 2 of 4, score 0.40
 
 | Field | Value |
 |---|---|
@@ -67,15 +67,15 @@ di Mino; DULAT; Burlingame 2020
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT7a\|HT7a]] | Tetu | personal name, 1; Ugaritic tt | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT13\|HT13]] | Tetu | personal name, 56; Ugaritic tt | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT7a\|HT7a]] | Tetu | personal name, 1; Ugaritic tt | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT13\|HT13]] | Tetu | personal name, 56; Ugaritic tt | CANDIDATE |
 
 ## Onomasticon
 
 | Field | Value |
 |---|---|
-| Type | personal name (SPECULATIVE) |
-| Affiliation | semitic (SPECULATIVE) |
+| Type | personal name (CANDIDATE) |
+| Affiliation | semitic (CANDIDATE) |
 | Evidence | lexicon_reading |
 | Entry | manual |
 | Occurrences | 3 in 3 documents |

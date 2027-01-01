@@ -10,7 +10,7 @@ sign_number: "*131B"
 status: "speculative"
 value: "must/new wine (unfermented or partially fermented grape juice)"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:11:10Z
 ---
 
 # *131B
@@ -40,6 +40,6 @@ Wine-variant logogram. AB131 family: VIN (AB131) = wine (\*wayn\*), \*131B = mus
 
 | Word | Reading | Confidence |
 |---|---|---|
-| [[wiki/linear-a/words/star/star131B\|\*131B]] | tirōšu | SPECULATIVE |
+| [[wiki/linear-a/words/star/star131B\|\*131B]] | tirōšu | CANDIDATE |
 
 <!-- END kaphtor:record -->

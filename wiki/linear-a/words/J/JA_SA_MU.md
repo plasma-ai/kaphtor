@@ -41,7 +41,7 @@ updated: 2026-12-02T11:48:21Z
 
 ### Note
 
-ZA 15a, a Zakros wine allocation list: JA-SA-MU 5, beside SI-PI-KI and SA-MI-DA-E. yaśmaʿu 'he hears', √š-m-ʿ, the bare verbal element of a sentence name, as Yišmāʿēl 'El hears' without the god; SA writes s and š alike, and the final ʿ is unwritten. Cuneiform writes the guttural (Ya-ás-ma-aḫ-{d}IM) and Linear A drops it: JA-SA-MU is the Linear A shape of the Yašmaʿ hypocoristicon, Ya-ás-ma-ḫu-u\[m\] (Huffmon 1965, 132). The form is the yaqtal theme-vowel class with the nominative -u of the hypocoristic suffix -u(m) (Huffmon 1965, 132); the yaqtul yašmuʿ is the rival parse, both G imperfects with one Linear A surface. Rivals: yasamu with sāmek; Ya-ʾAšmu, an Eshmun short form, though the short forms of ʾŠMN write ʾŠM-, not \*YŠM-. Davis (2026b, 216) sees a possible counterpart in A-SA-MU-NE (ZA Zb 3). One attestation.
+ZA 15a, a Zakros wine allocation list: JA-SA-MU 5, beside SI-PI-KI and SA-MI-DA-E. yaśmaʿu 'he hears', √š-m-ʿ, the bare verbal element of a sentence name, as Yišmāʿēl 'El hears' without the god; SA writes s and š alike, and the final ʿ is unwritten. Cuneiform has the guttural (Ya-ás-ma-aḫ-{d}IM) and Linear A has none: JA-SA-MU is the Linear A shape of the Yašmaʿ hypocoristicon, Ya-ás-ma-ḫu-u\[m\] (Huffmon 1965, 132). At Ebla it is unwritten too, aš₂-ma₂ zi-kir yašmaʿ-Dikir 'Dikir heard' (Pagan 1998, row 1058). The form is the yaqtal theme-vowel class with the nominative -u of the hypocoristic suffix -u(m) (Huffmon 1965, 132); the yaqtul yašmuʿ is the rival parse, both G imperfects with one Linear A surface. Rivals: yasamu with sāmek; Ya-ʾAšmu, an Eshmun short form, though the short forms of ʾŠMN have ʾŠM-, not \*YŠM-. Davis (2026b, 216) sees a possible counterpart in A-SA-MU-NE (ZA Zb 3). One attestation.
 
 ### Cognates
 
@@ -56,7 +56,7 @@ ZA 15a, a Zakros wine allocation list: JA-SA-MU 5, beside SI-PI-KI and SA-MI-DA-
 
 ### Source
 
-di Mino; Davies 1991
+di Mino; Davies 1991; Pagan 1998
 
 ## Attestations
 
@@ -85,6 +85,6 @@ di Mino; Davies 1991
 
 ### Note
 
-√š-m-ʿ 'to hear', ʿayin unwritten: yaqtul \*yašmuʿ, as in Ishmael (Yišmāʿēl), Simeon (Šimʿōn), Samuel (Šəmūʾēl), Punic ŠMʿ-BʿL, a sentence name without the deity; or the yaqtal class with frozen nominative -ū (APNM pp. 104–15), the Linear A shape of the hypocoristicon Ya-ás-ma-ḫu-u\[m\] (APNM p. 132). ZA 15a, a wine allocation, 5 units, beside SI-PI-KI and SA-MI-DA-E.
+√š-m-ʿ 'to hear', ʿayin unwritten: yaqtul \*yašmuʿ, as in Ishmael (Yišmāʿēl), Simeon (Šimʿōn), Samuel (Šəmūʾēl), Punic ŠMʿ-BʿL, a sentence name without the deity; or the yaqtal class with nominative -u, the hypocoristic suffix -u(m), the Linear A shape of the hypocoristicon Ya-ás-ma-ḫu-u\[m\] (APNM p. 132). Ebla aš₂-ma₂ zi-kir 'Dikir heard' leaves the ʿayin unwritten too (Pagan 1998, row 1058). ZA 15a, a wine allocation, 5 units, beside SI-PI-KI and SA-MI-DA-E.
 
 <!-- END kaphtor:record -->

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_wi_ri_po
 title: "e-wi-ri-po"
-desc: "Linear B place name at Pylos (Unhedged Greek: Εὔριτος, Εβριπος). Mycenaean Greek."
+desc: "Linear B place name at Pylos: Ewrīpos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "place-name"]
 kind: "lb_name"
 form: "e-wi-ri-po"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-wi-ri-po
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Unhedged Greek: Εὔριτος, Εβριπος, Εριπος, εδριπος) · `𐀁𐀹𐀪𐀡`.
+**Ewrīpos (Εὔριπος)** · Place name, 'the Strait' · `𐀁𐀹𐀪𐀡`
 
 | Field | Value |
 |---|---|
@@ -33,7 +33,12 @@ Place name (Unhedged Greek: Εὔριτος, Εβριπος, Εριπος, εδ�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Εὔριτος, Εβριπος, Εριπος, εδριπος |
 | Consonantal skeleton | `w-r-p` |
+| Root or stratum | Greek εὔριπος 'strait' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+A coastal town of the Pylian kingdom, home of nine rowers (PY An 610), not the strait of Euboea.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. e-wi-ri-po; Vol. I, p. 268 |
 | Killen 2024 | Glossary, p. 961 |
 | Ventris & Chadwick 1956 | p. 145, V.9 |
+| Literature | DMic I 268; Killen 2024, 961 |
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*516", "A-PA-RA-NE", "NI", "OLE+U", "QA-*118-RA-RE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-11T18:10:16Z
+updated: 2027-01-01T23:54:53Z
 ---
 
 # HT96b
@@ -31,6 +31,9 @@ updated: 2026-12-11T18:10:16Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 8]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 85: 12 HT |
+| Scribe agreed by | Raison and Pope 1971, in Packard 1974, 66 |
+| Scribe disputed by | Montecchi 2019, 68 (hand 12) |
 | Scribe in GORILA V | 12 HT |
 | Edition | GORILA 1 |
 | Series | HT |
@@ -61,7 +64,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> ʿAbrān · the incense offering · account: grain 40¾; U-oil 4; figs 2 1/10.
+> ʿAbrān · the incense offering · account: grain 40¾; pressed oil (OLE+U) 4; figs 2 1/10.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -69,12 +72,12 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/Q/QA_star118_RA_RE\|QA-\*118-RA-RE]] | qaṭara(re) | incense, incense-offering (√q-ṭ-r) | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/star/star516\|\*516]] | šipru | transaction or account sign; written over an erasure (GORILA I 157) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/G/GRA\|GRA]] | grain | grain/cereal (commodity ideogram) | PROBABLE | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/O/OLE_plus_U\|OLE+U]] | olive oil (U-type) | olive oil variant | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_U\|OLE+U]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/N/NI\|NI]] | NI | figs (commodity ideogram) | CONFIRMED | CONFIRMED (lexicon) |
 
 ### Notes
 
-Heading A-PA-RA-NE · QA-\*118-RA-RE · \*516 over grain 40¾, U-oil 4 and figs 2 K (K = 1/10). A-PA-RA-NE also heads HT96a, where A-\*123-TE stands in the slot of QA-\*118-RA-RE. QA-\*118-RA-RE is qaṭar- 'incense', √q-ṭ-r, with \*118 for ṭa. The commodities are grain, oil and figs, the matter of an offering burned, as the cereal offering of fine flour and oil goes up in smoke with its frankincense (Lev 2:1–2). .4–6 are blank over an erasure, with an erased group and traces on .5 (GORILA I 157).
+Heading A-PA-RA-NE · QA-\*118-RA-RE · \*516 over grain 40¾, pressed oil 4 and figs 2 K (K = 1/10). A-PA-RA-NE also heads HT96a, where A-\*123-TE stands in the slot of QA-\*118-RA-RE. QA-\*118-RA-RE is qaṭar- 'incense', √q-ṭ-r, with \*118 for ṭa. The commodities are grain, oil and figs, the matter of an offering burned, as the cereal offering of fine flour and oil goes up in smoke with its frankincense (Lev 2:1–2). .4–6 are blank over an erasure, with an erased group and traces on .5 (GORILA I 157).
 
 ### Source
 

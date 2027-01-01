@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/wa_tu_o_ko
 title: "wa-tu-o-ko"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ἀστυόχη, ραστινόδος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Wastuhokhos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "wa-tu-o-ko"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # wa-tu-o-ko
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἀστυόχη, ραστινόδος, Ἀστίδος, ράστι) · `𐀷𐀶𐀃𐀒`.
+**Wastuhokhos** · Man's name, 'who holds the town' · `𐀷𐀶𐀃𐀒`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Ἀστυόχη, ραστινόδος, Ἀσ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἀστυόχη, ραστινόδος, Ἀστίδος, ράστι, ἔχω |
 | Consonantal skeleton | `w-t-k` |
+| Root or stratum | Greek ἄστυ 'town' + ἔχω 'hold' |
+
+## Note
+
+A messenger with land at Pylos (PY Ea 136).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #915, p. 401, certain |
 | Ventris & Chadwick 1956 | p. 426, Appendix II: Index of Personal Names |
 | linearb.xyz | listed |
+| Literature | DMic II 410; Killen 2024, 236, 1047; Nakassis 2013, 401 |
 
 <!-- END kaphtor:record -->

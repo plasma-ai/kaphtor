@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T19:33:56Z
 ---
 
 # qa-na-no-to
@@ -44,7 +44,7 @@ Fourfold Hand 117 Cretan -to locality with zero Greek etymology (DMic II:184; Ki
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Mycenaean Greek context | qa-nwa-so | control | KN Da 1351, Dv 1493, Db 7118.B, Dv 7181.B, DAMOS 1242, 1336, 2210, 2242; KN Dl(1a) 943.B, DAMOS 871. DMic II 184–185; Killen 2024, 1018 | DMic II 184–185; Killen 2024, 1018 | Four Hand 117 flock tablets record qa-na-no-to as a Knossian sheep district with the Pre-Greek Cretan -to ending, without a Greek etymology. Parallel Cretan sheep-district toponym qa-nwa-so on KN Dl(1a) 943.B likewise opens with labiovelar qa-n- in the D-series. |
+| Mycenaean Greek context | qa-nwa-so | control | KN Da 1351, Dv 1493, Db 7118.B, Dv 7181.B, DAMOS 1242, 1336, 2210, 2242; KN Dl(1a) 943.B, DAMOS 871. DMic II 184–185; Killen 2024, 1018 | DMic II 184–185; Killen 2024, 1018 | Four Hand 117 flock tablets record qa-na-no-to as a Knossian sheep district with the Pre-Greek Cretan -to ending, without a Greek etymology. Parallel Cretan sheep-district toponym qa-nwa-so on KN Dl(1a) 943.B also opens with labiovelar qa-n- in the D-series. |
 
 ## Attestations (DAMOS)
 

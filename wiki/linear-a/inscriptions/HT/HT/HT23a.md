@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*21F-RI-TU-QA", "*308", "CYP", "E", "KA-NA", "KO-RU", "MI+JA+RU", "OLE+NE", "OLE+RI", "OLE+TU", "QA2+[?]+PU", "QA2+[?]+RE", "SA-SA-ME"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-01T23:54:53Z
 ---
 
 # HT23a
@@ -79,7 +79,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> Sweet cane (KA-NA): cyperus B, \*308 H, oil+NE H, oil+TU H, oil+RI H, purple dye H, wine 10, a qab of madder 10, qab of RE 10, E 17, the tied packet K, sesame K, SI+ME 10, kor 1.
+> Sweet cane (KA-NA): cyperus B, pressed oil (\*308) H, libation oil (OLE+NE) H, purified oil (OLE+TU) H, perfumed oil (OLE+RI) H, purple dye H, wine 10, a qab of madder 10, qab of RE 10, ghee (E) 17, the tied packet K, sesame K, SI+ME 10, kor 1.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -93,7 +93,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/V/VIN\|VIN]] | wayn | wine | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/Q/QA2_plus_q_plus_PU\|QA2+&#91;?&#93;+PU]] |  | a qab of madder (QA in the \*402 cup, A 510) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/Q/QA2_plus_q_plus_RE\|QA2+&#91;?&#93;+RE]] |  | qab of RE (QA in the \*402 cup, A 508) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/E/E\|E]] |  | commodity, unread | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/E/E\|E]] | ḥemʾat | butter, ghee | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star21F_RI_TU_QA\|\*21F-RI-TU-QA]] | ha-ritūqa | the tied, sealed packet | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/S/SA_SA_ME\|SA-SA-ME]] | šašamā | sesame | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/S/SI_plus_ME\|SI+ME]] | (ligature) | \[SI+ME commodity\] | SPECULATIVE |  |

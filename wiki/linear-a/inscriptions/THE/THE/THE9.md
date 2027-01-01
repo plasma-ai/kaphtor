@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/THE/THE/THE9
 title: "THE9"
-desc: "Thera. Translation: none."
+desc: "Thera, LMIA. Translation: none."
 tags: ["linear-a", "inscription", "translation-none"]
 kind: "inscription"
 id: "THE9"
 site: "Thera"
 support: ""
-period: ""
+period: "LMIA"
 translation: "none"
 words: []
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # THE9
@@ -29,7 +29,7 @@ updated: 2026-10-24T16:17:50Z
 | Site | Thera |
 | Findspot | Akrotiri, room Δ18 (Tzachili 2003, 16; Younger 2023) |
 | Support |  |
-| Period |  |
+| Period | LMIA |
 | Scribe |  |
 | Edition | RILA-S1 |
 | Series | THE |

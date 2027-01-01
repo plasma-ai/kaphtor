@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # sa-ma-ja-so
@@ -57,7 +57,6 @@ Di Mino proposes that Mycenaean Greek speakers added -σ(σ)ο- to adapt Semitic
 | Linear B, Knossos | ku-ke-so | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. KN Dd 1306.B, Da 1392.B, Vs 5946.2, DAMOS 1205, 1276, 2076. Jiménez Delgado, Ariadne suppl. 5 (2024), 445 | Jiménez Delgado on the series, comparison by di Mino | Compare ku-ke-to and ku-ke-ṃọ\[. For sa-ma-ja-so the evidence for a separate ending is weaker. |
 | Linear B, Khania | u-ṣọ | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. KH Z 22, KN V 7512.1, DAMOS 5700, 2450. Jiménez Delgado, Ariadne suppl. 5 (2024), 443 | Jiménez Delgado | Compare u-su and u-ṣọ. In the proposed doublet s is present in both forms. Only the final vowel changes. |
 | Mycenaean Greek, Semitic loan | ku-ru-so | control | KN Dv 5054.B, Wm 8207, DAMOS 1596, 2908. KN K 872.3a, PY Ta 714.2, DAMOS 804, 4980. Weilhartner, Ariadne suppl. 5 (2024), 382 nn. 6–7. Ventris and Chadwick 1956, 45–46 §§8, 10 | Weilhartner on the noun and adjective, comparison by di Mino | χρυσός ‘gold’ and the adjective /khrussos/ ‘golden’ share the spelling. The borrowed stem already contains s. Final so has no single translation. |
-| Earlier Knossos reading | sa-ma-ja\[ | rejected | KN Dv 5054 + 5080 + 7255.B, DAMOS 1596. Godart in Godart, Killen and Olivier, Minos 10, 159 (PDF 9). DMic II 276–277 n. 1 | Godart on the join, Aura Jorro on the rejected reading | The join gives sa-ma-ja-ṣọ / tu-ni-ja\[. The former sa-ma-ja\[ belongs to this tablet. It cannot count as a separate short name. |
 
 ## Attestations (DAMOS)
 

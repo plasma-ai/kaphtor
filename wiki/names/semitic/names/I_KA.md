@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/I_KA
 title: "I-KA"
-desc: "ʾikkār: farmer, plowman (recipient). Semitic, SPECULATIVE."
+desc: "ʾikkār: farmer, plowman (recipient). Semitic, CANDIDATE."
 tags: ["names", "title", "semitic"]
 kind: "name"
 form: "I-KA"
 reading: "ʾikkār"
 attestations: ["HT91", "HT102"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T15:37:00Z
 ---
 
 # I-KA
@@ -29,10 +29,10 @@ updated: 2026-12-08T14:15:02Z
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
 | Root | [[wiki/names/semitic/roots/alef-k-r\|ʾ-k-r]] |
 | Proto-Semitic | \*ʾkr 1, \*ʾa/ikkār- 2 (#1810) |
-| Reading's standing | SPECULATIVE |
-| Standing as a title | SPECULATIVE |
-| Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; CAD I/J; HALOT; Uchitel 2016b |
+| Reading's standing | CANDIDATE |
+| Standing as a title | CANDIDATE |
+| Standing of the layer | CANDIDATE (lexicon_reading) |
+| Source | di Mino; CAD I/J; HALOT; Pagan 1998; Uchitel 2016b |
 
 ## Note
 
@@ -49,6 +49,7 @@ HT 91, heading grain and small rations of oil, olives, figs and wine, and HT 102
 | Akkadian | ikkarum 'farmer, farm laborer, plowman' (Huehnergard 1997, glossary) |
 | Hebrew | ʾikkār (אִכָּר) 'farmer, agricultural worker' (HALOT 47) |
 | Syriac | ʾakkārā 'farmer, husbandman, plowman' |
+| Eblaite | in-gàr ʾinkar 'farmer', PN (Pagan 1998, row 3087) |
 
 ## Attestations
 

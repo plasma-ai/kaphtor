@@ -5,7 +5,7 @@ desc: "Non-Greek personal names and toponyms built on the Aegean -mo formation."
 tags: ["linear-b-names", "morphology"]
 kind: "lb_guide"
 created: 2026-12-17T17:41:38Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-31T17:36:32Z
 ---
 
 # Aegean -mo series
@@ -26,12 +26,12 @@ Non-Greek personal names and toponyms built on the Aegean -mo formation. (16 act
 | [[wiki/linear-b-names/unanalyzed/names/k/ka_mo\|ka-mo]] | Κάμων, Σκάμων | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | Hedged Greek |
 | [[wiki/linear-b-names/unanalyzed/names/k/ki_sa_nu_mo\|ki-sa-nu-mo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/aegean/names/ma_so_mo\|ma-so-mo]] | Knossian Hand 118 Pre-Greek -mo toponym (KN Dl(1a) 932.B, 7721.B; beside da-ta-ra-mo, qa-mo, su-ri-mo, u-qa-mo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | No Greek etymology |
-| [[wiki/linear-b-names/unanalyzed/names/o/o_ri_mo\|o-ri-mo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |
+| [[wiki/linear-b-names/mycenaean-greek/names/o_ri_mo\|o-ri-mo]] | Hōrimō | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/aegean/names/qa_mo\|qa-mo]] | Pre-Greek central Cretan -mo toponym (Wilson Group III; ethnics qa-mi-jo/-ja; prefixed u-qa-mo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
-| [[wiki/linear-b-names/unanalyzed/names/r/re_ta_mo\|re-ta-mo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | PY | No Greek etymology |
+| [[wiki/linear-b-names/semitic/names/re_ta_mo\|re-ta-mo]] | Semitic Ritam- + Greek -os | [[wiki/linear-b-names/semitic/_index\|Semitic]] | PY | No Greek etymology |
 | [[wiki/linear-b-names/aegean/names/ru_na_mo\|ru-na-mo]] | Knossian Hand 117 Pre-Greek -mo shepherd name in internal triad ru-na / ru-na-so / ru-na-mo (KN Da 1098.B, Da 1277) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
 | [[wiki/linear-b-names/unanalyzed/names/r/ru_sa_ma\|ru-sa-ma]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |
-| [[wiki/linear-b-names/unanalyzed/names/s/si_ja_ma\|si-ja-ma]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |
+| [[wiki/linear-b-names/semitic/names/si_ja_ma\|si-ja-ma]] | Šī-ʿamma | [[wiki/linear-b-names/semitic/_index\|Semitic]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/aegean/names/su_ri_mo\|su-ri-mo]] | Pre-Greek central Cretan -mo toponym (Wilson Group III; ethnic su-ri-mi-jo) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
 | [[wiki/linear-b-names/aegean/names/u_qa_mo\|u-qa-mo]] | Cretan district toponym built on qa-mo with Pre-Greek prefix u- | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Hedged Greek |
 | [[wiki/linear-b-names/unanalyzed/names/w/wi_je_mo\|wi-je-mo]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "waynu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:36Z
 ---
 
 # WA-*362
@@ -50,8 +50,8 @@ waynu 'wine', a culture word that keeps its w in Arabic, Old South Arabian and E
 | Language | Comparison |
 |---|---|
 | Arabic | wayn 'black grapes' (GlOS 2, 366) |
-| Old South Arabian | wyn, yyn 'grapes, vineyard' (GlOS 2, 366) |
-| Ethiopic | wayn 'vine, wine, grapes' (GlOS 2, 366) |
+| Epigraphic South Arabian | wyn, yyn 'grapes, vineyard' (GlOS 2, 366) |
+| Geʿez | wayn 'vine, wine, grapes' (GlOS 2, 366) |
 | Eblaite | wa-na, entered under wayn 'wine' with a query (GlOS 2, 366) |
 | Hebrew | yayin 'wine' (HALOT 409) |
 | Ugaritic | yn 'wine' (DULAT 954–956) |
@@ -64,7 +64,7 @@ di Mino; Melena 2014a; Salgarella 2020; GlOS 2; HALOT; DULAT
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | incomplete |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | complete |
 
 ## In translations
 

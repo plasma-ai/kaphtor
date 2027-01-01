@@ -9,7 +9,7 @@ site: "Malia (Necropolis)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-30T15:25:41Z
+updated: 2026-12-31T04:13:45Z
 ---
 
 # CHIC_207—Cylindre aplati à base ellipsoïdale #207
@@ -29,7 +29,7 @@ updated: 2026-12-30T15:25:41Z
 | Common name | Cylindre aplati à base ellipsoïdale #207 |
 | Object type | Cylindre aplati à base ellipsoïdale (S) |
 | Category / layer | sceaux |
-| Material | Ivoire |
+| Material | Os |
 | Site | Malia (Necropolis) |
 | Site code | MA/N |
 | Museum | HM 1442 |

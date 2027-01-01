@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ma_ma_ro
 title: "ma-ma-ro"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Μάρμαρος, Μαίμαλος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Marmaros. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ma-ma-ro"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ma-ma-ro
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Μάρμαρος, Μαίμαλος, μάρμαρος, μαρμάρεος) · `𐀔𐀔𐀫`.
+**Marmaros (Μάρμαρος)** · Man's name · `𐀔𐀔𐀫`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,16 @@ Male personal name (Unhedged Greek: Μάρμαρος, Μαίμαλος, μάρμ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Μάρμαρος, Μαίμαλος, μάρμαρος, μαρμάρεος, μαρμαίρω, Μαίμαλδης |
 | Consonantal skeleton | `m-m-r` |
+| Root or stratum | Greek μάρμαρος 'gleaming stone' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+A herder at Pylos (PY Cn 655).
+
+## Rival readings
+
+- Rival: Maimalos (DMic I 420)
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -70,5 +79,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 985 |
 | Nakassis 2013 | #460, p. 304, certain |
 | Ventris & Chadwick 1956 | p. 421, Appendix II: Index of Personal Names |
+| Literature | DMic I 420; DMic Supl. 206; Killen 2024, 985; Nakassis 2013, 304 |
 
 <!-- END kaphtor:record -->

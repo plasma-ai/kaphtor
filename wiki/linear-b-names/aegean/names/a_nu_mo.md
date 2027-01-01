@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-nu-mo
@@ -44,6 +44,7 @@ Threefold Knossian name anchored in the Hand 117 -nu-mo pair (a-nu-mo : ki-sa-nu
 
 ## Rival readings
 
+- Rival: the man's name a-nu-mu at Ebla, with Greek -os
 - Rival: Greek \*Ἄνυμος = Ἄνομος (weak; Doria via DMic I:72)
 
 ## Compared forms
@@ -54,6 +55,7 @@ Threefold Knossian name anchored in the Hand 117 -nu-mo pair (a-nu-mo : ki-sa-nu
 | Linear B, Knossos | da-na-mo / ru-na-mo / wi-je-mo / ku-ke-mo\[ / o-ri-mo / ma-so-mo | control | KN De 1362.B, Da 5204.b, V(3) 503.1, DAMOS 1249, 1701, 465; cf. KN E 847.2, Da 1098.B, Dv 1266.B, Vs(1) 5946.2, Ap(1) 5748.2, Dl(1a) 932.B, DAMOS 780, 1005, 1165, 2076, 1984, 861. Jiménez Delgado 2024, 445 | Jiménez Delgado 2024 | Jiménez Delgado (2024, 445) sets a-nu-mo inside a Knossian Pre-Greek -mo series spanning masculine names (a-nu-mo, da-na-mo, ki-sa-nu-mo, ku-ke-mo\[, ru-na-mo, wi-je-mo), feminine o-ri-mo, and toponyms (da-ta-ra-mo, ka-mo, ma-so-mo, qa-mo, su-ri-mo, u-qa-mo), where ku-ke-to : ku-ke-so : ku-ke-mo\[ shows -mo alternating directly with Pre-Greek -to and -so. |
 | Linear B, Knossos | a-nu-to / a-nu-wi-ko / a-nu-wa-to / a-nu-no\[ | control | KN De 1362.B, Da 5204.b, V(3) 503.1, DAMOS 1249, 1701, 465; cf. KN As(2) 1516.2, 12, Ap(1) 639B.14, C(2) 912.10, DAMOS 1352, 582, 843. DMic I 72–73. Killen 2024, 929 | di Mino | Knossian personnel tablets attest a cluster of a-nu- personal names (a-nu-no\[, a-nu-wa-to, a-nu-wi-ko, and a-nu-to, standardly Greek Ἄνυτος). Because a-nu-wa-to and a-nu-wi-ko lack Greek etymologies in DMic I 72–73, initial a-nu- functions productively in local Knossian nomenclature. |
 | Greek proposal | \*Ἄνυμος (= Ἄνομος) | weak | KN De 1362.B, Da 5204.b, V(3) 503.1, DAMOS 1249, 1701, 465. Doria, RAL 18 (1964), 520 apud DMic I 72 n. 2. Killen 2024, 929 | Doria via DMic | Rival: Doria posited \*Ἄνυμος = Ἄνομος, requiring an unmotivated Mycenaean o &gt; u shift. Aura Jorro (DMic I 72) dismisses the proposal as unsatisfactory, and Killen (2024, 929) prints no Greek reading. |
+| Ebla texts | a-nu-mu | speculative | MEE 10 38 r. 2:12, EbDA 3066 | di Mino | A personal name on one Ebla tablet. It gives all three signs, with o for u before Greek -s, and nothing is supplied. Pagan has no analysis of it, so its language is open. |
 | Amorite | ʿAnum / ḥannum | weak | KN De 1362.B, Da 5204.b, V(3) 503.1, DAMOS 1249, 1701, 465. Gelb 1980 (AS 21), §0.7 Glossary s.vv. ʿAnum, ḥannum | di Mino | Amorite names include the theophoric ʿAnum and nominal ḥannum, both ending in Semitic nominative mimation -um. Mapping -um onto Linear B -mo adds an unmotivated final vowel, whereas Hand 117's ki-sa-nu-mo and the Knossian -mo series account for -nu-mo locally. |
 
 ## Attestations (DAMOS)

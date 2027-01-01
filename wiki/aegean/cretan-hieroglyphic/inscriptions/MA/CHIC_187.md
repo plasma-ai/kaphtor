@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_187
 title: "CHIC_187—Round stamp seal #187"
-desc: "Cretan Hieroglyphic inscription CHIC_187 (Cachet rond (S)), Malia, MM II."
+desc: "Cretan Hieroglyphic inscription CHIC_187 (Cachet rond (S)), Malia, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_187"
 site: "Malia"
-period: "MM II"
+period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-19T00:36:20Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_187—Round stamp seal #187
@@ -32,7 +32,6 @@ updated: 2026-12-19T00:36:20Z
 | Material | Cristal de roche |
 | Site | Malia |
 | Site code | MA |
-| Date | MM II |
 | Museum | HM/Coll. G. 3344 |
 | CMS reference | CMS III, • |
 | Edition / page ref | CMS III, •. |

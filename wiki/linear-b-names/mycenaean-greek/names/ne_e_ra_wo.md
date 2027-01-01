@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ne_e_ra_wo
 title: "ne-e-ra-wo"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Νείλεως, Νέλεως). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Nehelāwos, cf. Νείλεως. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ne-e-ra-wo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ne-e-ra-wo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Νείλεως, Νέλεως, Νέστορ, Νελέλαρος) · `𐀚𐀁𐀨𐀺`.
+**Nehelāwos, cf. Νείλεως** · Man's name, 'who brings the host home' · `𐀚𐀁𐀨𐀺`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Νείλεως, Νέλεως, Νέστορ, 
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Νείλεως, Νέλεως, Νέστορ, Νελέλαρος, Νελεός, Νηλεός, έλαρος, λαός |
 | Consonantal skeleton | `n-r-w` |
+| Root or stratum | Greek νέομαι 'return' (\*nes-) + λαός 'host' |
 | Morphology | [[wiki/linear-b-names/guide/morphology/greek_poetic_compound\|Greek poetic compounds]] |
+
+## Note
+
+A recipient of barley and olives at Pylos, in the dative (PY Fn 79). DMic has the reading as unanimous.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 992 |
 | Nakassis 2013 | #526, p. 318, certain |
 | Ventris & Chadwick 1956 | p. 421, Appendix II: Index of Personal Names |
+| Literature | DMic I 468; Killen 2024, 992; Nakassis 2013, 318 |
 
 <!-- END kaphtor:record -->

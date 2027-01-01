@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_u_ko_me_no
 title: "e-u-ko-me-no"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Εὐχόμενος, εὐχομαι). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Eukhomenos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-u-ko-me-no"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-u-ko-me-no
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Εὐχόμενος, εὐχομαι) · `𐀁𐀄𐀒𐀕𐀜`.
+**Eukhomenos (Εὐχόμενος)** · Man's name · `𐀁𐀄𐀒𐀕𐀜`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Εὐχόμενος, εὐχομαι) · `�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Εὐχόμενος, εὐχομαι |
 | Consonantal skeleton | `k-m-n` |
+| Root or stratum | Greek εὔχομαι 'pray, boast' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 725). DMic has the reading as unanimous.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. e-u-ko-me-no; Vol. I, p. 262 |
 | Killen 2024 | Glossary, p. 960 |
 | Nakassis 2013 | #265, p. 261, certain |
+| Literature | DMic I 262; Killen 2024, 960; Nakassis 2013, 261 |
 
 <!-- END kaphtor:record -->

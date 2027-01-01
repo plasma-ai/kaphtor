@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "rūmatā"
 attestations: ["HT29", "HT99b", "ZA20"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:32Z
 ---
 
 # RU-MA-TA
@@ -49,7 +49,7 @@ Bare RU-MA-TA at HT 29 (2) and HT 99b (1, in the SI+SE FIC list); RU-MA-TA-SE on
 |---|---|
 | Hebrew | rāmâ 'height, high place' (HALOT 1240), and the town hārāmâ, Judg 4:5 |
 | Ugaritic | rm 'high, lofty'; 'height' (DULAT 730) |
-| Amorite | RWM 'be high': rāmum, rāmatum (Gelb AS 21, 29–30); rival the Mari woman's name ru-ma-tum (FM VI 43 i 19′) |
+| Amorite | RWM 'be high': rāmum, rāmatum (Gelb AS 21, 29–30) |
 | Phoenician | rm 'high, lofty' (Krahmalkov 444) |
 
 ### Source

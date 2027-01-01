@@ -12,7 +12,7 @@ reading: "Yaššarān"
 attestations: 10
 status: "PROBABLE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-28T22:03:10Z
+updated: 2026-12-31T04:02:06Z
 ---
 
 # A-SA-SA-RA-NE (042-019-019-095-052)
@@ -60,7 +60,7 @@ updated: 2026-12-28T22:03:10Z
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_202\|CHIC_202]] | Archanes (Phourni) |  |  | α \| β | `042-019 \| 019-095-052` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_203\|CHIC_203]] | Knossos |  |  | α \| β | `042-019 \| 019-095-052` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_205\|CHIC_205]] | Crete (exact provenance unrecorded) |  |  | α1 \| α2 | `X 042-019 \| 019-095-052` |
-| [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_251\|CHIC_251]] | Archanes (Phourni) |  |  | beta \| alpha | `042-019 \| 019-095-052` |
+| [[wiki/aegean/cretan-hieroglyphic/inscriptions/MIRABELO/CHIC_251\|CHIC_251]] | Phourne (?), Mirabello |  |  | beta \| alpha | `042-019 \| 019-095-052` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/ARKH/CHIC_252\|CHIC_252]] | Archanes (Phourni) |  |  | beta \| alpha | `042-019 \| 019-095-052` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_292\|CHIC_292]] | Gouves |  |  | alpha \| gamma | `042-019 \| 019-095-052` |
 | [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_313\|CHIC_313]] | Moni Odigitria |  |  | alpha \| beta | `042-019 \| 019-095-052` |

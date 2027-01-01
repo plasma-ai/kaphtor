@@ -8,7 +8,7 @@ form: "MI-RU-TA-RA-RE"
 reading: "Mīru-darār"
 attestations: ["HT117a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # MI-RU-TA-RA-RE
@@ -47,7 +47,7 @@ Mīru-darār 'Free-running Bull': mīru 'young bull' + darāru 'move about freel
 | Language | Comparison |
 |---|---|
 | Akkadian | mīru A 'young bull', mīrtu 'cow' (CAD M/2 109); darāru A 'become free, move about freely, run off' (CAD D 109); andurārum 'freedom, manumission' (Huehnergard 1997, glossary) |
-| Hebrew | mərîʾ (מְרִיא) 'fatted steer' (HALOT 635); dərôr (דְּרוֹר) 'freedom' (HALOT 230); mor-dərôr (מׇר־דְּרוֹר) 'flowing myrrh' (Exod 30:23) |
+| Hebrew | mərîʾ (מְרִיא) 'fatted steer' (HALOT 635); dərôr (דְּרוֹר) 'freedom' (HALOT 230) |
 | Ugaritic | mru 'fat cattle' (DULAT 563) |
 
 ## Attestations

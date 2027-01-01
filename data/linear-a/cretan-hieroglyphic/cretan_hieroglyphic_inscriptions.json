@@ -28,8 +28,8 @@
       "common_name": "Archanes Formula Seals",
       "object_type": "8 Prepalatial/Protopalatial seals + 1 Knossos clay sealing (9 CHIC carriers; + post-CHIC KN S (4/4) 01, CMS II,1 392)",
       "material": "bone, ivory, soft stone, glass paste/steatite, clay sealing",
-      "site": "Archanes/Phourni (4 CHIC + CMS II,1 392), Crete provenance unrecorded (3), Knossos (1 sealing + Bougada Metochi seal), Moni Odigitria (1)",
-      "date": "EM III–MM IIA (c. 2100–1800 BCE)",
+      "site": "Archanes/Phourni (3 CHIC + CMS II,1 392), Phourne (?) in Mirabello (1), Knossos (CHIC_203, the sealing CHIC_179 and the Bougada Metochi seal), Gouves (1), Moni Odigitria (1), Crete, provenance unrecorded (1)",
+      "date": "EM III–MM IA (c. 2000–1900 BCE)",
       "sign_sequences": [
         {
           "sequence": "042-019",
@@ -3487,7 +3487,7 @@
       "category": "archives",
       "site": "Knossos",
       "site_code": "KN",
-      "date": "[MM III]",
+      "date": "[MM II]",
       "sign_sequences": [
         {
           "face": "a",
@@ -3752,7 +3752,7 @@
       "category": "archives",
       "site": "Knossos",
       "site_code": "KN",
-      "date": "MM II",
+      "date": "[MM II]",
       "sign_sequences": [
         {
           "face": "r.1",
@@ -4428,7 +4428,7 @@
       "category": "archives",
       "site": "Malia (Quartier Mu)",
       "site_code": "MA/M",
-      "date": "MM II",
+      "date": "MM II ?",
       "sign_sequences": [
         {
           "face": "alpha",
@@ -4664,7 +4664,7 @@
       "category": "archives",
       "site": "Malia (Quartier Mu)",
       "site_code": "MA/M",
-      "date": "MM II",
+      "date": "MM II ?",
       "sign_sequences": [
         {
           "face": "a",
@@ -6113,7 +6113,7 @@
       "category": "archives",
       "site": "Phaistos",
       "site_code": "PH",
-      "date": "[MM II]",
+      "date": null,
       "sign_sequences": [
         {
           "face": "r.1",
@@ -7185,7 +7185,7 @@
       "category": "empreintes",
       "site": "Malia (Palace)",
       "site_code": "MA/P",
-      "date": "MM II",
+      "date": "MM III",
       "sign_sequences": [
         {
           "face": "alpha",
@@ -7216,7 +7216,7 @@
       "category": "empreintes",
       "site": "Hagia Triada",
       "site_code": "HT",
-      "date": "[MM III]",
+      "date": "MR I B",
       "sign_sequences": [
         {
           "face": "alpha",
@@ -7281,7 +7281,7 @@
       "category": "empreintes",
       "site": "Knossos",
       "site_code": "KN",
-      "date": "[MM II]",
+      "date": "[MM III]",
       "sign_sequences": [
         {
           "face": "alpha",
@@ -7899,7 +7899,7 @@
       "category": "empreintes",
       "site": "Myrtos-Pyrgos",
       "site_code": "PYR",
-      "date": "[MM II]",
+      "date": "MM II",
       "sign_sequences": [
         {
           "face": "alpha",
@@ -7930,7 +7930,7 @@
       "category": "empreintes",
       "site": "Knossos",
       "site_code": "KN",
-      "date": "MM II",
+      "date": "[MM II]",
       "sign_sequences": [
         {
           "face": "alpha",
@@ -7998,7 +7998,7 @@
       "category": "empreintes",
       "site": "Knossos",
       "site_code": "KN",
-      "date": "MM II",
+      "date": null,
       "sign_sequences": [
         {
           "face": "alpha",
@@ -8029,7 +8029,7 @@
       "category": "empreintes",
       "site": "Knossos",
       "site_code": "KN",
-      "date": "MM II",
+      "date": null,
       "sign_sequences": [
         {
           "face": "alpha",
@@ -8068,6 +8068,12 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8102,6 +8108,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8134,6 +8146,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8166,6 +8184,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8198,6 +8222,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8268,6 +8298,12 @@
       "site": "Kalo Chorio",
       "site_code": "KALO HORIO",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8299,7 +8335,12 @@
       "category": "sceaux",
       "site": "Malia",
       "site_code": "MA",
-      "date": "MM II",
+      "date": null,
+      "attested": {
+        "period": "MM III?",
+        "basis": "style",
+        "source": "Yule 1980, 102"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8424,6 +8465,12 @@
       "site": "Mochlos",
       "site_code": "MOHLOS",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8486,6 +8533,12 @@
       "site": "Ziros",
       "site_code": "ZIROS",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8517,6 +8570,12 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8548,6 +8607,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8580,6 +8645,12 @@
       "site": "Gortyn",
       "site_code": "GORTIS",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8646,6 +8717,12 @@
       "site": "Mirabello",
       "site_code": "MIRABELO",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8677,6 +8754,12 @@
       "site": "Malia (Quartier Mu)",
       "site_code": "MA/M",
       "date": "MM II",
+      "attested": {
+        "period": "MM IB–II",
+        "basis": "style",
+        "group": "Malia Workshop Complex",
+        "source": "Yule 1980, 213"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8711,6 +8794,12 @@
       "site": "Malia",
       "site_code": "MA",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8780,7 +8869,13 @@
       "category": "sceaux",
       "site": "Archanes (Phourni)",
       "site_code": "ARKH",
-      "date": null,
+      "date": "MM I A",
+      "attested": {
+        "period": "EM III–MM IA (-?)",
+        "basis": "style",
+        "group": "Border/Leaf Complex",
+        "source": "Yule 1980, 209"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8806,7 +8901,7 @@
       "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Ivoire"
+      "material": "Os"
     },
     {
       "id": "CHIC_203",
@@ -8818,7 +8913,13 @@
       "category": "sceaux",
       "site": "Knossos",
       "site_code": "KN",
-      "date": "MM I A",
+      "date": null,
+      "attested": {
+        "period": "EM III–MM IA (-?)",
+        "basis": "style",
+        "group": "Border/Leaf Complex",
+        "source": "Yule 1980, 209"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8888,6 +8989,11 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM II–III",
+        "basis": "style",
+        "source": "Jasink 2011, 138"
+      },
       "sign_sequences": [
         {
           "face": "α1",
@@ -8929,6 +9035,11 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM II",
+        "basis": "style",
+        "source": "Jasink 2011, 139"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8972,6 +9083,11 @@
       "site": "Malia (Necropolis)",
       "site_code": "MA/N",
       "date": null,
+      "attested": {
+        "period": "MM IB–II",
+        "basis": "style",
+        "source": "Yule 1980, 103"
+      },
       "sign_sequences": [
         {
           "face": "α",
@@ -8997,7 +9113,7 @@
       "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Ivoire"
+      "material": "Os"
     },
     {
       "id": "CHIC_208",
@@ -9570,6 +9686,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM IB–II",
+        "basis": "style",
+        "group": "Malia Workshop Subgroup",
+        "source": "Yule 1980, 213"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -9637,7 +9759,7 @@
       "category": "sceaux",
       "site": "Lithines",
       "site_code": "LITHINES",
-      "date": "MM II",
+      "date": null,
       "sign_sequences": [
         {
           "face": "alpha",
@@ -9703,6 +9825,12 @@
       "site": "Malia",
       "site_code": "MA",
       "date": null,
+      "attested": {
+        "period": "MM IB–II",
+        "basis": "style",
+        "group": "Malia Workshop Subgroup",
+        "source": "Yule 1980, 213"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -9772,6 +9900,12 @@
       "site": "Malia (Quartier Mu)",
       "site_code": "MA/M",
       "date": "MM II",
+      "attested": {
+        "period": "MM IB–II",
+        "basis": "style",
+        "group": "Malia Workshop Complex",
+        "source": "Yule 1980, 213"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -9802,7 +9936,13 @@
       "category": "sceaux",
       "site": "Malia (Quartier Mu)",
       "site_code": "MA/M",
-      "date": null,
+      "date": "MM II",
+      "attested": {
+        "period": "MM IB–II",
+        "basis": "style",
+        "group": "Malia Workshop Complex",
+        "source": "Yule 1980, 213"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -9834,6 +9974,12 @@
       "site": "Malia (Quartier Mu)",
       "site_code": "MA/M",
       "date": "MM II",
+      "attested": {
+        "period": "MM IB–II",
+        "basis": "style",
+        "group": "Malia Workshop Complex",
+        "source": "Yule 1980, 213"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -9864,7 +10010,13 @@
       "category": "sceaux",
       "site": "Malia (Quartier Mu)",
       "site_code": "MA/M",
-      "date": null,
+      "date": "MM II",
+      "attested": {
+        "period": "MM IB–II",
+        "basis": "style",
+        "group": "Malia Workshop Subgroup",
+        "source": "Yule 1980, 213"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -9895,7 +10047,7 @@
       "category": "sceaux",
       "site": "Malia (Quartier Mu)",
       "site_code": "MA/M",
-      "date": null,
+      "date": "MM II",
       "sign_sequences": [
         {
           "face": "alpha",
@@ -10060,6 +10212,12 @@
       "site": "Sitia",
       "site_code": "SITIA",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -10098,6 +10256,12 @@
       "site": "Sitia",
       "site_code": "SITIA",
       "date": null,
+      "attested": {
+        "period": "MM IB–II",
+        "basis": "style",
+        "group": "Malia Workshop Subgroup",
+        "source": "Yule 1980, 213"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -10132,6 +10296,12 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -10170,7 +10340,7 @@
       "category": "sceaux",
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
-      "date": "MM II",
+      "date": null,
       "sign_sequences": [
         {
           "face": "beta",
@@ -10248,6 +10418,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "beta",
@@ -10324,6 +10500,12 @@
       "site": "Malia",
       "site_code": "MA",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "beta",
@@ -10475,9 +10657,15 @@
       "common_name": "Gable seal #251",
       "object_type": "« Gable » (S)",
       "category": "sceaux",
-      "site": "Archanes (Phourni)",
-      "site_code": "ARKH",
+      "site": "Phourne (?), Mirabello",
+      "site_code": "MIRABELO",
       "date": null,
+      "attested": {
+        "period": "EM III–MM IA (-?)",
+        "basis": "style",
+        "group": "Border/Leaf Complex",
+        "source": "Yule 1980, 209"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -10515,7 +10703,7 @@
         "α Face fort usée.",
         "γ « Signes » (?) très incertains."
       ],
-      "plate_verified_note": "CHIC p. 253 prints 094-038 on face γ in italics, with the remark \"« Signes » (?) très incertains\". The photograph and drawing on p. 252 have a barred figure like 038 above two long curved shapes, and no arched frame like 094. Ferrara, Montecchi and Valério (2021, 14–16) read 019 in place of 094, which the worn face does not settle. The group is left unread."
+      "plate_verified_note": "CHIC p. 253 prints 094-038 on face γ in italics, with the remark \"« Signes » (?) très incertains\". The photograph and drawing on p. 252 have a barred figure like 038 above two long curved shapes, and no arched frame like 094. Ferrara, Montecchi and Valério (2021, 14–16) read 019 in place of 094, which the worn face does not settle. The group is left unread. CHIC files the seal under Archanes (Phourni); Kenna gave its findspot as 'Phournoi', probably the village of Phourne near Dreros, between Elounda and Neapolis, and not the hill Phourni near Archanes (CMS VI, no. 14)."
     },
     {
       "id": "CHIC_252",
@@ -10528,6 +10716,12 @@
       "site": "Archanes (Phourni)",
       "site_code": "ARKH",
       "date": "MM I A",
+      "attested": {
+        "period": "EM III–MM IA (-?)",
+        "basis": "style",
+        "group": "Border/Leaf Complex",
+        "source": "Yule 1980, 209"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -10560,7 +10754,7 @@
       "extraction_provenance": "channels_agree",
       "transcription_confidence": "HIGH",
       "review_status": "SOURCE_BACKED",
-      "material": "Ivoire",
+      "material": "Os",
       "apparatus": [
         "γ « Signes » (?) très incertains."
       ]
@@ -10576,6 +10770,12 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -10622,6 +10822,12 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -10670,7 +10876,13 @@
       "category": "sceaux",
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
-      "date": "MM II",
+      "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -10721,6 +10933,12 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha-beta-gamma",
@@ -10752,6 +10970,12 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -10891,6 +11115,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -10937,6 +11167,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -10981,7 +11217,13 @@
       "category": "sceaux",
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
-      "date": "MM II",
+      "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11028,6 +11270,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11073,6 +11321,12 @@
       "site": "Heraklion",
       "site_code": "IRAKLIO",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11118,6 +11372,12 @@
       "site": "Kastelli",
       "site_code": "KASTELI",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11211,6 +11471,12 @@
       "site": "Kythera",
       "site_code": "KY",
       "date": null,
+      "attested": {
+        "period": "MM IB–II",
+        "basis": "style",
+        "group": "Malia Workshop Subgroup",
+        "source": "Yule 1980, 213"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11262,7 +11528,7 @@
       "category": "sceaux",
       "site": "Lakonia (Crete)",
       "site_code": "LAKONIA",
-      "date": "MM II",
+      "date": null,
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11364,6 +11630,12 @@
       "site": "Lasithi",
       "site_code": "LASITHI",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11412,7 +11684,7 @@
       "category": "sceaux",
       "site": "Malia",
       "site_code": "MA",
-      "date": "MM II",
+      "date": null,
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11517,6 +11789,12 @@
       "site": "Mirabello",
       "site_code": "MIRABELO",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11566,6 +11844,12 @@
       "site": "Mirabello",
       "site_code": "MIRABELO",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11661,6 +11945,12 @@
       "site": "Pinakiano",
       "site_code": "PINAKIANO",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11710,6 +12000,12 @@
       "site": "Ziros",
       "site_code": "ZIROS",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11759,6 +12055,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "gamma",
@@ -11833,6 +12135,12 @@
       "site": "Malia",
       "site_code": "MA",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -11931,6 +12239,12 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha1",
@@ -12095,6 +12409,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -12140,7 +12460,13 @@
       "category": "sceaux",
       "site": "Malia (Town)",
       "site_code": "MA/V",
-      "date": null,
+      "date": "MM III",
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -12186,7 +12512,7 @@
       "category": "sceaux",
       "site": "Palaikastro",
       "site_code": "PK",
-      "date": "MM III",
+      "date": "MR I",
       "sign_sequences": [
         {
           "face": "beta",
@@ -12235,7 +12561,7 @@
       "category": "sceaux",
       "site": "Sitia (provenance uncertain)",
       "site_code": "SITIA (?)",
-      "date": "MR I",
+      "date": null,
       "sign_sequences": [
         {
           "face": "beta",
@@ -12282,6 +12608,11 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM IB–II",
+        "basis": "style",
+        "source": "Yule 1980, 102"
+      },
       "sign_sequences": [
         {
           "face": "beta",
@@ -12332,6 +12663,11 @@
       "site": "Gouves",
       "site_code": "GOUVES",
       "date": null,
+      "attested": {
+        "period": "MM IB–II",
+        "basis": "style",
+        "source": "Yule 1980, 102"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -12387,6 +12723,12 @@
       "site": "Adromili",
       "site_code": "ADROMILI",
       "date": "Géom.",
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -12510,6 +12852,12 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -12566,6 +12914,12 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -12618,6 +12972,12 @@
       "site": "Crete (exact provenance unrecorded)",
       "site_code": "CR",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -12727,6 +13087,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -12781,6 +13147,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -12838,6 +13210,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -12891,6 +13269,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -12947,6 +13331,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -13004,6 +13394,12 @@
       "site": "Crete (provenance uncertain)",
       "site_code": "CR (?)",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -13058,6 +13454,12 @@
       "site": "Lastros",
       "site_code": "LASTROS",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -13225,7 +13627,13 @@
       "category": "sceaux",
       "site": "Palaikastro",
       "site_code": "PK",
-      "date": "MM II",
+      "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -13277,7 +13685,13 @@
       "category": "sceaux",
       "site": "Myrtos-Pyrgos",
       "site_code": "PYR",
-      "date": null,
+      "date": "MM II",
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -13331,6 +13745,12 @@
       "site": "Sitia",
       "site_code": "SITIA",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -13442,6 +13862,12 @@
       "site": "Xida (Lyttos)",
       "site_code": "XIDA",
       "date": null,
+      "attested": {
+        "period": "MM II (-?)",
+        "basis": "style",
+        "group": "Hieroglyphic Deposit Group",
+        "source": "Yule 1980, 215"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -13495,6 +13921,11 @@
       "site": "Moni Odigitria",
       "site_code": "MONI OD.",
       "date": null,
+      "attested": {
+        "period": "MM IA–IB",
+        "basis": "style",
+        "source": "Sbonias, cited in Jasink 2011, 142"
+      },
       "sign_sequences": [
         {
           "face": "alpha",
@@ -13520,7 +13951,7 @@
       "extraction_provenance": "channel_a_only",
       "transcription_confidence": "MEDIUM",
       "review_status": "SOURCE_BACKED",
-      "material": "Ivoire"
+      "material": "Os"
     },
     {
       "id": "CHIC_314",
@@ -13631,6 +14062,12 @@
       "site": "Archanes (Phourni)",
       "site_code": "ARKH",
       "date": "MM I A",
+      "attested": {
+        "period": "EM III–MM IA (-?)",
+        "basis": "style",
+        "group": "Border/Leaf Complex",
+        "source": "Yule 1980, 209"
+      },
       "sign_sequences": [
         {
           "face": "I",
@@ -15228,6 +15665,7 @@
         ]
       },
       "site": "Petras",
+      "date": "MM IIB",
       "material": "clay"
     },
     {
@@ -15413,6 +15851,7 @@
         ]
       },
       "site": "Petras",
+      "date": "MM IIB",
       "material": "clay"
     },
     {
@@ -15520,7 +15959,8 @@
           }
         ]
       },
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIB"
     },
     {
       "id": "PE_He_001",
@@ -15767,6 +16207,7 @@
         ]
       },
       "site": "Petras",
+      "date": "MM IIB",
       "material": "clay"
     },
     {
@@ -15900,6 +16341,7 @@
         ]
       },
       "site": "Petras",
+      "date": "MM IIB",
       "material": "clay"
     },
     {
@@ -16009,6 +16451,7 @@
         ]
       },
       "site": "Petras",
+      "date": "MM IIB",
       "material": "clay"
     },
     {
@@ -16157,6 +16600,7 @@
         "primary-edition fix (Tsipopoulou & Hallager 2010, MoDIA 9 p. 76): face a actually prints X [•]–072–019–070 with a lost sign before 072 (possibly 018) and 072 mutilated at top ('not absolutely certain')."
       ],
       "site": "Petras",
+      "date": "MM IIB",
       "material": "clay"
     },
     {
@@ -16296,6 +16740,7 @@
         ]
       },
       "site": "Petras",
+      "date": "MM IIB",
       "material": "clay"
     },
     {
@@ -16434,6 +16879,7 @@
         ]
       },
       "site": "Petras",
+      "date": "MM IIB",
       "material": "clay"
     },
     {
@@ -16582,6 +17028,7 @@
         ]
       },
       "site": "Petras",
+      "date": "MM IIB",
       "material": "clay"
     },
     {
@@ -16696,6 +17143,7 @@
         ]
       },
       "site": "Petras",
+      "date": "MM IIB",
       "material": "clay"
     },
     {
@@ -16821,6 +17269,7 @@
         ]
       },
       "site": "Petras",
+      "date": "MM IIB",
       "material": "clay"
     },
     {
@@ -16916,6 +17365,7 @@
         ]
       },
       "site": "Petras",
+      "date": "MM IIB",
       "material": "clay"
     },
     {
@@ -17617,6 +18067,7 @@
         ]
       },
       "site": "Petras",
+      "date": "MM IIB",
       "material": "clay"
     },
     {
@@ -17696,7 +18147,8 @@
           }
         ]
       },
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIB"
     },
     {
       "id": "PE_Hx_019",
@@ -17781,7 +18233,8 @@
           }
         ]
       },
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIB"
     },
     {
       "id": "PE_Hx_020",
@@ -17845,7 +18298,8 @@
           }
         ]
       },
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIB"
     },
     {
       "id": "PE_Hx_021",
@@ -17916,7 +18370,8 @@
           }
         ]
       },
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIB"
     },
     {
       "id": "PE_Hx_022",
@@ -18007,7 +18462,8 @@
           }
         ]
       },
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIB"
     },
     {
       "id": "PE_Hx_023",
@@ -18036,7 +18492,8 @@
       "reconciliation": {
         "checks": []
       },
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIB"
     },
     {
       "id": "PE_Hx_024",
@@ -18065,7 +18522,8 @@
       "reconciliation": {
         "checks": []
       },
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIB"
     },
     {
       "id": "PE_Hx_025",
@@ -18094,7 +18552,8 @@
       "reconciliation": {
         "checks": []
       },
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIB"
     },
     {
       "id": "PE_Hx_026",
@@ -18159,7 +18618,8 @@
           }
         ]
       },
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIB"
     },
     {
       "id": "PE_Hx_027",
@@ -18223,7 +18683,8 @@
           }
         ]
       },
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIB"
     },
     {
       "id": "PE_Hx_028",
@@ -18252,7 +18713,8 @@
       "reconciliation": {
         "checks": []
       },
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIB"
     },
     {
       "id": "PE_Hx_029",
@@ -18260,7 +18722,7 @@
       "post_chic_number": 40,
       "common_name": "PE Hx 029",
       "label": "PE Hx 029",
-      "object_type": "(ME 96/Misc 4D), fragment (Tsipopoulou & Hallager \n2010, 73, 120 & 165-66).",
+      "object_type": "(ME 0967C), fragment (Tsipopoulou & Hallager 2010, 120 & 166).",
       "site_code": "PE",
       "source_status": "SOURCE_BLOCKED",
       "single_source": true,
@@ -18281,7 +18743,8 @@
       "reconciliation": {
         "checks": []
       },
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIB"
     },
     {
       "id": "PYR_Yb_001",
@@ -19196,7 +19659,8 @@
       "provenance_notes": [
         "Transcription: 036-092. Sequence attested on six seals and one seal impression. JP Olivier classified as PE I (1/3) 01. Hallager's Petras system: PE I 01-06 reclassified with CHIC typological prefixes."
       ],
-      "site": "Petras"
+      "site": "Petras",
+      "date": "MM IIA"
     },
     {
       "id": "ZA_Yb_01_or_ZA_Yb_002",
@@ -19295,7 +19759,7 @@
       "post_chic_number": 54,
       "common_name": "CR (?) S (1/1) 07",
       "label": "CR (?) S (1/1) 07",
-      "object_type": "Fragmentary Petschaft in chlorite (BM GR/R 1947.0926.13), datable on stylistic grounds to MM II. Both Anastasiadou and Perna recognize the initial sequence of the Archanes formula on the base. Perna transcribes 042-019 (following CHIC); Anastasiadou reads AB 08-31 (attributing the formula to Linear A).",
+      "object_type": "Fragmentary Petschaft in chlorite (?), BM GR/R 1947.0926.13, datable on stylistic grounds to MM II. Both Anastasiadou and Perna recognize the initial sequence of the Archanes formula on the base. Perna transcribes 042-019 (following CHIC); Anastasiadou reads AB 08-31 (attributing the formula to Linear A).",
       "site_code": "CR",
       "source_status": "TRANSCRIBED",
       "single_source": true,
@@ -19348,7 +19812,12 @@
       "provenance_notes": [
         "Archanes formula attribution to CH or LA debated. Same issue as KN S (4/4) 01."
       ],
-      "site": "Crete (provenance unknown)"
+      "site": "Crete (provenance unknown)",
+      "attested": {
+        "period": "MM II",
+        "basis": "style",
+        "source": "Civitillo 2024b, 518"
+      }
     },
     {
       "id": "PE_S_1_1_001",

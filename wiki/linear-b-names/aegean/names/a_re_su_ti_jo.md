@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # a-re-su-ti-jo
@@ -38,18 +38,20 @@ updated: 2026-12-17T17:41:36Z
 
 ## Note
 
-Ruijgh's Pre-Greek -υνθος derivation (\*Ἀλεισύνθιος, DMic I:102) holds after García Ramón (Madrid 2025:47) concludes non liquet on a Greek Ares compound.
+Ruijgh's Pre-Greek -υνθος derivation (\*Ἀλεισύνθιος, DMic I:102) holds after García Ramón (Madrid 2025:48) concludes non liquet on a Greek Ares compound.
 
 ## Rival readings
 
-- Rival: Ares compound \*/Are(s)-surto-/ (García Ramón 2025:47 concludes non liquet)
+- Rival: Ares compound \*/Are(s)-surto-/ (García Ramón 2025:48 concludes non liquet)
+- Rival: Phoenician Arisuth, a woman's name, with Greek -ios (weak)
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Pre-Greek / Mycenaean ethnic formation | \*Ἀλεισύνθιος (&lt; \*Ἀλείσυνθος) | candidate | MY Au 609 v.3, DAMOS 5563. DMic I 102 n. 2 citing Ruijgh (Études 159 and n. 323, 163, 181, 356 n. 20). Beekes 2014 s.v. ἄλεισον | Ruijgh apud DMic | Ruijgh derives a-re-su-ti-jo (recorded by Hand 57 on MY Au 609 v.3 with VIR 1) via an -ios ethnic from a reconstructed Pre-Greek toponym \*Ἀλείσυνθος in -υνθος (like Ὄλυνθος), connecting the base to Peloponnesian Ἀλείσιον and the substrate vessel noun ἄλεισον (compare a-re-se-si on PY Ub 1318). Because \*Ἀλείσυνθος itself is unattested, the derivation rests on Pre-Greek suffixal productivity. |
-| Greek | \*/Are(s)-surto-/ (or \*/°-ssuto-/) | weak | MY Au 609 v.3, DAMOS 5563. García Ramón, 16th International Mycenaean Colloquium (Madrid 2025, Book of Abstracts, p. 47) | García Ramón 2025 | Rival: García Ramón (2025, 47) tests an Ares compound beside Theban a-re-i-ze-we, observing that a-re-su-ti-jo can scarcely reflect \*/°-ssuto-/ (-σσυτος) unless su compensates for the lack of zu, and tentatively floats \*/°-ssurto-/ (from σύρω) before concluding non liquet. No attested Greek compound secures either analysis. |
+| Greek | \*/Are(s)-surto-/ (or \*/°-ssuto-/) | weak | MY Au 609 v.3, DAMOS 5563. García Ramón, 16th International Mycenaean Colloquium (Madrid 2025, Book of Abstracts, p. 48) | García Ramón 2025 | Rival: García Ramón (2025, 48) tests an Ares compound beside Theban a-re-i-ze-we, observing that a-re-su-ti-jo can scarcely reflect \*/°-ssuto-/ (-σσυτος) unless su compensates for the lack of zu, and tentatively floats \*/°-ssurto-/ (from σύρω) before concluding non liquet. No attested Greek compound secures either analysis. |
+| Phoenician and Punic | Arisuth, ʾRŠT | weak | RES 520 (Benz 1972, 276). Krahmalkov 2000, 75, s.v. ʾRŠ III | di Mino | Rival: 'Requested (of god)', with Greek -ios. All the consonants agree. Arisuth is a woman's name, and its u comes from the feminine ending -at, so an early form would have a where a-re-su-ti-jo has u. |
 
 ## Attestations (DAMOS)
 
@@ -70,6 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. a-re-su-ti-jo; Vol. I, p. 102; apparatus: aegean |
 | Killen 2024 | Glossary, p. 934 |
-| Literature | DMic I:102; Killen 2024; García Ramón 2025:47 |
+| Literature | DMic I:102; Killen 2024; García Ramón 2025:48 |
 
 <!-- END kaphtor:record -->

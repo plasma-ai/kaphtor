@@ -18,7 +18,7 @@ sys.path.insert(0, str(ROOT))
 
 from tools.paths import ANE_DATA
 
-SETS = {"ugarit-texts-database": 4582, "elisir-eblaite": 37, "ig-xv-1-cypriot": 311, "isicily-semitic": 73}
+SETS = {"ugarit-texts-database": 4582, "elisir-eblaite": 31, "ig-xv-1-cypriot": 311, "isicily-semitic": 73}
 PRIVATE = re.compile(r"src_\d+|sources_database|[a-z]+_(?:repo|root):|/Users/|\.claude")
 
 

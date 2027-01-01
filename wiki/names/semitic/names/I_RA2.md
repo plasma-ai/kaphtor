@@ -8,7 +8,7 @@ form: "I-RA₂"
 reading: "ʾilā(t)"
 attestations: ["HTWa1006", "HTWa1007", "HTWa1008", "HTWa1009", "HTWa1010", "HTWa1011", "HTWa1012", "HTWa1013"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # I-RA₂
@@ -50,7 +50,6 @@ Eight sealings, two hands, one deposit (Portico 11 and Room 13): one context. Ri
 | Ugaritic | ilt 'goddess' (DULAT 63); ỉlt in the rituals, KTU 1.50:2, 4 (Pardee 2000, 967) |
 | Hebrew | ʾēlat (construct) 'goddess of' |
 | Arabic | ʾilāhat 'goddess' |
-| Amorite (rival) | ila, \*ilāh 'god' (Huffmon 1965, 165) |
 
 ## Attestations
 

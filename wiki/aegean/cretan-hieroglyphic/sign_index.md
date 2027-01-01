@@ -5,7 +5,7 @@ desc: "All 129 Cretan Hieroglyphic signs numbered as in CHIC p. 17, each with it
 tags: ["aegean", "cretan-hieroglyphic", "index"]
 kind: "cretan_hieroglyphic_index"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-30T15:35:39Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # Cretan Hieroglyphic signary index
@@ -122,7 +122,7 @@ updated: 2026-12-30T15:35:39Z
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_156\|CH_156]] | wine logogram (VIN, CHIC \*156) | U+F2181 | 8 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_157\|CH_157]] | vessel / jar with neck logogram (CHIC \*157) | U+F2183 | 2 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_158\|CH_158]] | olive oil logogram, a one-sided sprig (CHIC \*158) | U+F2184 | 3 |  |  |
-| [[wiki/aegean/cretan-hieroglyphic/signs/CH_159\|CH_159]] | barley / grain stalk logogram (HORD, CHIC \*159) | U+F2185 | 2 |  |  |
+| [[wiki/aegean/cretan-hieroglyphic/signs/CH_159\|CH_159]] | leafy sprig logogram (CHIC \*159) | U+F2185 | 2 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_159BIS\|CH_159BIS]] | three-leaved flowering sprig logogram (CHIC \*159bis = CH 023 ri) | U+F2185 | 1 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_160\|CH_160]] | two-handled spotted amphora logogram (CHIC \*160 = CH 054 ma) | U+F2187 | 2 |  |  |
 | [[wiki/aegean/cretan-hieroglyphic/signs/CH_161\|CH_161]] | two-handled vessel with plant sprig logogram (CHIC \*161) | U+F2188 | 4 |  |  |

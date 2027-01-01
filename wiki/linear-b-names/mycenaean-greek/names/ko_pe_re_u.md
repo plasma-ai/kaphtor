@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ko_pe_re_u
 title: "ko-pe-re-u"
-desc: "Linear B male personal name at Pylos, Knossos (Unhedged Greek: Κοπρεύς, Αλτῆς). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos, Knossos: Kopreus. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ko-pe-re-u"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ko-pe-re-u
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Κοπρεύς, Αλτῆς, Κάσις, Καπέζ) · `𐀒𐀟𐀩𐀄`.
+**Kopreus (Κοπρεύς)** · Man's name · `𐀒𐀟𐀩𐀄`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Κοπρεύς, Αλτῆς, Κάσις, Κ�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Κοπρεύς, Αλτῆς, Κάσις, Καπέζ, Κοκτρεός, Κοπρεός, Κόριννα, Κόρρινινα |
 | Consonantal skeleton | `k-p-r` |
+| Root or stratum | Greek κόπρος 'dung, farmyard' + -eus |
 | Morphology | [[wiki/linear-b-names/guide/morphology/pastoral_occupational_name\|Pastoral occupational names]] |
+
+## Note
+
+Men at Knossos (KN Am 821) and Pylos (PY Es 646, Es 650). The name is Homeric, Iliad 15.639.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 978 |
 | Nakassis 2013 | #423, p. 295, certain |
 | Ventris & Chadwick 1956 | p. 420, Appendix II: Index of Personal Names |
+| Literature | DMic I 379; DMic Supl. 184; Killen 2024, 978; Nakassis 2013, 295 |
 
 <!-- END kaphtor:record -->

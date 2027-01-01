@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/V
 desc: "Words whose first sign begins with V."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-19T00:36:23Z
+updated: 2027-01-02T04:30:35Z
 ---
 
 # wiki/linear-a/words/V
@@ -13,7 +13,7 @@ updated: 2026-12-19T00:36:23Z
 
 [[wiki/linear-a/words/V/VIN_MI|VIN_MI]]: Unread sign (compound, component read); 1 occurrence(s).
 
-[[wiki/linear-a/words/V/VIN_SU|VIN_SU]]: Unread sign (compound, component read); 1 occurrence(s).
+[[wiki/linear-a/words/V/VIN_SU|VIN_SU]]: subʾ: wine for drinking (VIN with SU). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/V/VIN_plus_KA|VIN_plus_KA]]: ḫamr: fermenting wine, the new wine: VIN with KA set at it for ḫamr. Lexicon, SPECULATIVE (tier 1).
 

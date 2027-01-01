@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "Pay"
 attestations: ["HT41a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T04:37:19Z
 ---
 
 # PA-JA
@@ -33,20 +33,20 @@ updated: 2026-12-08T14:15:03Z
 |---|---|
 | Reading | Pay |
 | Meaning | personal name; Egyptian pꜣ.jj, the first element of PA-JA-RE |
+| Root | pꜣ.jj (Egyptian) |
 | Language layer | Middle Egyptian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |
 
 ### Note
 
-HT 41a .4 MI-DA-NI · PA-JA 2 and two fraction signs, both signs whole and undotted, the last line of the face (GORILA I 79). Egyptian Pꜣjj is a common name, borne under Thutmose III and Amenhotep II among others (PNM v6, s.v. pꜣjj); PA-JA-RE (HT 8b, 29, 88, ZA 10b) reads Pꜣjj-Rꜥ with the same JA. Egyptian two-consonant names are many, so the match rests on the identity with PA-JA-RE. Rivals: Hurrian Paya, pa-a-ya at Alalaḫ VII (Monti 2017, 481); a Semitic hypocoristic. Two signs; one attestation.
+HT 41a .4 MI-DA-NI · PA-JA 2 and two fraction signs, both signs whole and undotted, the last line of the face (GORILA I 79). Egyptian Pꜣjj is a common name, borne under Thutmose III and Amenhotep II among others (PNM v6, s.v. pꜣjj); PA-JA-RE (HT 8b, 29, 88, ZA 10b) reads Pꜣjj-Rꜥ with the same JA. Egyptian two-consonant names are many, so the match rests on the identity with PA-JA-RE. Rivals: Hurrian Paya, pa-a-ya at Alalaḫ VII (Draffkorn 1959, 46, apud Monti 2017, 481, marked ?); a Semitic hypocoristic. Two signs; one attestation.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Egyptian | pꜣ.jj, a name borne by men and women, late 12th–18th Dynasty before Amenhotep IV (PNM v6, personal_names_id 142610149; Ranke I, 129.4) |
-| Hurrian (rival) | Paya, pa-a-ya, Alalaḫ VII (Draffkorn 1959, 46, apud Monti 2017, 481, marked ?) |
 
 ### Source
 

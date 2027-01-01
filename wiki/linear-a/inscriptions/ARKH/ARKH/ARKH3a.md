@@ -11,7 +11,7 @@ period: "LMI"
 translation: "complete"
 words: ["*131B", "*312", "*317", "GRA", "KI-NU", "OLIV"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:10:58Z
 ---
 
 # ARKH3a
@@ -31,6 +31,7 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMI |
 | Scribe | [[wiki/linear-a/by_scribe\|ARKH Scribe 1]] (?) |
+| Scribe source | GORILA V, 83 |
 | Edition | GORILA 3 |
 | Series | ARKH |
 | SigLA | [ARKH 3a](https://sigla.phis.me/document/ARKH%203a/) |
@@ -81,7 +82,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/K/KA_NE_broken_start\|&#93;-KA-NE]] |  | end of a broken word. Not readable. |  | unread |
 | [[wiki/linear-a/words/G/GRA\|GRA]] | \[ideogram\] | grain |  | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/O/OLIV\|OLIV]] | \[ideogram\] | olives |  | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/star/star131B\|\*131B]] | TIRŌŠU | must/new wine | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/star/star131B\|\*131B]] | TIRŌŠU | must/new wine | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star317\|\*317]] |  | unresolved commodity logogram |  | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/K/KI_NU\|KI-NU]] | Kīnu | personal name ('the Just/True One') | CANDIDATE | CANDIDATE (lexicon) |
 | \]TE |  | broken before TE. Not readable. |  |  |

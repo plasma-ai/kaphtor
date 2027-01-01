@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Ḏūya"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-29T14:25:51Z
+updated: 2027-01-02T04:30:25Z
 ---
 
 # DU-JA
@@ -46,7 +46,7 @@ HT 7a lists men under QE-TI 'list of': I-RU-JA 3, DU-JA 4, TA-NA-TI 1, DA-RE 1 a
 
 In the full West Semitic names ḏū stands before the god, with cuneiform zu writing ḏū: zu-ᵈiš-ḫa-ra, Ḏū-ʾIšḫara, at Tuttul (Buck 2018, 352), and ᵐzu-aš-tar-ti, Zu-Aštarti, on a tablet from Ugarit (RSO 7, 35; ORACC P347873). Ugarit also has the short name Zuya, ᵐzu-ú-ia₈ (RS 15.126:4; Kinlaw 1967, 137), which DULAT sets beside alphabetic ṣwy, its etymology uncertain (DULAT 782).
 
-Rival: Tuya, the Nuzi name Tu-ú-ia (NPN 156), borne at Amarna too, ¹tu-u-ia (EA 162:69; Hess 1993, 159), with DU for tu against the T-series. One witness. See PI-TA-JA.
+Rival: Tuya, the Nuzi name Tu-ú-ia, var. Tu-ú?-ia (NPN 156), with -tuja 'perhaps a formative in Akituja' (NPN 268), borne at Amarna too, ¹tu-u-ia (EA 162:69; Hess 1993, 159), and by a woman in a Hittite text (KBo 28.50 1; Hittite Personal Names), with DU for tu against the T-series. One witness. See PI-TA-JA.
 
 ### Cognates
 
@@ -54,9 +54,6 @@ Rival: Tuya, the Nuzi name Tu-ú-ia (NPN 156), borne at Amarna too, ¹tu-u-ia (E
 |---|---|
 | Amorite | zu-ᵈiš-ḫa-ra, Ḏū-ʾIšḫara 'He of Išḫara', at Tuttul (Buck 2018, 352) |
 | Ugaritic | ᵐzu-aš-tar-ti, Zu-Aštarti (RSO 7, 35; ORACC P347873); ᵐzu-ú-ia₈, Zuya (RS 15.126:4; Kinlaw 1967, 137) |
-| Nuzi | TUIA, Tu-ú-ia, var. Tu-ú?-ia (NPN 156); -tuja 'H. Perhaps a formative in Akituja' (NPN 268) |
-| Amarna | ¹tu-u-ia, Tuya (EA 162:69; Hess 1993, 159) |
-| Hittite | Tuya, f. (KBo 28.50 1; Hittite Personal Names 0.1) |
 
 ### Source
 

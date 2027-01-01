@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "kanasti"
 attestations: ["PKZa11"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:28Z
 ---
 
 # KA-NA-TI
@@ -48,7 +48,8 @@ PK Za 11, in U-NA-RU-KA-NA-TI. kanasti 'you (f.) gathered', the 2fs suffix form 
 | Language | Comparison |
 |---|---|
 | Hebrew | כְּנֶסֶת kəneset 'assembly' (later Hebrew); כָּנַסְתִּי qānastī 'I gathered' (Eccl 2:8) |
-| Aramaic | kənaš 'to assemble' (Dan 3:2); Syriac knuštā 'congregation, synagogue' (Peshitta, Acts 6:9) |
+| Aramaic | kənaš 'to assemble' (Dan 3:2) |
+| Syriac | knuštā 'congregation, synagogue' (Peshitta, Acts 6:9) |
 | Linear B | pa-ka-na /phasgana/ and PA-I-TO /Phaistos/ illustrate non-writing of /s/ before a stop |
 
 ### Source

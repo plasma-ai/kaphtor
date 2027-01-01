@@ -1,0 +1,794 @@
+{
+  "mode": "omission",
+  "n_perm": 1000,
+  "seed": 20261218,
+  "sampler": "stable_sha256_hash",
+  "arms": [
+    "anatolian",
+    "greek",
+    "hattic",
+    "hurrian",
+    "semitic_ba"
+  ],
+  "c8_v3": {
+    "calibration_linear_b": {
+      "alphabet_mode": "c8_v3",
+      "n_types": 2500,
+      "n_pre": 305,
+      "n_suf": 492,
+      "observed_pre_rate": 0.3827,
+      "winner": "greek",
+      "runner_up": "hattic",
+      "Z_obs": {
+        "anatolian": 1.2395,
+        "greek": 3.4821,
+        "hattic": 1.9738,
+        "hurrian": 0.8598,
+        "semitic_ba": 0.2337
+      },
+      "Z_margin": 1.5083,
+      "p_margin_fwer": 0.03696,
+      "p_top_fwer": 0.001,
+      "passes_fwer_dual": true,
+      "verdict": "PASS:greek",
+      "n_distinct_relations": 921,
+      "n_hapax": 2500,
+      "hapax_rate": 1.0
+    },
+    "calibration_semitic_ba_dev": {
+      "alphabet_mode": "c8_v3",
+      "n_types": 2500,
+      "n_pre": 684,
+      "n_suf": 964,
+      "observed_pre_rate": 0.415,
+      "winner": "semitic_ba",
+      "runner_up": "hattic",
+      "Z_obs": {
+        "anatolian": 1.9294,
+        "greek": 0.1881,
+        "hattic": 2.663,
+        "hurrian": 1.7429,
+        "semitic_ba": 4.3794
+      },
+      "Z_margin": 1.7165,
+      "p_margin_fwer": 0.01598,
+      "p_top_fwer": 0.001,
+      "passes_fwer_dual": true,
+      "verdict": "PASS:semitic_ba",
+      "n_distinct_relations": 1437,
+      "n_hapax": 2500,
+      "hapax_rate": 1.0
+    },
+    "calibration_out_of_set_latin": {
+      "alphabet_mode": "c8_v3",
+      "n_types": 2500,
+      "n_pre": 161,
+      "n_suf": 628,
+      "observed_pre_rate": 0.2041,
+      "winner": "greek",
+      "runner_up": "hattic",
+      "Z_obs": {
+        "anatolian": -0.8982,
+        "greek": 0.884,
+        "hattic": -0.3084,
+        "hurrian": -0.7157,
+        "semitic_ba": -0.4497
+      },
+      "Z_margin": 1.1924,
+      "p_margin_fwer": 0.03896,
+      "p_top_fwer": 0.45554,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_distinct_relations": 490,
+      "n_hapax": 2500,
+      "hapax_rate": 1.0
+    },
+    "linear_a_strict_lb_all": {
+      "alphabet_mode": "c8_v3",
+      "n_types": 505,
+      "n_pre": 42,
+      "n_suf": 49,
+      "observed_pre_rate": 0.4615,
+      "winner": "hattic",
+      "runner_up": "hurrian",
+      "Z_obs": {
+        "anatolian": 2.0238,
+        "greek": 1.6661,
+        "hattic": 2.2401,
+        "hurrian": 2.1489,
+        "semitic_ba": 1.8135
+      },
+      "Z_margin": 0.0912,
+      "p_margin_fwer": 0.86114,
+      "p_top_fwer": 0.03197,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_distinct_relations": 101,
+      "n_hapax": 409,
+      "hapax_rate": 0.8099
+    },
+    "linear_a_strict_lb_admin": {
+      "alphabet_mode": "c8_v3",
+      "n_types": 398,
+      "n_pre": 29,
+      "n_suf": 30,
+      "observed_pre_rate": 0.4915,
+      "winner": "hattic",
+      "runner_up": "hurrian",
+      "Z_obs": {
+        "anatolian": 1.7023,
+        "greek": 1.9413,
+        "hattic": 2.3885,
+        "hurrian": 2.1652,
+        "semitic_ba": 1.2984
+      },
+      "Z_margin": 0.2233,
+      "p_margin_fwer": 0.64136,
+      "p_top_fwer": 0.01798,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_distinct_relations": 66,
+      "n_hapax": 315,
+      "hapax_rate": 0.7915
+    },
+    "linear_a_strict_lb_votive": {
+      "alphabet_mode": "c8_v3",
+      "n_types": 116,
+      "n_pre": 6,
+      "n_suf": 11,
+      "observed_pre_rate": 0.3529,
+      "winner": "semitic_ba",
+      "runner_up": "anatolian",
+      "Z_obs": {
+        "anatolian": 0.9817,
+        "greek": -0.6325,
+        "hattic": 0.1836,
+        "hurrian": 0.4319,
+        "semitic_ba": 0.9848
+      },
+      "Z_margin": 0.0031,
+      "p_margin_fwer": 0.999,
+      "p_top_fwer": 0.43257,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_distinct_relations": 19,
+      "n_hapax": 107,
+      "hapax_rate": 0.9224
+    },
+    "linear_a_opaque_stems_all": {
+      "alphabet_mode": "c8_v3",
+      "n_types": 710,
+      "n_pre": 46,
+      "n_suf": 53,
+      "observed_pre_rate": 0.4646,
+      "winner": "hattic",
+      "runner_up": "hurrian",
+      "Z_obs": {
+        "anatolian": 2.1825,
+        "greek": 1.7898,
+        "hattic": 2.3043,
+        "hurrian": 2.2991,
+        "semitic_ba": 1.7764
+      },
+      "Z_margin": 0.0053,
+      "p_margin_fwer": 0.996,
+      "p_top_fwer": 0.02797,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_pre_non_lb": 1,
+      "n_suf_non_lb": 4
+    },
+    "linear_a_opaque_stems_admin": {
+      "alphabet_mode": "c8_v3",
+      "n_types": 565,
+      "n_pre": 33,
+      "n_suf": 32,
+      "observed_pre_rate": 0.5077,
+      "winner": "hattic",
+      "runner_up": "hurrian",
+      "Z_obs": {
+        "anatolian": 1.7452,
+        "greek": 2.0143,
+        "hattic": 2.3597,
+        "hurrian": 2.2617,
+        "semitic_ba": 1.3212
+      },
+      "Z_margin": 0.098,
+      "p_margin_fwer": 0.82517,
+      "p_top_fwer": 0.02298,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_pre_non_lb": 0,
+      "n_suf_non_lb": 4
+    },
+    "linear_a_opaque_stems_votive": {
+      "alphabet_mode": "c8_v3",
+      "n_types": 155,
+      "n_pre": 6,
+      "n_suf": 12,
+      "observed_pre_rate": 0.3333,
+      "winner": "anatolian",
+      "runner_up": "semitic_ba",
+      "Z_obs": {
+        "anatolian": 1.1462,
+        "greek": -0.8159,
+        "hattic": 0.336,
+        "hurrian": 0.6184,
+        "semitic_ba": 0.9199
+      },
+      "Z_margin": 0.2263,
+      "p_margin_fwer": 0.6973,
+      "p_top_fwer": 0.35764,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_pre_non_lb": 0,
+      "n_suf_non_lb": 0
+    }
+  },
+  "c12_v3": {
+    "calibration_linear_b": {
+      "alphabet_mode": "c12_v3",
+      "n_types": 2500,
+      "n_pre": 348,
+      "n_suf": 809,
+      "observed_pre_rate": 0.3008,
+      "winner": "greek",
+      "runner_up": "hattic",
+      "Z_obs": {
+        "anatolian": 0.3372,
+        "greek": 2.93,
+        "hattic": 0.8224,
+        "hurrian": 0.0929,
+        "semitic_ba": -0.3399
+      },
+      "Z_margin": 2.1076,
+      "p_margin_fwer": 0.00799,
+      "p_top_fwer": 0.002,
+      "passes_fwer_dual": true,
+      "verdict": "PASS:greek",
+      "n_distinct_relations": 921,
+      "n_hapax": 2500,
+      "hapax_rate": 1.0
+    },
+    "calibration_semitic_ba_dev": {
+      "alphabet_mode": "c12_v3",
+      "n_types": 2500,
+      "n_pre": 699,
+      "n_suf": 1007,
+      "observed_pre_rate": 0.4097,
+      "winner": "semitic_ba",
+      "runner_up": "hattic",
+      "Z_obs": {
+        "anatolian": 2.781,
+        "greek": 2.2455,
+        "hattic": 3.1586,
+        "hurrian": 2.8058,
+        "semitic_ba": 4.0069
+      },
+      "Z_margin": 0.8483,
+      "p_margin_fwer": 0.03896,
+      "p_top_fwer": 0.001,
+      "passes_fwer_dual": true,
+      "verdict": "PASS:semitic_ba",
+      "n_distinct_relations": 1437,
+      "n_hapax": 2500,
+      "hapax_rate": 1.0
+    },
+    "calibration_out_of_set_latin": {
+      "alphabet_mode": "c12_v3",
+      "n_types": 2500,
+      "n_pre": 161,
+      "n_suf": 643,
+      "observed_pre_rate": 0.2002,
+      "winner": "greek",
+      "runner_up": "semitic_ba",
+      "Z_obs": {
+        "anatolian": 0.4526,
+        "greek": 2.0894,
+        "hattic": 0.9888,
+        "hurrian": 0.6681,
+        "semitic_ba": 1.576
+      },
+      "Z_margin": 0.5134,
+      "p_margin_fwer": 0.17982,
+      "p_top_fwer": 0.03596,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_distinct_relations": 490,
+      "n_hapax": 2500,
+      "hapax_rate": 1.0
+    },
+    "linear_a_strict_lb_all": {
+      "alphabet_mode": "c12_v3",
+      "n_types": 505,
+      "n_pre": 49,
+      "n_suf": 58,
+      "observed_pre_rate": 0.4579,
+      "winner": "semitic_ba",
+      "runner_up": "greek",
+      "Z_obs": {
+        "anatolian": 2.3018,
+        "greek": 2.6965,
+        "hattic": 2.4406,
+        "hurrian": 2.5443,
+        "semitic_ba": 2.8825
+      },
+      "Z_margin": 0.1859,
+      "p_margin_fwer": 0.64436,
+      "p_top_fwer": 0.005,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_distinct_relations": 101,
+      "n_hapax": 409,
+      "hapax_rate": 0.8099
+    },
+    "linear_a_strict_lb_admin": {
+      "alphabet_mode": "c12_v3",
+      "n_types": 398,
+      "n_pre": 32,
+      "n_suf": 36,
+      "observed_pre_rate": 0.4706,
+      "winner": "greek",
+      "runner_up": "hattic",
+      "Z_obs": {
+        "anatolian": 2.5706,
+        "greek": 3.0627,
+        "hattic": 2.9678,
+        "hurrian": 2.8436,
+        "semitic_ba": 2.8624
+      },
+      "Z_margin": 0.0948,
+      "p_margin_fwer": 0.80919,
+      "p_top_fwer": 0.003,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_distinct_relations": 66,
+      "n_hapax": 315,
+      "hapax_rate": 0.7915
+    },
+    "linear_a_strict_lb_votive": {
+      "alphabet_mode": "c12_v3",
+      "n_types": 116,
+      "n_pre": 10,
+      "n_suf": 12,
+      "observed_pre_rate": 0.4545,
+      "winner": "semitic_ba",
+      "runner_up": "anatolian",
+      "Z_obs": {
+        "anatolian": 0.4607,
+        "greek": -0.5401,
+        "hattic": 0.0793,
+        "hurrian": 0.1846,
+        "semitic_ba": 1.2064
+      },
+      "Z_margin": 0.7457,
+      "p_margin_fwer": 0.13087,
+      "p_top_fwer": 0.29071,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_distinct_relations": 19,
+      "n_hapax": 107,
+      "hapax_rate": 0.9224
+    },
+    "linear_a_opaque_stems_all": {
+      "alphabet_mode": "c12_v3",
+      "n_types": 710,
+      "n_pre": 52,
+      "n_suf": 65,
+      "observed_pre_rate": 0.4444,
+      "winner": "semitic_ba",
+      "runner_up": "greek",
+      "Z_obs": {
+        "anatolian": 2.5362,
+        "greek": 3.0236,
+        "hattic": 2.6622,
+        "hurrian": 2.7567,
+        "semitic_ba": 3.0644
+      },
+      "Z_margin": 0.0407,
+      "p_margin_fwer": 0.92108,
+      "p_top_fwer": 0.002,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_pre_non_lb": 1,
+      "n_suf_non_lb": 4
+    },
+    "linear_a_opaque_stems_admin": {
+      "alphabet_mode": "c12_v3",
+      "n_types": 565,
+      "n_pre": 35,
+      "n_suf": 39,
+      "observed_pre_rate": 0.473,
+      "winner": "greek",
+      "runner_up": "semitic_ba",
+      "Z_obs": {
+        "anatolian": 2.7288,
+        "greek": 3.3639,
+        "hattic": 3.0357,
+        "hurrian": 3.0307,
+        "semitic_ba": 3.1512
+      },
+      "Z_margin": 0.2127,
+      "p_margin_fwer": 0.58741,
+      "p_top_fwer": 0.001,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_pre_non_lb": 0,
+      "n_suf_non_lb": 4
+    },
+    "linear_a_opaque_stems_votive": {
+      "alphabet_mode": "c12_v3",
+      "n_types": 155,
+      "n_pre": 10,
+      "n_suf": 14,
+      "observed_pre_rate": 0.4167,
+      "winner": "semitic_ba",
+      "runner_up": "anatolian",
+      "Z_obs": {
+        "anatolian": 0.6549,
+        "greek": -0.5368,
+        "hattic": 0.3072,
+        "hurrian": 0.3919,
+        "semitic_ba": 1.226
+      },
+      "Z_margin": 0.5711,
+      "p_margin_fwer": 0.1998,
+      "p_top_fwer": 0.28172,
+      "passes_fwer_dual": false,
+      "verdict": "INCONCLUSIVE",
+      "n_pre_non_lb": 0,
+      "n_suf_non_lb": 0
+    }
+  },
+  "diagnostics": {
+    "semitic_ba_cap_composition": {
+      "n_capped": 2500,
+      "in_akkadian": 1743,
+      "in_ugaritic": 94,
+      "ugaritic_only": 68,
+      "levant_mb_only": 689
+    },
+    "strict_length_histogram": {
+      "2": 166,
+      "3": 195,
+      "4": 105,
+      "5": 30,
+      "6": 6,
+      "7": 2,
+      "8": 1
+    },
+    "triliteral_vowel_alternations": {
+      "n_3sign_types": 195,
+      "n_pairs_v5": 4,
+      "n_pairs_v3": 3,
+      "occupied_v3_consonants": [
+        "R"
+      ],
+      "p_min_c8": 0.125,
+      "p_min_c12": 0.08333
+    },
+    "provenance_locality": {
+      "n_distinct_relations": 101,
+      "same_site_obs": 44,
+      "same_site_null_mean": 26.25,
+      "same_site_p": 0.001,
+      "same_tablet_obs": 4,
+      "same_tablet_null_mean": 1.17,
+      "same_tablet_p": 0.02697,
+      "same_tablet_pairs": [
+        {
+          "tablets": [
+            "HT122"
+          ],
+          "w1": [
+            [
+              "D",
+              "a"
+            ],
+            [
+              "R",
+              "e"
+            ]
+          ],
+          "w2": [
+            [
+              "S",
+              "i"
+            ],
+            [
+              "D",
+              "a"
+            ],
+            [
+              "R",
+              "e"
+            ]
+          ]
+        },
+        {
+          "tablets": [
+            "HT86"
+          ],
+          "w1": [
+            [
+              "D",
+              "i"
+            ],
+            [
+              "D",
+              "e"
+            ]
+          ],
+          "w2": [
+            [
+              "D",
+              "i"
+            ],
+            [
+              "D",
+              "e"
+            ],
+            [
+              "R",
+              "u"
+            ]
+          ]
+        },
+        {
+          "tablets": [
+            "HT6"
+          ],
+          "w1": [
+            [
+              "K",
+              "a"
+            ],
+            [
+              "P",
+              "a"
+            ]
+          ],
+          "w2": [
+            [
+              "K",
+              "a"
+            ],
+            [
+              "P",
+              "a"
+            ],
+            [
+              "Q",
+              "e"
+            ]
+          ]
+        },
+        {
+          "tablets": [
+            "ZA10"
+          ],
+          "w1": [
+            [
+              "T",
+              "a"
+            ],
+            [
+              "N",
+              "a"
+            ],
+            [
+              "T",
+              "e"
+            ]
+          ],
+          "w2": [
+            [
+              "",
+              "a"
+            ],
+            [
+              "T",
+              "a"
+            ],
+            [
+              "N",
+              "a"
+            ],
+            [
+              "T",
+              "e"
+            ]
+          ]
+        }
+      ]
+    },
+    "exact_length_markov_fp": {
+      "c8_v3": {
+        "draws": 20,
+        "any_pass": 3,
+        "semitic_pass": 0
+      },
+      "c12_v3": {
+        "draws": 20,
+        "any_pass": 4,
+        "semitic_pass": 0
+      }
+    },
+    "small_sample_power_n505": {
+      "c8_v3": {
+        "linear_b": {
+          "draws": 20,
+          "rank1": 15,
+          "dual_pass": 3
+        },
+        "semitic_ba_dev": {
+          "draws": 20,
+          "rank1": 17,
+          "dual_pass": 5
+        }
+      },
+      "c12_v3": {
+        "linear_b": {
+          "draws": 20,
+          "rank1": 19,
+          "dual_pass": 12
+        },
+        "semitic_ba_dev": {
+          "draws": 20,
+          "rank1": 18,
+          "dual_pass": 2
+        }
+      }
+    },
+    "cross_branch_semitic_dev": {
+      "c8_v3": {
+        "hebrew": {
+          "alphabet_mode": "c8_v3",
+          "n_types": 2500,
+          "n_pre": 332,
+          "n_suf": 629,
+          "observed_pre_rate": 0.3455,
+          "winner": "hattic",
+          "runner_up": "greek",
+          "Z_obs": {
+            "anatolian": 0.796,
+            "greek": 1.6851,
+            "hattic": 1.7797,
+            "hurrian": 0.7658,
+            "semitic_ba": 1.1735
+          },
+          "Z_margin": 0.0946,
+          "p_margin_fwer": 0.84232,
+          "p_top_fwer": 0.09182,
+          "passes_fwer_dual": false,
+          "verdict": "INCONCLUSIVE",
+          "n_distinct_relations": 879,
+          "n_hapax": 2500,
+          "hapax_rate": 1.0
+        },
+        "aramaic": {
+          "alphabet_mode": "c8_v3",
+          "n_types": 593,
+          "n_pre": 68,
+          "n_suf": 92,
+          "observed_pre_rate": 0.425,
+          "winner": "hattic",
+          "runner_up": "semitic_ba",
+          "Z_obs": {
+            "anatolian": -0.3528,
+            "greek": 0.3021,
+            "hattic": 1.0212,
+            "hurrian": 0.4672,
+            "semitic_ba": 0.5436
+          },
+          "Z_margin": 0.4776,
+          "p_margin_fwer": 0.46108,
+          "p_top_fwer": 0.46307,
+          "passes_fwer_dual": false,
+          "verdict": "INCONCLUSIVE",
+          "n_distinct_relations": 195,
+          "n_hapax": 593,
+          "hapax_rate": 1.0
+        },
+        "ugaritic": {
+          "alphabet_mode": "c8_v3",
+          "n_types": 304,
+          "n_pre": 27,
+          "n_suf": 67,
+          "observed_pre_rate": 0.2872,
+          "winner": "anatolian",
+          "runner_up": "hattic",
+          "Z_obs": {
+            "anatolian": 2.2267,
+            "greek": 1.8866,
+            "hattic": 2.0897,
+            "hurrian": 1.4493,
+            "semitic_ba": 2.0272
+          },
+          "Z_margin": 0.1371,
+          "p_margin_fwer": 0.73054,
+          "p_top_fwer": 0.01796,
+          "passes_fwer_dual": false,
+          "verdict": "INCONCLUSIVE",
+          "n_distinct_relations": 89,
+          "n_hapax": 304,
+          "hapax_rate": 1.0
+        }
+      },
+      "c12_v3": {
+        "hebrew": {
+          "alphabet_mode": "c12_v3",
+          "n_types": 2500,
+          "n_pre": 441,
+          "n_suf": 668,
+          "observed_pre_rate": 0.3977,
+          "winner": "hattic",
+          "runner_up": "anatolian",
+          "Z_obs": {
+            "anatolian": 2.4083,
+            "greek": 2.1687,
+            "hattic": 3.282,
+            "hurrian": 2.2955,
+            "semitic_ba": 2.391
+          },
+          "Z_margin": 0.8738,
+          "p_margin_fwer": 0.07186,
+          "p_top_fwer": 0.002,
+          "passes_fwer_dual": false,
+          "verdict": "INCONCLUSIVE",
+          "n_distinct_relations": 879,
+          "n_hapax": 2500,
+          "hapax_rate": 1.0
+        },
+        "aramaic": {
+          "alphabet_mode": "c12_v3",
+          "n_types": 593,
+          "n_pre": 101,
+          "n_suf": 108,
+          "observed_pre_rate": 0.4833,
+          "winner": "hattic",
+          "runner_up": "hurrian",
+          "Z_obs": {
+            "anatolian": 1.4005,
+            "greek": 0.5731,
+            "hattic": 2.7436,
+            "hurrian": 1.6877,
+            "semitic_ba": 1.269
+          },
+          "Z_margin": 1.0559,
+          "p_margin_fwer": 0.06786,
+          "p_top_fwer": 0.00399,
+          "passes_fwer_dual": false,
+          "verdict": "INCONCLUSIVE",
+          "n_distinct_relations": 195,
+          "n_hapax": 593,
+          "hapax_rate": 1.0
+        },
+        "ugaritic": {
+          "alphabet_mode": "c12_v3",
+          "n_types": 304,
+          "n_pre": 30,
+          "n_suf": 72,
+          "observed_pre_rate": 0.2941,
+          "winner": "greek",
+          "runner_up": "semitic_ba",
+          "Z_obs": {
+            "anatolian": 2.5242,
+            "greek": 2.9524,
+            "hattic": 2.4802,
+            "hurrian": 2.0739,
+            "semitic_ba": 2.8668
+          },
+          "Z_margin": 0.0856,
+          "p_margin_fwer": 0.76647,
+          "p_top_fwer": 0.002,
+          "passes_fwer_dual": false,
+          "verdict": "INCONCLUSIVE",
+          "n_distinct_relations": 89,
+          "n_hapax": 304,
+          "hapax_rate": 1.0
+        }
+      }
+    }
+  }
+}

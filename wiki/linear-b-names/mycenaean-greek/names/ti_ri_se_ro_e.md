@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ti_ri_se_ro_e
 title: "ti-ri-se-ro-e"
-desc: "Linear B divine name at Pylos (Unhedged Greek: Τριτοπάτορες, τρεῖς). Mycenaean Greek."
+desc: "Linear B divine name at Pylos: Trisērōhei, 'to the Thrice-Hero'. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "theonym"]
 kind: "lb_name"
 form: "ti-ri-se-ro-e"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ti-ri-se-ro-e
@@ -22,17 +22,22 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Divine name (Unhedged Greek: Τριτοπάτορες, τρεῖς, μάκαρν, τρέγονος) · `𐀴𐀪𐀮𐀫𐀁`.
+**Trisērōhei, 'to the Thrice-Hero'** · God's name · `𐀴𐀪𐀮𐀫𐀁`
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/linear-b-names/guide/kinds/gods\|Divine name]] |
 | Linear B script | `𐀴𐀪𐀮𐀫𐀁` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Τριτοπάτορες, τρεῖς, μάκαρν, τρέγονος, τρί, τρίτος, τρεις, τρι |
 | Consonantal skeleton | `t-r-s-r` |
+| Root or stratum | Greek τρίς 'thrice' + ἥρως 'hero' |
+
+## Note
+
+He receives a gold bowl and oil at Pylos, in the dative (PY Tn 316, Fr 1204). Ventris and Chadwick query the form, and Killen defends it.
 
 ## Attestations (DAMOS)
 
@@ -54,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. ti-ri-se-ro-e; Vol. II, p. 353 |
 | Killen 2024 | Glossary, p. 1039 |
 | Ventris & Chadwick 1956 | p. 289, IX.1 |
+| Literature | DMic II 353; Killen 2024, 846, 1039; Ventris and Chadwick 1956, 289 |
 
 <!-- END kaphtor:record -->

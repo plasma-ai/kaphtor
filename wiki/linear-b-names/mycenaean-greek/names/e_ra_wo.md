@@ -1,8 +1,8 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_ra_wo
 title: "e-ra-wo"
-desc: "Linear B male personal name at Knossos, Pylos (Unhedged Greek: Ἔλαιον). Mycenaean Greek."
-tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
+desc: "Linear B uncertain name at Knossos, Pylos: elaiwon. Mycenaean Greek, Probable."
+tags: ["linear-b-names", "mycenaean-greek", "uncertain-name"]
 kind: "lb_name"
 form: "e-ra-wo"
 language_affiliation: "mycenaean_greek"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-ra-wo
@@ -22,18 +22,22 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἔλαιον) · `𐀁𐀨𐀺`.
+**elaiwon (ἔλαιον)** · 'Olive oil' · `𐀁𐀨𐀺`
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
-| Gender | Male |
+| Kind | [[wiki/linear-b-names/guide/kinds/uncertain\|Uncertain name]] |
 | Linear B script | `𐀁𐀨𐀺` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
 | Standing | Probable |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἔλαιον |
 | Consonantal skeleton | `r-w` |
+| Root or stratum | Greek ἔλαιον 'olive oil' |
+
+## Note
+
+A common noun beside the oil sign at Pylos (PY Fr 1223). On KN Cg 1039 DMic has the word as perhaps a man's name, with no reading. Ventris and Chadwick find no Indo-European etymology.
 
 ## Attestations (DAMOS)
 
@@ -56,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. e-ra-wo; p. 110; modification |
 | Killen 2024 | Glossary, p. 956 |
 | Ventris & Chadwick 1956 | p. 392, Appendix I |
+| Literature | DMic I 237; Killen 2024, 956; Ventris and Chadwick 1956, 392 |
 
 <!-- END kaphtor:record -->

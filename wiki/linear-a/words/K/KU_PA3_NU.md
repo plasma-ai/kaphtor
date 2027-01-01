@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "Kubānu"
 attestations: ["HT1", "HT3", "HT49a", "HT88", "HT117a", "HT122a", "PH(?)31a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:28Z
 ---
 
 # KU-PA₃-NU
@@ -46,7 +46,8 @@ Kubānu 'devotee of Kubaba', masculine of KU-PA₃-NA-TU Kubānatu, the counted 
 
 | Language | Comparison |
 |---|---|
-| Anatolian/North Syrian | Kubaba, divine name (Laroche 1980, 150; DULAT 419); base of Kubānu |
+| Hurrian | Kubaba, divine name, base of Kubānu (Laroche 1980, 150) |
+| Ugaritic | kbb, compared with the divine name Kubaba (KTU 1.81:10; DULAT 419) |
 | Amorite | Kubb-ān-um (Gelb, AS 21, no. 4148) |
 
 ### Source

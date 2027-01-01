@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "šima"
 attestations: ["PHZb4"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T04:30:33Z
 ---
 
 # SI-MA
@@ -49,9 +49,10 @@ PH Zb 4 (Phaistos, a clay vessel): SI-MA 𐄁 I-JA-TE. Either the common noun š
 |---|---|
 | Hebrew | šēm (שֵׁם) "name, renown" (BDB 1027); personal name Shem (Gen 5:32) |
 | Ugaritic | šm "name" |
-| Akkadian | šumu "name, offspring, progeny" (CAD Š/III 281); Amorite PN element: Sumu-abum "Progeny of the Father" (founder of 1st Dynasty of Babylon, c. 1894 BCE), Sumu-la-El "Progeny of God" |
+| Akkadian | šumu "name, offspring, progeny" (CAD Š/III 281) |
 | Phoenician | šm "name" (KAI) |
 | Arabic | ism "name" |
+| Amorite | name element in Sumu-abum "Progeny of the Father" (founder of 1st Dynasty of Babylon, c. 1894 BCE), Sumu-la-El "Progeny of God" |
 
 ### Source
 

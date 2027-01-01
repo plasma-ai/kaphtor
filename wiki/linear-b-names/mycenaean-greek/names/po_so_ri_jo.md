@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/po_so_ri_jo
 title: "po-so-ri-jo"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ψολίων, Ψωφίων). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Psoliōn. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "po-so-ri-jo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # po-so-ri-jo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ψολίων, Ψωφίων, Ψόλων, ψόλος) · `𐀡𐀰𐀪𐀍`.
+**Psoliōn** · Man's name · `𐀡𐀰𐀪𐀍`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Ψολίων, Ψωφίων, Ψόλων, ψό
 | Gender | Male |
 | Linear B script | `𐀡𐀰𐀪𐀍` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ψολίων, Ψωφίων, Ψόλων, ψόλος |
 | Consonantal skeleton | `p-s-r-y` |
+| Root or stratum | Greek ψόλος 'soot' + -iōn |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A man on two tablets of Pylos (PY Jn 601, Jo 438), with the genitive po-so-ri-jo-no (PY Aq 64). po-so-ro and po-so-re-ja are on the same stem. Killen queries the reading.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. po-so-ri-jo; p. 282; modification |
 | Killen 2024 | Glossary, p. 1015 |
 | Nakassis 2013 | #669, p. 350, certain |
+| Literature | DMic II 157; DMic Supl. 282; Killen 2024, 1015; Nakassis 2013, 350 |
 
 <!-- END kaphtor:record -->

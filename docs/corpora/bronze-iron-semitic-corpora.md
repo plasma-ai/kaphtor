@@ -21,14 +21,14 @@ them.
 
 | Corpus | Relevant layer | Local status | Rights / handling |
 |---|---|---|---|
-| CDLI | 426,703 catalogue records; 150,220 ATF edition blocks, including Ebla, Mari, Alalakh, Emar, Nuzi, Ugarit, Amarna, and Kanesh | Acquired and indexed | Text reuse with attribution; image rights separate |
+| CDLI | 426,703 catalogue records; 150,220 ATF edition blocks, including Ebla, Mari, Alalakh, Emar, Nuzi, Ugarit, Amarna, and Kanesh | Acquired and indexed; the Ebla (1,618), Old Akkadian (8,454) and Mari (2,214) blocks ship in `data/ane/cdli-ebla-oakk/` | Transliterations and single records public domain; a copy of the whole database needs CDLI's permission; image rights separate |
 | ORACC | 19,365 editions after adding DCCLT/Ebla, AEMW/Ugarit, and AEMW/Alalakh-Idrimi; 1,893,023 tokens | Acquired and indexed | Embedded machine data CC0; retain project attribution |
-| DCCLT/Ebla | 109 valid structured school/lexical editions from 156 package members; invalid upstream members retained in the rejection ledger | Acquired and indexed | CC0 |
+| DCCLT/Ebla | 109 valid structured school/lexical editions from 156 package members; invalid upstream members retained in the rejection ledger | Acquired and indexed; the 109 editions ship in `data/share-alike/oracc-dcclt-ebla/` | CC BY-SA 3.0 on the project's pages, CC0 in its JSON package; the stricter terms are followed |
 | EbDA | 3,094 published ARET/ARES/MEE roster records: 3,086 text editions, 150,857 transliteration rows, and 276,866 lexical word links; 22,791 editorial-note anchors are separately typed; 8 catalogue pages have no transliteration | Acquired and indexed; all 8 non-text pages preserved and ledgered; 79 source cross-edition links retained without automatic deduplication; no images | Research-use notice; not redistributable |
 | Ebla VE | Vocabulary of Ebla knowledge base | Acquired and indexed; 142 pages, including 38 VE entries and 904 explicit links; SED II cites Eblaite lexical-list entries by VE number | No explicit open-data license; not redistributable |
 | Ebla Personal Names (Pagan 1998) | 5,309 name forms, 7,589 element occurrences, 2,390 analyses | Acquired and indexed with source ASCII notation retained | Copyright stated; no open-data license located; not redistributable |
 | Prosopography of Ebla | Public alphabetic installments B, G, and K | Three public PDFs; no structured export | Supported export or permission required for the complete database |
-| ELISIR | OntoLex-Lemon Ebla lexical data | Acquired and indexed as a six-entry pilot layer; not represented as a comprehensive lexicon | CC BY 4.0 |
+| ELISIR | OntoLex-Lemon Ebla lexical data | Acquired and indexed: the 31 published entries of 51, in `data/ane/elisir-eblaite/`; a pilot, not a comprehensive lexicon | CC BY 4.0 |
 | Copenhagen Ugaritic Corpus | 279 sign-level/transliterated tablets, principally KTU 1–3 | Indexed from `auto_parsing/0.2.7`; v0.2.8's Text-Fabric layer corrects word divisions | CC BY-NC 4.0 |
 | AEMW/Ugarit | 1,900 valid editions: 839 KTU 4 texts, 955 wholly alphabetic-Ugaritic documents, and extensive syllabic Akkadian material | Acquired and indexed | CC0 |
 | Ugarit Texts Database | 4,582-record catalogue with KTU/RS/SAU identifiers and metadata; not full text | Acquired and indexed with 4,582 unique row IDs and 0 parse failures; 922 exact, set-equivalent, or individual repeated-reference groups are retained in a separate ledger | CC BY 4.0 |

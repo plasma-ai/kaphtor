@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "mišḥā"
 attestations: ["HT14", "HT28a", "HT42+59", "HT50a", "HT58", "HT90", "HT91", "HT100", "HT101", "HT116a", "HT125a", "HT137", "TY3a", "TY3b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-30T18:37:35Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # OLE+MI
@@ -84,7 +84,7 @@ Hebrew Bible, Exod 25:6; 29:7; 30:25, 31; 31:11; DULAT 582; GlOS 2; Malamat 1998
 | [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | mišḥā | anointing oil (mišḥā) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | mišḥā | anointing oil | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT90\|HT90]] | mišḥā | oil for anointing, sacred oil |  |
-| [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | mišḥā | oil subtype; perhaps anointing or ceremonial oil |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | mišḥā | anointing oil (mišḥā) |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | mišḥā | anointing oil | CANDIDATE |
 | [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | mišḥā | anointing oil (mišḥā) | CANDIDATE |
 

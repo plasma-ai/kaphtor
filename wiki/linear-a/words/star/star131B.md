@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/star/star131B
 title: "*131B"
-desc: "tirōšu: must, new wine (unfermented or partially fermented grape juice) — commodity logogram. Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "beverage", "commodity", "foodstuff", "logogram"]
+desc: "tirōšu: must, new wine (unfermented or partially fermented grape juice) — commodity logogram. Lexicon, CANDIDATE (tier 2)."
+tags: ["linear-a", "word", "tier-2", "beverage", "commodity", "foodstuff", "logogram"]
 kind: "word"
 form: "*131B"
 datasets: ["lexicon"]
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.3
+tier: 2
+confidence: "CANDIDATE"
+confidence_score: 0.4
 reading: "tirōšu"
 attestations: ["ARKH2", "ARKH3a", "ARKH5", "ZA10b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:11:20Z
 ---
 
 # *131B
@@ -27,7 +27,7 @@ updated: 2026-10-24T16:17:50Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.30
+**CANDIDATE**, tier 2 of 4, score 0.40
 
 | Field | Value |
 |---|---|
@@ -50,10 +50,11 @@ A wine-class logogram of the AB131 family, beside VIN 'wine' (wayn) and \*131C '
 | Hebrew | tīrōš (תִּירוֹשׁ) 'must, new wine' (HALOT 1727; Deut 7:13, 11:14, 12:17; Hos 2:10; Joel 2:19) |
 | Ugaritic | trṯ 'new wine', also a DN (DULAT 867), receiving offerings in KTU 1.39:11, 16 (Pardee 2000, 992) |
 | Phoenician | trš 'wine' (Krahmalkov 499; Tomback 1978, 345) |
+| Eblaite | ti-ri-su 'must, new wine' (Fronzaroli, apud DULAT 867), marked uncertain (GlOS 2, 356) |
 
 ### Source
 
-di Mino; HALOT; DULAT; Pardee 2000
+di Mino; HALOT; DULAT; GlOS 2; Pardee 2000
 
 ## Attestations
 
@@ -62,14 +63,14 @@ di Mino; HALOT; DULAT; Pardee 2000
 | [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH2\|ARKH2]] | Arkhanes | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH3a\|ARKH3a]] | Arkhanes | Tablet | complete |
 | [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH5\|ARKH5]] | Arkhanes | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | incomplete |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | complete |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH2\|ARKH2]] | tirōšu | must, new wine (logogram), 5 | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH3a\|ARKH3a]] | TIRŌŠU | must/new wine | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH5\|ARKH5]] | TIRŌŠU | must | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH2\|ARKH2]] | tirōšu | must, new wine (logogram), 5 | CANDIDATE |
+| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH3a\|ARKH3a]] | TIRŌŠU | must/new wine | CANDIDATE |
+| [[wiki/linear-a/inscriptions/ARKH/ARKH/ARKH5\|ARKH5]] | TIRŌŠU | must | CANDIDATE |
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.35
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T04:50:47Z
 ---
 
 # *301+*311
@@ -33,6 +33,8 @@ updated: 2026-12-08T00:04:16Z
 |---|---|
 | Reading | (logogram) |
 | Meaning | encampment unit (\*301 with \*311) |
+| Root | n-w-y |
+| Proto-Semitic | \*nwy (#3654) |
 | Language layer | logogram |
 | Tags | administrative, ligature, logogram |
 | Semantic field | administrative |
@@ -51,9 +53,17 @@ Weak point: \*311 has no value, and nothing on the roundels says what was receiv
 
 Nine roundels.
 
+### Cognates
+
+| Language | Comparison |
+|---|---|
+| Akkadian | nawûm 'pasture land on the fringes of cultivated areas; steppe' (CAD N/1 249) |
+| Amorite | nawûm 'steppe; encampment (man and beast)' (Huffmon 1965, 237) |
+| Hebrew | nāweh 'grazing place; stopping place, settlement' (HALOT 678) |
+
 ### Source
 
-di Mino; GORILA III; Salgarella 2020
+di Mino; GORILA III; Salgarella 2020; CAD N/1; Huffmon 1965; HALOT
 
 ## Attestations
 

@@ -8,7 +8,7 @@ form: "KU-PA₃-NA-TU"
 reading: "Kubānatu"
 attestations: ["HT47a", "HT119"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # KU-PA₃-NA-TU
@@ -45,7 +45,7 @@ HT119 KU-PA₃-NA-TU 7 stands inside a personnel total (KU-RO 160 with VIR 68); 
 
 | Language | Comparison |
 |---|---|
-| Anatolian/North Syrian | Kubaba, divine name (Ugarit, Carchemish); Hurrian Kubaba (Laroche 1980, 150) |
+| Hurrian | Kubaba, divine name, at Ugarit and Carchemish (Laroche 1980, 150) |
 | Amorite | Kupapa, fem. DN (Gelb glossary); the women's names AL-LI-KU-PA-PA at Alalakh and ḪA-LI₂-KU-BA-BA at Mari (nos. 708, 2094); short base in Kubb-ān-um (no. 4148) and Kuba-ʾEl (nos. 4099–4100), which Gelb segments kubb-, kuʾb- |
 | Akkadian | ištarītu 'a priestess', named from Ištar; Kubabat (Old Assyrian; Haas 1994, 406, 614) |
 

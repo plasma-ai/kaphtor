@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # da-ta-ra-mo
@@ -37,7 +37,7 @@ updated: 2026-12-28T03:50:10Z
 
 ## Note
 
-Occupies the Hand 118 toponym slot after / (\]nu-ka , / da-ta-ra-mo) parallel to ma-so-mo, qa-mo, su-ri-mo, and u-qa-mo (DMic I:161; Jiménez Delgado 2024:445; Killen 2024).
+Occupies the Hand 118 toponym slot after / (\]nu-ka , / da-ta-ra-mo) parallel to ma-so-mo, qa-mo, su-ri-mo, and u-qa-mo (DMic I:158; Jiménez Delgado 2024:445; Killen 2024).
 
 ## Compared forms
 
@@ -66,6 +66,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. da-ta-ra-mo; Vol. I, p. 158 |
 | Killen 2024 | Glossary, p. 943 |
-| Literature | DMic I:161; Jiménez Delgado 2024:445; Killen 2024 |
+| Literature | DMic I:158; Jiménez Delgado 2024:445; Killen 2024 |
 
 <!-- END kaphtor:record -->

@@ -1,8 +1,8 @@
 ---
 name: wiki/linear-a/words/K/KA_U_DE_TA
 title: "KA-U-DE-TA"
-desc: "Kaw-tatta: Kaw-tatta (Hurrian personal name), kaw- + tatt- 'love'. Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "compound", "hapax", "personal_name"]
+desc: "Kawdīt: the one of Kauda (Kaudos, now Gavdos). Lexicon, SPECULATIVE (tier 1)."
+tags: ["linear-a", "word", "tier-1", "gentilic", "hapax"]
 kind: "word"
 form: "KA-U-DE-TA"
 datasets: ["lexicon", "onomasticon"]
@@ -10,9 +10,9 @@ attestations: ["HT13"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.25
-reading: "Kaw-tatta"
+reading: "Kawdīt"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T23:58:19Z
 ---
 
 # KA-U-DE-TA
@@ -31,26 +31,27 @@ updated: 2026-12-13T14:34:21Z
 
 | Field | Value |
 |---|---|
-| Reading | Kaw-tatta |
-| Meaning | Kaw-tatta (Hurrian personal name), kaw- + tatt- 'love' |
-| Language layer | Hurrian |
-| Tags | compound, hapax, personal_name |
-| Semantic field | personal_name |
+| Reading | Kawdīt |
+| Meaning | the one of Kauda (Kaudos, now Gavdos) |
+| Root | Kawd- (Linear B ka-u-da; Semitic \*k-w-d 'to watch, guard') + -īt (nisbe) |
+| Language layer | Semitic |
+| Tags | gentilic, hapax |
+| Semantic field | toponym |
 
 ### Note
 
-HT 13 .1 KA-U-DE-TA, heading the wine list VIN · TE · to RE-ZA, TE-TU, TE-KI, KU-ZU-NI, DA-SI-\*118 and I-DU-NE-SI, KU-RO 130½ (GORILA I 27). KA-U = kaw-, as A-RA-U-DA ʾArwada: Hurrian kaw (NPN 224; Kawiya, Monti 2017, 346) + tatt- 'love' (NPN 263). Terqa scribes write Tatta da-da, da-da-e (Monti 2017, 325): D for t, and e beside a. Cf. Kawinni, written Qa-wi-in-ni, Qa-we-en-ni, Ka-wi-ni and Ga-wi-in (NPN 224), and Šenna-tati, written Še-en-da-ti (NPN 263). Both elements are attested, never together. Rivals: the Ugaritic name kwt, which does not account for DE (DULAT 469); the island Kaudos (Gavdos), Linear B ka-u-da (KN Fs 21), barley and flour from the island, HT 13 then wine sent to it (Peruzzi 1957, 35–36). One witness.
+HT 13 .1 KA-U-DE-TA, heading the wine list VIN · TE · to RE-ZA, TE-TU, TE-KI, KU-ZU-NI, DA-SI-\*118 and I-DU-NE-SI, KU-RO 130½ (GORILA I 27). KA-U = kaw-, as A-RA-U-DA ʾArwada. The island Kaudos is Linear B ka-u-da on KN Fs 21, with barley, flour and wine. Peruzzi (1957, 35–37) takes the word as 'to Kauda' or as an ethnic, like Αἰγινήτης from Αἴγινα. -DE-TA has the ending of DI-KI-TE-TE Diqqitet, the nisbe of Dikte. Rival: the Ugaritic name kwt, which does not account for DE (DULAT 469). One witness.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Hurrian | kaw, Qa-wi-in-ni (NPN 224); Kawiya, kav=i=ya (Monti 2017, 346); tat 'love', tatt, Allai-tatta (NPN 263); Tatta, tatt=a, Mari (Monti 2017, 302); Tatta, da-da, da-da-e, Terqa (Monti 2017, 325) |
-| Ugaritic | kwn PN, 'the element kaw=', ka-ú-a-ni; kwt PN (DULAT 469) |
+| Eblaite | \|k-w/y-d\| 'to watch, guard' (Sanmartín 2019, 329) |
+| Akkadian | kâdu(m) 'to watch, guard' (Sanmartín 2019, 329); kādu 'fortified outpost' (CAD K 33–34) |
 
 ### Source
 
-di Mino; NPN; Monti 2017; Peruzzi 1957
+di Mino; Peruzzi 1957; Sanmartín 2019; CAD K
 
 ## Attestations
 
@@ -62,14 +63,14 @@ di Mino; NPN; Monti 2017; Peruzzi 1957
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT13\|HT13]] | Kaw-tatta | personal name, heading the list; Hurrian kaw- + tatt- 'love' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT13\|HT13]] | Kawdīt | the one of Kauda, heading the list; Kaudos (Gavdos), Linear B ka-u-da | SPECULATIVE |
 
 ## Onomasticon
 
 | Field | Value |
 |---|---|
-| Type | personal name (SPECULATIVE) |
-| Affiliation | hurrian (SPECULATIVE) |
+| Type | gentilic (SPECULATIVE) |
+| Affiliation | semitic (SPECULATIVE) |
 | Evidence | lexicon_reading |
 | Entry | manual |
 | Occurrences | 1 in 1 documents |
@@ -78,6 +79,6 @@ di Mino; NPN; Monti 2017; Peruzzi 1957
 
 ### Note
 
-Kaw-tatta: Hurrian kaw (NPN 224) + tatt- 'love' (NPN 263), Tatta written da-da, da-da-e at Terqa (Monti 2017, 325), heading the HT 13 wine list. Cf. Kawinni, written Qa-wi-in-ni, Qa-we-en-ni, Ka-wi-ni and Ga-wi-in (NPN 224). Rival: the Ugaritic name kwt (DULAT 469).
+Heading the HT 13 wine list: Kaudos, Linear B ka-u-da (KN Fs 21), with the nisbe of DI-KI-TE-TE Diqqitet. Peruzzi (1957, 35–37) takes it as 'to Kauda' or as an ethnic. Rival: the Ugaritic name kwt (DULAT 469).
 
 <!-- END kaphtor:record -->

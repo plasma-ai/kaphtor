@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "qešet"
 attestations: ["MAZe11"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:31Z
 ---
 
 # QE-SI-TE
@@ -41,17 +41,16 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-MA Ze 11, incised in the Malia palace south of the north-west court (GORILA IV 140), complete. qešet 'bow': QE writes qe, SI še, a vowel mismatch only, and TE the feminine -t, as Heb. qešet (HALOT 1155); Akk. qaštu (CAD Q 148), Ug. qšt (DULAT 707), Geʿez qast. Rival: kussīʾ 'throne, seat' (Akk. kussû, Ug. ksu, Heb. kissēʾ), which suits a palace but has no -t for TE. One attestation. Cf. QE-SI-ZU-E.
+MA Ze 11, incised in the Malia palace south of the north-west court (GORILA IV 140), complete. qešet 'bow': QE writes qe, SI še, a vowel mismatch only, and TE the feminine -t, as Heb. qešet (HALOT 1155); Akk. qaštu (CAD Q 148), Ug. qšt (DULAT 707), Geʿez qast. Rival: kussīʾ 'throne, seat' (Akk. kussû, CAD K 587; Ug. ks/śu, DULAT 456; Heb. kissēʾ, HALOT 487; Arab. kursiyy, Qurʾān 2:255), which suits a palace but has no -t for TE. One attestation. Cf. QE-SI-ZU-E.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Ugaritic | qšt 'bow; archer' (DULAT 707); rival ks/śu 'seat, throne' (DULAT 456) |
-| Akkadian | qaštu 'bow' (CAD Q 148); rival kussû 'chair, throne' (CAD K 587) |
-| Hebrew | qešet 'bow' (קֶשֶׁת, HALOT 1155); rival kissēʾ 'throne, seat' (כִּסֵּא, HALOT 487) |
+| Ugaritic | qšt 'bow; archer' (DULAT 707) |
+| Akkadian | qaštu 'bow' (CAD Q 148) |
+| Hebrew | qešet 'bow' (קֶשֶׁת, HALOT 1155) |
 | Geʿez | qast 'bow' (Dillmann) |
-| Arabic | alternative kursiyy 'chair, throne' (cf. Qurʾān 2:255 kursiyyuhu) |
 
 ### Source
 

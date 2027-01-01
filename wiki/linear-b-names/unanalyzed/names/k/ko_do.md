@@ -8,10 +8,10 @@ form: "ko-do"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # ko-do
@@ -34,6 +34,12 @@ Male personal name (Footnote only) · `𐀒𐀈`.
 | Greek certainty | Footnote only |
 | Greek candidates | Κλάδος, Κοδών, Κόδος, Κόδων, κλάδος, κόδεια, κόδων |
 | Consonantal skeleton | `k-d` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Punic | Guddus | weak | Benz 1972, 294 | di Mino; Benz for the root gd 'fortune' | A much later name in Latin letters, with u for o. |
 
 ## Pylos prosopography (Nakassis 2013)
 

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/qe_re_qo_ta_o
 title: "qe-re-qo-ta-o"
-desc: "Linear B male personal name at Pylos. Mycenaean Greek; Unhedged Greek."
+desc: "Linear B male personal name at Pylos: Kʷēlekʷʰontāo, genitive of pe-re-qo-ta. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "qe-re-qo-ta-o"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # qe-re-qo-ta-o
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek) · `𐀤𐀩𐀦𐀲𐀃`.
+**Kʷēlekʷʰontāo, genitive of pe-re-qo-ta** · Man's name, 'who slays from afar' · `𐀤𐀩𐀦𐀲𐀃`
 
 | Field | Value |
 |---|---|
@@ -33,6 +33,11 @@ Male personal name (Unhedged Greek) · `𐀤𐀩𐀦𐀲𐀃`.
 | Standing | Probable |
 | Greek certainty | Unhedged Greek |
 | Consonantal skeleton | `q-r-q-t` |
+| Root or stratum | Greek τῆλε 'far' + \*gʷʰen- 'slay' |
+
+## Note
+
+A landholder at Pylos (PY En 659). The nominative is pe-re-qo-ta, with p for the first labiovelar.
 
 ## Attestations (DAMOS)
 
@@ -54,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. qe-re-qo-ta-o; Vol. II, p. 197 |
 | Killen 2024 | Glossary, p. 1020 |
 | Ventris & Chadwick 1956 | p. 424, Appendix II: Index of Personal Names |
+| Literature | DMic II 197; Killen 2024, 1020 |
 
 <!-- END kaphtor:record -->

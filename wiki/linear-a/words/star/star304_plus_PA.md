@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "pidru + PA"
 attestations: ["HT100", "KH7b", "KH73", "HTWa1020", "HTWa1021bis", "HTWc3016", "HTWc3017", "HTWc3020"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2027-01-01T23:25:08Z
 ---
 
 # *304+PA
@@ -41,7 +41,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-The \*304 commodity logogram with a PA adjunct, in eight administrative attestations: a phonetic complement or a commodity qualifier, as in other logogram-plus-sign compounds. SigLA codes the sign A629. GORILA takes it as A 304 + PA; Schoep finds A 629 in other contexts than A 304 (HT 100.1, among signs for groups of people; KH 7b.3, 73.2), beside A 303 and A 316, a qualifier or adjunct (Schoep 2002, 123). PA can write the onset p of pidr, as WA writes the wa- of wayn in VIN+WA. Weak point: its a stands against the i of pidr- (Heb. pädär, suff. pidr-, HALOT 914).
+The \*304 commodity logogram with a PA adjunct, in eight administrative attestations: a phonetic complement or a commodity qualifier, as in other logogram-plus-sign compounds. SigLA codes the sign A629. GORILA takes it as A 304 + PA; Schoep finds A 629 in other contexts than A 304 (HT 100.1, among signs for groups of people; KH 7b.3, 73.2), beside A 303 and A 316, a qualifier or adjunct (Schoep 2002, 123). PA can write the onset p of pidr, as WA writes the wa- of wayn in VIN+WA. Cf. Heb. pädär, suff. pidr- (HALOT 914).
 
 ### Cognates
 

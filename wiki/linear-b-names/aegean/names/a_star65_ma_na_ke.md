@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-*65-ma-na-ke
@@ -39,17 +39,12 @@ updated: 2026-12-28T03:50:10Z
 
 Opaque four-sign Knossian Fs-series recipient containing \*65 = ju (parallel a-\*65-ma\[ on Fs 20); DMic I:126 gives Palmer's «a Αἴυμνα» (Killen 2024:865; Judson 2020).
 
-## Rival readings
-
-- Rival: Greek Ἀνέμων ἀνάκει (rejected; DMic I:126)
-
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Knossos | a-\*65-ma\[ | candidate | KN Fs 3.B, DAMOS 3. KN Fs 20, DAMOS 20. DMic I 126. Killen 2024, 865, 938. Judson 2020, 279 | Gérard-Rousseau 1968, 49 n. 1; DMic I 126; Killen 2024, 865 | Fragmentary ạ-\*65-ma\[ by Hand 139 on KN Fs 20 (with ME+RI Z 1\[ on verso) is restored a-\*65-ma\[-na-ke as a second witness to the same Fs offering recipient (DMic I 126; Killen 2024, 865). Both tablets come from the Room of the Clay Chest. |
 | Linear B transliteration proposal | a-ju-ma-na-ke | candidate | KN Fs 3.B, DAMOS 3. DMic I 126 n. 1. Palmer, Interpr. 237, 404. Chadwick, Myc. World 100. Killen 2024, 865. Judson 2020, 102–112, 173 | Palmer, Chadwick, and Killen; \*65 = ju assessed by Judson 2020, 102–112 | Judson (2020, 102–112, 173) regards \*65 = ju as very probable, giving a-ju-ma-na-ke. Palmer (Interpr. 237, 404) read it as "to Αἴυμνα" (DMic I 126 n. 1), whereas Killen (2024, 865) very tentatively takes me-na as Mēnā 'the Moon' and a-\*65-ma-na-ke as a priest's dative name. |
-| Greek proposal | Ἀνέμων ἀνάκει | rejected | KN Fs 3.B, DAMOS 3. DMic I 126 n. 1. Luria, Glotta 40 (1962), 161 n. 4; Klio 42 (1964), 34. Gérard-Rousseau 1968, 49 | Luria via DMic I 126 n. 1; critiqued by Gérard-Rousseau 1968, 49 | Luria read a-ni₂-ma-na-ke ('to the lord of the winds') by assigning \*65 = ni₂, a value superseded by the consensus \*65 = ju (Judson 2020, 102–112). Gérard-Rousseau (1968, 49) independently rejects the Greek compound syntax. |
 
 ## Attestations (DAMOS)
 

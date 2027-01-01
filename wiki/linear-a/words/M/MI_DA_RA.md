@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.2
 reading: "Mitra"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:17Z
 ---
 
 # MI-DA-RA
@@ -33,6 +33,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Reading | Mitra |
 | Meaning | Mitra (personal name, Mitanni Indo-Aryan type) |
+| Root | mitra- 'friend', the god Mitra (Indo-Aryan) |
 | Language layer | Indo-European |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |

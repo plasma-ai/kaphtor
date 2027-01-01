@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "qīši ṯuʿē"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:11:17Z
 ---
 
 # QE-SI-ZU-E
@@ -51,10 +51,11 @@ ZA 15a .2 QE-SI-ZU-E 57, the first entry under \*47-KU-NA SA+VIN; with I-TI-NI-S
 | Amorite | qīšum, f. qīštum 'given' (Gelb 1980, glossary) |
 | Ugaritic | ṯʕ (II) 'Hero, Noble', title of Kirta and of the dead, deified kings as recipients of offerings: dqt ṯʕ 'one ewe, (for) the Hero' (KTU 1.39:1); ṯʕ (I) 'offering' (KTU 1.40:24) (DULAT 879–880) |
 | Hebrew | šôaʿ 'noble, eminent' (HALOT 1444) |
+| Eblaite | /qayš, qīš/ 'gift' in names, kas-ba-ni, ga-bar-gi-su (GlOS 1, 364) |
 
 ### Source
 
-di Mino; CAD Q; DULAT; Younger
+di Mino; CAD Q; DULAT; GlOS 1; Younger
 
 ## Attestations
 

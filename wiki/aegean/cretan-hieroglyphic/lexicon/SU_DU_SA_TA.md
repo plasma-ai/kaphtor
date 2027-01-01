@@ -12,7 +12,7 @@ reading: "Šu-Dusad"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-28T22:03:10Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # SU-DU-SA-TA* (034-056-019-049)
@@ -52,6 +52,6 @@ updated: 2026-12-28T22:03:10Z
 
 ## Notes
 
-Last on face d of the Knossos four-sided clay bar CHIC_061, \]ru\*-ta\* 1 \| su-du-sa-ta\* 1, with 092 in italics (HM 1297; CHIC 1996, 115). Faces a–d, each broken at the left, keep eight entries of 1; face e counts du-na\*-na\* 'vats' 12. The entries of 1 include a-du-re 'noble' and na\*-sa-i\* 'chief'.  Šu-Dusad 'he of Dusadu', with šu before a noun as in su-ki-du šu-kīdu 'he of the open country' and in the Old Assyrian names Šu-Ḫubur and Šu-Kūbum (CAD Š/3, s.v. šu). Dusadu is a personal name at Ebla, du-sa-du (ARET 3, 738), and a place, du-sa-dum (ARET 1, 8), each found once and without a known meaning. Here ta stands for du, with t for d and a final a. One witness, centuries later than the Ebla texts.
+Last on face d of the Knossos four-sided clay bar CHIC_061, \]ru\*-ta\* 1 \| su-du-sa-ta\* 1, with 092 in italics (HM 1297; CHIC 1996, 115). Faces a–d, each broken at the left, keep eight entries of 1; face e counts du-na\*-na\* 'estates' 12. The entries of 1 include a-du-re 'noble' and na\*-sa-i\* 'chief'.  Šu-Dusad 'he of Dusadu', with šu before a noun as in su-ki-du šu-kīdu 'he of the open country' and in the Old Assyrian names Šu-Ḫubur and Šu-Kūbum (CAD Š/3, s.v. šu). Dusadu is a personal name at Ebla, du-sa-du (ARET 3, 738), and a place, du-sa-dum (ARET 1, 8), each found once and without a known meaning. Here ta stands for du, with t for d and a final a. One witness, centuries later than the Ebla texts.
 
 <!-- END kaphtor:record -->

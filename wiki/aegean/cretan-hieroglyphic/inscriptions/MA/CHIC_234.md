@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_234
 title: "CHIC_234—Three-sided prism #234"
-desc: "Cretan Hieroglyphic inscription CHIC_234 (Prisme à 3 faces (S)), Malia (Quartier Mu), date unspecified."
+desc: "Cretan Hieroglyphic inscription CHIC_234 (Prisme à 3 faces (S)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_234"
 site: "Malia (Quartier Mu)"
-period: null
+period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_234—Three-sided prism #234
@@ -32,6 +32,7 @@ updated: 2026-12-07T22:45:49Z
 | Material | Conglomérat noir et orange |
 | Site | Malia (Quartier Mu) |
 | Site code | MA/M |
+| Date | MM II |
 | Museum | HM 1840 |
 | CMS reference | CMS II, 2, 168 |
 | Edition / page ref | CMS II, 2, 168. |

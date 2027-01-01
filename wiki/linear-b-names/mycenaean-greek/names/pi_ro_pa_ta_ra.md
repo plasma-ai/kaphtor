@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pi_ro_pa_ta_ra
 title: "pi-ro-pa-ta-ra"
-desc: "Linear B female personal name at Pylos (Unhedged Greek: Φιλο, πάτρα). Mycenaean Greek."
+desc: "Linear B female personal name at Pylos: Philopatrā. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pi-ro-pa-ta-ra"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pi-ro-pa-ta-ra
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Female personal name (Unhedged Greek: Φιλο, πάτρα, Φιλοπάτωρ, Κλεοπάτρα) · `𐀠𐀫𐀞𐀲𐀨`.
+**Philopatrā** · Woman's name, 'who loves her father' · `𐀠𐀫𐀞𐀲𐀨`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Female personal name (Unhedged Greek: Φιλο, πάτρα, Φιλοπάτωρ, 
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Φιλο, πάτρα, Φιλοπάτωρ, Κλεοπάτρα |
 | Consonantal skeleton | `p-r-p-t-r` |
+| Root or stratum | Greek φίλος 'dear' + πατήρ 'father' |
+
+## Note
+
+A woman named with the man a-ta-o at Pylos (PY Vn 34). Φιλοπάτωρ and Κλεοπάτρα have the same parts.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -65,5 +70,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. pi-ro-pa-ta-ra; p. 276; modification |
 | Killen 2024 | Glossary, p. 1010 |
 | Nakassis 2013 | #640, p. 344, certain |
+| Literature | DMic II 127; DMic Supl. 276; Killen 2024, 1010; Nakassis 2013, 344 |
 
 <!-- END kaphtor:record -->

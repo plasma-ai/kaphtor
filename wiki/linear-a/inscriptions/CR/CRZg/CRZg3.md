@@ -11,7 +11,7 @@ period: ""
 translation: "complete"
 words: ["NI", "VIN+RA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:22:26Z
 ---
 
 # CRZg3
@@ -31,7 +31,7 @@ updated: 2026-10-24T16:17:50Z
 | Support | Amygdaloid stone seal |
 | Period |  |
 | Scribe |  |
-| Edition | RILA-S1 D 23 CR (?) Zg 3; Decorte 2018, 55; Civitillo 2024 |
+| Edition | RILA-S1 D 23 CR (?) Zg 3; Decorte 2018b, 55; Civitillo 2024 |
 | Series | CRZg |
 | Images |  |
 
@@ -51,21 +51,21 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete (status: complete).
 
-> Wine (?) — figs (?) — RA-type wine (?).
+> Wine (?) — figs (?) — spiced wine (?).
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/V/VIN\|VIN]] | wayn | wine (?) | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/N/NI\|NI]] | \*nikuleon | figs (?) | CONFIRMED | CONFIRMED (lexicon) |
-| [[wiki/linear-a/words/V/VIN_plus_RA\|VIN+RA]] | — | RA-qualified wine; exact variety unknown | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/V/VIN_plus_RA\|VIN+RA]] | raqḥ | spiced wine (?) (Hebrew yayin hāreqaḥ) | CANDIDATE | CANDIDATE (lexicon) |
 
 ### Notes
 
-Conditional sign identification on an amygdaloid seal whose classification as Linear A is disputed. RILA-S1 lists D 23 CR (?) Zg 3 as doubtful; Decorte (2018, 55) calls it possible but uncertain, and Civitillo (2024) includes it among the problematic Linear A seals and notes that no date has been proposed. If the signs are correctly identified, VIN and NI denote wine and figs. VIN+RA is independently attested as a distinct wine category, but raḥṣu ‘washed/filtered wine’ remains only an acrophonic candidate and is not translated here.
+Conditional sign identification on an amygdaloid seal whose classification as Linear A is disputed. RILA-S1 lists D 23 CR (?) Zg 3 as doubtful; Decorte (2018b, 55) calls it possible but uncertain, and Civitillo (2024) includes it among the problematic Linear A seals and notes that no date has been proposed. If the signs are correctly identified, VIN and NI denote wine and figs. VIN+RA is a distinct wine category on the tablets, as on ZA 15b beside plain VIN: raqḥ ‘spiced wine’. Rival: raḥṣu ‘washed, filtered wine’.
 
 ### Source
 
-RILA-S1 D 23; Decorte 2018, 55; Civitillo 2024
+RILA-S1 D 23; Decorte 2018b, 55; Civitillo 2024
 
 ## Lexicon words citing this document
 

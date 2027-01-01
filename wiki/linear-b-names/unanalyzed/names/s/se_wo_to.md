@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-31T18:10:22Z
 ---
 
 # se-wo-to
@@ -41,7 +41,6 @@ Male personal name (No Greek etymology) · `𐀮𐀺𐀵`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek | -wo(n)tos (gen., cf. ko-ma-we-to / o-we-to) | speculative | KN Da 1268.B, DAMOS 1167; KN Dm 1184.b, DAMOS 1090. Palmer, Interpr. 178, 454. Docs.² 582. DMic II 290. Killen 2024, 1031. Civitillo 2025, 4 n. 12. Jiménez Delgado 2024, Ariadne suppl. 5, 438, 441 | Palmer, Interpr. 178, 454; Killen 2024, 1031; Civitillo 2025, 4 n. 12 | Rival: on KN Da 1268.B, the sequence \]vest. , / qa-ra , se-wo-to \[ has the word after the toponym rather than in the damaged left-hand shepherd slot, in the collector or note position (Ventris and Chadwick, Docs.² 582, query an annotation). Palmer (Interpr. 178, 454), Killen (2024, 1031), and Civitillo (2025, 4 n. 12) accordingly construe se-wo-to as a collector's genitive in -wo(n)tos (parallel to ko-ma-we-to and o-we-to), removing it from the nominative -to class listed in Jiménez Delgado (2024, 438, 441). |
-| Greek | \*σεύο(ν)το(ι) | rejected | KN Da 1268.B, DAMOS 1167. Georgiev, Minoica 156 apud DMic II 290 n. 2. Jiménez Delgado 2024, Ariadne suppl. 5, 438 | Georgiev, Minoica 156 via DMic II 290 n. 2; refuted by Aura Jorro and Jiménez Delgado 2024, 438 | Aura Jorro (DMic II 290 n. 2) rejects Georgiev's verbal parse outright in a Knossian flock register. Jiménez Delgado (2024, 438) adds on phonological grounds that a Mycenaean reflex of \*kieu- (σεύω) requires initial ze-, not se-. |
 | Linear B, Pylos | \]se-wo-te / o-wo-to | control | KN Da 1268.B, DAMOS 1167; PY An(5) 233.4, An 261.7, Vn 130.6, DAMOS 4338, 4339, 5036. DMic II 290. Killen 2024, 1031 | di Mino | Pylian tablets record fragmentary toponym \]se-wo-te and masculine personal name o-wo-to, illustrating both -wont- locatives and -wo-to names on the mainland without resolving whether Knossian se-wo-to is a genitive or a nominative. |
 
 ## Attestations (DAMOS)

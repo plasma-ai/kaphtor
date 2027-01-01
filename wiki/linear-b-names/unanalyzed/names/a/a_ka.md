@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/a/a_ka
 title: "a-ka"
-desc: "Linear B male personal name at Knossos, Pylos and 1 more (Hedged Greek: Ἀλκᾶς, Ἀρχᾶς). Unanalyzed."
+desc: "Linear B male personal name at Knossos, Pylos and 1 more: Alkās or Arkhās, for the man at Pylos. Unanalyzed, Speculative."
 tags: ["linear-b-names", "unanalyzed", "personal-name", "place-name"]
 kind: "lb_name"
 form: "a-ka"
 language_affiliation: "unknown"
-confidence_tier: "UNANALYZED"
+confidence_tier: "SPECULATIVE"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["KN", "PY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-31T18:10:22Z
 ---
 
 # a-ka
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Hedged Greek: Ἀλκᾶς, Ἀρχᾶς) · `𐀀𐀏`.
+**Alkās or Arkhās, for the man at Pylos** · Man's name at Pylos, and a place at Knossos · `𐀀𐀏`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,22 @@ Male personal name (Hedged Greek: Ἀλκᾶς, Ἀρχᾶς) · `𐀀𐀏`.
 | Gender | Male |
 | Linear B script | `𐀀𐀏` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
-| Standing | Unanalyzed |
+| Standing | Speculative |
 | Greek certainty | Hedged Greek |
 | Greek candidates | Ἀλκᾶς, Ἀρχᾶς |
 | Consonantal skeleton | `k` |
+| Root or stratum | Short form of a Greek name in Alk- or Arkh- |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]], [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]], [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+The man is on PY An 1281, and DMic has the Greek with 'probably'. On the Knossos Da tablets the same spelling is a place with flocks, whose name has no known source.
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek | \*Ἀλκᾶς or \*Ἀρχᾶς | candidate | DMic I 31. Nakassis 2013 | Melena; Ruijgh | A short name, for the man at Pylos alone (PY An 1281). DMic has it with 'probably'. At Knossos the same spelling is a place with flocks, near ru-ki-to and pu-so. |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +78,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. a-ka; p. 36; modification |
 | Killen 2024 | Glossary, p. 923 |
 | Nakassis 2013 | #24, p. 194, certain |
+| Literature | DMic I 31; Nakassis 2013, 194 |
 
 <!-- END kaphtor:record -->

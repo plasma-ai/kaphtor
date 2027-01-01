@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["A-DU", "A-KA-RU", "DA-ME", "DI-DE-RU", "GRA", "GRA+B", "GRA+K+L2", "KU-NI-SU", "MI-NU-TE", "QA-RA₂-WA", "SA-RU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-01T01:19:53Z
 ---
 
 # HT86a
@@ -31,6 +31,8 @@ updated: 2026-12-08T00:04:16Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 6]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 85: 6 HT |
+| Scribe agreed by | Montecchi 2019, 68; Raison and Pope 1971, in Packard 1974, 66 |
 | Scribe in GORILA V | 6 HT |
 | Edition | GORILA 1 |
 | Series | HT |

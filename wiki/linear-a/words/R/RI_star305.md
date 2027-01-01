@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.2
 reading: "Ridā"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T16:53:29Z
+updated: 2027-01-02T04:37:21Z
 ---
 
 # RI-*305
@@ -46,7 +46,8 @@ HT 146 .3 RI-\*305 30, whole and undotted, in a list of 30s: \]QẸ\[ \]30, RI-\
 
 | Language | Comparison |
 |---|---|
-| Sabaic, Qatabanic | RDʾ, personal name, 'to aid, support' (Harding 1971, 275) |
+| Sabaic | RDʾ, personal name, 'to aid, support' (Harding 1971, 275) |
+| Qatabanic | RDʾ, personal name (Harding 1971, 275) |
 | Arabic | ridʾ 'a helper, an aider' (Lane 1065) |
 
 ### Source

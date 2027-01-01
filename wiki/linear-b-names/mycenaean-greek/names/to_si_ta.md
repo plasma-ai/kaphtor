@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/to_si_ta
 title: "to-si-ta"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Θοροττάς, Θεροττής). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Thorsitās, cf. Θερσίτης. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "to-si-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # to-si-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Θοροττάς, Θεροττής, θάροος) · `𐀵𐀯𐀲`.
+**Thorsitās, cf. Θερσίτης** · Man's name · `𐀵𐀯𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Θοροττάς, Θεροττής, θάρο
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Θοροττάς, Θεροττής, θάροος |
 | Consonantal skeleton | `t-s-t` |
+| Root or stratum | Greek θάρσος 'courage' + -tās |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+A herder at Pylos (PY Cn 719). Thersites is in Iliad 2.212. Killen gives no reading.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1042 |
 | Nakassis 2013 | #860, p. 391, certain |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 369; Killen 2024, 1042; Nakassis 2013, 391 |
 
 <!-- END kaphtor:record -->

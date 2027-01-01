@@ -10,7 +10,7 @@ sign_number: "AB27"
 status: "conventional"
 value: "re"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:05:08Z
+updated: 2027-01-02T15:11:11Z
 ---
 
 # RE
@@ -93,7 +93,7 @@ updated: 2026-12-08T14:05:08Z
 | [[wiki/linear-a/words/R/RE_RO\|RE-RO]] | lalʾu | SPECULATIVE |
 | [[wiki/linear-a/words/R/RE_ZA\|RE-ZA]] | (ʾa)raz | SPECULATIVE |
 | [[wiki/linear-a/words/S/SA_RE_JU\|SA-RE-JU]] | Šarr-ēlu | SPECULATIVE |
-| [[wiki/linear-a/words/S/SI_DA_RE\|SI-DA-RE]] | Siddāri | SPECULATIVE |
+| [[wiki/linear-a/words/S/SI_DA_RE\|SI-DA-RE]] | Siddāri | CANDIDATE |
 | [[wiki/linear-a/words/S/SUS_plus_SI_plus_RE\|SUS+SI+RE]] | šiʾr | SPECULATIVE |
 | [[wiki/linear-a/words/T/TA_TE_I_KE_ZA_RE\|TA-TE-I-KE-ZA-RE]] | ṯāt ʾikezzer | SPECULATIVE |
 | [[wiki/linear-a/words/T/TA2_TA_RE\|TA₂-TA-RE]] | Tatare | CANDIDATE |

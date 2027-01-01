@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/PA/PA/PA1
 title: "PA1"
-desc: "Tablet, Papourou. Translation: complete (SPECULATIVE)."
+desc: "Tablet, Papourou, LMIB. Translation: complete (SPECULATIVE)."
 tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "PA1"
 site: "Papourou"
 support: "Tablet"
-period: ""
+period: "LMIB"
 translation: "complete"
 words: ["A-KU-JU-PA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:06:02Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # PA1
@@ -29,7 +29,7 @@ updated: 2026-12-08T14:06:02Z
 | Site | Papourou |
 | Findspot |  |
 | Support | Tablet |
-| Period |  |
+| Period | LMIB |
 | Scribe |  |
 | Edition | GORILA 1 |
 | Series | PA |

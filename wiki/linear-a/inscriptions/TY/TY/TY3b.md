@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["KI-RI-SI", "OLE+KI", "OLE+MI", "OLE+NE", "PI-KU-ZU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T23:54:53Z
 ---
 
 # TY3b
@@ -66,12 +66,12 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> Kiriš: oil-MI 6. — In flasks: oil-KI 4, oil-MI 11, oil-NE 2. — PA, oil-MI: 220 \[…\]
+> Kiriš: anointing oil (OLE+MI) 6. — In flasks: genuine oil (OLE+KI) 4, anointing oil 11, libation oil (OLE+NE) 2. — PA, anointing oil: 220 \[…\]
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/K/KI_RI_SI\|KI-RI-SI]] | Kiriš | Kiriš (divine name or theophoric short name), an oil recipient; oil-MI 6 | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/P/PI_KU_ZU\|PI-KU-ZU]] | bi-kuṯ | in flasks (heading of an oil section); oil-KI 4, oil-MI 11, oil-NE 2 | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/K/KI_RI_SI\|KI-RI-SI]] | Kiriš | Kiriš (divine name or theophoric short name), an oil recipient; anointing oil 6 | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/P/PI_KU_ZU\|PI-KU-ZU]] | bi-kuṯ | in flasks (heading of an oil section); genuine oil 4, anointing oil 11, libation oil 2 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/P/PA_OLE_plus_MI\|PA-OLE+MI]] |  | PA with the oil ligature OLE+MI; 220 |  |  |
 
 ### Notes

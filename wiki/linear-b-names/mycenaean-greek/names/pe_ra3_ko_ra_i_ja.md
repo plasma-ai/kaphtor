@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pe_ra3_ko_ra_i_ja
 title: "pe-ra3-ko-ra-i-ja"
-desc: "Linear B place name at Pylos (Unhedged Greek: πέρα, πέραν). Mycenaean Greek."
+desc: "Linear B place name at Pylos: Perā-Aigolaiā, 'beyond Aigolaion'. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "place-name"]
 kind: "lb_name"
 form: "pe-ra3-ko-ra-i-ja"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pe-ra3-ko-ra-i-ja
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Unhedged Greek: πέρα, πέραν, πέρας, περάγκαλαια) · `𐀟𐁉𐀒𐀨𐀂𐀊`.
+**Perā-Aigolaiā, 'beyond Aigolaion'** · The Further Province of Pylos · `𐀟𐁉𐀒𐀨𐀂𐀊`
 
 | Field | Value |
 |---|---|
@@ -33,6 +33,11 @@ Place name (Unhedged Greek: πέρα, πέραν, πέρας, περάγκαλα
 | Greek certainty | Unhedged Greek |
 | Greek candidates | πέρα, πέραν, πέρας, περάγκαλαια, περάν, περάς, περαί, περαίγ |
 | Consonantal skeleton | `p-r-k-r-y` |
+| Root or stratum | Greek πέρα 'beyond' + the mountain \*Aigolaion, cf. Αἰγαλέον |
+
+## Note
+
+One of the two halves of the kingdom (PY Ng 332, Wa 114). The other is de-we-ro-a3-ko-ra-i-ja, 'on this side of Aigolaion'.
 
 ## Attestations (DAMOS)
 
@@ -54,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. pe-ra₃-ko-ra-i-ja; Vol. II, p. 102 |
 | Ventris & Chadwick 1956 | p. 301, IX.2(ii) |
 | linearb.xyz | Chadwick & Ventris 1973, Ramón 2011 |
+| Literature | DMic II 102; Ventris and Chadwick 1956, 301 |
 
 <!-- END kaphtor:record -->

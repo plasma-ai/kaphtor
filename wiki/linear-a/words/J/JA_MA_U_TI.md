@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Yamwuti"
 attestations: ["MA2c"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:27Z
 ---
 
 # JA-MA-U-TI
@@ -50,7 +50,6 @@ MA 2c: \]-U-NA-NA 3, then \]JA-MA-U-TI 6 at the broken left end, sign groups pos
 | Amorite | IA-MU-UT-DA-DU, IA-MU-UT-LI-IM (Gelb 1980, nos. 3370, 3375); bare JA-MWUT-UM, IA₃-A-MU-TUM (no. 3625) |
 | Hebrew | mût 'to die' (HALOT 562) |
 | Ugaritic | mt 'death' (DULAT 589) |
-| Egyptian | mꜣʿt 'Maat' (rival) |
 
 ### Source
 

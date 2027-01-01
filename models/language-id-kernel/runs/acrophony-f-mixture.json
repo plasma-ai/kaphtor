@@ -1,0 +1,2127 @@
+{
+  "mode": "retrospective",
+  "promotion_allowed": false,
+  "beta": 6.0,
+  "input_sha256": {
+    "../../data/linear-a/corpus.json": "d680fa34c543b0c9148a76f0db597af2973574702ffa9f18203a75f300f0dc75",
+    "../../data/linear-a/sigla_db.json": "23c609fc858e0d17fc023aa400f6d0c79861b2521f496ef6c92cdc38a2190182",
+    "acrophony_f.py": "c01ff2ed5a025b3577ec8cd3722e328c5b8daeb40bfb9c9c600c16154855c4b8",
+    "sensitivity_f_prime.py": "113d78a12eb61c6bb826038a1a2c002027318df4eb5eea76481d970240bd7d22",
+    "steelman_ligature_synsets.json": "1c3ac7e6d73fe575a3778d76b5c8ce3bd07adf2234b060e25dc6ddac0ee81779",
+    "SIGNATURE.txt": "19ced99c5e05a0a93ec943b50d92dc501433b17f3d36dbe27021c730c53ee5c6",
+    "render/c_align.py": "c05f30a5874e63dd96e9483781b02194b91966c9d5bcb4ae879f2b83917a2255",
+    "render/c_render.py": "63f7c768dd03e9a66d2ef174859d2715c7269f3f201c217b292ded6c282d5bc4",
+    "render/series.json": "29a1e67c543e7f6ba9c23268aa6f2d21ade7036f5bd316258852b6babbd8d331",
+    "render/series-a5-proposed.json": "ce2d18c429418887abc09deabb98124031e888e3d3caa9c82eab89785ed56ae3",
+    "render/signs-a5-proposed.json": "ce14a3848b547feebba6ac183b3d2dedce469da4fced650477f5cedb51bf4b87"
+  },
+  "stable_margin_nats": 3,
+  "linear_b_fixed_gates": {
+    "LB_CAL_BASE_6": {
+      "tier": "LB_CAL_BASE_6",
+      "scope": "Original 6 Linear B ligatures (3 domains)",
+      "n": 6,
+      "n_domains": 3,
+      "winner": "greek",
+      "runner_up": "hurrian",
+      "delta_ll": 9.2974,
+      "log10_bf": 4.04,
+      "ll_unif59": -24.4652,
+      "delta_ll_vs_unif59": 9.1679,
+      "log10_bf_vs_unif59": 3.98,
+      "posterior_6way_1pct_prior": 0.99435,
+      "languages": {
+        "semitic": {
+          "ll": -26.6217,
+          "raw_ll": -23.6347,
+          "z_perm_13": 0.711,
+          "p_perm_13": 0.23838,
+          "z_perm_59": 0.86,
+          "p_perm_59": 0.18408,
+          "z_domain": 0.461,
+          "p_domain": 0.30337
+        },
+        "greek": {
+          "ll": -15.2973,
+          "raw_ll": -12.3496,
+          "z_perm_13": 3.923,
+          "p_perm_13": 0.0005,
+          "z_perm_59": 4.611,
+          "p_perm_59": 0.0001,
+          "z_domain": 2.063,
+          "p_domain": 0.0177
+        },
+        "anatolian": {
+          "ll": -25.6795,
+          "raw_ll": -22.6912,
+          "z_perm_13": 0.795,
+          "p_perm_13": 0.26787,
+          "z_perm_59": 1.324,
+          "p_perm_59": 0.10189,
+          "z_domain": -1.701,
+          "p_domain": 0.9662
+        },
+        "hurrian": {
+          "ll": -24.5947,
+          "raw_ll": -21.8,
+          "z_perm_13": 1.539,
+          "p_perm_13": 0.07479,
+          "z_perm_59": 1.855,
+          "p_perm_59": 0.0409,
+          "z_domain": 0.56,
+          "p_domain": 0.31497
+        },
+        "egyptian": {
+          "ll": -25.2464,
+          "raw_ll": -22.3792,
+          "z_perm_13": 0.887,
+          "p_perm_13": 0.19038,
+          "z_perm_59": 1.583,
+          "p_perm_59": 0.06049,
+          "z_domain": 0.435,
+          "p_domain": 0.34927
+        }
+      }
+    },
+    "LB_CAL_ROCK_SOLID_16": {
+      "tier": "LB_CAL_ROCK_SOLID_16",
+      "scope": "16 rock-solid Greek Linear B ligatures (6 domains)",
+      "n": 16,
+      "n_domains": 6,
+      "winner": "greek",
+      "runner_up": "semitic",
+      "delta_ll": 23.0955,
+      "log10_bf": 10.03,
+      "ll_unif59": -65.2406,
+      "delta_ll_vs_unif59": 25.6449,
+      "log10_bf_vs_unif59": 11.14,
+      "posterior_6way_1pct_prior": 1.0,
+      "languages": {
+        "semitic": {
+          "ll": -62.6912,
+          "raw_ll": -54.6171,
+          "z_perm_13": 2.978,
+          "p_perm_13": 0.0023,
+          "z_perm_59": 3.518,
+          "p_perm_59": 0.0005,
+          "z_domain": 2.309,
+          "p_domain": 0.0093
+        },
+        "greek": {
+          "ll": -39.5957,
+          "raw_ll": -31.6256,
+          "z_perm_13": 6.23,
+          "p_perm_13": 0.0001,
+          "z_perm_59": 7.749,
+          "p_perm_59": 0.0001,
+          "z_domain": 5.181,
+          "p_domain": 0.0001
+        },
+        "anatolian": {
+          "ll": -67.0276,
+          "raw_ll": -59.0032,
+          "z_perm_13": 2.149,
+          "p_perm_13": 0.0158,
+          "z_perm_59": 2.718,
+          "p_perm_59": 0.0043,
+          "z_domain": 0.002,
+          "p_domain": 0.50665
+        },
+        "hurrian": {
+          "ll": -66.769,
+          "raw_ll": -59.6856,
+          "z_perm_13": 2.337,
+          "p_perm_13": 0.0102,
+          "z_perm_59": 2.879,
+          "p_perm_59": 0.0026,
+          "z_domain": 1.649,
+          "p_domain": 0.0473
+        },
+        "egyptian": {
+          "ll": -73.7094,
+          "raw_ll": -66.1526,
+          "z_perm_13": 1.018,
+          "p_perm_13": 0.15828,
+          "z_perm_59": 1.519,
+          "p_perm_59": 0.07249,
+          "z_domain": 0.996,
+          "p_domain": 0.15838
+        }
+      }
+    },
+    "LB_CAL_VERIFIED_18": {
+      "tier": "LB_CAL_VERIFIED_18",
+      "scope": "18 verified Greek Linear B ligatures (6 domains; 16 rock-solid + 2 probable)",
+      "n": 18,
+      "n_domains": 6,
+      "winner": "greek",
+      "runner_up": "semitic",
+      "delta_ll": 22.5887,
+      "log10_bf": 9.81,
+      "ll_unif59": -73.3957,
+      "delta_ll_vs_unif59": 28.7419,
+      "log10_bf_vs_unif59": 12.48,
+      "posterior_6way_1pct_prior": 1.0,
+      "languages": {
+        "semitic": {
+          "ll": -67.2424,
+          "raw_ll": -58.1476,
+          "z_perm_13": 3.219,
+          "p_perm_13": 0.001,
+          "z_perm_59": 4.262,
+          "p_perm_59": 0.0002,
+          "z_domain": 2.714,
+          "p_domain": 0.0024
+        },
+        "greek": {
+          "ll": -44.6537,
+          "raw_ll": -35.7359,
+          "z_perm_13": 6.497,
+          "p_perm_13": 0.0001,
+          "z_perm_59": 8.271,
+          "p_perm_59": 0.0001,
+          "z_domain": 5.555,
+          "p_domain": 0.0001
+        },
+        "anatolian": {
+          "ll": -78.9222,
+          "raw_ll": -69.9071,
+          "z_perm_13": 1.714,
+          "p_perm_13": 0.0439,
+          "z_perm_59": 2.362,
+          "p_perm_59": 0.0116,
+          "z_domain": -0.29,
+          "p_domain": 0.61324
+        },
+        "hurrian": {
+          "ll": -76.9443,
+          "raw_ll": -68.8445,
+          "z_perm_13": 2.41,
+          "p_perm_13": 0.0087,
+          "z_perm_59": 2.737,
+          "p_perm_59": 0.0043,
+          "z_domain": 0.773,
+          "p_domain": 0.22488
+        },
+        "egyptian": {
+          "ll": -81.99,
+          "raw_ll": -73.7317,
+          "z_perm_13": 1.205,
+          "p_perm_13": 0.12239,
+          "z_perm_59": 1.788,
+          "p_perm_59": 0.042,
+          "z_domain": 1.167,
+          "p_domain": 0.11879
+        }
+      }
+    }
+  },
+  "linear_b": {
+    "items": [
+      "OLE+PA",
+      "OLE+WE",
+      "OLE+A",
+      "GRA+PE",
+      "TELA+TE",
+      "TELA+PU",
+      "TELA+PA",
+      "TUN+KI",
+      "TUN+RI",
+      "HIDE+WI",
+      "SKIN+KO",
+      "SUS+SI",
+      "SUS+KA",
+      "OVIS+TA",
+      "VAS+A",
+      "VAS+U",
+      "VAS+DI",
+      "VAS+KA"
+    ],
+    "all": {
+      "n": 18,
+      "scores": {
+        "semitic": {
+          "fixed_gain": 6.153257559220808,
+          "gain": 7.961481652970178,
+          "share": 0.7093242970366752
+        },
+        "greek": {
+          "fixed_gain": 28.741942468891253,
+          "gain": 28.741942468891253,
+          "share": 1.0
+        },
+        "anatolian": {
+          "fixed_gain": -5.526559938272178,
+          "gain": 1.2449061627304507,
+          "share": 0.3031406231822874
+        },
+        "hurrian": {
+          "fixed_gain": -3.5485910721356095,
+          "gain": 2.6873294324124477,
+          "share": 0.4014184755758471
+        },
+        "egyptian": {
+          "fixed_gain": -8.594363944228968,
+          "gain": 1.10948937890386,
+          "share": 0.2547207475369747
+        }
+      },
+      "winner": "greek",
+      "runner_up": "semitic",
+      "margin": 20.780460815921074
+    },
+    "drop": {
+      "GRAIN": {
+        "n": 17,
+        "scores": {
+          "semitic": {
+            "fixed_gain": 6.419342466486921,
+            "gain": 8.144106108797402,
+            "share": 0.7195851653105146
+          },
+          "greek": {
+            "fixed_gain": 27.099535816357342,
+            "gain": 27.099535816357342,
+            "share": 1.0
+          },
+          "anatolian": {
+            "fixed_gain": -5.043672525059557,
+            "gain": 1.372962960639824,
+            "share": 0.324656522355283
+          },
+          "hurrian": {
+            "fixed_gain": -3.2276960838906774,
+            "gain": 2.8061233877552905,
+            "share": 0.4147090562080603
+          },
+          "egyptian": {
+            "fixed_gain": -8.671826393570154,
+            "gain": 1.089301852258918,
+            "share": 0.25167016372145856
+          }
+        },
+        "winner": "greek",
+        "runner_up": "semitic",
+        "margin": 18.95542970755994
+      },
+      "HIDE": {
+        "n": 16,
+        "scores": {
+          "semitic": {
+            "fixed_gain": 7.943087548039827,
+            "gain": 8.735325030853401,
+            "share": 0.7973390381100799
+          },
+          "greek": {
+            "fixed_gain": 25.134347736356677,
+            "gain": 25.134347736356677,
+            "share": 1.0
+          },
+          "anatolian": {
+            "fixed_gain": -3.2663634129768297,
+            "gain": 1.6665953703162262,
+            "share": 0.3795342717435367
+          },
+          "hurrian": {
+            "fixed_gain": -1.3112656935474831,
+            "gain": 3.200671144349688,
+            "share": 0.4699737283300932
+          },
+          "egyptian": {
+            "fixed_gain": -4.043612428006684,
+            "gain": 1.7531048808945888,
+            "share": 0.36564953616817053
+          }
+        },
+        "winner": "greek",
+        "runner_up": "semitic",
+        "margin": 16.399022705503278
+      },
+      "LIVESTOCK": {
+        "n": 15,
+        "scores": {
+          "semitic": {
+            "fixed_gain": 2.751091376741762,
+            "gain": 5.138944895539688,
+            "share": 0.6200783397937594
+          },
+          "greek": {
+            "fixed_gain": 24.103487759221945,
+            "gain": 24.103487759221945,
+            "share": 1.0
+          },
+          "anatolian": {
+            "fixed_gain": -2.2243154057193806,
+            "gain": 1.7801354705591317,
+            "share": 0.4124295390855145
+          },
+          "hurrian": {
+            "fixed_gain": -1.3023737355351548,
+            "gain": 3.0793803571580156,
+            "share": 0.4614871411366924
+          },
+          "egyptian": {
+            "fixed_gain": -8.264265446305004,
+            "gain": 0.5977950277519992,
+            "share": 0.20966403381970988
+          }
+        },
+        "winner": "greek",
+        "runner_up": "semitic",
+        "margin": 18.964542863682258
+      },
+      "OIL": {
+        "n": 15,
+        "scores": {
+          "semitic": {
+            "fixed_gain": 9.076323869767357,
+            "gain": 9.241949011416496,
+            "share": 0.9052753468245068
+          },
+          "greek": {
+            "fixed_gain": 24.44559985004263,
+            "gain": 24.44559985004263,
+            "share": 1.0
+          },
+          "anatolian": {
+            "fixed_gain": -7.608695041113291,
+            "gain": 0.3238183770145162,
+            "share": 0.15654388890454796
+          },
+          "hurrian": {
+            "fixed_gain": -4.4291759870409955,
+            "gain": 1.3493791121448733,
+            "share": 0.31009681925950827
+          },
+          "egyptian": {
+            "fixed_gain": -9.801643925267248,
+            "gain": 0.2753335826334725,
+            "share": 0.13137054561090322
+          }
+        },
+        "winner": "greek",
+        "runner_up": "semitic",
+        "margin": 15.203650838626134
+      },
+      "TEXTILE": {
+        "n": 13,
+        "scores": {
+          "semitic": {
+            "fixed_gain": 4.421885273815401,
+            "gain": 6.31681143314046,
+            "share": 0.6829362493397518
+          },
+          "greek": {
+            "fixed_gain": 20.655280741422857,
+            "gain": 20.655280741422857,
+            "share": 1.0
+          },
+          "anatolian": {
+            "fixed_gain": -3.9645420167596184,
+            "gain": 0.9948355362200834,
+            "share": 0.3111781660450933
+          },
+          "hurrian": {
+            "fixed_gain": -2.1538158521599966,
+            "gain": 2.524409665703861,
+            "share": 0.4413870663115166
+          },
+          "egyptian": {
+            "fixed_gain": -3.528385979775826,
+            "gain": 1.1502281631900408,
+            "share": 0.3447763514025298
+          }
+        },
+        "winner": "greek",
+        "runner_up": "semitic",
+        "margin": 14.338469308282397
+      },
+      "VESSEL": {
+        "n": 14,
+        "scores": {
+          "semitic": {
+            "fixed_gain": 0.15455726125277192,
+            "gain": 3.1146216646988187,
+            "share": 0.5303183243925248
+          },
+          "greek": {
+            "fixed_gain": 22.27146044105481,
+            "gain": 22.27146044105481,
+            "share": 1.0
+          },
+          "anatolian": {
+            "fixed_gain": -5.525211289732212,
+            "gain": 0.4855333430307569,
+            "share": 0.22266912107734538
+          },
+          "hurrian": {
+            "fixed_gain": -5.31862800850374,
+            "gain": 0.7988591379284607,
+            "share": 0.26758272726745613
+          },
+          "egyptian": {
+            "fixed_gain": -8.662085548219924,
+            "gain": 1.0582737482362399,
+            "share": 0.24866963083715732
+          }
+        },
+        "winner": "greek",
+        "runner_up": "semitic",
+        "margin": 19.15683877635599
+      }
+    },
+    "stable_at_3_nats": true,
+    "failed_drops": []
+  },
+  "linear_a": {
+    "F2_BASE_10": {
+      "items": [
+        "GRA+KU",
+        "GRA+PA",
+        "GRA+QE",
+        "OLE+KI",
+        "OLE+MI",
+        "OLE+DI",
+        "OLE+TA",
+        "OLE+NE",
+        "OLE+RI",
+        "VIN+RA"
+      ],
+      "all": {
+        "n": 10,
+        "scores": {
+          "semitic": {
+            "fixed_gain": 7.759191367524588,
+            "gain": 7.972942393322034,
+            "share": 0.8890371955505602
+          },
+          "greek": {
+            "fixed_gain": -13.368362586213511,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "anatolian": {
+            "fixed_gain": -9.680535362498357,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "hurrian": {
+            "fixed_gain": -6.8411364838940925,
+            "gain": 0.7539158666377486,
+            "share": 0.23606287708079898
+          },
+          "egyptian": {
+            "fixed_gain": -10.490314950125963,
+            "gain": 0.0,
+            "share": 0.0
+          }
+        },
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "margin": 7.219026526684286
+      },
+      "drop": {
+        "GRAIN": {
+          "n": 7,
+          "scores": {
+            "semitic": {
+              "fixed_gain": 6.252947630720685,
+              "gain": 6.2539363093289655,
+              "share": 0.9908383835976099
+            },
+            "greek": {
+              "fixed_gain": -11.130487905698192,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "anatolian": {
+              "fixed_gain": -8.542050684161843,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "hurrian": {
+              "fixed_gain": -7.935913099878517,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "egyptian": {
+              "fixed_gain": -8.082223182997435,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "greek",
+          "margin": 6.2539363093289655
+        },
+        "OIL": {
+          "n": 4,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -0.22194560091099458,
+              "gain": 1.2902073222552146,
+              "share": 0.48654822634343653
+            },
+            "greek": {
+              "fixed_gain": -4.65935217836826,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "anatolian": {
+              "fixed_gain": -2.9975148189761285,
+              "gain": 0.05443796439909572,
+              "share": 0.11278053496934926
+            },
+            "hurrian": {
+              "fixed_gain": -1.1166754206758247,
+              "gain": 1.2381275750443486,
+              "share": 0.4496314475998825
+            },
+            "egyptian": {
+              "fixed_gain": -4.311058040077915,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 0.052079747210866056
+        },
+        "WINE": {
+          "n": 9,
+          "scores": {
+            "semitic": {
+              "fixed_gain": 9.487380705239486,
+              "gain": 9.487380705239486,
+              "share": 1.0
+            },
+            "greek": {
+              "fixed_gain": -10.94688508836057,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "anatolian": {
+              "fixed_gain": -7.821505221858744,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "hurrian": {
+              "fixed_gain": -4.629684447233843,
+              "gain": 1.0248782917196175,
+              "share": 0.29946027935497577
+            },
+            "egyptian": {
+              "fixed_gain": -8.587348677176577,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 8.462502413519868
+        }
+      },
+      "stable_at_3_nats": false,
+      "failed_drops": [
+        "OIL"
+      ]
+    },
+    "F2_OOS_ALL_NEW_ULTRA_19": {
+      "items": [
+        "GRA+DA",
+        "OLE+TU",
+        "OLE+U",
+        "VIN+KA",
+        "VIN+SA",
+        "VIN+TE",
+        "VIN+WA",
+        "VINb+WI",
+        "OLE+KI+ME[ME]",
+        "OLE+QE+DI[QE]",
+        "*404/*407+A",
+        "*406VAS+KE",
+        "*413+SU",
+        "TI+*412VAS",
+        "*OLIV+TU",
+        "CAPm+KU",
+        "HIDE+SA[B/L]",
+        "QI+SI",
+        "VIR+KA"
+      ],
+      "all": {
+        "n": 19,
+        "scores": {
+          "semitic": {
+            "fixed_gain": -9.306965456819293,
+            "gain": 1.4241436360452722,
+            "share": 0.25808340368142846
+          },
+          "greek": {
+            "fixed_gain": -11.83118182033703,
+            "gain": 0.7577642651962594,
+            "share": 0.19938730630152068
+          },
+          "anatolian": {
+            "fixed_gain": -13.496793880931406,
+            "gain": 0.5118888254551105,
+            "share": 0.14046172667376655
+          },
+          "hurrian": {
+            "fixed_gain": -6.527809102959175,
+            "gain": 1.3308468501351254,
+            "share": 0.28711278156127784
+          },
+          "egyptian": {
+            "fixed_gain": -18.096623882100754,
+            "gain": 0.0,
+            "share": 0.0
+          }
+        },
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "margin": 0.09329678591014678
+      },
+      "drop": {
+        "GRAIN": {
+          "n": 18,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -10.968509978260505,
+              "gain": 0.7553719421641314,
+              "share": 0.18745942326670428
+            },
+            "greek": {
+              "fixed_gain": -9.585594309553496,
+              "gain": 0.9747582656210917,
+              "share": 0.23783325923530219
+            },
+            "anatolian": {
+              "fixed_gain": -11.7671210552584,
+              "gain": 0.6463099354387923,
+              "share": 0.16590830239936405
+            },
+            "hurrian": {
+              "fixed_gain": -4.852411069570433,
+              "gain": 1.6231393925005166,
+              "share": 0.33787728958600594
+            },
+            "egyptian": {
+              "fixed_gain": -16.128658023936023,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "hurrian",
+          "runner_up": "greek",
+          "margin": 0.648381126879425
+        },
+        "HIDE": {
+          "n": 18,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -7.423600044330001,
+              "gain": 1.69164733827417,
+              "share": 0.2964027270721611
+            },
+            "greek": {
+              "fixed_gain": -9.630380144042022,
+              "gain": 0.9732957068400885,
+              "share": 0.23754678585210465
+            },
+            "anatolian": {
+              "fixed_gain": -15.293827125517936,
+              "gain": 0.10198689857545369,
+              "share": 0.061274080575382306
+            },
+            "hurrian": {
+              "fixed_gain": -6.518513273397671,
+              "gain": 1.3335088493801832,
+              "share": 0.28751800456876164
+            },
+            "egyptian": {
+              "fixed_gain": -18.088567121831165,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 0.3581384888939867
+        },
+        "LIVESTOCK": {
+          "n": 17,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -8.877098930317578,
+              "gain": 1.5292560464192797,
+              "share": 0.27158616222316334
+            },
+            "greek": {
+              "fixed_gain": -12.929345221883398,
+              "gain": 0.3377853684414939,
+              "share": 0.13720675269358729
+            },
+            "anatolian": {
+              "fixed_gain": -11.91279324627077,
+              "gain": 0.5706530842877243,
+              "share": 0.1533545202733123
+            },
+            "hurrian": {
+              "fixed_gain": -8.20690964042673,
+              "gain": 0.5184870698584646,
+              "share": 0.18826148847599777
+            },
+            "egyptian": {
+              "fixed_gain": -17.713531323861158,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "anatolian",
+          "margin": 0.9586029621315554
+        },
+        "OIL": {
+          "n": 15,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -4.085298682116775,
+              "gain": 2.253155998609058,
+              "share": 0.37580668183071964
+            },
+            "greek": {
+              "fixed_gain": -12.42909630077689,
+              "gain": 0.19825175733048686,
+              "share": 0.10478647934921137
+            },
+            "anatolian": {
+              "fixed_gain": -7.6347105182373785,
+              "gain": 1.0635596199541175,
+              "share": 0.24132846676003294
+            },
+            "hurrian": {
+              "fixed_gain": -1.7026084142186604,
+              "gain": 2.18422733116204,
+              "share": 0.4388155317647001
+            },
+            "egyptian": {
+              "fixed_gain": -10.749756775885713,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 0.0689286674470182
+        },
+        "OLIVE": {
+          "n": 18,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -6.932719173942841,
+              "gain": 1.7154948854796717,
+              "share": 0.3003973534077614
+            },
+            "greek": {
+              "fixed_gain": -9.655504781823621,
+              "gain": 0.972448083740794,
+              "share": 0.23738098883705538
+            },
+            "anatolian": {
+              "fixed_gain": -11.321986826483258,
+              "gain": 0.6587352118378902,
+              "share": 0.1684228464267229
+            },
+            "hurrian": {
+              "fixed_gain": -6.447695537928311,
+              "gain": 1.3533348101627876,
+              "share": 0.2905614181321755
+            },
+            "egyptian": {
+              "fixed_gain": -17.9349984765194,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 0.3621600753168841
+        },
+        "PERSONNEL": {
+          "n": 18,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -11.109620347528045,
+              "gain": 0.6763515192334467,
+              "share": 0.18008146784444679
+            },
+            "greek": {
+              "fixed_gain": -11.444185579203399,
+              "gain": 0.8258262270944283,
+              "share": 0.21074117928459202
+            },
+            "anatolian": {
+              "fixed_gain": -11.614879494021377,
+              "gain": 0.6511497661010457,
+              "share": 0.16688348698773037
+            },
+            "hurrian": {
+              "fixed_gain": -6.2427738059223294,
+              "gain": 1.406288688410649,
+              "share": 0.29892448164418794
+            },
+            "egyptian": {
+              "fixed_gain": -16.429849554655647,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "hurrian",
+          "runner_up": "greek",
+          "margin": 0.5804624613162206
+        },
+        "VESSEL": {
+          "n": 15,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -9.65591929653336,
+              "gain": 0.620595027919006,
+              "share": 0.1841508227170806
+            },
+            "greek": {
+              "fixed_gain": -12.331482598949517,
+              "gain": 0.058347978857755396,
+              "share": 0.0639159240115198
+            },
+            "anatolian": {
+              "fixed_gain": -11.492117360604375,
+              "gain": 0.6289576842364865,
+              "share": 0.16399765484478557
+            },
+            "hurrian": {
+              "fixed_gain": -6.796825455854812,
+              "gain": 0.5459738631627769,
+              "share": 0.20248073661139931
+            },
+            "egyptian": {
+              "fixed_gain": -15.493591982041805,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "anatolian",
+          "runner_up": "semitic",
+          "margin": 0.008362656317480455
+        },
+        "WINE": {
+          "n": 14,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -6.095991744705952,
+              "gain": 1.1790060428464666,
+              "share": 0.28171947661418717
+            },
+            "greek": {
+              "fixed_gain": -4.8126838061268655,
+              "gain": 1.6872019489251822,
+              "share": 0.3552022646116316
+            },
+            "anatolian": {
+              "fixed_gain": -13.440121540126352,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "hurrian": {
+              "fixed_gain": -4.926926523395281,
+              "gain": 0.7514831043968421,
+              "share": 0.24866607814022534
+            },
+            "egyptian": {
+              "fixed_gain": -14.13741391597438,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "greek",
+          "runner_up": "semitic",
+          "margin": 0.5081959060787156
+        }
+      },
+      "stable_at_3_nats": false,
+      "failed_drops": [
+        "GRAIN",
+        "HIDE",
+        "LIVESTOCK",
+        "OIL",
+        "OLIVE",
+        "PERSONNEL",
+        "VESSEL",
+        "WINE"
+      ]
+    },
+    "F2_ALL_ULTRA_29": {
+      "items": [
+        "GRA+KU",
+        "GRA+PA",
+        "GRA+QE",
+        "OLE+KI",
+        "OLE+MI",
+        "OLE+DI",
+        "OLE+TA",
+        "OLE+NE",
+        "OLE+RI",
+        "VIN+RA",
+        "GRA+DA",
+        "OLE+TU",
+        "OLE+U",
+        "VIN+KA",
+        "VIN+SA",
+        "VIN+TE",
+        "VIN+WA",
+        "VINb+WI",
+        "OLE+KI+ME[ME]",
+        "OLE+QE+DI[QE]",
+        "*404/*407+A",
+        "*406VAS+KE",
+        "*413+SU",
+        "TI+*412VAS",
+        "*OLIV+TU",
+        "CAPm+KU",
+        "HIDE+SA[B/L]",
+        "QI+SI",
+        "VIR+KA"
+      ],
+      "all": {
+        "n": 29,
+        "scores": {
+          "semitic": {
+            "fixed_gain": -1.5477740892947054,
+            "gain": 7.128614696711737,
+            "share": 0.504711250259735
+          },
+          "greek": {
+            "fixed_gain": -25.19954440655054,
+            "gain": 0.05656744117590098,
+            "share": 0.04223405787506007
+          },
+          "anatolian": {
+            "fixed_gain": -23.177329243429764,
+            "gain": 0.19049059782132557,
+            "share": 0.06831738149820599
+          },
+          "hurrian": {
+            "fixed_gain": -13.368945586853268,
+            "gain": 2.0707874066006804,
+            "share": 0.2637574552985359
+          },
+          "egyptian": {
+            "fixed_gain": -28.586938832226718,
+            "gain": 0.0,
+            "share": 0.0
+          }
+        },
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "margin": 5.057827290111057
+      },
+      "drop": {
+        "GRAIN": {
+          "n": 25,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -4.7155623475398185,
+              "gain": 4.249437172411815,
+              "share": 0.43200310047045154
+            },
+            "greek": {
+              "fixed_gain": -20.71608221525169,
+              "gain": 0.17591415095878946,
+              "share": 0.08016287913685838
+            },
+            "anatolian": {
+              "fixed_gain": -20.309171739420243,
+              "gain": 0.1434216245067602,
+              "share": 0.062170949312427726
+            },
+            "hurrian": {
+              "fixed_gain": -12.78832416944895,
+              "gain": 1.0291424433030738,
+              "share": 0.2054415145545484
+            },
+            "egyptian": {
+              "fixed_gain": -24.210881206933458,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 3.2202947291087414
+        },
+        "HIDE": {
+          "n": 28,
+          "scores": {
+            "semitic": {
+              "fixed_gain": 0.3355913231945866,
+              "gain": 7.712997606279546,
+              "share": 0.5394744152625567
+            },
+            "greek": {
+              "fixed_gain": -22.998742730255533,
+              "gain": 0.10237343139888454,
+              "share": 0.05872683985750016
+            },
+            "anatolian": {
+              "fixed_gain": -24.974362488016293,
+              "gain": 0.006541358643395537,
+              "share": 0.012398918050935515
+            },
+            "hurrian": {
+              "fixed_gain": -13.359649757291765,
+              "gain": 2.0732318693465417,
+              "share": 0.2639722958440579
+            },
+            "egyptian": {
+              "fixed_gain": -28.57888207195713,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 5.639765736933004
+        },
+        "LIVESTOCK": {
+          "n": 27,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -1.1179075627929889,
+              "gain": 7.336061762907673,
+              "share": 0.5143416617311286
+            },
+            "greek": {
+              "fixed_gain": -26.29770780809691,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "anatolian": {
+              "fixed_gain": -21.593328608769127,
+              "gain": 0.21593707472234747,
+              "share": 0.07417413385417226
+            },
+            "hurrian": {
+              "fixed_gain": -15.048046124320823,
+              "gain": 1.2603493359323674,
+              "share": 0.21192269943122477
+            },
+            "egyptian": {
+              "fixed_gain": -28.20384627398712,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 6.075712426975306
+        },
+        "OIL": {
+          "n": 19,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -4.307244283027771,
+              "gain": 3.5069080094245284,
+              "share": 0.40529660256449895
+            },
+            "greek": {
+              "fixed_gain": -17.08844847914515,
+              "gain": 0.0498127919420569,
+              "share": 0.04673310180972379
+            },
+            "anatolian": {
+              "fixed_gain": -10.632225337213507,
+              "gain": 1.0730129306747576,
+              "share": 0.2157586220917379
+            },
+            "hurrian": {
+              "fixed_gain": -2.819283834894485,
+              "gain": 3.422012598031574,
+              "share": 0.4426964905235312
+            },
+            "egyptian": {
+              "fixed_gain": -15.060814815963628,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 0.08489541139295431
+        },
+        "OLIVE": {
+          "n": 28,
+          "scores": {
+            "semitic": {
+              "fixed_gain": 0.8264721935817478,
+              "gain": 7.773978899288616,
+              "share": 0.5444893085095778
+            },
+            "greek": {
+              "fixed_gain": -23.02386736803713,
+              "gain": 0.10219899471398791,
+              "share": 0.05866877371046242
+            },
+            "anatolian": {
+              "fixed_gain": -21.002522188981615,
+              "gain": 0.25962923998817317,
+              "share": 0.08266301824540878
+            },
+            "hurrian": {
+              "fixed_gain": -13.288832021822403,
+              "gain": 2.0913742988059156,
+              "share": 0.26558076380453344
+            },
+            "egyptian": {
+              "fixed_gain": -28.425313426645364,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 5.6826046004826996
+        },
+        "PERSONNEL": {
+          "n": 28,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -3.350428980003456,
+              "gain": 5.883792171992718,
+              "share": 0.47090546111820053
+            },
+            "greek": {
+              "fixed_gain": -24.81254816541691,
+              "gain": 0.0711189510262693,
+              "share": 0.04782589518980551
+            },
+            "anatolian": {
+              "fixed_gain": -21.295414856519734,
+              "gain": 0.2562019377303522,
+              "share": 0.08195423961286463
+            },
+            "hurrian": {
+              "fixed_gain": -13.083910289816421,
+              "gain": 2.1392601968932636,
+              "share": 0.2699496410293293
+            },
+            "egyptian": {
+              "fixed_gain": -26.92016450478161,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 3.744531975099455
+        },
+        "VESSEL": {
+          "n": 25,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -1.896727929008772,
+              "gain": 5.985595249249782,
+              "share": 0.49379809207107705
+            },
+            "greek": {
+              "fixed_gain": -25.699845185163028,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "anatolian": {
+              "fixed_gain": -21.172652723102733,
+              "gain": 0.2439104241391419,
+              "share": 0.07983606714646407
+            },
+            "hurrian": {
+              "fixed_gain": -13.637961939748905,
+              "gain": 1.2942804143686935,
+              "share": 0.2199276769161208
+            },
+            "egyptian": {
+              "fixed_gain": -25.98390693216777,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 4.691314834881088
+        },
+        "WINE": {
+          "n": 23,
+          "scores": {
+            "semitic": {
+              "fixed_gain": 3.3913889605335337,
+              "gain": 8.003621058767294,
+              "share": 0.6160723356305736
+            },
+            "greek": {
+              "fixed_gain": -15.759568894487435,
+              "gain": 0.39730284637479396,
+              "share": 0.1311498666097376
+            },
+            "anatolian": {
+              "fixed_gain": -21.261626761985095,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "hurrian": {
+              "fixed_gain": -9.556610970629125,
+              "gain": 1.765562783276515,
+              "share": 0.27465131284535726
+            },
+            "egyptian": {
+              "fixed_gain": -22.724762593150956,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 6.238058275490779
+        }
+      },
+      "stable_at_3_nats": false,
+      "failed_drops": [
+        "OIL"
+      ]
+    },
+    "F2_FULL_36": {
+      "items": [
+        "GRA+KU",
+        "GRA+PA",
+        "GRA+QE",
+        "OLE+KI",
+        "OLE+MI",
+        "OLE+DI",
+        "OLE+TA",
+        "OLE+NE",
+        "OLE+RI",
+        "VIN+RA",
+        "GRA+DA",
+        "OLE+A",
+        "OLE+E",
+        "OLE+RA",
+        "OLE+TU",
+        "OLE+U",
+        "TELA+KU",
+        "TELA+SE",
+        "TELA+TE",
+        "VIN+KA",
+        "VIN+SA",
+        "VIN+TE",
+        "VIN+WA",
+        "VINb+WI",
+        "OLE+KI+ME[ME]",
+        "OLE+QE+DI[QE]",
+        "*404/*407+A",
+        "*406VAS+KE",
+        "*413+SU",
+        "TI+*412VAS",
+        "*OLIV+TU",
+        "CAPm+KU",
+        "HIDE+SA[B/L]",
+        "QI+SI",
+        "SUS+SI+RE",
+        "VIR+KA"
+      ],
+      "all": {
+        "n": 36,
+        "scores": {
+          "semitic": {
+            "fixed_gain": -6.733942266743629,
+            "gain": 5.754627610852858,
+            "share": 0.42220928743291364
+          },
+          "greek": {
+            "fixed_gain": -25.044722656055356,
+            "gain": 0.7191100578088446,
+            "share": 0.14273257640815717
+          },
+          "anatolian": {
+            "fixed_gain": -21.528099092293928,
+            "gain": 1.0930347620938357,
+            "share": 0.16668915429003917
+          },
+          "hurrian": {
+            "fixed_gain": -14.176924060337708,
+            "gain": 3.1060145743424323,
+            "share": 0.29969672537149405
+          },
+          "egyptian": {
+            "fixed_gain": -36.44272743255113,
+            "gain": 0.0,
+            "share": 0.0
+          }
+        },
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "margin": 2.648613036510426
+      },
+      "drop": {
+        "GRAIN": {
+          "n": 32,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -9.901730524988743,
+              "gain": 3.1589526112387105,
+              "share": 0.34111523440111735
+            },
+            "greek": {
+              "fixed_gain": -20.561260464756504,
+              "gain": 1.0554412609915267,
+              "share": 0.18321649061097778
+            },
+            "anatolian": {
+              "fixed_gain": -18.659941588284408,
+              "gain": 1.045880873807442,
+              "share": 0.1730745611962211
+            },
+            "hurrian": {
+              "fixed_gain": -13.59630264293339,
+              "gain": 1.9725456028791282,
+              "share": 0.2613872999091883
+            },
+            "egyptian": {
+              "fixed_gain": -32.06666980725787,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 1.1864070083595823
+        },
+        "HIDE": {
+          "n": 35,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -4.850576854254337,
+              "gain": 6.216154551979342,
+              "share": 0.450035112061674
+            },
+            "greek": {
+              "fixed_gain": -22.843920979760348,
+              "gain": 0.8638834433381548,
+              "share": 0.16061384671968681
+            },
+            "anatolian": {
+              "fixed_gain": -23.325132336880458,
+              "gain": 0.5502093899366814,
+              "share": 0.1195061904770699
+            },
+            "hurrian": {
+              "fixed_gain": -14.167628230776204,
+              "gain": 3.1087922996053003,
+              "share": 0.29988046449325256
+            },
+            "egyptian": {
+              "fixed_gain": -36.43467067228154,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 3.1073622523740414
+        },
+        "LIVESTOCK": {
+          "n": 33,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -6.674180892141805,
+              "gain": 5.7517777173285864,
+              "share": 0.4231148888313131
+            },
+            "greek": {
+              "fixed_gain": -26.640316165606187,
+              "gain": 0.32418293045250796,
+              "share": 0.09652775708507344
+            },
+            "anatolian": {
+              "fixed_gain": -20.87332610613716,
+              "gain": 0.9384637578540718,
+              "share": 0.15480516201136785
+            },
+            "hurrian": {
+              "fixed_gain": -16.223165207815416,
+              "gain": 2.1007836742028294,
+              "share": 0.25162587573258344
+            },
+            "egyptian": {
+              "fixed_gain": -36.152588090525256,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 3.650994043125757
+        },
+        "OIL": {
+          "n": 23,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -4.700360899688494,
+              "gain": 3.416324729943261,
+              "share": 0.39468779006927435
+            },
+            "greek": {
+              "fixed_gain": -17.652490176889707,
+              "gain": 0.23080803411359213,
+              "share": 0.09746706470084343
+            },
+            "anatolian": {
+              "fixed_gain": -10.95634826021849,
+              "gain": 1.7335088061690591,
+              "share": 0.26191041395079917
+            },
+            "hurrian": {
+              "fixed_gain": -3.526381507816217,
+              "gain": 3.9708128957186246,
+              "share": 0.4413818918214417
+            },
+            "egyptian": {
+              "fixed_gain": -17.419963482461466,
+              "gain": 0.0013608525544376688,
+              "share": 0.00727929438604924
+            }
+          },
+          "winner": "hurrian",
+          "runner_up": "semitic",
+          "margin": 0.5544881657753638
+        },
+        "OLIVE": {
+          "n": 35,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -4.359695983867176,
+              "gain": 6.260311455713087,
+              "share": 0.4534718843754596
+            },
+            "greek": {
+              "fixed_gain": -22.869045617541946,
+              "gain": 0.8633558921754698,
+              "share": 0.16054498321067256
+            },
+            "anatolian": {
+              "fixed_gain": -19.35329203784578,
+              "gain": 1.262061746067226,
+              "share": 0.18445284199314005
+            },
+            "hurrian": {
+              "fixed_gain": -14.096810495306844,
+              "gain": 3.129419661581031,
+              "share": 0.3012590780580494
+            },
+            "egyptian": {
+              "fixed_gain": -36.281102026969776,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 3.1308917941320558
+        },
+        "PERSONNEL": {
+          "n": 35,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -8.53659715745238,
+              "gain": 4.638571366089876,
+              "share": 0.38783671866988867
+            },
+            "greek": {
+              "fixed_gain": -24.657726414921726,
+              "gain": 0.7669547758021261,
+              "share": 0.1484489621200148
+            },
+            "anatolian": {
+              "fixed_gain": -19.6461847053839,
+              "gain": 1.2535976690075417,
+              "share": 0.18349477969349437
+            },
+            "hurrian": {
+              "fixed_gain": -13.891888763300862,
+              "gain": 3.1839639242346522,
+              "share": 0.3050297785343611
+            },
+            "egyptian": {
+              "fixed_gain": -34.77595310510602,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 1.4546074418552242
+        },
+        "TEXTILE": {
+          "n": 33,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -5.970720498183012,
+              "gain": 6.031093446890689,
+              "share": 0.4368638627045046
+            },
+            "greek": {
+              "fixed_gain": -23.983250850306337,
+              "gain": 0.5072588820220976,
+              "share": 0.1250289324738626
+            },
+            "anatolian": {
+              "fixed_gain": -20.274748520785078,
+              "gain": 0.8069539678566933,
+              "share": 0.14916027868893666
+            },
+            "hurrian": {
+              "fixed_gain": -13.10268577740582,
+              "gain": 2.725043201131381,
+              "share": 0.2941916456547592
+            },
+            "egyptian": {
+              "fixed_gain": -33.990625549839564,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 3.306050245759308
+        },
+        "VESSEL": {
+          "n": 32,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -7.082896106457696,
+              "gain": 4.670479037407884,
+              "share": 0.40283151616192747
+            },
+            "greek": {
+              "fixed_gain": -25.545023434667844,
+              "gain": 0.13967104058527247,
+              "share": 0.06787840046257176
+            },
+            "anatolian": {
+              "fixed_gain": -19.523422571966897,
+              "gain": 1.2297482605218895,
+              "share": 0.18187626167051196
+            },
+            "hurrian": {
+              "fixed_gain": -14.445940413233345,
+              "gain": 2.2597707312360944,
+              "share": 0.2682478013940458
+            },
+            "egyptian": {
+              "fixed_gain": -33.83969553249218,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 2.4107083061717898
+        },
+        "WINE": {
+          "n": 30,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -1.7947792169153898,
+              "gain": 6.241967652435689,
+              "share": 0.4999689181749062
+            },
+            "greek": {
+              "fixed_gain": -15.604747143992249,
+              "gain": 1.5159283240515815,
+              "share": 0.23413778149818276
+            },
+            "anatolian": {
+              "fixed_gain": -19.61239661084926,
+              "gain": 0.3010270176378356,
+              "share": 0.10314975900819612
+            },
+            "hurrian": {
+              "fixed_gain": -10.364589444113564,
+              "gain": 2.823482862083253,
+              "share": 0.3163682693769404
+            },
+            "egyptian": {
+              "fixed_gain": -30.580551193475365,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 3.4184847903524362
+        }
+      },
+      "stable_at_3_nats": false,
+      "failed_drops": [
+        "GRAIN",
+        "OIL",
+        "PERSONNEL",
+        "VESSEL"
+      ]
+    },
+    "F2_LIGATURES_AND_SIGNS_31": {
+      "items": [
+        "GRA+KU",
+        "GRA+PA",
+        "GRA+QE",
+        "OLE+KI",
+        "OLE+MI",
+        "OLE+DI",
+        "OLE+TA",
+        "OLE+NE",
+        "OLE+RI",
+        "VIN+RA",
+        "GRA+DA",
+        "OLE+TU",
+        "OLE+U",
+        "VIN+KA",
+        "VIN+SA",
+        "VIN+TE",
+        "VIN+WA",
+        "VINb+WI",
+        "OLE+KI+ME[ME]",
+        "OLE+QE+DI[QE]",
+        "*404/*407+A",
+        "*406VAS+KE",
+        "*413+SU",
+        "TI+*412VAS",
+        "*OLIV+TU",
+        "CAPm+KU",
+        "HIDE+SA[B/L]",
+        "QI+SI",
+        "VIR+KA",
+        "ME-VIN",
+        "VIN-SU"
+      ],
+      "all": {
+        "n": 31,
+        "scores": {
+          "semitic": {
+            "fixed_gain": -4.158683195120065,
+            "gain": 6.454170245686398,
+            "share": 0.4645371352899964
+          },
+          "greek": {
+            "fixed_gain": -25.811277239787586,
+            "gain": 0.2864034330880164,
+            "share": 0.08927623268851403
+          },
+          "anatolian": {
+            "fixed_gain": -25.15032938242788,
+            "gain": 0.16415800963455274,
+            "share": 0.06212276630535796
+          },
+          "hurrian": {
+            "fixed_gain": -13.67384785385109,
+            "gain": 2.736633598204312,
+            "share": 0.28674717958435536
+          },
+          "egyptian": {
+            "fixed_gain": -30.55819303381269,
+            "gain": 0.0,
+            "share": 0.0
+          }
+        },
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "margin": 3.7175366474820857
+      },
+      "drop": {
+        "GRAIN": {
+          "n": 27,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -7.326471453365178,
+              "gain": 3.7053018153138453,
+              "share": 0.38729262256021124
+            },
+            "greek": {
+              "fixed_gain": -21.327815048488734,
+              "gain": 0.5027528194963872,
+              "share": 0.12657550109947857
+            },
+            "anatolian": {
+              "fixed_gain": -22.28217187841836,
+              "gain": 0.11988825084544177,
+              "share": 0.055518299789706904
+            },
+            "hurrian": {
+              "fixed_gain": -13.093226436446772,
+              "gain": 1.6328800694605128,
+              "share": 0.24203965437017783
+            },
+            "egyptian": {
+              "fixed_gain": -26.18213540851943,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 2.0724217458533323
+        },
+        "HIDE": {
+          "n": 30,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -2.275317782630773,
+              "gain": 6.976733556477796,
+              "share": 0.49576497476717074
+            },
+            "greek": {
+              "fixed_gain": -23.610475563492578,
+              "gain": 0.3769239762895854,
+              "share": 0.10560165548462985
+            },
+            "anatolian": {
+              "fixed_gain": -26.94736262701441,
+              "gain": 0.002770254511806061,
+              "share": 0.007911666128663897
+            },
+            "hurrian": {
+              "fixed_gain": -13.664552024289586,
+              "gain": 2.739291230522685,
+              "share": 0.2869421582326305
+            },
+            "egyptian": {
+              "fixed_gain": -30.5501362735431,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 4.237442325955111
+        },
+        "LIVESTOCK": {
+          "n": 29,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -3.7288166686183484,
+              "gain": 6.64434389011569,
+              "share": 0.47365653395936447
+            },
+            "greek": {
+              "fixed_gain": -26.909440641333955,
+              "gain": 0.08524424507084448,
+              "share": 0.04887500520833565
+            },
+            "anatolian": {
+              "fixed_gain": -23.566328747767244,
+              "gain": 0.1870886689210371,
+              "share": 0.06755985802729458
+            },
+            "hurrian": {
+              "fixed_gain": -15.352948391318645,
+              "gain": 1.8689143541839575,
+              "share": 0.2428712474123288
+            },
+            "egyptian": {
+              "fixed_gain": -30.175100475573092,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 4.775429535931732
+        },
+        "OIL": {
+          "n": 21,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -6.9181533888531295,
+              "gain": 3.010108593027975,
+              "share": 0.3558596716484749
+            },
+            "greek": {
+              "fixed_gain": -17.7001813123822,
+              "gain": 0.3140814383069069,
+              "share": 0.10896485768742548
+            },
+            "anatolian": {
+              "fixed_gain": -12.605225476211626,
+              "gain": 0.9711803799253635,
+              "share": 0.19779734654246173
+            },
+            "hurrian": {
+              "fixed_gain": -3.1241861018923065,
+              "gain": 4.184335068361752,
+              "share": 0.44767167138088604
+            },
+            "egyptian": {
+              "fixed_gain": -17.0320690175496,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "hurrian",
+          "runner_up": "semitic",
+          "margin": 1.1742264753337768
+        },
+        "OLIVE": {
+          "n": 30,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -1.7844369122436117,
+              "gain": 7.028893148767574,
+              "share": 0.49992539771669364
+            },
+            "greek": {
+              "fixed_gain": -23.63560020127418,
+              "gain": 0.37659583320442575,
+              "share": 0.10554180747599784
+            },
+            "anatolian": {
+              "fixed_gain": -22.975522327979732,
+              "gain": 0.227029188772589,
+              "share": 0.07559345851432886
+            },
+            "hurrian": {
+              "fixed_gain": -13.593734288820224,
+              "gain": 2.759022343414638,
+              "share": 0.28840404640671824
+            },
+            "egyptian": {
+              "fixed_gain": -30.396567628231335,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 4.269870805352936
+        },
+        "PERSONNEL": {
+          "n": 30,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -5.961338085828816,
+              "gain": 5.270023962891656,
+              "share": 0.430396069288968
+            },
+            "greek": {
+              "fixed_gain": -25.424280998653956,
+              "gain": 0.3163581780938843,
+              "share": 0.09466567262820191
+            },
+            "anatolian": {
+              "fixed_gain": -23.26841499551785,
+              "gain": 0.22391571822082018,
+              "share": 0.07493374966868649
+            },
+            "hurrian": {
+              "fixed_gain": -13.388812556814242,
+              "gain": 2.8111584517818997,
+              "share": 0.2923932887792734
+            },
+            "egyptian": {
+              "fixed_gain": -28.89141870636758,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 2.4588655111097566
+        },
+        "VESSEL": {
+          "n": 27,
+          "scores": {
+            "semitic": {
+              "fixed_gain": -4.507637034834131,
+              "gain": 5.335042076037735,
+              "share": 0.4492128176162097
+            },
+            "greek": {
+              "fixed_gain": -26.311578018400073,
+              "gain": 7.065288777320891e-05,
+              "share": 0.001466506820371749
+            },
+            "anatolian": {
+              "fixed_gain": -23.14565286210085,
+              "gain": 0.21257504601328722,
+              "share": 0.07289246820902806
+            },
+            "hurrian": {
+              "fixed_gain": -13.942864206746727,
+              "gain": 1.913830784059648,
+              "share": 0.25124321805422645
+            },
+            "egyptian": {
+              "fixed_gain": -27.95516113375374,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 3.4212112919780866
+        },
+        "WINE": {
+          "n": 23,
+          "scores": {
+            "semitic": {
+              "fixed_gain": 3.3913889605335337,
+              "gain": 8.003621058767294,
+              "share": 0.6160723356305736
+            },
+            "greek": {
+              "fixed_gain": -15.759568894487435,
+              "gain": 0.39730284637479396,
+              "share": 0.1311498666097376
+            },
+            "anatolian": {
+              "fixed_gain": -21.261626761985095,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "hurrian": {
+              "fixed_gain": -9.556610970629125,
+              "gain": 1.765562783276515,
+              "share": 0.27465131284535726
+            },
+            "egyptian": {
+              "fixed_gain": -22.724762593150956,
+              "gain": 0.0,
+              "share": 0.0
+            }
+          },
+          "winner": "semitic",
+          "runner_up": "hurrian",
+          "margin": 6.238058275490779
+        }
+      },
+      "stable_at_3_nats": false,
+      "failed_drops": [
+        "GRAIN",
+        "OIL",
+        "PERSONNEL"
+      ]
+    }
+  },
+  "wine_signs": {
+    "sources": [
+      {
+        "record": "ZA15a",
+        "token_1based": 10,
+        "form": "ME-VIN",
+        "adjunct": "ME",
+        "sigla_document": "ZA 15a",
+        "sigla_position": 14,
+        "sigla_code": "A507",
+        "plate": "GORILA III p. 183, line 3"
+      },
+      {
+        "record": "ZA5a",
+        "token_1based": 3,
+        "form": "VIN-SU",
+        "adjunct": "SU",
+        "sigla_document": "ZA 5a",
+        "sigla_position": 3,
+        "sigla_code": "A593",
+        "plate": "GORILA III pp. 152–153, line 1"
+      }
+    ],
+    "basis": "adjacent signs, either order, one prediction per commodity and adjunct",
+    "omit_one": {
+      "ME-VIN": {
+        "n": 30,
+        "scores": {
+          "semitic": {
+            "fixed_gain": -3.955553494178737,
+            "gain": 6.543866212793178,
+            "share": 0.46884758066056154
+          },
+          "greek": {
+            "fixed_gain": -27.621021904403484,
+            "gain": 0.02463653250653831,
+            "share": 0.026986262502192937
+          },
+          "anatolian": {
+            "fixed_gain": -25.58436607824152,
+            "gain": 0.1328157634410298,
+            "share": 0.05508919868490214
+          },
+          "hurrian": {
+            "fixed_gain": -11.46239581719084,
+            "gain": 3.0471865894038936,
+            "share": 0.313251129825299
+          },
+          "egyptian": {
+            "fixed_gain": -28.655226760863304,
+            "gain": 0.0,
+            "share": 0.0
+          }
+        },
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "margin": 3.4966796233892845
+      },
+      "VIN-SU": {
+        "n": 30,
+        "scores": {
+          "semitic": {
+            "fixed_gain": -1.7509037902360332,
+            "gain": 7.031705781762935,
+            "share": 0.5001571825183738
+          },
+          "greek": {
+            "fixed_gain": -23.389799741934645,
+            "gain": 0.3794886808934283,
+            "share": 0.10606975939035312
+          },
+          "anatolian": {
+            "fixed_gain": -22.743292547616125,
+            "gain": 0.22894444094837918,
+            "share": 0.07599928003934397
+          },
+          "hurrian": {
+            "fixed_gain": -15.580397623513518,
+            "gain": 1.8180399037650838,
+            "share": 0.23827705151816148
+          },
+          "egyptian": {
+            "fixed_gain": -30.489905105176106,
+            "gain": 0.0,
+            "share": 0.0
+          }
+        },
+        "winner": "semitic",
+        "runner_up": "hurrian",
+        "margin": 5.213665877997851
+      }
+    },
+    "added_log_probabilities": {
+      "ME-VIN": {
+        "semitic": -4.2806671448470475,
+        "greek": -2.2677927792898247,
+        "anatolian": -3.643500748092081,
+        "hurrian": -6.288989480565969,
+        "egyptian": -5.9805037168551065
+      },
+      "VIN-SU": {
+        "semitic": -6.4853168487897515,
+        "greek": -6.499014941758661,
+        "anatolian": -6.484574278717476,
+        "hurrian": -2.1709876742432916,
+        "egyptian": -4.145825372542304
+      }
+    }
+  }
+}

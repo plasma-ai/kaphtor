@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_re_ku_tu_ru_wo
 title: "a-re-ku-tu-ru-wo"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Αλεκτρών, ἀλεκτρών). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Alektruōn. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-re-ku-tu-ru-wo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-re-ku-tu-ru-wo
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Αλεκτρών, ἀλεκτρών, ἀλέξω, Ἀλεκτρύων) · `𐀀𐀩𐀓𐀶𐀬𐀺`.
+**Alektruōn (Ἀλεκτρύων)** · Man's name · `𐀀𐀩𐀓𐀶𐀬𐀺`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Αλεκτρών, ἀλεκτρών, ἀλέ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Αλεκτρών, ἀλεκτρών, ἀλέξω, Ἀλεκτρύων |
 | Consonantal skeleton | `r-k-t-r-w` |
+| Root or stratum | Greek ἀλεκτρυών 'cock' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+A Follower at Pylos, son of Eteokles (PY An 654). The name is in Iliad 17.602.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 934 |
 | Nakassis 2013 | #85, p. 211, certain |
 | Ventris & Chadwick 1956 | p. 416, Appendix II: Index of Personal Names |
+| Literature | DMic I 99; Killen 2024, 934 |
 
 <!-- END kaphtor:record -->

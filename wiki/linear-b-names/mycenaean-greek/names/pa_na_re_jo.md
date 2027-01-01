@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pa_na_re_jo
 title: "pa-na-re-jo"
-desc: "Linear B male personal name at Knossos, Pylos (Unhedged Greek: Πανάρης, Παν). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos, Pylos: Panareios. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pa-na-re-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pa-na-re-jo
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Πανάρης, Παν, άριος) · `𐀞𐀙𐀩𐀍`.
+**Panareios** · Man's name · `𐀞𐀙𐀩𐀍`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Πανάρης, Παν, άριος) · `𐀞
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Πανάρης, Παν, άριος |
 | Consonantal skeleton | `p-n-r-y` |
+| Root or stratum | The Greek name Πανάρης + -ios |
+
+## Note
+
+Men at Knossos (KN As 1516, As 1517) and Pylos. Ventris and Chadwick compare Πανάρης, the name of a Cretan.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #588, p. 331, certain |
 | Ventris & Chadwick 1956 | p. 422, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 77; DMic Supl. 261; Killen 2024, 1003; Ventris and Chadwick 1956, 422 |
 
 <!-- END kaphtor:record -->

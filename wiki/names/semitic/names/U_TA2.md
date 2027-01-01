@@ -8,7 +8,7 @@ form: "U-TA₂"
 reading: "ʿŪta"
 attestations: ["HT103"]
 created: 2026-11-12T01:34:58Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # U-TA₂
@@ -50,7 +50,8 @@ HT 103, heading the fig entry. Heb. ʿÛtay, a short name of the root ʿwt to he
 | Language | Comparison |
 |---|---|
 | Hebrew | ʿÛtay (עוּתַי) PN, short form (Ezra 8:14; 1 Chr 9:4; HALOT 804) |
-| Aramaic | ʿwt = Heb. ʿwš 'to help'; Nabataean PN ʿwtw (HALOT 804) |
+| Aramaic | ʿwt = Heb. ʿwš 'to help' (HALOT 804) |
+| Nabataean | ʿwtw, a personal name (HALOT 804) |
 | Akkadian | ᵐu₂-ta-a PN, Neo-Assyrian (SAA 6 277) |
 
 ## Attestations

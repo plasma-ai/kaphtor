@@ -10,7 +10,7 @@ sign_number: "AB69"
 status: "conventional"
 value: "tu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T05:01:03Z
+updated: 2027-01-02T15:36:42Z
 ---
 
 # TU
@@ -70,7 +70,7 @@ updated: 2026-12-08T05:01:03Z
 | [[wiki/linear-a/words/D/DA_NA_TU\|DA-NA-TU]] | dānatu | SPECULATIVE |
 | [[wiki/linear-a/words/D/DA_TU\|DA-TU]] | ḏātu | SPECULATIVE |
 | [[wiki/linear-a/words/J/JA_DI_KI_TU\|JA-DI-KI-TU]] | yā Diqqitu | PROBABLE |
-| [[wiki/linear-a/words/J/JA_SU_MA_TU\|JA-SU-MA-TU]] | yā Šumāt | CANDIDATE |
+| [[wiki/linear-a/words/J/JA_SU_MA_TU\|JA-SU-MA-TU]] | yā Šumātu | CANDIDATE |
 | [[wiki/linear-a/words/K/KU_PA3_NA_TU\|KU-PA₃-NA-TU]] | Kubānatu | CANDIDATE |
 | [[wiki/linear-a/words/K/KU_TU_KO_RE\|KU-TU-KO-RE]] | Kutukkore | SPECULATIVE |
 | [[wiki/linear-a/words/M/MI_TU\|MI-TU]] | mītu | SPECULATIVE |
@@ -80,11 +80,11 @@ updated: 2026-12-08T05:01:03Z
 | [[wiki/linear-a/words/Q/QE_TU\|QE-TU]] | qaṭun | SPECULATIVE |
 | [[wiki/linear-a/words/Q/QE_TU_NE\|QE-TU-NE]] | qaṭunē | SPECULATIVE |
 | [[wiki/linear-a/words/R/RA_NA_TU_SU\|RA-NA-TU-SU]] | Rannatušu | SPECULATIVE |
-| [[wiki/linear-a/words/S/SE_KU_TU\|SE-KU-TU]] | Šakūtu | SPECULATIVE |
-| [[wiki/linear-a/words/S/SI_TE_TU\|SI-TE-TU]] | šetātu | SPECULATIVE |
+| [[wiki/linear-a/words/S/SE_KU_TU\|SE-KU-TU]] | Ẓil-Gudu | SPECULATIVE |
+| [[wiki/linear-a/words/S/SI_TE_TU\|SI-TE-TU]] | siti(l)tu | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_TU\|SI-TU]] | šītu | CANDIDATE |
 | [[wiki/linear-a/words/S/SI_TU_RA2\|SI-TU-RA₂]] | šitla | SPECULATIVE |
-| [[wiki/linear-a/words/T/TE_TU\|TE-TU]] | Tetu | SPECULATIVE |
+| [[wiki/linear-a/words/T/TE_TU\|TE-TU]] | Tetu | CANDIDATE |
 | [[wiki/linear-a/words/T/TU\|TU]] | ṯawr | CANDIDATE |
 | [[wiki/linear-a/words/T/TU_star21F_RI_NA\|TU-\*21F-RI-NA]] | ṭuhārīna | PROBABLE |
 | [[wiki/linear-a/words/T/TU_JU_MA\|TU-JU-MA]] | Tuʿluma | SPECULATIVE |

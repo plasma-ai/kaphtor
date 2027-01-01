@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʿatīq+are"
 attestations: ["HT4"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:37Z
 ---
 
 # *306-TI-KA-A-RE
@@ -41,7 +41,7 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-HT 4: heads a short allocation list (DU-RI-TE 2, PA-RE, TA-PI-SI-DI 1). With \*306 = ʿa, NWS √ʿ-t-q 'be old, noble' (Heb. ʿātīq, Arab. ʿatīq), with -A-RE a nominal suffix. Rival: Sabaic ʿtkr 'become fertile (of land)' (Beeston et al. 1982, 14; Ry 522/2), a t-infix stem of √ʿ-k-r, which covers the whole sequence, ʿa-ti-ka-(a)-re for ʿ-t-k-r, and suits a heading over an allocation list. The ʿ-t-q reading does not account for -RE, though it has the broader NWS pedigree. Davis supplies an account: final -re is 'likely to denote the presence of' a Minoan affix (2026b, 204, Hypothesis 23). Weak point: \*306 = ʿa is a proposed value, which \*306-TU ʿAttu (HT 9a, HT 9b, HT 119, HT 122a) and \*306+MI ʿAmmī (HT 115b) also carry. See A-TI-KA.
+HT 4: heads a short allocation list (DU-RI-TE 2, PA-RE, TA-PI-SI-DI 1). With \*306 = ʿa, NWS √ʿ-t-q 'be old, noble' (Heb. ʿātīq, Arab. ʿatīq) and Ebla a-ti-gu /ʿatiq/ 'ancient' (Catagnoti 2012, 192), with -A-RE a nominal suffix. Rival: Sabaic ʿtkr 'become fertile (of land)' (Beeston et al. 1982, 14; Ry 522/2), a t-infix stem of √ʿ-k-r, which covers the whole sequence, ʿa-ti-ka-(a)-re for ʿ-t-k-r, and suits a heading over an allocation list. The ʿ-t-q reading does not account for -RE, though it has the broader NWS pedigree. Davis supplies an account: final -re is 'likely to denote the presence of' a Minoan affix (2026b, 204, Hypothesis 23). Weak point: \*306 = ʿa is a proposed value, which \*306-TU ʿAttu (HT 9a, HT 9b, HT 119, HT 122a) and \*306+MI ʿAmmī (HT 115b) also carry. See A-TI-KA.
 
 ### Cognates
 
@@ -49,11 +49,10 @@ HT 4: heads a short allocation list (DU-RI-TE 2, PA-RE, TA-PI-SI-DI 1). With \*3
 |---|---|
 | Hebrew | \*ʿattîq 'old, ancient', wəhaddəbārîm ʿattîqîm 'and the records are ancient' (1 Chr 4:22; HALOT 903) |
 | Arabic | ʿatīq 'old; excellent, generous' (Lane 1947) |
-| Sabaic | ʿtkr 'become fertile (land)', Ry 522/2 (Beeston 14), the rival |
 
 ### Source
 
-di Mino
+di Mino; Catagnoti 2012
 
 ## Attestations
 

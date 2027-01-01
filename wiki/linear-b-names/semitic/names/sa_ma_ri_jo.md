@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-26T04:17:13Z
-updated: 2026-12-26T04:17:13Z
+updated: 2027-01-01T19:33:56Z
 ---
 
 # sa-ma-ri-jo
@@ -48,7 +48,7 @@ A shepherd at Knossos, and a name on a saffron tablet. Compare Amorite names wit
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Aegean | sa-ma-ra | candidate | PY Ma 378.1, DAMOS 4736. KN Da 1147, DAMOS 1053. DMic II 277 n. 2 | DMic following Landau and Ruijgh | An attested Pylian place name supplies a base for a Mycenaean ethnic in -i-jo. The form alone cannot locate the Knossian bearer’s birthplace. |
+| Linear B | sa-ma-ra | candidate | PY Ma 378.1, DAMOS 4736. KN Da 1147, DAMOS 1053. DMic II 277 n. 2 | DMic following Landau and Ruijgh | An attested Pylian place name supplies a base for a Mycenaean ethnic in -i-jo. The form alone cannot locate the Knossian bearer’s birthplace. |
 | Semitic? | Samarios | speculative | Stella, Civiltà 207 n. 39 as reported in DMic II 277 n. 2 | Stella via DMic | A Semitic ethnic, with no Bronze Age donor in the cited notice. Milani compares Samaria, with an origin in Asia Minor. |
 | Mycenaean Greek context | su-ma-ri-jo | held | KN Np(2) 857, DAMOS 790 versus CoMIK I 345, LiBER 75 and Killen 2024 p. 1029 | di Mino (corpus evaluation) | DAMOS reads su- where the other editions read sa-. Both readings are of one object. KN Da 1147 independently secures sa-ma-ri-jo. |
 

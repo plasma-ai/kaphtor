@@ -3,7 +3,7 @@ name: wiki/names/aegean/roots
 title: "Aegean roots"
 desc: "The roots under the Aegean names, each with the names it carries."
 created: 2026-11-24T16:33:49Z
-updated: 2026-11-24T16:36:59Z
+updated: 2027-01-02T04:52:46Z
 ---
 
 # Aegean roots

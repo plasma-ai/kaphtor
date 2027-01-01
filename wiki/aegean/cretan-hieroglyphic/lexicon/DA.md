@@ -12,7 +12,7 @@ reading: "dabḥ"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T21:48:15Z
-updated: 2026-12-23T21:48:15Z
+updated: 2026-12-31T18:37:17Z
 ---
 
 # DA* (089)
@@ -56,6 +56,6 @@ updated: 2026-12-23T21:48:15Z
 
 ## Notes
 
-Face b of the Knossos bar CHIC_065, 089 alone before one calf, \*152 (HM 1294+1300; CHIC 1996, 119). Face c counts a second calf without the sign, as face b counts oil \*161 once with a before it and once bare, so da marks one calf off from the other. Later Knossos scribes shortened a word the same way: on KN C 394 sa stands before a ram and a goat, for sa-pa-ka-te-ri-ja, 'sacrificial' (Hiller 2011, 176). The picture suits the word. Mesopotamian scribes wrote 'slaughterer, butcher' with the knife sign, LÚ.GÍR.LÁ (CAD Ṭ 6), and in the Middle Kingdom tale of the Shipwrecked Sailor sfṯ, 'to slaughter' (Wb 3, 443), said of cattle, has the knife T30. Wine, bread and fish on the other faces suit a sacrificial meal, and the royal sacrifices at Ugarit used two hundred jars of wine (KTU 4.213:24; DULAT 260). Ugaritic has the d of da, Hebrew and the Emar texts z. The word is cut to one sign and stands once, and CHIC asks whether 089 is written over an erasure.
+Face b of the Knossos bar CHIC_065, 089 alone before one calf, \*152 (HM 1294+1300; CHIC 1996, 119). Face c counts a second calf without the sign, as face b counts perfumed oil \*161 once with a before it and once bare, so da marks one calf off from the other. Later Knossos scribes shortened a word the same way: on KN C 394 sa stands before a ram and a goat, for sa-pa-ka-te-ri-ja, 'sacrificial' (Hiller 2011, 176). The picture suits the word. Mesopotamian scribes wrote 'slaughterer, butcher' with the knife sign, LÚ.GÍR.LÁ (CAD Ṭ 6), and in the Middle Kingdom tale of the Shipwrecked Sailor sfṯ, 'to slaughter' (Wb 3, 443), said of cattle, has the knife T30. Wine, bread and fish on the other faces suit a sacrificial meal, and the royal sacrifices at Ugarit used two hundred jars of wine (KTU 4.213:24; DULAT 260). Ugaritic has the d of da, Hebrew and the Emar texts z. The word is cut to one sign and stands once, and CHIC asks whether 089 is written over an erasure.
 
 <!-- END kaphtor:record -->

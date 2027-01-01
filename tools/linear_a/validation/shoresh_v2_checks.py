@@ -34,6 +34,7 @@ from ...core.shoresh_v2 import (
     PROV_ABJAD,
     GoldSetViolationError,
     ShoreshV2,
+    SignAtom,
     UnmappedSignError,
     generate_null_t,
     load_cv_spaces,
@@ -57,6 +58,15 @@ def ks_uniform_stat(ps: list[float]) -> tuple[float, float]:
         return d, 1.0
     p = 2.0 * sum(((-1) ** (k - 1)) * math.exp(-2.0 * (k * lam) ** 2) for k in range(1, 30))
     return round(d, 5), round(max(0.0, min(1.0, p)), 5)
+
+
+def _is_gold(eng: ShoreshV2, atoms: tuple[SignAtom, ...]) -> bool:
+    """True when the engine's gold guard refuses this sign sequence."""
+    try:
+        eng._check_gold_atoms(atoms, gold_run=False)
+    except GoldSetViolationError:
+        return True
+    return False
 
 
 def run_a8(args: argparse.Namespace) -> dict[str, Any]:
@@ -84,7 +94,7 @@ def run_a8(args: argparse.Namespace) -> dict[str, Any]:
         margin_ps: list[float] = []
 
         for idx, w_atoms in enumerate(test_draws):
-            if eng._is_gold_atoms(w_atoms):
+            if _is_gold(eng, w_atoms):
                 continue
             w_str = "-".join(a.canonical for a in w_atoms)
             ref_draws, _ = generate_null_t(w_atoms, eng.pos_model, args.n_null, args.seed + L * 10000 + idx, w_str)
@@ -94,7 +104,7 @@ def run_a8(args: argparse.Namespace) -> dict[str, Any]:
             ref_fams: dict[str, list[float]] = {f: [] for f in FAMILIES}
             ref_margins: list[float] = []
             for d_atoms in ref_draws:
-                if eng._is_gold_atoms(d_atoms):
+                if _is_gold(eng, d_atoms):
                     continue
                 ds = {f: eng._family_info_bits_unchecked(f, d_atoms) for f in FAMILIES}
                 for f in FAMILIES:

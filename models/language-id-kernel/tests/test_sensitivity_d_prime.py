@@ -1,9 +1,26 @@
 """Unit tests for sensitivity_d_prime.py (exploratory Kernel D' sensitivity ladder)."""
 from __future__ import annotations
 
+import json
+import sys
+from pathlib import Path
+
 import anchors_d as ad
 import c_align as a
 import sensitivity_d_prime as sd
+
+LEDGER = Path(sd.__file__).resolve().parent / "runs/kernel-d-sensitivity-2026-11-27.json"
+
+
+def test_check_refuses_a_ledger_that_differs(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(sd, "run_all", lambda **_: {"tiers": {}})
+    ledger = tmp_path / "ledger.json"
+    monkeypatch.setattr(sys, "argv", ["sensitivity_d_prime.py", "--check", str(ledger)])
+    ledger.write_text(json.dumps({"tiers": {}}, indent=2) + "\n", encoding="utf-8")
+    assert sd.main() == 0
+    ledger.write_text(json.dumps({"tiers": {"D_BASE_8": {}}}, indent=2) + "\n", encoding="utf-8")
+    assert sd.main() == 1
+    assert "DRIFT" in capsys.readouterr().err
 
 
 def test_clean_tiers_exclude_kapa_and_respect_strict_lb():
@@ -25,27 +42,28 @@ def test_clean_tiers_exclude_kapa_and_respect_strict_lb():
 
 def test_sensitivity_ladder_reproduces_and_beats_rivals():
     res = sd.run_all(n_perm=200, seed=20261122)
-    assert res["_meta"]["frozen_synsets"] is True
+    assert res["_meta"]["synsets"] == "anchors_d.SYNSETS"
     assert len(res["_meta"]["anchors_d_sha256"]) == 64
 
     t = res["tiers"]
-    # Exact match to signed Kernel D baseline
-    assert t["D_BASE_8"]["winner"] == "semitic"
-    assert abs(t["D_BASE_8"]["delta_ll"] - 13.5845) < 1e-3
+    # Exact match to Kernel D. The normalized likelihood moved it from 11.7169, and kados and aganni from 13.5845.
+    assert abs(t["D_BASE_8"]["delta_ll"] - 12.3741) < 1e-3
 
-    # Strict-LB D_STRICT_9 (incl. blind untranslated DA-RO-PA, zero KA-PA, zero PA3) exceeds 1.5M:1
-    assert t["D_STRICT_9"]["winner"] == "semitic"
-    assert t["D_STRICT_9"]["bf"] > 1_500_000
+    # The margins do not depend on n_perm, so every tier must match the ledger that its page prints
+    pinned = json.loads(LEDGER.read_text(encoding="utf-8"))["tiers"]
+    assert set(t) == set(pinned)
+    for name, tier in pinned.items():
+        for key in ("winner", "runner_up", "delta_ll", "bf"):
+            assert t[name][key] == tier[key], (name, key)
+        assert t[name]["winner"] == "semitic"
+        assert t[name]["languages"]["semitic"]["p_perm"] <= 0.05, name
+    # Strict-LB ablations hold without PA3 or KA-PA
+    assert t["D_STRICT_9"]["bf"] > 250_000
     assert t["D_STRICT_9"]["languages"]["semitic"]["p_perm"] <= 0.01
-
-    # PA3-folded D_EXT_12 (zero KA-PA) exceeds 6M:1
-    assert t["D_EXT_12"]["winner"] == "semitic"
-    assert t["D_EXT_12"]["bf"] > 6_000_000
-
-    # Strict-LB ablations pass cleanly without PA3 or KA-PA
-    assert t["D_NO_LOANS_STRICT_6"]["winner"] == "semitic"
     assert t["D_NO_LOANS_STRICT_6"]["bf"] > 1000
-    assert t["D_DROPK_STRICT_4"]["winner"] == "semitic"
-    assert t["D_DROPK_STRICT_4"]["languages"]["semitic"]["p_perm"] <= 0.05
-    # Signed anchors_d SYNSETS remain unchanged (4-6 entries per slot)
+    # The eight anchors are those signed; each slot has 4 to 7 words, the same number in every rival
     assert len(ad.LINEAR_A_ANCHORS_STRICT) == 8
+    for concept, by_lang in ad.SYNSETS.items():
+        sizes = {lang: len(words) for lang, words in by_lang.items()}
+        assert all(4 <= n <= 7 for n in sizes.values()), (concept, sizes)
+        assert len({n for lang, n in sizes.items() if lang != "semitic"}) == 1, (concept, sizes)

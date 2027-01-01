@@ -12,7 +12,7 @@ confidence_score: 0.75
 reading: "minūt"
 attestations: ["HT106", "HT86a", "HT95a", "HT95b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:29Z
 ---
 
 # MI-NU-TE
@@ -48,9 +48,8 @@ HT 86a under A-DU and HT 95a–b list MI-NU-TE after DA-ME in grain allocations 
 | Language | Comparison |
 |---|---|
 | Akkadian | minūtu 'amount, number; contingent; standard of coinage' (CAD M/2 98); minûtu, cross-reference to manûtu (CAD M/2 99); manû 'count' |
-| Ugaritic | mnt 'portion, ration' and 'enumeration, list' (GlOS 2, 45) |
 | Hebrew | mānāh 'count, number, allot' and derivatives |
-| Arabic | Manāt, a remote divine-name comparison from the same apportioning semantic field |
+| Ugaritic | mnt 'portion, ration' and 'enumeration, list' (GlOS 2, 45) |
 
 ### Source
 

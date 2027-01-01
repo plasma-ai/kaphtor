@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/SITIA/CHIC_290
 title: "CHIC_290—Four-sided prism #290"
-desc: "Cretan Hieroglyphic inscription CHIC_290 (Prisme à 4 faces (S)), Sitia (provenance uncertain), MR I."
+desc: "Cretan Hieroglyphic inscription CHIC_290 (Prisme à 4 faces (S)), Sitia (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "sitia"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_290"
 site: "Sitia (provenance uncertain)"
-period: "MR I"
+period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-30T15:25:41Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_290—Four-sided prism #290
@@ -32,7 +32,6 @@ updated: 2026-12-30T15:25:41Z
 | Material | Jaspe vert |
 | Site | Sitia (provenance uncertain) |
 | Site code | SITIA (?) |
-| Date | MR I |
 | Museum | NMA 9975 |
 | CMS reference | CMS I, Suppl., 73 |
 | Edition / page ref | CMS I, Suppl., 73. |

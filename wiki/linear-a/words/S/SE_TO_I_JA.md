@@ -12,7 +12,7 @@ confidence_score: 0.65
 reading: "Ṣētiya"
 attestations: ["PRZa1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:33Z
 ---
 
 # SE-TO-I-JA
@@ -47,7 +47,8 @@ PR Za 1, formula slot 2, the site-specific slot (cf. TU-RU-SA at Kophinas, O-SU-
 
 | Language | Comparison |
 |---|---|
-| Akkadian | ṣītum 'sunrise, east', also ṣīt šamšim (Huehnergard 1997, glossary), written ṣi-it šam-ši (CAD Ṣ 215); ṣītān 'at sunrise' (ORACC CAMS/GKAB); Ebla balri ṣīt šamši 'on the east bank' (EDA I, P0477) |
+| Akkadian | ṣītum 'sunrise, east', also ṣīt šamšim (Huehnergard 1997, glossary), written ṣi-it šam-ši (CAD Ṣ 215); ṣītān 'at sunrise' (ORACC CAMS/GKAB) |
+| Eblaite | balri ṣīt šamši 'on the east bank' (EDA I, P0477) |
 | Hebrew | ṣēʾt (צֵאת) 'going out', kə-ṣēʾt ha-šemeš (Judg 5:31); gentilic of 'east': haq-Qadmōnî (Gen 15:19), hay-yām haq-qadmônî 'the eastern sea' (Ezek 47:18) |
 | Ugaritic | yṣả 'go out, appear' (DULAT 969) |
 

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/K/KU_PA_ZU
 title: "KU-PA-ZU"
-desc: "Kapizzi: Kapizzi (Hurrian personal name), 'kapizzi-jewel'. Lexicon, SPECULATIVE (tier 1)."
+desc: "Kubazu: personal name, as Ebla gú-ba-zú. Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "hapax", "personal_name"]
 kind: "word"
 form: "KU-PA-ZU"
@@ -10,9 +10,9 @@ attestations: ["KH5"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "Kapizzi"
+reading: "Kubazu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:36:44Z
 ---
 
 # KU-PA-ZU
@@ -31,27 +31,25 @@ updated: 2026-10-24T16:17:50Z
 
 | Field | Value |
 |---|---|
-| Reading | Kapizzi |
-| Meaning | Kapizzi (Hurrian personal name), 'kapizzi-jewel' |
-| Language layer | Hurrian |
+| Reading | Kubazu |
+| Meaning | personal name, as Ebla gú-ba-zú |
+| Language layer | Unknown |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |
 
 ### Note
 
-KH 5 .3 KU-PA-ZU, after WI-NA-DU · \*301-NA ·, before a cyperus entry on .4 (GORILA III 25). ZU = zu, as in RU-ZU-NA: the Ugarit name ka-bi-iz-zi, Hurrian kabizzi 'jewel' (Monti 2017, 346), KU-PA for ka-bi a vowel mismatch only. DULAT 424 sets ka-bi-iz-zi beside kbs 'fuller', which ZU cannot spell. Rival on ZU = ṯu: kupṯu 'headdress', Ug. kpṯ, Akk. kub/pšu (DULAT 448–449). One witness.
+KH 5 .3 KU-PA-ZU, after WI-NA-DU · \*301-NA ·, before a cyperus entry on .4 (GORILA III 25). ZU = zu, as in RU-ZU-NA. It matches sign for sign the Ebla name gú-ba-zú, a man named with the town Kakmium (ARET 15, 48 r. 11:11), and the town gú-ba-zú^ki (ARET 15, 13 r. 4:4); the meaning of the name is unknown. Rivals: Hurrian Kapizzi 'kapizzi-jewel', ka-bi-iz-zi at Ugarit (Monti 2017, 346; Kinlaw 1967, 71); on ZU = ṯu, kupṯu 'headdress', Ug. kpṯ (DULAT 448–449). One witness.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Hurrian | Kapizza, ka-bi-iz-za 'Like the kapizzi-jewel', and Kapizz(i)-atal, Šubat-Enlil (Monti 2017, 345–346) |
-| Ugarit | Kapizzi, ¹ka-bi-iz-zi, RS 16.257 III 39 (Kinlaw 1967, 71) |
-| Ugaritic | kpṯ, Akkadian kub/pšu 'headdress' (DULAT 448–449) |
+| Eblaite | gú-ba-zú, PN, with Kakmium (ARET 15, 48 r. 11:11); the town gú-ba-zú^ki (ARET 15, 13 r. 4:4), gú-ba-zu^ki (ARET 4, 12 v. 4:12) |
 
 ### Source
 
-di Mino; Monti 2017; Kinlaw 1967
+di Mino; ARET 4; ARET 15; Monti 2017; Kinlaw 1967; DULAT
 
 ## Attestations
 
@@ -63,14 +61,14 @@ di Mino; Monti 2017; Kinlaw 1967
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/KH/KH/KH5\|KH5]] | Kapizzi | Kapizzi (personal name); cyperus 3\[ with a fraction | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/KH/KH/KH5\|KH5]] | Kubazu | Kubazu (personal name); cyperus 3\[ with a fraction | SPECULATIVE |
 
 ## Onomasticon
 
 | Field | Value |
 |---|---|
 | Type | personal name (SPECULATIVE) |
-| Affiliation | hurrian (SPECULATIVE) |
+| Affiliation | unknown (SPECULATIVE) |
 | Evidence | lexicon_reading |
 | Entry | manual |
 | Occurrences | 1 in 1 documents |
@@ -79,6 +77,6 @@ di Mino; Monti 2017; Kinlaw 1967
 
 ### Note
 
-Kapizzi: the Ugarit name ka-bi-iz-zi (Kinlaw 1967, 71), Hurrian kabizzi 'jewel' (Kapizza, Monti 2017, 346), before a cyperus entry on KH 5. Rival: kupṯu 'headdress', Ug. kpṯ (DULAT 448–449).
+Before a cyperus entry on KH 5: the Ebla name gú-ba-zú, a man named with the town Kakmium (ARET 15, 48 r. 11:11), sign for sign, its meaning unknown. Rivals: Hurrian Kapizzi 'kapizzi-jewel', ka-bi-iz-zi at Ugarit (Kinlaw 1967, 71; Monti 2017, 346); kupṯu 'headdress', Ug. kpṯ (DULAT 448–449).
 
 <!-- END kaphtor:record -->

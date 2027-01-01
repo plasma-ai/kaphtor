@@ -8,7 +8,7 @@ form: "WI-NA-DU"
 reading: "Winadu"
 attestations: ["KH5"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T15:42:19Z
 ---
 
 # WI-NA-DU
@@ -67,6 +67,6 @@ Read words on the same documents.
 | Word | Reading | Meaning |
 |---|---|---|
 | [[wiki/names/semitic/names/A_RA_U_DA\|A-RA-U-DA]] | ʾArwada | Arwad (island city of the Phoenician coast), the home of the man named before it |
-| [[wiki/names/hurrian/names/KU_PA_ZU\|KU-PA-ZU]] | Kapizzi | Kapizzi (Hurrian personal name), 'kapizzi-jewel' |
+| [[wiki/names/language-unknown/names/KU_PA_ZU\|KU-PA-ZU]] | Kubazu | personal name, as Ebla gú-ba-zú |
 
 <!-- END kaphtor:record -->

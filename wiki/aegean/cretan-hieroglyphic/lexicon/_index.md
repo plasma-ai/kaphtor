@@ -1,8 +1,8 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon
-desc: "All 306 tiered Cretan Hieroglyphic lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), each cross-linked to component CH sign pages, CHIC/post-CHIC inscriptions, primary ANE sources, symmetric rivals, and verified Linear A parallels."
+desc: "All 309 tiered Cretan Hieroglyphic lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), each cross-linked to component CH sign pages, CHIC/post-CHIC inscriptions, primary ANE sources, symmetric rivals, and verified Linear A parallels."
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-30T18:37:33Z
+updated: 2026-12-31T18:10:22Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/lexicon
@@ -11,9 +11,15 @@ updated: 2026-12-30T18:37:33Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/153|153]]: Cretan Hieroglyphic word *153 [*153], Tier 1 SPECULATIVE: wheat.
 
+[[wiki/aegean/cretan-hieroglyphic/lexicon/154|154]]: Cretan Hieroglyphic word *154 [*154], Tier 2 CANDIDATE: olives.
+
 [[wiki/aegean/cretan-hieroglyphic/lexicon/156|156]]: Cretan Hieroglyphic word *156 [*156], Tier 1 SPECULATIVE: wine.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/158|158]]: Cretan Hieroglyphic word *158 [*158], Tier 1 SPECULATIVE: olive oil.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/161|161]]: Cretan Hieroglyphic word *161 [*161], Tier 1 SPECULATIVE: perfumed oil, ointment.
+
+[[wiki/aegean/cretan-hieroglyphic/lexicon/163|163]]: Cretan Hieroglyphic word *163 [*163], Tier 1 SPECULATIVE: linen cloth.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/167|167]]: Cretan Hieroglyphic word *167 [*167], Tier 1 SPECULATIVE: fig cake.
 
@@ -147,11 +153,11 @@ updated: 2026-12-30T18:37:33Z
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_MU_TA|DU_MU_TA]]: Cretan Hieroglyphic word DU-MU*-TA* [056-044-060], Tier 1 SPECULATIVE: Dumātu (a town).
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA|DU_NA]]: Cretan Hieroglyphic word DU-NA* [056-070], Tier 1 SPECULATIVE: vat, storage vessel.
+[[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA|DU_NA]]: Cretan Hieroglyphic word DU-NA* [056-070], Tier 1 SPECULATIVE: fortified estate; strength.
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA_MI|DU_NA_MI]]: Cretan Hieroglyphic word DU-NA*-MI* [056-070-040], Tier 1 SPECULATIVE: He of Grace (personal name).
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA_NA|DU_NA_NA]]: Cretan Hieroglyphic word DU-NA*-NA* [056-070-070], Tier 1 SPECULATIVE: vats (plural of du-na*, with the bar's count of 12).
+[[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA_NA|DU_NA_NA]]: Cretan Hieroglyphic word DU-NA*-NA* [056-070-070], Tier 1 SPECULATIVE: estates (plural of du-na*, with the bar's count of 12).
 
 [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_RA_TU|DU_RA_TU]]: Cretan Hieroglyphic word DU-RA-TU* [056-013-058], Tier 1 SPECULATIVE: Duratu (personal name).
 

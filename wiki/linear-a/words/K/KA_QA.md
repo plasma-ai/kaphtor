@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.2
 reading: "Kakka"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T04:37:16Z
 ---
 
 # KA-QA
@@ -33,6 +33,7 @@ updated: 2026-12-08T14:15:03Z
 |---|---|
 | Reading | Kakka |
 | Meaning | Kakka (Hurrian woman's name) |
+| Root | kakk- (Hurrian name element) |
 | Language layer | Hurrian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |

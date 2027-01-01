@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_u_me_ta
 title: "e-u-me-ta"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Εὐμήτης, Εὐμήνης). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Eumētās. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-u-me-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-u-me-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Εὐμήτης, Εὐμήνης, εὐς, μῆτις) · `𐀁𐀄𐀕𐀲`.
+**Eumētās (Εὐμήτης)** · Man's name · `𐀁𐀄𐀕𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Εὐμήτης, Εὐμήνης, εὐς, �
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Εὐμήτης, Εὐμήνης, εὐς, μῆτις |
 | Consonantal skeleton | `m-t` |
+| Root or stratum | Greek εὖ 'well' + μῆτις 'counsel' |
+
+## Note
+
+A shepherd at Knossos (KN Dv 1388). DMic has the reading as unanimous.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. e-u-me-ta; Vol. I, p. 263 |
 | Killen 2024 | Glossary, p. 960 |
 | Ventris & Chadwick 1956 | p. 418, Appendix II: Index of Personal Names |
+| Literature | DMic I 263; Killen 2024, 960; Ventris and Chadwick 1956, 418 |
 
 <!-- END kaphtor:record -->

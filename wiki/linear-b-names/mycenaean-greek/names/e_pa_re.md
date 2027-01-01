@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_pa_re
 title: "e-pa-re"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ἐκάρης). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Eparēs. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-pa-re"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-pa-re
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἐκάρης) · `𐀁𐀞𐀩`.
+**Eparēs (\*Ἐπάρης)** · Man's name · `𐀁𐀞𐀩`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Ἐκάρης) · `𐀁𐀞𐀩`.
 | Gender | Male |
 | Linear B script | `𐀁𐀞𐀩` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἐκάρης |
 | Consonantal skeleton | `p-r` |
+| Root or stratum | Greek ἐπί, with a second part in dispute |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+A man at Pylos (PY An 723). DMic has the reading as generally accepted, Nakassis is uncertain, and Killen gives no Greek form.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. e-pa-re; Vol. I, p. 221 |
 | Killen 2024 | Glossary, p. 953 |
 | Nakassis 2013 | #216, p. 247, certain |
+| Literature | DMic I 221; Killen 2024, 953; Nakassis 2013, 247 |
 
 <!-- END kaphtor:record -->

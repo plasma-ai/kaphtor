@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "nīnūn"
 attestations: ["PLZf1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:30Z
 ---
 
 # NI-NU-NI
@@ -48,7 +48,6 @@ PL Zf 1, a silver pin: … TA-NU-NI-KI-NA · NI-NU-NI · \[?\]-I-\[?\]. NI-NU-NI
 | Language | Comparison |
 |---|---|
 | Hebrew | nîn ‘offspring, descendants’ (Gen 21:23; Isa 14:22; Job 18:19), the verb nyn ‘to produce shoots, get descendants’ (Ps 72:17; HALOT 696) |
-| Ugaritic | PN nn, syll. ni-in₄-na, etymology uncertain (DULAT 624; Kinlaw 1967, 87), the rival |
 
 ### Source
 

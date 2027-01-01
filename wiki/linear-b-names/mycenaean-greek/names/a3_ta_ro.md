@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a3_ta_ro
 title: "a3-ta-ro"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Αἴθαλος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Aithalos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a3-ta-ro"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a3-ta-ro
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Αἴθαλος) · `𐁁𐀲𐀫`.
+**Aithalos (Αἴθαλος)** · Man's name · `𐁁𐀲𐀫`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Αἴθαλος) · `𐁁𐀲𐀫`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Αἴθαλος |
 | Consonantal skeleton | `t-r` |
+| Root or stratum | Greek αἴθαλος 'soot' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 415).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #139, p. 224, certain |
 | Ventris & Chadwick 1956 | p. 414, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | Killen 2024, 940; Ventris and Chadwick 1956, 414 |
 
 <!-- END kaphtor:record -->

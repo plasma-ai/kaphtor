@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/PA_DE
 title: "PA-DE"
-desc: "Padī: personal name 'redeemer' (p-d-y); recipient of wine. Semitic, SPECULATIVE."
+desc: "Padī: personal name 'redeemer' (p-d-y); recipient of wine. Semitic, CANDIDATE."
 tags: ["names", "personal-name", "semitic"]
 kind: "name"
 form: "PA-DE"
 reading: "Padī"
 attestations: ["HT9a", "HT9b", "HT122a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T15:11:22Z
 ---
 
 # PA-DE
@@ -29,10 +29,10 @@ updated: 2026-11-11T23:39:03Z
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
 | Root | [[wiki/names/semitic/roots/p-d-y\|p-d-y]] |
 | Proto-Semitic | \*pVdVy- (#K0246) |
-| Reading's standing | SPECULATIVE |
-| Standing as a personal name | SPECULATIVE |
-| Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; Gordon 1966; DULAT; DMic II; RINAP 3; Pagan 1998; GlOS 2 |
+| Reading's standing | CANDIDATE |
+| Standing as a personal name | CANDIDATE |
+| Standing of the layer | CANDIDATE (lexicon_reading) |
+| Source | di Mino; Gordon 1966; DULAT; DMic II; RINAP 3; Pagan 1998; EbDA; GlOS 2 |
 
 ## Note
 
@@ -46,7 +46,7 @@ Gordon direct match. Part of consistent HT work gang alongside DI-NA-U (Dīnāyu
 
 | Language | Comparison |
 |---|---|
-| Eblaite | ba-ti pādī 'ransomer', ba-ti-a (Pagan 1998, rows 1132–1133) |
+| Eblaite | ba-ti pādī 'ransomer', ba-ti-a, PN (Pagan 1998, rows 1132–1133; GlOS 2, 123), ba-ti in eight texts (EbDA) |
 | Ugaritic | pdy (II), a name, syll. pa-di/dì-ya, etym. unc. (DULAT 653); pādiy 'redeemer, ransomer' (GlOS 2, 123) |
 | Amorite | japdī 'redeem' (Gelb AS 21, 28) |
 

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/te_qa_jo_i
 title: "te-qa-jo-i"
-desc: "Linear B ethnonym at Thebes (Unhedged Greek: Θηγ, Θηβα). Mycenaean Greek."
+desc: "Linear B ethnonym at Thebes: Thēgʷaioihi, 'for the Thebans'. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "ethnonym"]
 kind: "lb_name"
 form: "te-qa-jo-i"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # te-qa-jo-i
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Ethnonym (Unhedged Greek: Θηγ, Θηβα, παρὰ, λεύφι).
+**Thēgʷaioihi, 'for the Thebans'** · Men of Thebes
 
 | Field | Value |
 |---|---|
@@ -32,6 +32,11 @@ Ethnonym (Unhedged Greek: Θηγ, Θηβα, παρὰ, λεύφι).
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Θηγ, Θηβα, παρὰ, λεύφι, Θῆβαίος |
 | Consonantal skeleton | `t-q-y` |
+| Root or stratum | Place name Θῆβαι + Greek ethnic suffix -aios, dative plural |
+
+## Note
+
+On two tablets at Thebes (TH Gp 178, Uq 434).
 
 ## Attestations (DAMOS)
 
@@ -52,5 +57,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic Supl. 2020 | s.v. te-qa-jo-i; p. 354; addition |
 | Killen 2024 | Glossary, p. 1037 |
+| Literature | DMic Supl. 354; Killen 2024, 1037 |
 
 <!-- END kaphtor:record -->

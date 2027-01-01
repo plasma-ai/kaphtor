@@ -79,7 +79,7 @@
         },
         {
           "entry": "*314=ḤA",
-          "evidence": "ḤA yields readings for all four words: *314-TA-MA ḥatam 'seal' (PH Wc 38), KA-*314-SI kaḥsi 'chair' (PH Wc 37; Egyptian group writing ka-ḥ-si), RA-*314-RA Raḥal 'Ewe' (HT Wc 3006) and DU-*314-RE ḏū har 'the One of the mountain' (KO Za 1). Under the rival, bu as a variant of PU₂ (DU-*314-RE in the slot of DU-PU₂-RE), RA-*314-RA has no reading; *314 is three wavy strokes on KO Za 1 and at Phaistos, PU₂ three crossed prongs; the two signs share no document"
+          "evidence": "ḤA yields readings for all four words: *314-TA-MA ḥatam 'seal' (PH Wc 38), KA-*314-SI kaḥsi 'chair' (PH Wc 37; Egyptian group writing ka-ḥ-si), RA-*314-RA Raḥal 'Ewe' (HT Wc 3006) and DU-*314-RE ḏū har 'the One of the mountain' (KO Za 1). Under the rival, bu as a variant of PU₂ (DU-*314-RE in the slot of DU-PU₂-RE), RA-*314-RA compares with the Ugaritic man's name rbỉl (DULAT 718); the strokes of *314 are wavy and uncrossed, as in Cretan Hieroglyphic 071, those of PU₂ crossed; the two signs share no document"
         },
         {
           "entry": "*118=ṬA",
@@ -272,6 +272,11 @@
   },
   "signs": {
     "A": {
+      "first_attestation": {
+        "record": "PH14b",
+        "period": "MM IIB",
+        "earlier_possible": "SAMWa1 (MM II, Cretan Hieroglyphic seal)"
+      },
       "ab_number": "AB08",
       "primary": {
         "consonant": null,
@@ -303,6 +308,10 @@
       "sign_number": "AB08"
     },
     "E": {
+      "first_attestation": {
+        "record": "PH10",
+        "period": "MM IIB"
+      },
       "ab_number": "AB38",
       "primary": {
         "consonant": null,
@@ -334,6 +343,10 @@
       "sign_number": "AB38"
     },
     "I": {
+      "first_attestation": {
+        "record": "PH6",
+        "period": "MM IIB"
+      },
       "ab_number": "AB28",
       "primary": {
         "consonant": null,
@@ -366,6 +379,10 @@
       "note": "GORILA's chart of AB 28 \"may\" conflate two signs, one drawn from a hand, the other from a head with two lateral strokes, \"apparently more clearly detectable\" on IO Za 2 and IO Za 6 (Decorte, pers. comm., apud Salgarella 2020, 337 and n. 26). If so, \"the possibility might be entertained\" that the head gave AB 28 i, and the hand, through CH 008, Linear B no (Salgarella 2020, 338)."
     },
     "O": {
+      "first_attestation": {
+        "record": "PH19",
+        "period": "MM IIB"
+      },
       "ab_number": "AB61",
       "primary": {
         "consonant": null,
@@ -397,6 +414,10 @@
       "sign_number": "AB61"
     },
     "U": {
+      "first_attestation": {
+        "record": "PH7a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB10",
       "primary": {
         "consonant": null,
@@ -429,6 +450,10 @@
       "sign_number": "AB10"
     },
     "PA": {
+      "first_attestation": {
+        "record": "PH7a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB03",
       "primary": {
         "consonant": "p",
@@ -501,6 +526,10 @@
       "note": "NOT A LINEAR A SIGN. AB72 PE does not occur in the Linear A corpus, and Unicode's Linear A block has no AB072; the value pe is Linear B's, and it was the only support. SigLA codes one sign AB72, with no value, on HT 28a: the second sign of the word GORILA and the corpus read SA-RA₂. Del Freo's current phonographic signary of Linear A leaves it out (Petrakis and Salgarella 2026, 31, Fig. 0.1, after Del Freo 2023, 81). Do not propose PE in Linear A spellings."
     },
     "PI": {
+      "first_attestation": {
+        "record": "PH19",
+        "period": "MM IIB"
+      },
       "ab_number": "AB39",
       "primary": {
         "consonant": "p",
@@ -541,6 +570,11 @@
       "sign_number": "AB39"
     },
     "PO": {
+      "first_attestation": {
+        "record": "HT115a",
+        "period": "LM IB",
+        "earlier_possible": "KN22b (undated)"
+      },
       "ab_number": "AB11",
       "primary": {
         "consonant": "p",
@@ -572,6 +606,10 @@
       "sign_number": "AB11"
     },
     "PU": {
+      "first_attestation": {
+        "record": "ARKH2",
+        "period": "LM I"
+      },
       "ab_number": "AB50",
       "primary": {
         "consonant": "p",
@@ -611,6 +649,11 @@
       "sign_number": "AB50"
     },
     "TA": {
+      "first_attestation": {
+        "record": "PH6",
+        "period": "MM IIB",
+        "earlier_possible": "ARKHZc8 (MM IA context, script disputed)"
+      },
       "ab_number": "AB59",
       "primary": {
         "consonant": "t",
@@ -653,6 +696,11 @@
       "sign_number": "AB59"
     },
     "TE": {
+      "first_attestation": {
+        "record": "PH13c",
+        "period": "MM IIB",
+        "earlier_possible": "SAMWa1 (MM II)"
+      },
       "ab_number": "AB04",
       "primary": {
         "consonant": "t",
@@ -699,6 +747,10 @@
       }
     },
     "TI": {
+      "first_attestation": {
+        "record": "PH30",
+        "period": "MM IIB"
+      },
       "ab_number": "AB37",
       "primary": {
         "consonant": "t",
@@ -740,6 +792,11 @@
       "sign_number": "AB37"
     },
     "TO": {
+      "first_attestation": {
+        "record": "KNZa10",
+        "period": "LM IA",
+        "earlier_possible": "PRZa1 (MM IIIB–LM IA); PH6 (MM IIB, as Ferrara, Montecchi and Valério 2022 read it)"
+      },
       "ab_number": "AB05",
       "primary": {
         "consonant": "t",
@@ -771,6 +828,11 @@
       "sign_number": "AB05"
     },
     "TU": {
+      "first_attestation": {
+        "record": "KNZb5",
+        "period": "MM IIIB",
+        "earlier_possible": "PH2 (undated, likely MM IIB–IIIB)"
+      },
       "ab_number": "AB69",
       "primary": {
         "consonant": "t",
@@ -817,6 +879,10 @@
       }
     },
     "DA": {
+      "first_attestation": {
+        "record": "PH6",
+        "period": "MM IIB"
+      },
       "ab_number": "AB01",
       "primary": {
         "consonant": "d",
@@ -859,6 +925,10 @@
       "sign_number": "AB01"
     },
     "DE": {
+      "first_attestation": {
+        "record": "PH30",
+        "period": "MM IIB"
+      },
       "ab_number": "AB45",
       "primary": {
         "consonant": "d",
@@ -890,6 +960,10 @@
       "sign_number": "AB45"
     },
     "DI": {
+      "first_attestation": {
+        "record": "PH7a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB07",
       "primary": {
         "consonant": "d",
@@ -951,6 +1025,12 @@
       "note": "NOT A LINEAR A SIGN. AB14 DO occurs nowhere in the Linear A corpus or SigLA, and Unicode's Linear A block has no AB014; the value do is Linear B's. Its former confirmation came from Brice's edition of the texts, which read ZU (*79) as do: from it Gordon took ka-u-do-ni (HT 26b) and ku-do-ni (HT 13, 85a), GORILA's KA-U-ZU-NI and KU-ZU-NI (Gordon 1966 §§146, 163). Del Freo's current phonographic signary of Linear A leaves it out (Petrakis and Salgarella 2026, 31, Fig. 0.1, after Del Freo 2023, 81). Do not propose DO in Linear A spellings."
     },
     "DU": {
+      "first_attestation": {
+        "record": "KNZc7",
+        "period": "MM IIIB",
+        "range": "MM III",
+        "earlier_possible": "PH54 (MM IIIA, sign doubtful)"
+      },
       "ab_number": "AB51",
       "primary": {
         "consonant": "d",
@@ -997,6 +1077,10 @@
       }
     },
     "KA": {
+      "first_attestation": {
+        "record": "PHWc37",
+        "period": "MM IIB"
+      },
       "ab_number": "AB77",
       "primary": {
         "consonant": "k",
@@ -1053,6 +1137,10 @@
       }
     },
     "KE": {
+      "first_attestation": {
+        "record": "PH54",
+        "period": "MM IIIA"
+      },
       "ab_number": "AB44",
       "primary": {
         "consonant": "k",
@@ -1093,6 +1181,10 @@
       "sign_number": "AB44"
     },
     "KI": {
+      "first_attestation": {
+        "record": "PH28a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB67",
       "primary": {
         "consonant": "k",
@@ -1143,6 +1235,10 @@
       "sign_number": "AB67"
     },
     "KO": {
+      "first_attestation": {
+        "record": "HT117a",
+        "period": "LM IB"
+      },
       "ab_number": "AB70",
       "primary": {
         "consonant": "k",
@@ -1173,6 +1269,11 @@
       "sign_number": "AB70"
     },
     "KU": {
+      "first_attestation": {
+        "record": "KNZc6",
+        "period": "MM IIIB",
+        "range": "MM III"
+      },
       "ab_number": "AB81",
       "primary": {
         "consonant": "k",
@@ -1221,6 +1322,11 @@
       }
     },
     "SA": {
+      "first_attestation": {
+        "record": "PH16b",
+        "period": "MM IIB",
+        "earlier_possible": "SAMWa1 (MM II, Cretan Hieroglyphic seal)"
+      },
       "ab_number": "AB31",
       "primary": {
         "consonant": "s",
@@ -1271,6 +1377,11 @@
       "sign_number": "AB31"
     },
     "SE": {
+      "first_attestation": {
+        "record": "SYZa6",
+        "period": "MM IIIA",
+        "earlier_possible": "PH2 (undated, likely MM IIB–IIIB)"
+      },
       "ab_number": "AB09",
       "primary": {
         "consonant": "s",
@@ -1303,6 +1414,10 @@
       "sign_number": "AB09"
     },
     "SI": {
+      "first_attestation": {
+        "record": "PHWc37",
+        "period": "MM IIB"
+      },
       "ab_number": "AB41",
       "primary": {
         "consonant": "s",
@@ -1371,6 +1486,10 @@
       "note": "NOT A LINEAR A SIGN. AB12 SO occurs nowhere in the Linear A corpus or SigLA, and Unicode's Linear A block has no AB012; the value so is Linear B's. A 363 (reversed) and A 364 \"could be the forerunners\" of Linear B so and do (Melena 2014, 85–86); LA 363/364 compared with B 12 so (Soldani 2013, apud Ferrara, Montecchi & Valério 2022, 98). A363 occurs once (ZA 14 PU-NI-KA-*363); A364 is the Zakros form of *324, primary ṮA, SO the rival. Del Freo's current phonographic signary of Linear A leaves it out (Petrakis and Salgarella 2026, 31, Fig. 0.1, after Del Freo 2023, 81). Do not propose AB12 in Linear A spellings; SO stands only as the rival value of *324."
     },
     "SU": {
+      "first_attestation": {
+        "record": "PHWa32",
+        "period": "MM IIIB"
+      },
       "ab_number": "AB58",
       "primary": {
         "consonant": "s",
@@ -1409,6 +1528,11 @@
       }
     },
     "ZA": {
+      "first_attestation": {
+        "record": "KNZc7",
+        "period": "MM IIIB",
+        "range": "MM III"
+      },
       "ab_number": "AB17",
       "primary": {
         "consonant": "z",
@@ -1476,6 +1600,10 @@
       "sign_number": "AB17"
     },
     "ZE": {
+      "first_attestation": {
+        "record": "HT16",
+        "period": "LM IB"
+      },
       "ab_number": "AB74",
       "primary": {
         "consonant": "z",
@@ -1507,6 +1635,10 @@
       "note": "AB 74 stands alone 47 times, on the tablet HT 16 (SA-PO ZE ¹⁄₁₆), on 40 Haghia Triada nodules (HT Wa 1282–1321) and on six from Khania (KH Wa 1005–1010), and joins WI in the ligature WI+ZE, A 527, on KH 43; it occurs inside no word. GORILA classes it on the nodules as a contremarque; Salgarella reads it there as logographic, though \"a phonetic value, perhaps by virtue of the acrophonic principle, cannot be excluded a priori\" (2020, 170 n. 95). Del Freo's phonographic signary of Linear A leaves AB 74 out (Petrakis and Salgarella 2026, 31, Fig. 0.1, after Del Freo 2023, 81); Davis's Linear A grid after Duhoux 1989 has no ZE, and his fifty Linear A–Linear B main-series homomorphs omit it (2026b, 18, Table 1.3; 236, Table 7.1). In Linear B ZE is the acrophonic logogram for 'pair', the first syllable of unattested *ze-u-ko, set with EQU, ROTA and BOS; Melena calls that pair-and-unit counting \"a plain Greek innovation, not borrowed from the Linear A parent script\" (2014, 153), as Salgarella notes (2020, 215)."
     },
     "RA": {
+      "first_attestation": {
+        "record": "PH7b",
+        "period": "MM IIB"
+      },
       "ab_number": "AB60",
       "primary": {
         "consonant": "r",
@@ -1551,6 +1683,10 @@
       "sign_number": "AB60"
     },
     "RE": {
+      "first_attestation": {
+        "record": "PH15a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB27",
       "primary": {
         "consonant": "r",
@@ -1599,6 +1735,10 @@
       }
     },
     "RI": {
+      "first_attestation": {
+        "record": "PH28a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB53",
       "primary": {
         "consonant": "r",
@@ -1631,6 +1771,10 @@
       "sign_number": "AB53"
     },
     "RO": {
+      "first_attestation": {
+        "record": "PH24",
+        "period": "MM IIB"
+      },
       "ab_number": "AB02",
       "primary": {
         "consonant": "r",
@@ -1663,6 +1807,10 @@
       "sign_number": "AB02"
     },
     "RU": {
+      "first_attestation": {
+        "record": "PH7a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB26",
       "primary": {
         "consonant": "r",
@@ -1693,6 +1841,10 @@
       "sign_number": "AB26"
     },
     "MA": {
+      "first_attestation": {
+        "record": "PH15a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB80",
       "primary": {
         "consonant": "m",
@@ -1725,6 +1877,12 @@
       "sign_number": "AB80"
     },
     "ME": {
+      "first_attestation": {
+        "record": "IOZa6",
+        "period": "LM IA",
+        "range": "MM IIIB–LM IA",
+        "earlier_possible": "IOZa16 (MM IIIB–LM I)"
+      },
       "ab_number": "AB13",
       "primary": {
         "consonant": "m",
@@ -1756,6 +1914,10 @@
       "sign_number": "AB13"
     },
     "MI": {
+      "first_attestation": {
+        "record": "PH14b",
+        "period": "MM IIB"
+      },
       "ab_number": "AB73",
       "primary": {
         "consonant": "m",
@@ -1818,6 +1980,11 @@
       "note": "NOT A LINEAR A SIGN. AB15 MO occurs nowhere in the Linear A corpus or SigLA, and Unicode's Linear A block has no AB015; the value mo is Linear B's, and it was the only support. Del Freo's current phonographic signary of Linear A leaves it out (Petrakis and Salgarella 2026, 31, Fig. 0.1, after Del Freo 2023, 81). Do not propose MO in Linear A spellings."
     },
     "MU": {
+      "first_attestation": {
+        "record": "KNZf13",
+        "period": "MM IIIB",
+        "range": "MM III–LM IA"
+      },
       "ab_number": "AB23",
       "primary": {
         "consonant": "m",
@@ -1849,6 +2016,10 @@
       "sign_number": "AB23"
     },
     "NA": {
+      "first_attestation": {
+        "record": "PH16a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB06",
       "primary": {
         "consonant": "n",
@@ -1881,6 +2052,10 @@
       "sign_number": "AB06"
     },
     "NE": {
+      "first_attestation": {
+        "record": "PH7a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB24",
       "primary": {
         "consonant": "n",
@@ -1917,6 +2092,10 @@
       }
     },
     "NI": {
+      "first_attestation": {
+        "record": "PH14a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB30",
       "primary": {
         "consonant": "n",
@@ -1987,6 +2166,11 @@
       "note": "NOT A LINEAR A SIGN. AB52 NO occurs nowhere in the Linear A corpus or SigLA, and Unicode's Linear A block has no AB052; the value no is Linear B's. Its two former confirmations came from Brice's edition of the texts, which read I as no: from it Gordon took ya-ta-no (Brice I 14) and no-x-na-ma (I 13), GORILA's JA-TA-I-*301-U-JA (AP Za 1) and I-PI-NA-MA (AP Za 2) (Gordon 1966 §163). Del Freo's current phonographic signary of Linear A leaves it out (Petrakis and Salgarella 2026, 31, Fig. 0.1, after Del Freo 2023, 81). Do not propose NO in Linear A spellings."
     },
     "NU": {
+      "first_attestation": {
+        "record": "KNZc6",
+        "period": "MM IIIB",
+        "range": "MM III"
+      },
       "ab_number": "AB55",
       "primary": {
         "consonant": "n",
@@ -2019,6 +2203,11 @@
       "sign_number": "AB55"
     },
     "QA": {
+      "first_attestation": {
+        "record": "PHZb48",
+        "period": "MM III",
+        "range": "MM I–III"
+      },
       "ab_number": "AB16",
       "primary": {
         "consonant": "q",
@@ -2051,6 +2240,10 @@
       "sign_number": "AB16"
     },
     "QE": {
+      "first_attestation": {
+        "record": "PH9a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB78",
       "primary": {
         "consonant": "q",
@@ -2091,6 +2284,10 @@
       "sign_number": "AB78"
     },
     "JA": {
+      "first_attestation": {
+        "record": "PH14a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB57",
       "primary": {
         "consonant": "y",
@@ -2122,6 +2319,11 @@
       "sign_number": "AB57"
     },
     "JE": {
+      "first_attestation": {
+        "record": "PE6",
+        "period": "MM III",
+        "earlier_possible": "ARKHZc8 (MM IA context, script disputed)"
+      },
       "ab_number": "AB46",
       "primary": {
         "consonant": "y",
@@ -2152,6 +2354,10 @@
       "sign_number": "AB46"
     },
     "WA": {
+      "first_attestation": {
+        "record": "PH6",
+        "period": "MM IIB"
+      },
       "ab_number": "AB54",
       "primary": {
         "consonant": "w",
@@ -2213,6 +2419,10 @@
       "attested_in_linear_a": false
     },
     "WI": {
+      "first_attestation": {
+        "record": "PH18a",
+        "period": "MM IIB"
+      },
       "ab_number": "AB40",
       "primary": {
         "consonant": "w",
@@ -2244,6 +2454,10 @@
       "sign_number": "AB40"
     },
     "RA2": {
+      "first_attestation": {
+        "record": "HT1",
+        "period": "LM IB"
+      },
       "ab_number": "AB76",
       "primary": {
         "consonant": "l",
@@ -2278,6 +2492,10 @@
       "sign_number": "AB76"
     },
     "*164": {
+      "first_attestation": {
+        "record": "THEZg15",
+        "period": "MM III"
+      },
       "ab_number": "AB164",
       "primary": {
         "consonant": "s",
@@ -2307,6 +2525,10 @@
       "sign_number": "AB164"
     },
     "*312": {
+      "first_attestation": {
+        "record": "ARKH3a",
+        "period": "LM I"
+      },
       "ab_number": "A312",
       "primary": {
         "consonant": "b",
@@ -2338,6 +2560,10 @@
       "sign_number": "A312"
     },
     "*314": {
+      "first_attestation": {
+        "record": "PHWc37",
+        "period": "MM IIB"
+      },
       "ab_number": "A314",
       "primary": {
         "consonant": "ḥ",
@@ -2358,7 +2584,7 @@
           "vowel": "u",
           "confidence": 0.3,
           "evidence": [
-            "Rival: a variant of PU₂ (BU), DU-*314-RE (KOZa1) = DU-PU₂-RE dubur 'sanctuary' (PKZa15, HTZb160); under it RA-*314-RA remains unread, and the sign's shape is not PU₂'s",
+            "Rival: a variant of PU₂ (BU), DU-*314-RE (KOZa1) = DU-PU₂-RE dubur 'sanctuary' (PKZa15, HTZb160); under it RA-*314-RA compares with the Ugaritic man's name rbỉl (DULAT 718). The strokes of PU₂ are crossed, those of *314 are not",
             "Facchetti (1999, 132), Owens (1999), Valério, Davis (2013, 44 n. 46), Thomas (2020, 8); Younger transcribes *314 as PU₃; Soldani 2013 (46 n. 3): A314 'sostituisce forse A29' in du-bu-re"
           ]
         }
@@ -2370,11 +2596,16 @@
         "KA-*314-SI = kaḥsi 'chair, throne' on roundel PHWc37 (Ug. kḥṯ; Egyptian group writing ka-ḥ-si)",
         "RA-*314-RA = Raḥal 'Ewe', a personal name (HTWc3006)"
       ],
-      "note": "The guttural fricative with a: ḥ in ḥatam, kaḥsi and Raḥal, h in har; like *21F it writes h, ḥ and ḫ alike. Three wavy strokes on KO Za 1 and at Phaistos. ARKH3b […]-PI-*314(?) is broken before PI and PI overlies an erasure, so it supplies no support for Luwian piḫa-. Davis's inventory has room for such a sign: beyond its eighteen consonants, at least some untransliterated syllabograms 'probably represent one or more additional Minoan fricatives, most likely /x/ and/or /h/' (2026b, 170, Hypothesis 21). || Rival value bu, a PU₂ variant (Facchetti 1999, 132; Davis 2013, 44 n. 46; Davis 2026b, 213 n. 712; Younger PU₃): DU-*314-RE takes the slot of DU-PU₂-RE. Against it: RA-*314-RA has no reading under bu, PU₂ is three crossed prongs, and the two signs share no document.",
+      "note": "The guttural fricative with a: ḥ in ḥatam, kaḥsi and Raḥal, h in har; like *21F it writes h, ḥ and ḫ alike. Its two or three wavy strokes are uncrossed, with a further stroke below them on PHWc37 and a common stem on HTWc3006. Cretan Hieroglyphic 071, three uncrossed wavy strokes on both its bars (CHIC_059, CHIC_065), is its closest match in shape (Ferrara, Montecchi and Valério 2022, 107) and writes the ḥ of Ptaḥ. ARKH3b […]-PI-*314(?) is broken before PI and PI overlies an erasure, so it supplies no support for Luwian piḫa-. Davis's inventory has room for such a sign: beyond its eighteen consonants, at least some untransliterated syllabograms 'probably represent one or more additional Minoan fricatives, most likely /x/ and/or /h/' (2026b, 170, Hypothesis 21). || Rival value bu, a PU₂ variant (Facchetti 1999, 132; Davis 2013, 44 n. 46; Davis 2026b, 213 n. 712; Younger PU₃): DU-*314-RE takes the slot of DU-PU₂-RE. Against it: the strokes of PU₂ are crossed, the two signs share no document, and Del Freo (2023, 75 and n. 59) rejects the merger of A 314 with AB 29.",
       "linear_b": null,
       "sign_number": "A314"
     },
     "*118": {
+      "first_attestation": {
+        "record": "KN2",
+        "period": "LM IA",
+        "range": "MM IIIB–LM IA"
+      },
       "ab_number": "AB118",
       "primary": {
         "consonant": "ṭ",
@@ -2422,6 +2653,10 @@
       "sign_number": "AB118"
     },
     "*86": {
+      "first_attestation": {
+        "record": "HT11b",
+        "period": "LM IB"
+      },
       "ab_number": "AB86",
       "primary": {
         "consonant": "n",
@@ -2455,6 +2690,11 @@
       "note": "Syllabically unvalued (retired from working na, confidence 0.0; logogram SHIP and *86+*188 'terebinth carried by ship' remain T2 CANDIDATE in lexicon.json). Linear A preserves zero clean intact syllabic words with *86: 16 of 24 tokens are standalone logograms or *86+*188 ligatures, HT 26b .4 is a damaged logogram pair, KH Wa 1013–1016 place *86 and RO on separate nodule faces (GORILA III 108), and MIL Zb 4 and HT 140 .1/.2 are unread. Linear B *86 (6 tokens at Knossos and Pylos, Judson 2020, §3.9, 148–150) descends from CH 040 (boat) alongside B 06 = na and B 73 = mi, excluding plain na and plain mi. Davis (2026, Table 8.2 trio 8, 318; Table 9.2 trio 21, 343) pairs AB *86 with PD 25 and CH 040 on boat shape alone (zero clean syllabotactic pair hits in either table)."
     },
     "JU": {
+      "first_attestation": {
+        "record": "KNZc6",
+        "period": "MM IIIB",
+        "range": "MM III"
+      },
       "ab_number": null,
       "primary": {
         "consonant": "l",
@@ -2505,6 +2745,11 @@
       "sign_number": "AB65"
     },
     "*306": {
+      "first_attestation": {
+        "record": "HT115b",
+        "period": "LM IB",
+        "earlier_possible": "ARKHZc8 (MM IA context, script disputed)"
+      },
       "ab_number": null,
       "primary": {
         "consonant": "ʿ",
@@ -2525,6 +2770,11 @@
       "sign_number": "A306"
     },
     "*21F": {
+      "first_attestation": {
+        "record": "ARKH2",
+        "period": "LM I",
+        "earlier_possible": "PH2 (undated, likely MM IIB–IIIB)"
+      },
       "ab_number": null,
       "primary": {
         "consonant": "h",
@@ -2536,28 +2786,28 @@
           "consonant": "ḥ",
           "vowel": "i",
           "evidence": [
-            "The one H-sign, its vowel set by the word: *21F-*118 ḥiṭṭa 'wheat' (KH 88, ZA 5a)"
+            "The vowel is set by the word: *21F-*118 ḥiṭṭa 'wheat' (KH 88, ZA 5a)"
           ]
         },
         {
           "consonant": "ḫ",
           "vowel": "i",
           "evidence": [
-            "The one H-sign, its vowel set by the word: inside the oil ligature OLE+*21F, A 611, twice on TY 3a after OLE+KI kīnu, ḫilb 'fat', the best of the oil (Num 18:12; HALOT 315; SED I, no. 131; see OLE+QIf)"
+            "The vowel is set by the word: inside the oil ligature OLE+*21F, A 611, twice on TY 3a after OLE+KI kīnu, ḫilb 'fat', the best of the oil (Num 18:12; HALOT 315; SED I, no. 131; see OLE+QIf)"
           ]
         },
         {
           "consonant": "ḫ",
           "vowel": "a",
           "evidence": [
-            "The one H-sign, its vowel set by the word: A-SE-TU-*21F Aštuḫḫa (PH 2)"
+            "The vowel is set by the word: A-SE-TU-*21F Aštuḫḫa (PH 2)"
           ]
         },
         {
           "consonant": "ḫ",
           "vowel": "u",
           "evidence": [
-            "The one H-sign, its vowel set by the word: U-NU-*21F Unuḫu (HT 26a)"
+            "The vowel is set by the word: U-NU-*21F Unuḫu (HT 26a)"
           ]
         }
       ],
@@ -2569,7 +2819,7 @@
         "*21F-*118 = ḥiṭṭa \"wheat\" (KH 88 before figs; ZA 5a with wine), if *118 = ṭa",
         "A-SE-TU-*21F = Aštuḫḫa \"Female\" (PH 2), Hurrian ḫ: Nuzi ᶠAš-du-uḫ-ḫa-a-a (NPN 37)"
       ],
-      "note": "An optional H-sign covering h, ḥ and ḫ, as cuneiform's Ḫ-series writes West Semitic ḥ and ḫ alike. In Linear A it writes h in ṭuhārīna and ḫ in ḫatun. At Emar the Ḫ-signs write all three on one tablet, Emar 373 (Pentiuc 2001, 57, 70, 79): ḫa-ar-ri 'mountain' (h, 86′–87′), ḫi-iṭ-ṭì 'wheat' (ḥ, 158′) and ḫu-ut-ta-ni 'protection' (ḫ, 153′). A letter from Byblos has the same ḫa-ar-ri 'mountain' (EA 74:20; CAD Ḫ 115). New Kingdom cuneiform has Ḫ-signs for Egyptian ḥ and ḫ, and in one uncertain example ẖ (Peust 1999, 117, 224). Scribes at Ugarit used them for ḥ, ḫ and ġ, but not for h (Huehnergard 2008, 240–244). Eblaite scribes wrote ha and ḥa with one sign, hu and ḥu with another, and kept ḫ apart (Kogan and Krebernik 2021, 720–722). The cuneiform signs PI, for wa, we, wi and wu, and AḪ, for aḫ, eḫ, iḫ and uḫ, leave the vowel open (Streck 2021, 70). The vowel of *21F follows the word: a in ṭuhārīna and ḫatun; i in *21F-*118 ḥiṭṭa, which Egyptian group writing spells with an a-sign (Hoch 1994, 85, no. 104), and in ḫilb, written inside the oil ligature OLE+*21F on TY 3a; u in Unuḫu; none in NA-*21F-NE-MI-NA naḫnemina and JA-*21F Iaḥ. No word yet gives e. H is ordinarily unwritten, as in Linear B, where a₂ (ha) is optional: pa-we-a 33 times, pa-we-a₂ 5. Linear B keeps *21 as the syllable qi and as the sheep ideograms. Salgarella suggests that the qi of Minoan-looking men's names, drawn with three strokes in a-qi-ru (KN Ce 50.1a) and qi-ta-ro (KN Dk(1) 936), and with two in a-qi-ro (KN Da 1123), the same name adapted to Greek, may be a remnant of the female sign's syllabic use in Linear A (Salgarella 2020, 214, 244, 265–66, 279). Standing alone with a numeral, *21F is the logogram OVISf (ewe): HT 132, ZA 9, ZA 26a. No word is yet attested both with and without *21F. Scribes appear to have begun writing it inside words in Late Minoan I. Every dated document that does so belongs to that period, at Haghia Triada, Khania, Zakros and Arkhanes. PH 2, from Phaistos, is of unknown context and carries no date. Rival: qi, the Linear B value, as Davis transcribes the sign inside words: qi-*118 (KH 88, ZA 5, ZA 14), here *21F-*118, and qi-ja-du[ (HT 84), which he sets beside the Linear B man's name qi-ja-to (KN Db 1140.B) and Βίαθθος, a man at Polyrrhenia, an example he calls rather weak (Davis 2026b, 77 n. 282, 117 and n. 445, 155, the Greek after Hitchman 2006, 83). Ventris and Chadwick (1956, 39) count the Linear B qi among the innovations; Judson (2020, 40–41) has it inherited. A Linear B sign could take a new sound: *33 ra₃ was made from the saffron logogram (Melena 2014, 59–60). The two values can also be one sound heard twice, if the Minoan H-sound was rounded, ḫw. Anatolian ḫw became kʷ in Lycian and Carian: the Storm God, Luwian Tarḫunt-, is Lycian trqqñt- and Carian trqδ- (Kloekhorst 2008b, 124–125, 138). Kazansky (2012) derives qi itself from the Indo-European word for 'sheep', *H₂/₃wi-, with the change to kwi- found in Lycian, on the view that Linear A is Lycian. A plain ḥ or ḫ in a Semitic loan is χ in Greek (Rosół 2013, 21), as in χρυσός 'gold', Mycenaean ku-ru-so, beside Akkadian ḫurāṣu. Other Q-signs keep their value in words found in both scripts, the name QA-QA-RU and qa-qa-ro, and QA-RA₂-WA 'parched grain' beside the man's name qa-ra₂-wo. Of the words with *21F only the broken *21F-JA-DU[ has a match among the Linear B names, qi-ja-to.",
+      "note": "An optional H-sign covering h, ḥ and ḫ, as the one cuneiform sign ḪA does in Amorite names (Streck 2000, 198): /ha/ in Si-ik-ri-ḫa-da (hadda, the god Haddu), /ḥa/ in Ḫa-an-ni-DINGIR (ḥann 'gracious') and /ḫa/ in Ḫa-li-ma-ra-aṣ (ḫālī 'my mother's brother'). Scribes wrote h and ḥ with a Ḫ-sign or a plain vowel sign, Ḫa-bi-bu-um beside A-bi-bi-im, from ḥabīb 'beloved', but ḫ always with a Ḫ-sign (Streck 2000, 231, 240, 244). In Linear A *21F writes h in ṭuhārīna and ḫ in ḫatun. A letter from Byblos has one sign, ḫa, for h in ḫa-ar-ri 'mountain' (EA 74:20; CAD Ḫ 115) and for ḫ in pa-aš-ḫa-tu-nu (74:27), from Akkadian pašāḫu 'to be at rest' (CAD P 227). New Kingdom cuneiform has Ḫ-signs for Egyptian ḥ and ḫ, and in one uncertain example ẖ (Peust 1999, 117, 224). Scribes at Ugarit used them for ḥ, ḫ and ġ, but not for h (Huehnergard 2008, 240–244). Eblaite scribes wrote ha and ḥa with one sign, hu and ḥu with another, and kept ḫ apart (Kogan and Krebernik 2021, 720–722). The cuneiform signs PI, for wa, we, wi and wu, and AḪ, for aḫ, eḫ, iḫ and uḫ, leave the vowel open (Streck 2021, 70). The vowel of *21F follows the word: a in ṭuhārīna and ḫatun; i in *21F-*118 ḥiṭṭa, which Egyptian group writing spells with an a-sign (Hoch 1994, 85, no. 104), and in ḫilb, written inside the oil ligature OLE+*21F on TY 3a; u in Unuḫu; none in NA-*21F-NE-MI-NA naḫnemina and JA-*21F Iaḥ. No word yet gives e. H is ordinarily unwritten, as in Linear B, where a₂ (ha) is optional: pa-we-a 33 times, pa-we-a₂ 5. Linear B keeps *21 as the syllable qi and as the sheep ideograms. Salgarella suggests that the qi of Minoan-looking men's names, drawn with three strokes in a-qi-ru (KN Ce 50.1a) and qi-ta-ro (KN Dk(1) 936), and with two in a-qi-ro (KN Da 1123), the same name adapted to Greek, may be a remnant of the female sign's syllabic use in Linear A (Salgarella 2020, 214, 244, 265–66, 279). Standing alone with a numeral, *21F is the logogram OVISf (ewe): HT 132, ZA 9, ZA 26a. No word is yet attested both with and without *21F. Its oldest securely dated use inside a word is on ARKH 2, of LM I; the others are of LM IB, at Haghia Triada, Khania and Zakros. PH 2, with A-SE-TU-*21F, has no secure context, but is likely to belong in MM IIB–IIIB with the rest of the Phaistos tablets (Salgarella 2021). Rival: qi, the Linear B value, as Davis transcribes the sign inside words: qi-*118 (KH 88, ZA 5, ZA 14), here *21F-*118, and qi-ja-du[ (HT 84), which he sets beside the Linear B man's name qi-ja-to (KN Db 1140.B) and Βίαθθος, a man at Polyrrhenia, an example he calls rather weak (Davis 2026b, 77 n. 282, 117 and n. 445, 155, the Greek after Hitchman 2006, 83). Ventris and Chadwick (1956, 39) count the Linear B qi among the innovations; Judson (2020, 40–41) has it inherited. A Linear B sign could take a new sound: *33 ra₃ was made from the saffron logogram (Melena 2014, 59–60). The two values can also be one sound heard twice, if the Minoan H-sound was rounded, ḫw. Anatolian ḫw became kʷ in Lycian and Carian: the Storm God, Luwian Tarḫunt-, is Lycian trqqñt- and Carian trqδ- (Kloekhorst 2008b, 124–125, 138). Kazansky (2012) derives qi itself from the Indo-European word for 'sheep', *H₂/₃wi-, with the change to kwi- found in Lycian, on the view that Linear A is Lycian. A plain ḥ or ḫ in a Semitic loan is χ in Greek (Rosół 2013, 21), as in χρυσός 'gold', Mycenaean ku-ru-so, beside Akkadian ḫurāṣu. Other Q-signs keep their value in words found in both scripts, the name QA-QA-RU and qa-qa-ro, and QA-RA₂-WA 'parched grain' beside the man's name qa-ra₂-wo. Of the words with *21F only the broken *21F-JA-DU[ has a match among the Linear B names, qi-ja-to.",
       "linear_b": {
         "sign_number": "B 21",
         "value": "qi",
@@ -2589,6 +2839,10 @@
       "sign_number": "A21F"
     },
     "PA₃": {
+      "first_attestation": {
+        "record": "PH6",
+        "period": "MM IIB"
+      },
       "consonant": "b",
       "vowel": "a",
       "reading": "BA",
@@ -2631,6 +2885,10 @@
       }
     },
     "PU₂": {
+      "first_attestation": {
+        "record": "HT14",
+        "period": "LM IB"
+      },
       "ab_number": "AB29",
       "primary": {
         "consonant": "b",
@@ -2671,6 +2929,11 @@
       "sign_number": "AB29"
     },
     "NWA": {
+      "first_attestation": {
+        "record": "SYZa4",
+        "period": "LM IA",
+        "range": "MM IIIB–LM IA"
+      },
       "ab_number": "AB48",
       "primary": {
         "consonant": "nw",
@@ -2733,6 +2996,10 @@
       "sign_number": "AB43"
     },
     "ZU": {
+      "first_attestation": {
+        "record": "PH13c",
+        "period": "MM IIB"
+      },
       "ab_number": "AB79",
       "primary": {
         "consonant": "ṯ",
@@ -2813,6 +3080,10 @@
       }
     },
     "AU": {
+      "first_attestation": {
+        "record": "ZAZg35",
+        "period": "LM IA"
+      },
       "consonant": "ʾ",
       "vowel": "aw",
       "reading": "AU",
@@ -2849,6 +3120,11 @@
       }
     },
     "*310": {
+      "first_attestation": {
+        "record": "KN28a",
+        "period": "LM IA",
+        "range": "MM IIIB–LM IA"
+      },
       "ab_number": null,
       "primary": {
         "consonant": "n",
@@ -2871,6 +3147,11 @@
       "sign_number": "A310"
     },
     "*34": {
+      "first_attestation": {
+        "record": "KNZc6",
+        "period": "MM IIIB",
+        "range": "MM III"
+      },
       "ab_number": "AB34",
       "primary": {
         "consonant": "q",
@@ -2922,6 +3203,10 @@
       "sign_number": "AB34"
     },
     "*47": {
+      "first_attestation": {
+        "record": "MA1a",
+        "period": "MM IIIB"
+      },
       "ab_number": "AB47",
       "primary": {
         "consonant": "s",
@@ -2976,6 +3261,10 @@
       "sign_number": "A802"
     },
     "*28B": {
+      "first_attestation": {
+        "record": "HT62+73",
+        "period": "LM IB"
+      },
       "ab_number": "AB28B",
       "primary": {
         "consonant": "y",
@@ -3041,6 +3330,10 @@
       "sign_number": "AB28b"
     },
     "*325": {
+      "first_attestation": {
+        "record": "HT10a",
+        "period": "LM IB"
+      },
       "ab_number": "A325",
       "primary": {
         "consonant": "d",
@@ -3090,6 +3383,10 @@
       "note": "CANDIDATE /do/, not resolved: two spelling variants set the consonant, and the one open slot of the d-series sets the vowel. Against: *325 shares no feature of shape with DE, DU or Linear B do. Davis lists *325 among the Linear A signs not attested in Linear B (2026, 96 n. 387), and borrowers of a syllabary 'almost invariably borrow any syllabogram that might be useful' (96), yet Linear B do has no Linear A source. Rival: /bu/, ʾubūs 'stall, storehouse'; /ḫu/, ʾuḫuzza(t) 'holding' (Heb. ʾăḥuzzâ, HALOT 32), which needs ZA for PS *ḏ."
     },
     "*301": {
+      "first_attestation": {
+        "record": "SYZa1",
+        "period": "MM IIIB"
+      },
       "ab_number": null,
       "primary": {
         "consonant": "n",
@@ -3104,14 +3401,18 @@
         "JA-TA-I-*301-U-JA (APZa1)—Apodoulou variant",
         "A-NA-TI-*301-WA-JA (IOZa8)—ʿAnatī nawaya 'my Anat, my abode', *301 in the NA of √n-w-y",
         "A-TA-I-*301-DE-KA (ZAZb3)—Zakros variant",
-        "*301 consistently occupies the NA position in the libation formula word across all site-specific variants",
-        "PK Za 8 ]-NU · PA₃-E beside PK Za 11 A-TA-I-*301-WA-E sets NU where *301 stands: Davis suggests the syllable of *301 might begin with n (2026b, 129)"
+        "*301 consistently occupies the NA position in the libation formula word across all site-specific variants"
       ],
-      "note": "Allograph of NA (AB06). Second sign writing /na/. 288 corpus occurrences (240 standalone across 4 sites: 233 HT, 5 KH, 1 KN, 1 ZA; 229 on HT nodules). 29 written forms, broken ones included. Identified from peak sanctuary libation formula evidence: *301 always fills the NA slot in A-TA-I-*301-WA-JA and its variants. Two signs for one syllable are known from Maya, a deciphered logosyllabic script, which has 'signs with the same reading (homophones)' and in which 'different signs of equal phonetic value might be used variably throughout a text' (Kettunen and Helmke 2020, 8, 17). Grube (1994, 8–9) traces how they arose. A logogram lends its syllable once a weak final consonant is dropped, so that the female head NAʾ 'woman' becomes a second syllabic na, as deer chih gives chi and torch tah gives ta. *301 does the same, the logogram nawā 'dwelling' lending na. Cretan Hieroglyphic CH 046 is its likely forerunner (Docs², 33, fig. 6, apud Davis 2026b, 342 n. 824; Younger; Salgarella 2020, 341).",
+      "note": "Allograph of NA (AB06). Second sign writing /na/. Davis (2026b, 129) aligns ]-NU · PA₃-E on PK Za 8 with A-TA-I-*301-WA-E on PK Za 11 and suggests the syllable of *301 'might begin with [n]'; the alignment restores PK Za 8's lost opening and is unconfirmed, since ]-NU can also end a form in -U-TI-NU (IO Za 6, IO Za 2). 288 corpus occurrences (240 standalone across 4 sites: 233 HT, 5 KH, 1 KN, 1 ZA; 229 on HT nodules). 29 written forms, broken ones included. Identified from peak sanctuary libation formula evidence: *301 always fills the NA slot in A-TA-I-*301-WA-JA and its variants. Two signs for one syllable are known from Maya, a deciphered logosyllabic script, which has 'signs with the same reading (homophones)' and in which 'different signs of equal phonetic value might be used variably throughout a text' (Kettunen and Helmke 2020, 8, 17). Grube (1994, 8–9) traces how they arose. A logogram lends its syllable once a weak final consonant is dropped, so that the female head NAʾ 'woman' becomes a second syllabic na, as deer chih gives chi and torch tah gives ta. *301 does the same, the logogram nawā 'dwelling' lending na. Cretan Hieroglyphic CH 046 is its likely forerunner (Docs², 33, fig. 6, apud Davis 2026b, 342 n. 824; Younger; Salgarella 2020, 341).",
       "linear_b": null,
       "sign_number": "A301"
     },
     "*305": {
+      "first_attestation": {
+        "record": "PHZb48",
+        "period": "MM III",
+        "range": "MM I–III"
+      },
       "ab_number": null,
       "primary": {
         "consonant": "d",
@@ -3137,6 +3438,10 @@
       }
     },
     "TA2": {
+      "first_attestation": {
+        "record": "PHWg45",
+        "period": "MM IIB"
+      },
       "ab_number": "AB66",
       "primary": {
         "consonant": "t",
@@ -3160,6 +3465,10 @@
       "sign_number": "AB66"
     },
     "*324": {
+      "first_attestation": {
+        "record": "HT9a",
+        "period": "LM IB"
+      },
       "ab_number": null,
       "primary": {
         "consonant": "ṯ",
@@ -3185,6 +3494,10 @@
       "linear_b_cognate": null
     },
     "*350": {
+      "first_attestation": {
+        "record": "KH11",
+        "period": "LM IB"
+      },
       "ab_number": null,
       "sign_number": "A350",
       "primary": {
@@ -3208,6 +3521,10 @@
       "note": "A350, KH 11 .5 only. 'Similar in shape to LB wo', and 'if not actually a variant of A 306' it 'might be an alternative good candidate to represent a possible ancestor (or source) of LB 42/wo' (Salgarella 2020, 171). One word, so nothing checks the value a second time."
     },
     "*362": {
+      "first_attestation": {
+        "record": "ZA10b",
+        "period": "LM IB"
+      },
       "ab_number": null,
       "sign_number": "A362",
       "primary": {
@@ -3222,6 +3539,10 @@
       "note": "A362, a hand, ZA 10b .1 only. Melena takes it for the forerunner of Linear B no (2014a, 84–88, apud Salgarella 2020, 162, 337). Against: Linear B no has a thumb on the right and no strokes across the stem, 'unlike its LA counterpart', and A 28b is another possible source (Salgarella 2020, 294). One word, so nothing checks the value a second time."
     },
     "*364": {
+      "first_attestation": {
+        "record": "ZA15a",
+        "period": "LM IB"
+      },
       "ab_number": null,
       "same_as": "*324",
       "primary": {
@@ -3245,6 +3566,10 @@
       "note": "A364 (U+10698), ZA 15a .7 only; the Zakros form of *324 (CANDIDATE). Values as *324."
     },
     "*82": {
+      "first_attestation": {
+        "record": "KHWa1003",
+        "period": "LM IB"
+      },
       "ab_number": "AB082",
       "primary": {
         "consonant": "s",
@@ -3280,6 +3605,10 @@
       }
     },
     "*329": {
+      "first_attestation": {
+        "record": "HT7b",
+        "period": "LM IB"
+      },
       "ab_number": "A329",
       "primary": {
         "consonant": "m",
@@ -3305,6 +3634,10 @@
       "note": "Speculative. Petrakis and Salgarella list A 329 without a Linear B homomorph (Petrakis and Salgarella 2026, 31, Fig. 0.1, after Del Freo 2023)."
     },
     "*333": {
+      "first_attestation": {
+        "record": "HTWc3009",
+        "period": "LM IB"
+      },
       "ab_number": "A333",
       "primary": {
         "consonant": "b",
@@ -3330,6 +3663,10 @@
       "sign_number": "A333"
     },
     "*320": {
+      "first_attestation": {
+        "record": "PH16a",
+        "period": "MM IIB"
+      },
       "ab_number": null,
       "same_as": "TI",
       "primary": {
@@ -3347,6 +3684,11 @@
       "sign_number": "A320"
     },
     "*22F": {
+      "first_attestation": {
+        "record": "KN28a",
+        "period": "LM IA",
+        "range": "MM IIIB–LM IA"
+      },
       "ab_number": "AB22",
       "primary": {
         "consonant": "b",
@@ -3442,6 +3784,11 @@
       "syllabogram_exclusion_note": "AB22 (CAP) was listed among 6 'unresolved standard syllabograms' but in Linear A writes the goat logogram. 14× standalone *22F, 5× standalone CAP, 3× standalone *22M, with only 1 embedded occurrence (ZU-*22F-DI on HT101; its syllabic value bi under signs *22F). Linear B writes *22 both as the goat logogram and as a syllabogram not yet deciphered, attested at Knossos (da-*22-to, KN Dk 920.b; da-*22-ti-ja, KN V 756.B), at Thebes and on vases exported from Crete; in Linear A only the gendered variant AB 22f is also used as a syllable (Salgarella 2020, 37, Table 4; 213–14, 223; 2023, 414, Table 20.3). Formally excluded from unresolved syllabogram count."
     },
     "*21F": {
+      "first_attestation": {
+        "record": "HT132",
+        "period": "LM IB",
+        "earlier_possible": "THE7a (LM IA, mark of sex not visible)"
+      },
       "commodity": "OVISf",
       "gloss": "ewe",
       "standalone_count": "multiple",
@@ -3452,9 +3799,19 @@
         "Phaistos",
         "Zakros"
       ],
-      "sign_number": "*21F"
+      "sign_number": "*21F",
+      "logographic_value": {
+        "reading": "ḫprt",
+        "meaning": "ewe lamb, ewe",
+        "confidence": "CANDIDATE",
+        "evidence": "Ugaritic ḫprt 'ewe lamb, ewe', the ewe goddesses beside the ram gods (KTU 1.4 VI 48; DULAT 396). Scribes wrote the word for a spring lamb with ḫa-, ḫi- and ḫu-, three values of *21F inside words: ḫa-ri-pí at Mari (ARM 26/1 199), ḫi-ra-pu at Nuzi (JEN 536:6; CAD Ḫ 245), and ḫu-ra-bù in a name at Ebla (GlOS 1, 279). Targum Onkelos has ḥurpan for Abraham's seven ewe lambs (Gen 21:28)."
+      }
     },
     "*21M": {
+      "first_attestation": {
+        "record": "ZA22",
+        "period": "LM IB"
+      },
       "commodity": "OVISm",
       "gloss": "ram",
       "standalone_count": "multiple",
@@ -3467,6 +3824,11 @@
       "sign_number": "*21M"
     },
     "*22M": {
+      "first_attestation": {
+        "record": "HT20",
+        "period": "LM IB",
+        "earlier_possible": "KNWc29 (MM IIIB or LM IA)"
+      },
       "commodity": "CAPm",
       "gloss": "he-goat",
       "semitic_term": "*tayš- (PS), Hebrew tayiš, Arabic tays",
@@ -3484,6 +3846,11 @@
       "syllabogram_exclusion_note": "See *22F note. AB22 functions as commodity logogram pair (*22F=CAPf, *22M=CAPm), not a syllabogram."
     },
     "*23M": {
+      "first_attestation": {
+        "record": "HT30",
+        "period": "LM IB",
+        "earlier_possible": "GOWc1b (LM IA or LM IB)"
+      },
       "commodity": "BOSm",
       "gloss": "young bull, head of cattle (live livestock)",
       "semitic_term": "*mūru (PS *muhr- / *mVrVʔ- √m-r-ʾ), Akkadian mūru 'foal; calf' (OAkk. on, CAD M2 229), mīru 'young bull' (OB-SB, CAD M2 109), Ugaritic mru, Hebrew mǝrīʾ 'fatted steer'",
@@ -3503,6 +3870,10 @@
       "sign_number": "*23M"
     },
     "*131C": {
+      "first_attestation": {
+        "record": "KH18",
+        "period": "LM IB"
+      },
       "commodity": "ACETUM",
       "gloss": "vinegar",
       "standalone_count": "multiple",
@@ -3515,6 +3886,10 @@
       "note": "GORILA's variant table draws A 131c from KH 18.4 alone and sets the Phaistos tokens, PH 9b, PH 25.1 and PH Wc 43, under AB 131a (V xliv). Salgarella places A 131c 'only at Khania', on KH 18.4 and KH 85.2 (2020, 143), and later at Khania and Phaistos (340). The facsimile of KN 54 on file draws its VIN-type sign without the two-stroke crest of A 131c."
     },
     "*401": {
+      "first_attestation": {
+        "record": "MI2",
+        "period": "LM I"
+      },
       "commodity": "RUQQÛ",
       "gloss": "aromatic preparation, perfumed oil",
       "root": "r-q-ḥ",
@@ -3539,6 +3914,10 @@
       "sign_number": "*401"
     },
     "A319": {
+      "first_attestation": {
+        "record": "HT132",
+        "period": "LM IB"
+      },
       "commodity": "unidentified",
       "gloss": "unidentified commodity or transaction logogram",
       "legacy_alias": "*904",
@@ -3562,6 +3941,10 @@
       "sign_number": "A319"
     },
     "*307": {
+      "first_attestation": {
+        "record": "HT27a",
+        "period": "LM IB"
+      },
       "commodity": "DUBUR",
       "gloss": "sanctuary, inner sanctum",
       "root": "d-b-r",
@@ -3570,10 +3953,14 @@
       "confidence": 0.75,
       "tier": 3,
       "status": "PROBABLE",
-      "note": "Value from a spelling variant: JA-DI-KI-TE-TE-*307-PU₂-RE (PK Za 8) and JA-DI-KI-TE-TE-DU-PU₂-RE (PK Za 15), *307 in the place of DU. 8/0/0 inscription test (0 LESS READABLE). Forms: VIR+*307 (sanctuary personnel; KH 9, 14, 19), OLE *307 1½ (PE Wy 5, two signs), KU-RO *307 156 (HT 127b), and *307 doubled (A 638) heading the personnel lists HT 85a and HT 97a and HT 36. Montecchi 2008, 315–16 reads A 307 as a transaction sign for distributing rations or payments, A 638 its doubled variant; Uchitel 2006, 75–76 as a general qualification of personnel groups.",
+      "note": "Value from a spelling variant: JA-DI-KI-TE-TE-*307-PU₂-RE (PK Za 8) and JA-DI-KI-TE-TE-DU-PU₂-RE (PK Za 15), *307 in the place of DU. In PK Za 8 *307 is read from the drawing (GORILA IV 25), where the text on the next page has DỤ, dotted as doubtful (GORILA IV 26). Valério 2015, 329 and Davis 2026b, 129 also have du there. 8/0/0 inscription test (0 LESS READABLE). Forms: VIR+*307 (sanctuary personnel; KH 9, 14, 19), OLE *307 1½ (PE Wy 5, two signs), KU-RO *307 156 (HT 127b), and *307 doubled (A 638) heading the personnel lists HT 85a and HT 97a and HT 36. Montecchi 2008, 315–16 reads A 307 as a transaction sign for distributing rations or payments, A 638 its doubled variant; Uchitel 2006, 75–76 as a general qualification of personnel groups.",
       "sign_number": "*307"
     },
     "*304": {
+      "first_attestation": {
+        "record": "PH8a",
+        "period": "MM IIB"
+      },
       "commodity": "PIDRU",
       "gloss": "fat, lard, tallow (animal fat)",
       "root": "p-d-r",
@@ -3586,6 +3973,10 @@
       "sign_number": "*304"
     },
     "*49": {
+      "first_attestation": {
+        "record": "HT120",
+        "period": "LM IB"
+      },
       "commodity": "PALM/TREE",
       "gloss": "palm/tree or palm produce; TAMIR and phonetic /mi/ are candidate identifications",
       "root": "t-m-r",
@@ -3598,6 +3989,11 @@
       "sign_number": "*49"
     },
     "*123": {
+      "first_attestation": {
+        "record": "HT96a",
+        "period": "LM IB",
+        "earlier_possible": "IOZa16 (MM IIIB–LM I)"
+      },
       "commodity": "QUṬŌRT",
       "gloss": "aromatics, incense",
       "root": "q-ṭ-r",
@@ -3616,6 +4012,10 @@
       "sign_number": "*123"
     },
     "*188": {
+      "first_attestation": {
+        "record": "HT103",
+        "period": "LM IB"
+      },
       "commodity": "BUṬNU",
       "gloss": "terebinth/pistachio products (resin, mastic, nuts)",
       "root": "b-ṭ-n",
@@ -3628,6 +4028,10 @@
       "sign_number": "*188"
     },
     "*308": {
+      "first_attestation": {
+        "record": "ARKH7",
+        "period": "LM I"
+      },
       "commodity": "pressed oil derivative",
       "gloss": "pressed oil, oil derivative modifier",
       "standalone_count": 9,
@@ -3687,6 +4091,10 @@
       "sign_number": "*301"
     },
     "*317": {
+      "first_attestation": {
+        "record": "PH9a",
+        "period": "MM IIB"
+      },
       "commodity": "LIQḤU",
       "gloss": "receipt(s), offering(s)",
       "root": "l-q-ḥ",
@@ -3712,6 +4120,10 @@
       "sign_number": "*305"
     },
     "*516": {
+      "first_attestation": {
+        "record": "ZA1a",
+        "period": "LM I"
+      },
       "commodity": "SIPRU",
       "gloss": "account, record, register",
       "root": "s-p-r",
@@ -3752,6 +4164,10 @@
       "sign_number": "*312"
     },
     "*406VAS": {
+      "first_attestation": {
+        "record": "HT26a",
+        "period": "LM IB"
+      },
       "commodity": "KĀS",
       "gloss": "cup, drinking vessel (specific vessel type)",
       "root": "k-ʾ-s",
@@ -3771,6 +4187,10 @@
       "sign_number": "*406VAS"
     },
     "*412": {
+      "first_attestation": {
+        "record": "PH9b",
+        "period": "MM IIB"
+      },
       "commodity": "ʔIGĀN",
       "gloss": "bowl, basin (large open vessel for liquids)",
       "root": "ʔ-g-n",
@@ -3794,6 +4214,10 @@
       "sign_number": "*412"
     },
     "*316": {
+      "first_attestation": {
+        "record": "PH8b",
+        "period": "MM IIB"
+      },
       "commodity": "KIŠŠANU",
       "gloss": "bean, legume (food commodity in ration allocations)",
       "root": "k-š-n",
@@ -3812,6 +4236,10 @@
       "sign_number": "*316"
     },
     "SI+SE": {
+      "first_attestation": {
+        "record": "HT116a",
+        "period": "LM IB"
+      },
       "commodity": "salt-works (ṣṣ)",
       "gloss": "ṣiṣe, the salt-works, an establishment allotted grain, oil and figs; rival Šipšu, the Sun-deity",
       "root": "ṣ-ṣ",
@@ -3902,6 +4330,11 @@
       "sign_number": "AB78"
     },
     "GRA": {
+      "first_attestation": {
+        "record": "KN28a",
+        "period": "LM IA",
+        "range": "MM IIIB–LM IA"
+      },
       "logographic_value": {
         "reading": "dagān",
         "meaning": "grain, cereal",
@@ -3910,6 +4343,10 @@
       }
     },
     "VIN": {
+      "first_attestation": {
+        "record": "PH9b",
+        "period": "MM IIB"
+      },
       "logographic_value": {
         "reading": "wayn",
         "meaning": "wine",
@@ -3918,6 +4355,10 @@
       }
     },
     "OLE": {
+      "first_attestation": {
+        "record": "KNZb35",
+        "period": "MM III"
+      },
       "logographic_value": {
         "reading": "šamnu",
         "meaning": "oil, olive oil",
@@ -3926,6 +4367,10 @@
       }
     },
     "OLIV": {
+      "first_attestation": {
+        "record": "ARKH3a",
+        "period": "LM I"
+      },
       "logographic_value": {
         "reading": "zayt",
         "meaning": "olive (fruit)",
@@ -3934,6 +4379,10 @@
       }
     },
     "A341": {
+      "first_attestation": {
+        "record": "HT33",
+        "period": "LM IB"
+      },
       "logographic_value": {
         "reading": "RADix",
         "meaning": "plant root (base logogram in composite signs, never attested independently)",
@@ -3942,6 +4391,10 @@
       }
     },
     "A646": {
+      "first_attestation": {
+        "record": "HT33",
+        "period": "LM IB"
+      },
       "logographic_value": {
         "reading": "A341+PI",
         "meaning": "root commodity (spice/root product); acrophonic PI indicates Minoan word for 'root' began with /pi/",
@@ -3950,6 +4403,10 @@
       }
     },
     "A559": {
+      "first_attestation": {
+        "record": "PH3a",
+        "period": "MM IIIB"
+      },
       "logographic_value": {
         "reading": "MARU",
         "meaning": "wool",
@@ -3958,6 +4415,10 @@
       }
     },
     "*131B": {
+      "first_attestation": {
+        "record": "ARKH2",
+        "period": "LM I"
+      },
       "commodity": "TIRŌŠU",
       "gloss": "must/new wine (unfermented or partially fermented grape juice)",
       "root": "t-r-š",
@@ -3975,6 +4436,10 @@
       "sign_number": "*131B"
     },
     "*322": {
+      "first_attestation": {
+        "record": "HT11a",
+        "period": "LM IB"
+      },
       "commodity": "ṢURRU",
       "gloss": "bag, bundle",
       "root": "ṣ-r-r",
@@ -3987,6 +4452,10 @@
       "sign_number": "*322"
     },
     "*309": {
+      "first_attestation": {
+        "record": "TY2",
+        "period": "LM IB"
+      },
       "commodity": "KIKKARU",
       "gloss": "round (loaf/disc/talent-weight); on TY2 most plausibly bread-rounds in ration quantities",
       "root": "k-k-r",
@@ -4031,6 +4500,10 @@
       "note": "Standalone arm only: after a commodity sign and before a numeral (HT12 wool, HT24b ×3 with 1¾, HT38, KN2), the talent, as Linear B *118 L (Bartoněk 2003, 126; Killen 2024, 141). HT24b totals 4½; the recto wool total, restored as 45, gives the Linear B ratio of 10 to the talent (Del Freo 2020, 56)."
     },
     "QA2+[?]+PU": {
+      "first_attestation": {
+        "record": "HT12",
+        "period": "LM IB"
+      },
       "commodity": "qab of PU: QA in the *402 cup, PU unread",
       "gloss": "[qab-measure of a commodity, PU: QA written inside the *402 cup]",
       "standalone_count": 6,
@@ -4051,6 +4524,10 @@
       "note": "QA (AB 16) written inside the *402 cup of HT 31, which carries QA-PA₃ qab there: the measuring cup, with PU the measured commodity, unread. Paired with QA2+[?]+RE (HT 23a 10 and 10; adjacent on HT 23b, HT 32, HT 34, HT 60), combined as QA2+[?]+RE+PU (HT 33, HT 45b) and QA2+[?]+PU+RE (HT 12); booked in fractions and tens among the aromatics. GORILA V 173 leaves the cup unidentified. See lexicon QA2+[?]+PU."
     },
     "QA2+[?]+RE": {
+      "first_attestation": {
+        "record": "HT23a",
+        "period": "LM IB"
+      },
       "commodity": "qab of RE: QA in the *402 cup, RE unread",
       "gloss": "[qab-measure of a commodity, RE: QA written inside the *402 cup]",
       "standalone_count": 5,

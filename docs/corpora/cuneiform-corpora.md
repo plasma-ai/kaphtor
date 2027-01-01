@@ -86,7 +86,7 @@ AEMW/Alalakh-Idrimi, DCCLT/Ebla, NERE, and CAMS/GKAB.
 | Old Babylonian administrative/legal | Materially improved, not comprehensive: CDLI supplies 38,783 OB administrative and 8,678 OB legal catalogue records; local ATF availability is much smaller and uneven |
 | Mari | Discovery coverage, not a comprehensive local text corpus: the CDLI filter returns 9,479 Mari + Early/Old Babylonian + Akkadian catalogue records; NERE contributes only the Epic of Zimri-Lim |
 | Ugarit | AEMW/Ugarit supplies 1,900 valid editions: 839 KTU 4 texts, 955 wholly alphabetic-Ugaritic documents, and extensive syllabic Akkadian material; CUC remains the independent sign-level KTU 1–3 layer |
-| Ebla | DCCLT/Ebla supplies 109 valid structured school/lexical editions; CDLI provides 1,395 Ebla ATF blocks; EbDA is the separate Royal Archive acquisition |
+| Ebla | DCCLT/Ebla supplies 109 valid structured school/lexical editions; CDLI provides 1,395 Ebla ATF blocks, or 1,618 when blocks are taken by period, findspot or language tag, as in `data/ane/cdli-ebla-oakk/`, where the other 223 are from Tell Beydar and Tuttul; EbDA is the separate Royal Archive acquisition |
 | ARCHIBAB | Not mirrored: its terms prohibit mass use to construct or enrich a database without permission; use record-by-record consultation until written permission is obtained |
 | SEAL | Exact official 923-record roster represented locally; 448 records presently expose transcription |
 

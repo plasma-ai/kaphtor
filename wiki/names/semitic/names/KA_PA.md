@@ -8,7 +8,7 @@ form: "KA-PA"
 reading: "kapa(r)"
 attestations: ["HT6a", "HT8b", "HT94a", "HT102", "HT105", "HT140"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # KA-PA
@@ -52,7 +52,8 @@ Reading from the lexicon (di Mino). Rival: an institution.
 |---|---|
 | Hebrew | kōper 'open village' (HALOT 495); the vessel kĕpôr 'small metal bowl' (GlOS 1, 315) |
 | Akkadian | kapru A 'village, farm' (CAD K 189) |
-| Old Syrian | kapr 'village' at Ebla, Alalakh VII and Mari; Emar 1 DUG kap-pár-ra 'a kind of vessel' (GlOS 1, 315) |
+| Old Syrian | kapr 'village' at Ebla, Alalakh VII and Mari (GlOS 1, 315) |
+| Emar | 1 DUG kap-pár-ra 'a kind of vessel' (GlOS 1, 315) |
 | Ugaritic | kpr (I) 'village' (DULAT 447) |
 | Phoenician | kpr 'town, village' (Krahmalkov 240) |
 

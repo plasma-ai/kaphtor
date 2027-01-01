@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/k/ko_a
 title: "ko-a"
-desc: "Linear B male personal name at Knossos. Unanalyzed; Footnote only."
+desc: "Linear B male personal name at Knossos: The Nuzi name Kūa, with Greek -s. Unanalyzed, Speculative."
 tags: ["linear-b-names", "unanalyzed", "personal-name"]
 kind: "lb_name"
 form: "ko-a"
 language_affiliation: "unknown"
-confidence_tier: "UNANALYZED"
+confidence_tier: "SPECULATIVE"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-31T17:36:32Z
 ---
 
 # ko-a
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Footnote only) · `𐀒𐀀`.
+**The Nuzi name Kūa, with Greek -s** · Man's name · `𐀒𐀀`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,24 @@ Male personal name (Footnote only) · `𐀒𐀀`.
 | Gender | Male |
 | Linear B script | `𐀒𐀀` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
-| Standing | Unanalyzed |
+| Standing | Speculative |
 | Greek certainty | Footnote only |
 | Greek candidates | Κόας, Κόης, κώας |
 | Consonantal skeleton | `k` |
+
+## Note
+
+Probably a man at Knossos (KN X 737). Both signs fit the Nuzi name, with o for u. Its language is not known.
+
+## Rival readings
+
+- Rival: Greek Koas (Landau).
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Akkadian texts from Nuzi | Ku-ú-a | speculative | HSS IX 130:6. Gelb, Purves and MacRae 1943, 89 | di Mino | One bearer. Gelb, Purves and MacRae give no language. |
 
 ## Attestations (DAMOS)
 
@@ -53,5 +67,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. ko-a; Vol. I, p. 371 |
 | Killen 2024 | Glossary, p. 977 |
+| Literature | DMic I 371; Gelb, Purves and MacRae 1943, 89 |
 
 <!-- END kaphtor:record -->

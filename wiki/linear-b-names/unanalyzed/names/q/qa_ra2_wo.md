@@ -8,10 +8,10 @@ form: "qa-ra2-wo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # qa-ra2-wo
@@ -35,6 +35,12 @@ Male personal name (Footnote only) · `𐀣𐁈𐀺`.
 | Greek candidates | Καλλάργων, Παλαίων, Πράγος, πρός |
 | Consonantal skeleton | `q-r-w` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear A | QA-RA₂-WA | candidate | HT 86a. KN Ce 50 | di Mino | The same signs with final -a. The Linear A word is read qalwa 'parched grain', which does not suit a man. |
 
 ## Attestations (DAMOS)
 

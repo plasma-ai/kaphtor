@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*307+*307", "A-DU", "A-DU *307+*307", "DA-RE", "DA-RI-DA", "DA-SI-*118", "KU-RO", "KU-ZU-NI", "PA₃-NI", "TE-KE", "U-*325-ZA", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:10:59Z
 ---
 
 # HT85a
@@ -31,6 +31,9 @@ updated: 2026-12-13T14:34:21Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 9]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 85: 9 HT |
+| Scribe agreed by | Montecchi 2019, 68 |
+| Scribe disputed by | Raison and Pope 1971, in Packard 1974, 66 (hand (viii)) |
 | Scribe in GORILA V | 9 HT |
 | Edition | GORILA 1 |
 | Series | HT |
@@ -69,14 +72,14 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete (status: complete).
 
-> Work assignment · the sanctuaries · men: Dardaʿ 12; builders 12; Ḥuduṯ 6; those of Acacia 24; Kuṯinu 5; Tegi 3; the estate 4. Total 66.
+> Work assignment · the sanctuaries · men: Dārīta 12; builders 12; Ḥuduṯ 6; those of Acacia 24; Kuṯinu 5; Tegi 3; the estate 4. Total 66.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
 | [[wiki/linear-a/words/A/A_DU\|A-DU]] | adû | work assignment (heading); rival Addu's sanctuary (see A-DU \*307+\*307) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star307_plus_star307\|\*307+\*307]] |  | the sanctuaries (\*307 doubled, A 638) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/V/VIR_plus_q_broken_end\|VIR+&#91;?&#93;]] |  | men (personnel logogram) | PROBABLE | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/D/DA_RI_DA\|DA-RI-DA]] | Dardaʿ | personal name | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/D/DA_RI_DA\|DA-RI-DA]] | Dārīta | personal name (f.), 'Lasting' | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/P/PA3_NI\|PA₃-NI]] | bānī | builders | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/U/U_star325_ZA\|U-\*325-ZA]] | Ḥuduṯ | Ḥuduṯ, 'New Moon' (personal name), with 6 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/D/DA_SI_star118\|DA-SI-\*118]] | Ḏā-šiṭṭa | those of Acacia (a group of 24 men) | CANDIDATE | CANDIDATE (lexicon) |

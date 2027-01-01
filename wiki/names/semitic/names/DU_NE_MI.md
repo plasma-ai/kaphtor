@@ -8,7 +8,7 @@ form: "DU-NE-MI"
 reading: "ḏū-naʿmi"
 attestations: ["HT127a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-01T23:25:09Z
 ---
 
 # DU-NE-MI
@@ -32,11 +32,11 @@ updated: 2026-12-08T14:15:02Z
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; Gelb 1980 |
+| Source | di Mino; Gelb 1980; Pagan 1998 |
 
 ## Note
 
-HT 127a .2 DU-NE-MI 1̣\[, all three signs whole and undotted at the head of the line, after .1 vest.\[, where GORILA's tabular copy sets \] before the word; one man, beside \*304+PA-DA-\*47-KU 1 (GORILA I 219). DU ḏū 'he of', as in DU-ZU-WA and DU-MA-I-NA; NE-MI naʿmi, the genitive after ḏū, the ʿ unwritten and its a coloured e, as Amorite NA-AḪ-MI, NA-AḪ-ME-ᵈDA-GAN and NA-MI-ᵈDA-GAN (Gelb 1980, nos. 4893, 4892, 4999). Sabaic has ḏ-Nʿmn 'he of Nʿmn' as a by-name (Ja 331; CIH 117). Weak point: no Bronze Age ḏū name on nʿm. One attestation. Cf. TA-NA-MA-JE.
+HT 127a .2 DU-NE-MI 1̣\[, all three signs whole and undotted at the head of the line, after .1 vest.\[, where GORILA's tabular copy sets \] before the word; one man, beside \*304+PA-DA-\*47-KU 1 (GORILA I 219). DU ḏū 'he of', as in DU-ZU-WA and DU-MA-I-NA; NE-MI naʿmi, the genitive after ḏū, the ʿ unwritten and its a coloured e, as Amorite NA-AḪ-MI, NA-AḪ-ME-ᵈDA-GAN and NA-MI-ᵈDA-GAN (Gelb 1980, nos. 4893, 4892, 4999). Sabaic has ḏ-Nʿmn 'he of Nʿmn' as a by-name (Ja 331; CIH 117). The Ebla texts have both parts in names: du-DINGIR ḏū-ʾIl 'belonging to ʾIl', and Naʿim as a god in gi-da-na-im 'Naʿim is good' (Pagan 1998, rows 1609, 2029). No certain Bronze Age name joins them; Pagan reads Šu-na-im as 'he is pleasant' (1998, row 4396). One attestation. Cf. TA-NA-MA-JE.
 
 ## As a name
 

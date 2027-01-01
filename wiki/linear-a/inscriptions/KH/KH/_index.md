@@ -2,7 +2,7 @@
 name: wiki/linear-a/inscriptions/KH/KH
 desc: "Inscriptions from Khania, series KH."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:29:41Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # wiki/linear-a/inscriptions/KH/KH
@@ -15,15 +15,15 @@ updated: 2026-12-07T02:29:41Z
 
 [[wiki/linear-a/inscriptions/KH/KH/KH100|KH100]]: Tablet, Khania, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/KH/KH/KH101|KH101]]: Tablet, Khania. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KH/KH101|KH101]]: Tablet, Khania, LMIB. Translation: none.
 
 [[wiki/linear-a/inscriptions/KH/KH/KH102|KH102]]: Tablet, Khania, LMI. Translation: none.
 
 [[wiki/linear-a/inscriptions/KH/KH/KH103|KH103]]: Tablet, Khania, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/KH/KH/KH104|KH104]]: Tablet, Khania. Translation: complete (CANDIDATE).
+[[wiki/linear-a/inscriptions/KH/KH/KH104|KH104]]: Tablet, Khania, LMI. Translation: complete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/KH/KH/KH105|KH105]]: Tablet, Khania. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KH/KH105|KH105]]: Tablet, Khania, LMI. Translation: none.
 
 [[wiki/linear-a/inscriptions/KH/KH/KH11|KH11]]: Tablet, Khania, LMIB. Translation: complete (SPECULATIVE).
 
@@ -65,7 +65,7 @@ updated: 2026-12-07T02:29:41Z
 
 [[wiki/linear-a/inscriptions/KH/KH/KH29|KH29]]: Tablet, Khania, LMIB. Translation: incomplete (CANDIDATE).
 
-[[wiki/linear-a/inscriptions/KH/KH/KH3|KH3]]: Tablet, Khania. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KH/KH3|KH3]]: Tablet, Khania, LMIB. Translation: none.
 
 [[wiki/linear-a/inscriptions/KH/KH/KH30|KH30]]: Tablet, Khania, LMIB. Translation: none.
 
@@ -209,7 +209,7 @@ updated: 2026-12-07T02:29:41Z
 
 [[wiki/linear-a/inscriptions/KH/KH/KH96|KH96]]: Tablet, Khania, LMIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/KH/KH/KH97|KH97]]: Tablet, Khania. Translation: none.
+[[wiki/linear-a/inscriptions/KH/KH/KH97|KH97]]: Tablet, Khania, LMIB. Translation: none.
 
 [[wiki/linear-a/inscriptions/KH/KH/KH97a|KH97a]]: Tablet, Khania, LMIB. Translation: none.
 

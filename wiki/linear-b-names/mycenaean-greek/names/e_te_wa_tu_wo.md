@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_te_wa_tu_wo
 title: "e-te-wa-tu-wo"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Ετεράστος, Ετερόραστος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Etewastuos, genitive of Etewastus. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-te-wa-tu-wo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-te-wa-tu-wo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ετεράστος, Ετερόραστος, χροτ, ἄστο) · `𐀁𐀳𐀷𐀶𐀺`.
+**Etewastuos, genitive of Etewastus** · Man's name · `𐀁𐀳𐀷𐀶𐀺`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Ετεράστος, Ετερόραστος, 
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ετεράστος, Ετερόραστος, χροτ, ἄστο |
 | Consonantal skeleton | `t-w-t-w` |
+| Root or stratum | Greek ἐτεός 'true' + ἄστυ 'town' |
+
+## Note
+
+On a livestock tablet at Knossos (KN C 912). DMic has the reading as generally accepted.
 
 ## Attestations (DAMOS)
 
@@ -54,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. e-te-wa-tu-wo; Vol. I, p. 256 |
 | Killen 2024 | Glossary, p. 959 |
+| Literature | DMic I 256; Killen 2024, 959 |
 
 <!-- END kaphtor:record -->

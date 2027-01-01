@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "šalardi"
 attestations: ["HT27a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:21Z
 ---
 
 # SA-RA-DI
@@ -33,6 +33,7 @@ updated: 2026-10-24T16:17:50Z
 |---|---|
 | Reading | šalardi |
 | Meaning | group of daughters (Hurrian collective) |
+| Root | šāla 'daughter' (Hurrian) |
 | Language layer | Hurrian |
 | Tags | fragmentary, hapax, kinship, noun, personnel |
 | Semantic field | personnel |

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a3_ta_ro_we
 title: "a3-ta-ro-we"
-desc: "Linear B male personal name at Pylos, Knossos (Unhedged Greek: Αἰθαλόεις). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos, Knossos: Aithalowens, cf. Αἰθαλόεις. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a3-ta-ro-we"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a3-ta-ro-we
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Αἰθαλόεις) · `𐁁𐀲𐀫𐀸`.
+**Aithalowens, cf. Αἰθαλόεις** · Man's name, 'sooty' · `𐁁𐀲𐀫𐀸`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Αἰθαλόεις) · `𐁁𐀲𐀫𐀸`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Αἰθαλόεις |
 | Consonantal skeleton | `t-r-w` |
+| Root or stratum | Greek αἴθαλος 'soot' |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]], [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+A shepherd at Knossos (KN Da 1221) and herders at Pylos (PY Cn 285, 328). Αἰθαλόεις is also a river in Mysia.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #140, p. 224, certain |
 | Ventris & Chadwick 1956 | p. 414, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | Killen 2024, 940; Ventris and Chadwick 1956, 414 |
 
 <!-- END kaphtor:record -->

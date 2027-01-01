@@ -2,22 +2,22 @@
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other
 desc: "Cretan Hieroglyphic inscriptions from other Cretan and Aegean sites."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-31T13:53:29Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/inscriptions/other
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/_index|..]]
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/ARCHANES_FORMULA|ARCHANES_FORMULA]]: Cretan Hieroglyphic inscription ARCHANES_FORMULA (8 Prepalatial/Protopalatial seals + 1 Knossos clay sealing (9 CHIC carriers; + post-CHIC KN S (4/4) 01, CMS II,1 392)), Archanes/Phourni (4 CHIC + CMS II,1 392), Crete provenance unrecorded (3), Knossos (1 sealing + Bougada Metochi seal), Moni Odigitria (1), EM III–MM IIA (c. 2100–1800 BCE).
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/ARCHANES_FORMULA|ARCHANES_FORMULA]]: Cretan Hieroglyphic inscription ARCHANES_FORMULA (8 Prepalatial/Protopalatial seals + 1 Knossos clay sealing (9 CHIC carriers; + post-CHIC KN S (4/4) 01, CMS II,1 392)), Archanes/Phourni (3 CHIC + CMS II,1 392), Phourne (?) in Mirabello (1), Knossos (CHIC_203, the sealing CHIC_179 and the Bougada Metochi seal), Gouves (1), Moni Odigitria (1), Crete, provenance unrecorded (1), EM III–MM IA (c. 2000–1900 BCE).
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/ARKALOCHORI_AXE|ARKALOCHORI_AXE]]: Cretan Hieroglyphic inscription ARKALOCHORI_AXE (bronze double axe), Arkalochori cave, central Crete, MM III–LM IA (c. 1700–1500 BCE; cave votive hoard, unstratified).
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_122|CHIC_122]]: Cretan Hieroglyphic inscription CHIC_122 (Tablette (Hi)), Phaistos, [MM II].
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_122|CHIC_122]]: Cretan Hieroglyphic inscription CHIC_122 (Tablette (Hi)), Phaistos, date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_151|CHIC_151]]: Cretan Hieroglyphic inscription CHIC_151 (Scellé (I)), Phaistos, MM II.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_155|CHIC_155]]: Cretan Hieroglyphic inscription CHIC_155 (Pendules (I)), Hagia Triada, [MM III].
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_155|CHIC_155]]: Cretan Hieroglyphic inscription CHIC_155 (Pendules (I)), Hagia Triada, MR I B.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_186|CHIC_186]]: Cretan Hieroglyphic inscription CHIC_186 (Cachet rond (S)), Kalo Chorio, date unspecified.
 
@@ -33,7 +33,7 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_208|CHIC_208]]: Cretan Hieroglyphic inscription CHIC_208 (Prisme à 3 faces (S)), Avdou, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_227|CHIC_227]]: Cretan Hieroglyphic inscription CHIC_227 (Prisme à 3 faces (S)), Lithines, MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_227|CHIC_227]]: Cretan Hieroglyphic inscription CHIC_227 (Prisme à 3 faces (S)), Lithines, date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_238|CHIC_238]]: Cretan Hieroglyphic inscription CHIC_238 (Prisme à 3 faces (S)), Mochlos, date unspecified.
 
@@ -49,7 +49,7 @@ updated: 2026-12-07T22:45:49Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_267|CHIC_267]]: Cretan Hieroglyphic inscription CHIC_267 (Prisme à 3 faces (S)), Kythera, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_268|CHIC_268]]: Cretan Hieroglyphic inscription CHIC_268 (Prisme à 3 faces (S)), Lakonia (Crete), MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_268|CHIC_268]]: Cretan Hieroglyphic inscription CHIC_268 (Prisme à 3 faces (S)), Lakonia (Crete), date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_276|CHIC_276]]: Cretan Hieroglyphic inscription CHIC_276 (Prisme à 3 faces (S)), Pinakiano, date unspecified.
 

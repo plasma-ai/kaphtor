@@ -1,10 +1,12 @@
-"""Kernel G: Dialectal Sound-Law Coherence (Palaikastro vs. Central Crete, B=10,000 rule perms).
+"""Kernel G: a description of five variant spellings in the libation formula (common formula vs. PK Za 11, 10 and 12).
 
-Tests whether the attested cross-site sign substitutions between Central Crete (IO/KO/SY/TL/VRY)
-and Eastern Crete (Palaikastro: PK Za 11, PK Za 12, PK Za 4) match attested Northwest Semitic
-phonological sound laws (y- > ʾ- glide loss, *-aya > -ē monophthongization, *ṯ > š/t sibilant-dental
-isogloss, mimation expansion -MA -> -MI-NA) better than 10,000 random sound-substitution rule bundles
-of equal size/complexity.
+Four sign substitutions, each with a Northwest Semitic parallel (y- > ʾ- glide loss, *-aya > -ē monophthongization,
+*ṯ > š/t, mimation expansion -MA -> -MI-NA), cover all five pairs; random bundles of four substitutions almost never do.
+
+The result is descriptive and no test of significance. The four rules were written from the same five pairs they are
+scored on, so a full score is expected, and `p_perm` measures how rarely a random bundle does as well as one chosen to
+fit. One pair rests on a restored form. Without it there are four pairs and three rules. The null counts are nearly
+all zero, so `z_perm` is no normal deviate. No rival language is scored.
 
 Attribution: di Mino
 """
@@ -22,7 +24,7 @@ import c_align as a  # noqa: E402
 
 SIGNATURE = HERE / "SIGNATURE.txt"
 
-# Observed Central Crete <-> Palaikastro minimal pairs in the Libation Formula (strictly from GORILA)
+# Common-formula and variant forms; U-NA-RU-KA-NA-SI is a restoration, attested nowhere in full
 PALAIKASTRO_PAIRS: list[tuple[str, str, str]] = [
     ("JA-SA-SA-RA-ME", "A-SA-SA-RA-ME", "initial_glide_loss"),
     ("JA-DI-KI-TU", "A-DI-KI-TE-TE", "initial_glide_loss"),
@@ -31,7 +33,7 @@ PALAIKASTRO_PAIRS: list[tuple[str, str, str]] = [
     ("I-PI-NA-MA", "I-PI-NA-MI-NA", "enclitic_expansion"),
 ]
 
-# Attested NWS phonological sign-level correspondences (Central -> Palaikastro)
+# Written from the pairs above, each with its Northwest Semitic parallel (common form -> variant)
 NWS_ISOGLOSS_RULES: set[tuple[tuple[str, str], tuple[str, str]]] = {
     (("J", "a"), ("", "a")),   # initial y- > ʾ- (Amarna Canaanite / Phoenician glide reduction)
     (("J", "a"), ("", "e")),   # *-aya > -ē monophthongization (Phoenician contraction)
@@ -104,7 +106,7 @@ def main() -> int:
         return 2
     res = run_dialect_test(n_perm=args.n_perm)
     print(
-        f"=== Kernel G (Palaikastro Dialect Sound-Law Coherence, B={args.n_perm}) ===\n"
+        f"=== Kernel G (libation-formula variants, B={args.n_perm}; descriptive, rules written from the pairs) ===\n"
         f"  hits={res['obs_hits']}/{res['n_pairs']} (rule_size={res['rule_bundle_size']}) "
         f"| perm_mean={res['perm_mean']:.5f} | Z_perm={res['z_perm']:+.2f} | p_perm={res['p_perm']:.5f}"
     )

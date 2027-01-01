@@ -12,7 +12,7 @@ reading: "]ri*-ṣu*"
 attestations: 1
 status: "UNASSIGNED"
 created: 2026-12-10T16:50:26Z
-updated: 2026-12-28T22:03:10Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # ]RI*-ṢU* (023-032)
@@ -44,6 +44,6 @@ updated: 2026-12-28T22:03:10Z
 
 ## Notes
 
-Face a of the Knossos four-sided clay bar CHIC_061, KN Hh (04) 06, \]023-032 1 \| 042-056-031 1, broken at the left before 023 (HM 1297; CHIC 1996, 115). Faces a–d each keep two entries of 1, the first of each broken at the left, and face e counts du-na\*-na\* 'vats' 12.
+Face a of the Knossos four-sided clay bar CHIC_061, KN Hh (04) 06, \]023-032 1 \| 042-056-031 1, broken at the left before 023 (HM 1297; CHIC 1996, 115). Faces a–d each keep two entries of 1, the first of each broken at the left, and face e counts du-na\*-na\* 'estates' 12.
 
 <!-- END kaphtor:record -->

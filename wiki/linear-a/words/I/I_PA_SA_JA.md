@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "Ipšaja"
 attestations: ["KH10"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:14Z
 ---
 
 # I-PA-SA-JA
@@ -33,6 +33,7 @@ updated: 2026-10-24T16:17:50Z
 |---|---|
 | Reading | Ipšaja |
 | Meaning | Ipšaja (personal name; Hurrian hypocoristic) |
+| Root | ipš- (Hurrian name element) |
 | Language layer | Hurrian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |

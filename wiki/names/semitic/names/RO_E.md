@@ -8,7 +8,7 @@ form: "RO-E"
 reading: "rōʿē"
 attestations: ["PH24"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T15:37:00Z
 ---
 
 # RO-E
@@ -32,7 +32,7 @@ updated: 2026-11-11T23:39:03Z
 | Reading's standing | SPECULATIVE |
 | Standing as a title | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; DULAT |
+| Source | di Mino; DULAT; Pagan 1998 |
 
 ## Note
 
@@ -48,6 +48,7 @@ Rōʿē 'herdsman', the only group on the PH 24 label: Heb. rōʿeh, Ug. rʿy 's
 |---|---|
 | Hebrew | rōʿeh 'shepherd' |
 | Ugaritic | rʿy 'shepherd', in ration lists: rʿym tlt ddm 'shepherds: three cauldronsful (of flour)' (DULAT 716) |
+| Eblaite | rí-ì rēʿī 'shepherd', PN (Pagan 1998, row 4015) |
 
 ## Attestations
 

@@ -5,9 +5,9 @@
     "n_perm": 10000,
     "seed": 20261122,
     "beta": 6.0,
-    "frozen_synsets": true,
+    "synsets": "anchors_d.SYNSETS",
     "pa3_fold_rule": "PA3 -> ('P', 'a') only on tiers with pa3_folded=true (opaque in signs-a5-proposed.json \u00a715 ruling 3)",
-    "anchors_d_sha256": "4a716c8ceb5bea5ddd12653e2f8ea36d7b18ba9844e1648f99904f647d60faa3",
+    "anchors_d_sha256": "b342e7eaf3da8f5a3239151750ea1b3d2001cdad10638878acec732dfd19073b",
     "signature_sha256": "19ced99c5e05a0a93ec943b50d92dc501433b17f3d36dbe27021c730c53ee5c6"
   },
   "tiers": {
@@ -52,234 +52,234 @@
       ],
       "winner": "semitic",
       "runner_up": "hurrian",
-      "delta_ll": 13.5845,
-      "bf": 793755.09,
+      "delta_ll": 12.3741,
+      "bf": 236600.4,
       "languages": {
         "semitic": {
-          "ll": -19.0718,
-          "perm_mean": -37.0745,
-          "perm_sd": 2.443,
-          "z_perm": 7.369,
+          "ll": -58.3656,
+          "perm_mean": -77.377,
+          "perm_sd": 2.5477,
+          "z_perm": 7.462,
           "p_perm": 0.0001,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "kullu",
               "best_dist": 0.175,
-              "ll": -2.164
+              "ll": -5.603
             },
             {
               "concept": "DEFICIT",
               "best_match": "kilu",
               "best_dist": 0.175,
-              "ll": -2.124
+              "ll": -5.576
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "aganu",
               "best_dist": 0.0,
-              "ll": -1.663
+              "ll": -8.955
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.0,
-              "ll": -1.71
+              "ll": -5.101
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.617,
-              "ll": -4.762
+              "ll": -12.399
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kadu",
               "best_dist": 0.175,
-              "ll": -2.46
+              "ll": -5.9
             },
             {
               "concept": "GRAIN",
               "best_match": "kuni\u0161u",
               "best_dist": 0.0,
-              "ll": -1.583
+              "ll": -8.813
             },
             {
               "concept": "GRAIN",
               "best_match": "barru",
               "best_dist": 0.175,
-              "ll": -2.605
+              "ll": -6.018
             }
           ]
         },
         "greek": {
-          "ll": -34.2855,
-          "perm_mean": -36.4132,
-          "perm_sd": 1.63,
-          "z_perm": 1.305,
-          "p_perm": 0.10699,
+          "ll": -74.9492,
+          "perm_mean": -78.6884,
+          "perm_sd": 1.5877,
+          "z_perm": 2.355,
+          "p_perm": 0.0158,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "holos",
               "best_dist": 0.5,
-              "ll": -4.088
+              "ll": -7.921
             },
             {
               "concept": "DEFICIT",
               "best_match": "ophelos",
               "best_dist": 0.583,
-              "ll": -4.303
+              "ll": -8.172
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "amphoreus",
-              "best_dist": 0.65,
-              "ll": -4.686
+              "best_match": "kados",
+              "best_dist": 0.583,
+              "ll": -12.219
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.675,
-              "ll": -4.546
+              "ll": -8.479
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "phiale",
               "best_dist": 0.683,
-              "ll": -4.583
+              "ll": -12.252
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "krater",
-              "best_dist": 0.583,
-              "ll": -4.281
+              "best_match": "kados",
+              "best_dist": 0.175,
+              "ll": -6.627
             },
             {
               "concept": "GRAIN",
               "best_match": "karpos",
               "best_dist": 0.613,
-              "ll": -4.385
+              "ll": -12.051
             },
             {
               "concept": "GRAIN",
               "best_match": "puros",
               "best_dist": 0.35,
-              "ll": -3.414
+              "ll": -7.228
             }
           ]
         },
         "anatolian": {
-          "ll": -35.2274,
-          "perm_mean": -36.7529,
-          "perm_sd": 1.3793,
-          "z_perm": 1.106,
-          "p_perm": 0.12939,
+          "ll": -74.3109,
+          "perm_mean": -77.6534,
+          "perm_sd": 1.4228,
+          "z_perm": 2.349,
+          "p_perm": 0.0184,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "humant",
               "best_dist": 0.838,
-              "ll": -5.23
+              "ll": -8.994
             },
             {
               "concept": "DEFICIT",
               "best_match": "karus",
               "best_dist": 0.35,
-              "ll": -3.216
+              "ll": -6.981
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "huppar",
-              "best_dist": 0.65,
-              "ll": -4.396
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.791
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "ishuzzi",
               "best_dist": 0.583,
-              "ll": -4.073
+              "ll": -7.827
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "palhi",
               "best_dist": 0.583,
-              "ll": -4.542
+              "ll": -12.245
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kukup",
-              "best_dist": 0.65,
-              "ll": -4.714
+              "best_match": "aganni",
+              "best_dist": 0.533,
+              "ll": -7.921
             },
             {
               "concept": "GRAIN",
               "best_match": "kant",
               "best_dist": 0.567,
-              "ll": -4.528
+              "ll": -12.294
             },
             {
               "concept": "GRAIN",
               "best_match": "halki",
               "best_dist": 0.65,
-              "ll": -4.528
+              "ll": -8.259
             }
           ]
         },
         "hurrian": {
-          "ll": -32.6563,
-          "perm_mean": -38.118,
-          "perm_sd": 1.8038,
-          "z_perm": 3.028,
-          "p_perm": 0.0038,
+          "ll": -70.7398,
+          "perm_mean": -77.6053,
+          "perm_sd": 1.8942,
+          "z_perm": 3.625,
+          "p_perm": 0.0013,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "heiarunna",
               "best_dist": 0.59,
-              "ll": -4.588
+              "ll": -8.268
             },
             {
               "concept": "DEFICIT",
               "best_match": "kiri",
               "best_dist": 0.175,
-              "ll": -2.31
+              "ll": -5.713
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kazi",
-              "best_dist": 0.583,
-              "ll": -4.373
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.776
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.65,
-              "ll": -4.768
+              "ll": -8.404
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "turi",
               "best_dist": 0.7,
-              "ll": -5.114
+              "ll": -12.634
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kazi",
               "best_dist": 0.425,
-              "ll": -3.803
+              "ll": -7.069
             },
             {
               "concept": "GRAIN",
               "best_match": "hini",
               "best_dist": 0.367,
-              "ll": -3.58
+              "ll": -11.287
             },
             {
               "concept": "GRAIN",
               "best_match": "\u0161ari",
               "best_dist": 0.6,
-              "ll": -4.12
+              "ll": -7.589
             }
           ]
         }
@@ -326,234 +326,234 @@
       ],
       "winner": "semitic",
       "runner_up": "hurrian",
-      "delta_ll": 12.757,
-      "bf": 346973.0,
+      "delta_ll": 11.4366,
+      "bf": 92648.38,
       "languages": {
         "semitic": {
-          "ll": -20.5287,
-          "perm_mean": -37.0458,
-          "perm_sd": 2.3593,
-          "z_perm": 7.001,
+          "ll": -64.0752,
+          "perm_mean": -81.4386,
+          "perm_sd": 2.4532,
+          "z_perm": 7.078,
           "p_perm": 0.0001,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "kullu",
               "best_dist": 0.175,
-              "ll": -2.164
+              "ll": -5.603
             },
             {
               "concept": "DEFICIT",
               "best_match": "kilu",
               "best_dist": 0.175,
-              "ll": -2.124
+              "ll": -5.576
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "aganu",
               "best_dist": 0.0,
-              "ll": -1.663
+              "ll": -8.955
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.0,
-              "ll": -1.71
+              "ll": -5.101
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.617,
-              "ll": -4.762
+              "ll": -12.399
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kadu",
               "best_dist": 0.175,
-              "ll": -2.46
+              "ll": -5.9
             },
             {
               "concept": "GRAIN",
               "best_match": "kuni\u0161u",
               "best_dist": 0.0,
-              "ll": -1.583
+              "ll": -8.813
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.487,
-              "ll": -4.062
+              "ll": -11.728
             }
           ]
         },
         "greek": {
-          "ll": -34.3261,
-          "perm_mean": -36.454,
-          "perm_sd": 1.5635,
-          "z_perm": 1.361,
-          "p_perm": 0.10119,
+          "ll": -79.0765,
+          "perm_mean": -82.6122,
+          "perm_sd": 1.5028,
+          "z_perm": 2.353,
+          "p_perm": 0.0136,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "holos",
               "best_dist": 0.5,
-              "ll": -4.088
+              "ll": -7.921
             },
             {
               "concept": "DEFICIT",
               "best_match": "ophelos",
               "best_dist": 0.583,
-              "ll": -4.303
+              "ll": -8.172
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "amphoreus",
-              "best_dist": 0.65,
-              "ll": -4.686
+              "best_match": "kados",
+              "best_dist": 0.583,
+              "ll": -12.219
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.675,
-              "ll": -4.546
+              "ll": -8.479
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "phiale",
               "best_dist": 0.683,
-              "ll": -4.583
+              "ll": -12.252
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "krater",
-              "best_dist": 0.583,
-              "ll": -4.281
+              "best_match": "kados",
+              "best_dist": 0.175,
+              "ll": -6.627
             },
             {
               "concept": "GRAIN",
               "best_match": "karpos",
               "best_dist": 0.613,
-              "ll": -4.385
+              "ll": -12.051
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.367,
-              "ll": -3.455
+              "ll": -11.355
             }
           ]
         },
         "anatolian": {
-          "ll": -34.9842,
-          "perm_mean": -37.155,
-          "perm_sd": 1.3068,
-          "z_perm": 1.661,
-          "p_perm": 0.05919,
+          "ll": -78.0499,
+          "perm_mean": -81.9617,
+          "perm_sd": 1.344,
+          "z_perm": 2.91,
+          "p_perm": 0.0038,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "humant",
               "best_dist": 0.838,
-              "ll": -5.23
+              "ll": -8.994
             },
             {
               "concept": "DEFICIT",
               "best_match": "karus",
               "best_dist": 0.35,
-              "ll": -3.216
+              "ll": -6.981
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "huppar",
-              "best_dist": 0.65,
-              "ll": -4.396
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.791
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "ishuzzi",
               "best_dist": 0.583,
-              "ll": -4.073
+              "ll": -7.827
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "palhi",
               "best_dist": 0.583,
-              "ll": -4.542
+              "ll": -12.245
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kukup",
-              "best_dist": 0.65,
-              "ll": -4.714
+              "best_match": "aganni",
+              "best_dist": 0.533,
+              "ll": -7.921
             },
             {
               "concept": "GRAIN",
               "best_match": "kant",
               "best_dist": 0.567,
-              "ll": -4.528
+              "ll": -12.294
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.583,
-              "ll": -4.285
+              "ll": -11.998
             }
           ]
         },
         "hurrian": {
-          "ll": -33.2857,
-          "perm_mean": -38.2682,
-          "perm_sd": 1.7347,
-          "z_perm": 2.872,
-          "p_perm": 0.0058,
+          "ll": -75.5118,
+          "perm_mean": -81.7358,
+          "perm_sd": 1.807,
+          "z_perm": 3.444,
+          "p_perm": 0.0024,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "heiarunna",
               "best_dist": 0.59,
-              "ll": -4.588
+              "ll": -8.268
             },
             {
               "concept": "DEFICIT",
               "best_match": "kiri",
               "best_dist": 0.175,
-              "ll": -2.31
+              "ll": -5.713
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kazi",
-              "best_dist": 0.583,
-              "ll": -4.373
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.776
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.65,
-              "ll": -4.768
+              "ll": -8.404
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "turi",
               "best_dist": 0.7,
-              "ll": -5.114
+              "ll": -12.634
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kazi",
               "best_dist": 0.425,
-              "ll": -3.803
+              "ll": -7.069
             },
             {
               "concept": "GRAIN",
               "best_match": "hini",
               "best_dist": 0.367,
-              "ll": -3.58
+              "ll": -11.287
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "zallu",
               "best_dist": 0.65,
-              "ll": -4.749
+              "ll": -12.361
             }
           ]
         }
@@ -604,258 +604,258 @@
       ],
       "winner": "semitic",
       "runner_up": "hurrian",
-      "delta_ll": 14.2715,
-      "bf": 1577674.96,
+      "delta_ll": 13.0073,
+      "bf": 445633.99,
       "languages": {
         "semitic": {
-          "ll": -23.1338,
-          "perm_mean": -41.7512,
-          "perm_sd": 2.5297,
-          "z_perm": 7.36,
+          "ll": -70.0935,
+          "perm_mean": -89.6983,
+          "perm_sd": 2.6293,
+          "z_perm": 7.456,
           "p_perm": 0.0001,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "kullu",
               "best_dist": 0.175,
-              "ll": -2.164
+              "ll": -5.603
             },
             {
               "concept": "DEFICIT",
               "best_match": "kilu",
               "best_dist": 0.175,
-              "ll": -2.124
+              "ll": -5.576
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "aganu",
               "best_dist": 0.0,
-              "ll": -1.663
+              "ll": -8.955
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.0,
-              "ll": -1.71
+              "ll": -5.101
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.617,
-              "ll": -4.762
+              "ll": -12.399
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kadu",
               "best_dist": 0.175,
-              "ll": -2.46
+              "ll": -5.9
             },
             {
               "concept": "GRAIN",
               "best_match": "kuni\u0161u",
               "best_dist": 0.0,
-              "ll": -1.583
+              "ll": -8.813
             },
             {
               "concept": "GRAIN",
               "best_match": "barru",
               "best_dist": 0.175,
-              "ll": -2.605
+              "ll": -6.018
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.487,
-              "ll": -4.062
+              "ll": -11.728
             }
           ]
         },
         "greek": {
-          "ll": -37.7405,
-          "perm_mean": -41.0676,
-          "perm_sd": 1.7869,
-          "z_perm": 1.862,
-          "p_perm": 0.0387,
+          "ll": -86.3041,
+          "perm_mean": -90.9924,
+          "perm_sd": 1.7089,
+          "z_perm": 2.743,
+          "p_perm": 0.005,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "holos",
               "best_dist": 0.5,
-              "ll": -4.088
+              "ll": -7.921
             },
             {
               "concept": "DEFICIT",
               "best_match": "ophelos",
               "best_dist": 0.583,
-              "ll": -4.303
+              "ll": -8.172
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "amphoreus",
-              "best_dist": 0.65,
-              "ll": -4.686
+              "best_match": "kados",
+              "best_dist": 0.583,
+              "ll": -12.219
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.675,
-              "ll": -4.546
+              "ll": -8.479
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "phiale",
               "best_dist": 0.683,
-              "ll": -4.583
+              "ll": -12.252
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "krater",
-              "best_dist": 0.583,
-              "ll": -4.281
+              "best_match": "kados",
+              "best_dist": 0.175,
+              "ll": -6.627
             },
             {
               "concept": "GRAIN",
               "best_match": "karpos",
               "best_dist": 0.613,
-              "ll": -4.385
+              "ll": -12.051
             },
             {
               "concept": "GRAIN",
               "best_match": "puros",
               "best_dist": 0.35,
-              "ll": -3.414
+              "ll": -7.228
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.367,
-              "ll": -3.455
+              "ll": -11.355
             }
           ]
         },
         "anatolian": {
-          "ll": -39.5121,
-          "perm_mean": -41.5121,
-          "perm_sd": 1.4685,
-          "z_perm": 1.362,
-          "p_perm": 0.09249,
+          "ll": -86.3087,
+          "perm_mean": -89.9785,
+          "perm_sd": 1.4951,
+          "z_perm": 2.455,
+          "p_perm": 0.0115,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "humant",
               "best_dist": 0.838,
-              "ll": -5.23
+              "ll": -8.994
             },
             {
               "concept": "DEFICIT",
               "best_match": "karus",
               "best_dist": 0.35,
-              "ll": -3.216
+              "ll": -6.981
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "huppar",
-              "best_dist": 0.65,
-              "ll": -4.396
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.791
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "ishuzzi",
               "best_dist": 0.583,
-              "ll": -4.073
+              "ll": -7.827
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "palhi",
               "best_dist": 0.583,
-              "ll": -4.542
+              "ll": -12.245
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kukup",
-              "best_dist": 0.65,
-              "ll": -4.714
+              "best_match": "aganni",
+              "best_dist": 0.533,
+              "ll": -7.921
             },
             {
               "concept": "GRAIN",
               "best_match": "kant",
               "best_dist": 0.567,
-              "ll": -4.528
+              "ll": -12.294
             },
             {
               "concept": "GRAIN",
               "best_match": "halki",
               "best_dist": 0.65,
-              "ll": -4.528
+              "ll": -8.259
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.583,
-              "ll": -4.285
+              "ll": -11.998
             }
           ]
         },
         "hurrian": {
-          "ll": -37.4053,
-          "perm_mean": -43.0224,
-          "perm_sd": 1.8999,
-          "z_perm": 2.957,
-          "p_perm": 0.0048,
+          "ll": -83.1007,
+          "perm_mean": -89.9727,
+          "perm_sd": 1.9592,
+          "z_perm": 3.508,
+          "p_perm": 0.002,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "heiarunna",
               "best_dist": 0.59,
-              "ll": -4.588
+              "ll": -8.268
             },
             {
               "concept": "DEFICIT",
               "best_match": "kiri",
               "best_dist": 0.175,
-              "ll": -2.31
+              "ll": -5.713
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kazi",
-              "best_dist": 0.583,
-              "ll": -4.373
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.776
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.65,
-              "ll": -4.768
+              "ll": -8.404
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "turi",
               "best_dist": 0.7,
-              "ll": -5.114
+              "ll": -12.634
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kazi",
               "best_dist": 0.425,
-              "ll": -3.803
+              "ll": -7.069
             },
             {
               "concept": "GRAIN",
               "best_match": "hini",
               "best_dist": 0.367,
-              "ll": -3.58
+              "ll": -11.287
             },
             {
               "concept": "GRAIN",
               "best_match": "\u0161ari",
               "best_dist": 0.6,
-              "ll": -4.12
+              "ll": -7.589
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "zallu",
               "best_dist": 0.65,
-              "ll": -4.749
+              "ll": -12.361
             }
           ]
         }
@@ -913,307 +913,307 @@
         ]
       ],
       "winner": "semitic",
-      "runner_up": "greek",
-      "delta_ll": 14.8319,
-      "bf": 2763245.54,
+      "runner_up": "hurrian",
+      "delta_ll": 13.7232,
+      "bf": 911780.68,
       "languages": {
         "semitic": {
-          "ll": -30.9612,
-          "perm_mean": -50.9733,
-          "perm_sd": 3.0254,
-          "z_perm": 6.615,
+          "ll": -93.4539,
+          "perm_mean": -114.2431,
+          "perm_sd": 3.1055,
+          "z_perm": 6.694,
           "p_perm": 0.0001,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "kullu",
               "best_dist": 0.175,
-              "ll": -2.164
+              "ll": -5.603
             },
             {
               "concept": "DEFICIT",
               "best_match": "kilu",
               "best_dist": 0.175,
-              "ll": -2.124
+              "ll": -5.576
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "aganu",
               "best_dist": 0.0,
-              "ll": -1.663
+              "ll": -8.955
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.0,
-              "ll": -1.71
+              "ll": -5.101
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.617,
-              "ll": -4.762
+              "ll": -12.399
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kadu",
               "best_dist": 0.175,
-              "ll": -2.46
+              "ll": -5.9
             },
             {
               "concept": "GRAIN",
               "best_match": "kuni\u0161u",
               "best_dist": 0.0,
-              "ll": -1.583
+              "ll": -8.813
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.487,
-              "ll": -4.062
+              "ll": -11.728
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.533,
-              "ll": -4.087
+              "ll": -7.671
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.275,
-              "ll": -2.746
+              "ll": -10.425
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.367,
-              "ll": -3.599
+              "ll": -11.283
             }
           ]
         },
         "greek": {
-          "ll": -45.7931,
-          "perm_mean": -50.1347,
-          "perm_sd": 2.2723,
-          "z_perm": 1.911,
-          "p_perm": 0.0355,
+          "ll": -110.0816,
+          "perm_mean": -115.4578,
+          "perm_sd": 2.1498,
+          "z_perm": 2.501,
+          "p_perm": 0.0074,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "holos",
               "best_dist": 0.5,
-              "ll": -4.088
+              "ll": -7.921
             },
             {
               "concept": "DEFICIT",
               "best_match": "ophelos",
               "best_dist": 0.583,
-              "ll": -4.303
+              "ll": -8.172
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "amphoreus",
-              "best_dist": 0.65,
-              "ll": -4.686
+              "best_match": "kados",
+              "best_dist": 0.583,
+              "ll": -12.219
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.675,
-              "ll": -4.546
+              "ll": -8.479
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "phiale",
               "best_dist": 0.683,
-              "ll": -4.583
+              "ll": -12.252
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "krater",
-              "best_dist": 0.583,
-              "ll": -4.281
+              "best_match": "kados",
+              "best_dist": 0.175,
+              "ll": -6.627
             },
             {
               "concept": "GRAIN",
               "best_match": "karpos",
               "best_dist": 0.613,
-              "ll": -4.385
+              "ll": -12.051
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.367,
-              "ll": -3.455
+              "ll": -11.355
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.5,
-              "ll": -4.082
+              "ll": -8.042
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "krater",
               "best_dist": 0.45,
-              "ll": -3.382
+              "ll": -11.112
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.583,
-              "ll": -4.003
+              "ll": -11.851
             }
           ]
         },
         "anatolian": {
-          "ll": -45.9748,
-          "perm_mean": -50.994,
-          "perm_sd": 1.9876,
-          "z_perm": 2.525,
-          "p_perm": 0.0051,
+          "ll": -108.2688,
+          "perm_mean": -114.59,
+          "perm_sd": 1.8915,
+          "z_perm": 3.342,
+          "p_perm": 0.0007,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "humant",
               "best_dist": 0.838,
-              "ll": -5.23
+              "ll": -8.994
             },
             {
               "concept": "DEFICIT",
               "best_match": "karus",
               "best_dist": 0.35,
-              "ll": -3.216
+              "ll": -6.981
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "huppar",
-              "best_dist": 0.65,
-              "ll": -4.396
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.791
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "ishuzzi",
               "best_dist": 0.583,
-              "ll": -4.073
+              "ll": -7.827
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "palhi",
               "best_dist": 0.583,
-              "ll": -4.542
+              "ll": -12.245
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kukup",
-              "best_dist": 0.65,
-              "ll": -4.714
+              "best_match": "aganni",
+              "best_dist": 0.533,
+              "ll": -7.921
             },
             {
               "concept": "GRAIN",
               "best_match": "kant",
               "best_dist": 0.567,
-              "ll": -4.528
+              "ll": -12.294
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.583,
-              "ll": -4.285
+              "ll": -11.998
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.5,
-              "ll": -4.04
+              "ll": -7.818
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kukup",
               "best_dist": 0.567,
-              "ll": -4.027
+              "ll": -11.597
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.283,
-              "ll": -2.924
+              "ll": -10.804
             }
           ]
         },
         "hurrian": {
-          "ll": -46.4133,
-          "perm_mean": -52.856,
-          "perm_sd": 2.4389,
-          "z_perm": 2.642,
-          "p_perm": 0.0086,
+          "ll": -107.177,
+          "perm_mean": -114.6737,
+          "perm_sd": 2.4088,
+          "z_perm": 3.112,
+          "p_perm": 0.004,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "heiarunna",
               "best_dist": 0.59,
-              "ll": -4.588
+              "ll": -8.268
             },
             {
               "concept": "DEFICIT",
               "best_match": "kiri",
               "best_dist": 0.175,
-              "ll": -2.31
+              "ll": -5.713
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kazi",
-              "best_dist": 0.583,
-              "ll": -4.373
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.776
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.65,
-              "ll": -4.768
+              "ll": -8.404
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "turi",
               "best_dist": 0.7,
-              "ll": -5.114
+              "ll": -12.634
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kazi",
               "best_dist": 0.425,
-              "ll": -3.803
+              "ll": -7.069
             },
             {
               "concept": "GRAIN",
               "best_match": "hini",
               "best_dist": 0.367,
-              "ll": -3.58
+              "ll": -11.287
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "zallu",
               "best_dist": 0.65,
-              "ll": -4.749
+              "ll": -12.361
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.7,
-              "ll": -5.108
+              "ll": -8.603
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kazi",
               "best_dist": 0.583,
-              "ll": -4.163
+              "ll": -11.713
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.517,
-              "ll": -3.856
+              "ll": -11.349
             }
           ]
         }
@@ -1275,331 +1275,331 @@
         ]
       ],
       "winner": "semitic",
-      "runner_up": "greek",
-      "delta_ll": 15.6412,
-      "bf": 6207080.59,
+      "runner_up": "hurrian",
+      "delta_ll": 15.2938,
+      "bf": 4385618.74,
       "languages": {
         "semitic": {
-          "ll": -33.5663,
-          "perm_mean": -55.6788,
-          "perm_sd": 3.2571,
-          "z_perm": 6.789,
+          "ll": -99.4721,
+          "perm_mean": -122.5027,
+          "perm_sd": 3.3462,
+          "z_perm": 6.883,
           "p_perm": 0.0001,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "kullu",
               "best_dist": 0.175,
-              "ll": -2.164
+              "ll": -5.603
             },
             {
               "concept": "DEFICIT",
               "best_match": "kilu",
               "best_dist": 0.175,
-              "ll": -2.124
+              "ll": -5.576
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "aganu",
               "best_dist": 0.0,
-              "ll": -1.663
+              "ll": -8.955
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.0,
-              "ll": -1.71
+              "ll": -5.101
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.617,
-              "ll": -4.762
+              "ll": -12.399
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kadu",
               "best_dist": 0.175,
-              "ll": -2.46
+              "ll": -5.9
             },
             {
               "concept": "GRAIN",
               "best_match": "kuni\u0161u",
               "best_dist": 0.0,
-              "ll": -1.583
+              "ll": -8.813
             },
             {
               "concept": "GRAIN",
               "best_match": "barru",
               "best_dist": 0.175,
-              "ll": -2.605
+              "ll": -6.018
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.487,
-              "ll": -4.062
+              "ll": -11.728
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.533,
-              "ll": -4.087
+              "ll": -7.671
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.275,
-              "ll": -2.746
+              "ll": -10.425
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.367,
-              "ll": -3.599
+              "ll": -11.283
             }
           ]
         },
         "greek": {
-          "ll": -49.2075,
-          "perm_mean": -54.7484,
-          "perm_sd": 2.5361,
-          "z_perm": 2.185,
-          "p_perm": 0.0186,
+          "ll": -117.3092,
+          "perm_mean": -123.838,
+          "perm_sd": 2.384,
+          "z_perm": 2.739,
+          "p_perm": 0.0038,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "holos",
               "best_dist": 0.5,
-              "ll": -4.088
+              "ll": -7.921
             },
             {
               "concept": "DEFICIT",
               "best_match": "ophelos",
               "best_dist": 0.583,
-              "ll": -4.303
+              "ll": -8.172
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "amphoreus",
-              "best_dist": 0.65,
-              "ll": -4.686
+              "best_match": "kados",
+              "best_dist": 0.583,
+              "ll": -12.219
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.675,
-              "ll": -4.546
+              "ll": -8.479
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "phiale",
               "best_dist": 0.683,
-              "ll": -4.583
+              "ll": -12.252
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "krater",
-              "best_dist": 0.583,
-              "ll": -4.281
+              "best_match": "kados",
+              "best_dist": 0.175,
+              "ll": -6.627
             },
             {
               "concept": "GRAIN",
               "best_match": "karpos",
               "best_dist": 0.613,
-              "ll": -4.385
+              "ll": -12.051
             },
             {
               "concept": "GRAIN",
               "best_match": "puros",
               "best_dist": 0.35,
-              "ll": -3.414
+              "ll": -7.228
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.367,
-              "ll": -3.455
+              "ll": -11.355
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.5,
-              "ll": -4.082
+              "ll": -8.042
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "krater",
               "best_dist": 0.45,
-              "ll": -3.382
+              "ll": -11.112
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.583,
-              "ll": -4.003
+              "ll": -11.851
             }
           ]
         },
         "anatolian": {
-          "ll": -50.5027,
-          "perm_mean": -55.3511,
-          "perm_sd": 2.1305,
-          "z_perm": 2.276,
-          "p_perm": 0.0099,
+          "ll": -116.5276,
+          "perm_mean": -122.6069,
+          "perm_sd": 2.0612,
+          "z_perm": 2.949,
+          "p_perm": 0.0012,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "humant",
               "best_dist": 0.838,
-              "ll": -5.23
+              "ll": -8.994
             },
             {
               "concept": "DEFICIT",
               "best_match": "karus",
               "best_dist": 0.35,
-              "ll": -3.216
+              "ll": -6.981
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "huppar",
-              "best_dist": 0.65,
-              "ll": -4.396
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.791
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "ishuzzi",
               "best_dist": 0.583,
-              "ll": -4.073
+              "ll": -7.827
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "palhi",
               "best_dist": 0.583,
-              "ll": -4.542
+              "ll": -12.245
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kukup",
-              "best_dist": 0.65,
-              "ll": -4.714
+              "best_match": "aganni",
+              "best_dist": 0.533,
+              "ll": -7.921
             },
             {
               "concept": "GRAIN",
               "best_match": "kant",
               "best_dist": 0.567,
-              "ll": -4.528
+              "ll": -12.294
             },
             {
               "concept": "GRAIN",
               "best_match": "halki",
               "best_dist": 0.65,
-              "ll": -4.528
+              "ll": -8.259
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.583,
-              "ll": -4.285
+              "ll": -11.998
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.5,
-              "ll": -4.04
+              "ll": -7.818
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kukup",
               "best_dist": 0.567,
-              "ll": -4.027
+              "ll": -11.597
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.283,
-              "ll": -2.924
+              "ll": -10.804
             }
           ]
         },
         "hurrian": {
-          "ll": -50.5329,
-          "perm_mean": -57.6103,
-          "perm_sd": 2.604,
-          "z_perm": 2.718,
-          "p_perm": 0.0058,
+          "ll": -114.766,
+          "perm_mean": -122.9106,
+          "perm_sd": 2.5813,
+          "z_perm": 3.155,
+          "p_perm": 0.0025,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "heiarunna",
               "best_dist": 0.59,
-              "ll": -4.588
+              "ll": -8.268
             },
             {
               "concept": "DEFICIT",
               "best_match": "kiri",
               "best_dist": 0.175,
-              "ll": -2.31
+              "ll": -5.713
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kazi",
-              "best_dist": 0.583,
-              "ll": -4.373
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.776
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.65,
-              "ll": -4.768
+              "ll": -8.404
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "turi",
               "best_dist": 0.7,
-              "ll": -5.114
+              "ll": -12.634
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kazi",
               "best_dist": 0.425,
-              "ll": -3.803
+              "ll": -7.069
             },
             {
               "concept": "GRAIN",
               "best_match": "hini",
               "best_dist": 0.367,
-              "ll": -3.58
+              "ll": -11.287
             },
             {
               "concept": "GRAIN",
               "best_match": "\u0161ari",
               "best_dist": 0.6,
-              "ll": -4.12
+              "ll": -7.589
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "zallu",
               "best_dist": 0.65,
-              "ll": -4.749
+              "ll": -12.361
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.7,
-              "ll": -5.108
+              "ll": -8.603
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kazi",
               "best_dist": 0.583,
-              "ll": -4.163
+              "ll": -11.713
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.517,
-              "ll": -3.856
+              "ll": -11.349
             }
           ]
         }
@@ -1665,355 +1665,355 @@
         ]
       ],
       "winner": "semitic",
-      "runner_up": "greek",
-      "delta_ll": 15.8911,
-      "bf": 7969413.52,
+      "runner_up": "hurrian",
+      "delta_ll": 16.5712,
+      "bf": 15731469.13,
       "languages": {
         "semitic": {
-          "ll": -37.1594,
-          "perm_mean": -60.3761,
-          "perm_sd": 3.5306,
-          "z_perm": 6.576,
+          "ll": -114.7741,
+          "perm_mean": -138.9356,
+          "perm_sd": 3.6166,
+          "z_perm": 6.681,
           "p_perm": 0.0001,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "kullu",
               "best_dist": 0.175,
-              "ll": -2.164
+              "ll": -5.603
             },
             {
               "concept": "DEFICIT",
               "best_match": "kilu",
               "best_dist": 0.175,
-              "ll": -2.124
+              "ll": -5.576
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "aganu",
               "best_dist": 0.0,
-              "ll": -1.663
+              "ll": -8.955
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.0,
-              "ll": -1.71
+              "ll": -5.101
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.617,
-              "ll": -4.762
+              "ll": -12.399
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kadu",
               "best_dist": 0.175,
-              "ll": -2.46
+              "ll": -5.9
             },
             {
               "concept": "GRAIN",
               "best_match": "kuni\u0161u",
               "best_dist": 0.0,
-              "ll": -1.583
+              "ll": -8.813
             },
             {
               "concept": "GRAIN",
               "best_match": "barru",
               "best_dist": 0.175,
-              "ll": -2.605
+              "ll": -6.018
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.487,
-              "ll": -4.062
+              "ll": -11.728
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.533,
-              "ll": -4.087
+              "ll": -7.671
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.275,
-              "ll": -2.746
+              "ll": -10.425
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.367,
-              "ll": -3.599
+              "ll": -11.283
             },
             {
               "concept": "TOTAL",
               "best_match": "kullu",
               "best_dist": 0.463,
-              "ll": -3.593
+              "ll": -15.302
             }
           ]
         },
         "greek": {
-          "ll": -53.0505,
-          "perm_mean": -59.0298,
-          "perm_sd": 2.7385,
-          "z_perm": 2.183,
-          "p_perm": 0.0196,
+          "ll": -133.1801,
+          "perm_mean": -140.1429,
+          "perm_sd": 2.5708,
+          "z_perm": 2.708,
+          "p_perm": 0.0042,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "holos",
               "best_dist": 0.5,
-              "ll": -4.088
+              "ll": -7.921
             },
             {
               "concept": "DEFICIT",
               "best_match": "ophelos",
               "best_dist": 0.583,
-              "ll": -4.303
+              "ll": -8.172
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "amphoreus",
-              "best_dist": 0.65,
-              "ll": -4.686
+              "best_match": "kados",
+              "best_dist": 0.583,
+              "ll": -12.219
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.675,
-              "ll": -4.546
+              "ll": -8.479
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "phiale",
               "best_dist": 0.683,
-              "ll": -4.583
+              "ll": -12.252
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "krater",
-              "best_dist": 0.583,
-              "ll": -4.281
+              "best_match": "kados",
+              "best_dist": 0.175,
+              "ll": -6.627
             },
             {
               "concept": "GRAIN",
               "best_match": "karpos",
               "best_dist": 0.613,
-              "ll": -4.385
+              "ll": -12.051
             },
             {
               "concept": "GRAIN",
               "best_match": "puros",
               "best_dist": 0.35,
-              "ll": -3.414
+              "ll": -7.228
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.367,
-              "ll": -3.455
+              "ll": -11.355
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.5,
-              "ll": -4.082
+              "ll": -8.042
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "krater",
               "best_dist": 0.45,
-              "ll": -3.382
+              "ll": -11.112
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.583,
-              "ll": -4.003
+              "ll": -11.851
             },
             {
               "concept": "TOTAL",
               "best_match": "tosos",
               "best_dist": 0.588,
-              "ll": -3.843
+              "ll": -15.871
             }
           ]
         },
         "anatolian": {
-          "ll": -55.224,
-          "perm_mean": -60.3174,
-          "perm_sd": 2.2243,
-          "z_perm": 2.29,
-          "p_perm": 0.0108,
+          "ll": -132.9454,
+          "perm_mean": -139.2751,
+          "perm_sd": 2.1322,
+          "z_perm": 2.969,
+          "p_perm": 0.001,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "humant",
               "best_dist": 0.838,
-              "ll": -5.23
+              "ll": -8.994
             },
             {
               "concept": "DEFICIT",
               "best_match": "karus",
               "best_dist": 0.35,
-              "ll": -3.216
+              "ll": -6.981
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "huppar",
-              "best_dist": 0.65,
-              "ll": -4.396
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.791
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "ishuzzi",
               "best_dist": 0.583,
-              "ll": -4.073
+              "ll": -7.827
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "palhi",
               "best_dist": 0.583,
-              "ll": -4.542
+              "ll": -12.245
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kukup",
-              "best_dist": 0.65,
-              "ll": -4.714
+              "best_match": "aganni",
+              "best_dist": 0.533,
+              "ll": -7.921
             },
             {
               "concept": "GRAIN",
               "best_match": "kant",
               "best_dist": 0.567,
-              "ll": -4.528
+              "ll": -12.294
             },
             {
               "concept": "GRAIN",
               "best_match": "halki",
               "best_dist": 0.65,
-              "ll": -4.528
+              "ll": -8.259
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.583,
-              "ll": -4.285
+              "ll": -11.998
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.5,
-              "ll": -4.04
+              "ll": -7.818
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kukup",
               "best_dist": 0.567,
-              "ll": -4.027
+              "ll": -11.597
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.283,
-              "ll": -2.924
+              "ll": -10.804
             },
             {
               "concept": "TOTAL",
               "best_match": "punata",
               "best_dist": 0.738,
-              "ll": -4.721
+              "ll": -16.418
             }
           ]
         },
         "hurrian": {
-          "ll": -55.2902,
-          "perm_mean": -62.2139,
-          "perm_sd": 2.6848,
-          "z_perm": 2.579,
-          "p_perm": 0.0076,
+          "ll": -131.3453,
+          "perm_mean": -139.344,
+          "perm_sd": 2.6677,
+          "z_perm": 2.998,
+          "p_perm": 0.0029,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "heiarunna",
               "best_dist": 0.59,
-              "ll": -4.588
+              "ll": -8.268
             },
             {
               "concept": "DEFICIT",
               "best_match": "kiri",
               "best_dist": 0.175,
-              "ll": -2.31
+              "ll": -5.713
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kazi",
-              "best_dist": 0.583,
-              "ll": -4.373
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.776
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.65,
-              "ll": -4.768
+              "ll": -8.404
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "turi",
               "best_dist": 0.7,
-              "ll": -5.114
+              "ll": -12.634
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kazi",
               "best_dist": 0.425,
-              "ll": -3.803
+              "ll": -7.069
             },
             {
               "concept": "GRAIN",
               "best_match": "hini",
               "best_dist": 0.367,
-              "ll": -3.58
+              "ll": -11.287
             },
             {
               "concept": "GRAIN",
               "best_match": "\u0161ari",
               "best_dist": 0.6,
-              "ll": -4.12
+              "ll": -7.589
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "zallu",
               "best_dist": 0.65,
-              "ll": -4.749
+              "ll": -12.361
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.7,
-              "ll": -5.108
+              "ll": -8.603
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kazi",
               "best_dist": 0.583,
-              "ll": -4.163
+              "ll": -11.713
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.517,
-              "ll": -3.856
+              "ll": -11.349
             },
             {
               "concept": "TOTAL",
               "best_match": "tubi",
               "best_dist": 0.713,
-              "ll": -4.757
+              "ll": -16.579
             }
           ]
         }
@@ -2051,187 +2051,187 @@
         ]
       ],
       "winner": "semitic",
-      "runner_up": "greek",
-      "delta_ll": 6.9616,
-      "bf": 1055.28,
+      "runner_up": "hurrian",
+      "delta_ll": 8.5434,
+      "bf": 5132.92,
       "languages": {
         "semitic": {
-          "ll": -17.4272,
-          "perm_mean": -28.2124,
-          "perm_sd": 1.808,
-          "z_perm": 5.965,
+          "ll": -46.4254,
+          "perm_mean": -57.6885,
+          "perm_sd": 1.8573,
+          "z_perm": 6.064,
           "p_perm": 0.0001,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "kullu",
               "best_dist": 0.175,
-              "ll": -2.164
+              "ll": -5.603
             },
             {
               "concept": "DEFICIT",
               "best_match": "kilu",
               "best_dist": 0.175,
-              "ll": -2.124
+              "ll": -5.576
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.0,
-              "ll": -1.71
+              "ll": -5.101
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.617,
-              "ll": -4.762
+              "ll": -12.399
             },
             {
               "concept": "GRAIN",
               "best_match": "barru",
               "best_dist": 0.175,
-              "ll": -2.605
+              "ll": -6.018
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.487,
-              "ll": -4.062
+              "ll": -11.728
             }
           ]
         },
         "greek": {
-          "ll": -24.3888,
-          "perm_mean": -27.3998,
-          "perm_sd": 1.6165,
-          "z_perm": 1.863,
-          "p_perm": 0.0452,
+          "ll": -55.4075,
+          "perm_mean": -58.0778,
+          "perm_sd": 1.5515,
+          "z_perm": 1.721,
+          "p_perm": 0.05509,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "holos",
               "best_dist": 0.5,
-              "ll": -4.088
+              "ll": -7.921
             },
             {
               "concept": "DEFICIT",
               "best_match": "ophelos",
               "best_dist": 0.583,
-              "ll": -4.303
+              "ll": -8.172
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.675,
-              "ll": -4.546
+              "ll": -8.479
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "phiale",
               "best_dist": 0.683,
-              "ll": -4.583
+              "ll": -12.252
             },
             {
               "concept": "GRAIN",
               "best_match": "puros",
               "best_dist": 0.35,
-              "ll": -3.414
+              "ll": -7.228
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.367,
-              "ll": -3.455
+              "ll": -11.355
             }
           ]
         },
         "anatolian": {
-          "ll": -25.8741,
-          "perm_mean": -28.0437,
-          "perm_sd": 1.2712,
-          "z_perm": 1.707,
-          "p_perm": 0.0475,
+          "ll": -56.3028,
+          "perm_mean": -57.9852,
+          "perm_sd": 1.247,
+          "z_perm": 1.349,
+          "p_perm": 0.08629,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "humant",
               "best_dist": 0.838,
-              "ll": -5.23
+              "ll": -8.994
             },
             {
               "concept": "DEFICIT",
               "best_match": "karus",
               "best_dist": 0.35,
-              "ll": -3.216
+              "ll": -6.981
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "ishuzzi",
               "best_dist": 0.583,
-              "ll": -4.073
+              "ll": -7.827
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "palhi",
               "best_dist": 0.583,
-              "ll": -4.542
+              "ll": -12.245
             },
             {
               "concept": "GRAIN",
               "best_match": "halki",
               "best_dist": 0.65,
-              "ll": -4.528
+              "ll": -8.259
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.583,
-              "ll": -4.285
+              "ll": -11.998
             }
           ]
         },
         "hurrian": {
-          "ll": -25.6484,
-          "perm_mean": -29.2513,
-          "perm_sd": 1.6224,
-          "z_perm": 2.221,
-          "p_perm": 0.0244,
+          "ll": -54.9688,
+          "perm_mean": -58.0552,
+          "perm_sd": 1.5907,
+          "z_perm": 1.94,
+          "p_perm": 0.0408,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "heiarunna",
               "best_dist": 0.59,
-              "ll": -4.588
+              "ll": -8.268
             },
             {
               "concept": "DEFICIT",
               "best_match": "kiri",
               "best_dist": 0.175,
-              "ll": -2.31
+              "ll": -5.713
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.65,
-              "ll": -4.768
+              "ll": -8.404
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "turi",
               "best_dist": 0.7,
-              "ll": -5.114
+              "ll": -12.634
             },
             {
               "concept": "GRAIN",
               "best_match": "\u0161ari",
               "best_dist": 0.6,
-              "ll": -4.12
+              "ll": -7.589
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "zallu",
               "best_dist": 0.65,
-              "ll": -4.749
+              "ll": -12.361
             }
           ]
         }
@@ -2262,138 +2262,138 @@
       ],
       "winner": "semitic",
       "runner_up": "greek",
-      "delta_ll": 2.8596,
-      "bf": 17.46,
+      "delta_ll": 4.0673,
+      "bf": 58.4,
       "languages": {
         "semitic": {
-          "ll": -13.1388,
-          "perm_mean": -18.541,
-          "perm_sd": 1.3648,
-          "z_perm": 3.958,
-          "p_perm": 0.0003,
+          "ll": -35.2467,
+          "perm_mean": -40.9047,
+          "perm_sd": 1.3929,
+          "z_perm": 4.062,
+          "p_perm": 0.0005,
           "details": [
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.0,
-              "ll": -1.71
+              "ll": -5.101
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.617,
-              "ll": -4.762
+              "ll": -12.399
             },
             {
               "concept": "GRAIN",
               "best_match": "barru",
               "best_dist": 0.175,
-              "ll": -2.605
+              "ll": -6.018
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.487,
-              "ll": -4.062
+              "ll": -11.728
             }
           ]
         },
         "greek": {
-          "ll": -15.9984,
-          "perm_mean": -18.3741,
-          "perm_sd": 1.1801,
-          "z_perm": 2.013,
-          "p_perm": 0.0294,
+          "ll": -39.3139,
+          "perm_mean": -41.3378,
+          "perm_sd": 1.1302,
+          "z_perm": 1.791,
+          "p_perm": 0.0454,
           "details": [
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.675,
-              "ll": -4.546
+              "ll": -8.479
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "phiale",
               "best_dist": 0.683,
-              "ll": -4.583
+              "ll": -12.252
             },
             {
               "concept": "GRAIN",
               "best_match": "puros",
               "best_dist": 0.35,
-              "ll": -3.414
+              "ll": -7.228
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.367,
-              "ll": -3.455
+              "ll": -11.355
             }
           ]
         },
         "anatolian": {
-          "ll": -17.4281,
-          "perm_mean": -18.476,
-          "perm_sd": 1.0526,
-          "z_perm": 0.996,
-          "p_perm": 0.16138,
+          "ll": -40.3278,
+          "perm_mean": -40.9153,
+          "perm_sd": 1.0376,
+          "z_perm": 0.566,
+          "p_perm": 0.30337,
           "details": [
             {
               "concept": "VESSEL_CUP",
               "best_match": "ishuzzi",
               "best_dist": 0.583,
-              "ll": -4.073
+              "ll": -7.827
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "palhi",
               "best_dist": 0.583,
-              "ll": -4.542
+              "ll": -12.245
             },
             {
               "concept": "GRAIN",
               "best_match": "halki",
               "best_dist": 0.65,
-              "ll": -4.528
+              "ll": -8.259
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.583,
-              "ll": -4.285
+              "ll": -11.998
             }
           ]
         },
         "hurrian": {
-          "ll": -18.7503,
-          "perm_mean": -19.3269,
-          "perm_sd": 1.1886,
-          "z_perm": 0.485,
-          "p_perm": 0.30237,
+          "ll": -40.9875,
+          "perm_mean": -41.2079,
+          "perm_sd": 1.1528,
+          "z_perm": 0.191,
+          "p_perm": 0.40556,
           "details": [
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.65,
-              "ll": -4.768
+              "ll": -8.404
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "turi",
               "best_dist": 0.7,
-              "ll": -5.114
+              "ll": -12.634
             },
             {
               "concept": "GRAIN",
               "best_match": "\u0161ari",
               "best_dist": 0.6,
-              "ll": -4.12
+              "ll": -7.589
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "zallu",
               "best_dist": 0.65,
-              "ll": -4.749
+              "ll": -12.361
             }
           ]
         }
@@ -2444,258 +2444,258 @@
       ],
       "winner": "semitic",
       "runner_up": "greek",
-      "delta_ll": 7.9961,
-      "bf": 2969.34,
+      "delta_ll": 10.6085,
+      "bf": 40477.82,
       "languages": {
         "semitic": {
-          "ll": -27.8597,
-          "perm_mean": -42.14,
-          "perm_sd": 2.6652,
-          "z_perm": 5.358,
+          "ll": -75.8041,
+          "perm_mean": -90.4929,
+          "perm_sd": 2.7078,
+          "z_perm": 5.425,
           "p_perm": 0.0001,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "kullu",
               "best_dist": 0.175,
-              "ll": -2.164
+              "ll": -5.603
             },
             {
               "concept": "DEFICIT",
               "best_match": "kilu",
               "best_dist": 0.175,
-              "ll": -2.124
+              "ll": -5.576
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.0,
-              "ll": -1.71
+              "ll": -5.101
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.617,
-              "ll": -4.762
+              "ll": -12.399
             },
             {
               "concept": "GRAIN",
               "best_match": "barru",
               "best_dist": 0.175,
-              "ll": -2.605
+              "ll": -6.018
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.487,
-              "ll": -4.062
+              "ll": -11.728
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.533,
-              "ll": -4.087
+              "ll": -7.671
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.275,
-              "ll": -2.746
+              "ll": -10.425
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.367,
-              "ll": -3.599
+              "ll": -11.283
             }
           ]
         },
         "greek": {
-          "ll": -35.8558,
-          "perm_mean": -41.0805,
-          "perm_sd": 2.4827,
-          "z_perm": 2.104,
-          "p_perm": 0.0273,
+          "ll": -86.4126,
+          "perm_mean": -90.9235,
+          "perm_sd": 2.2998,
+          "z_perm": 1.961,
+          "p_perm": 0.0333,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "holos",
               "best_dist": 0.5,
-              "ll": -4.088
+              "ll": -7.921
             },
             {
               "concept": "DEFICIT",
               "best_match": "ophelos",
               "best_dist": 0.583,
-              "ll": -4.303
+              "ll": -8.172
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.675,
-              "ll": -4.546
+              "ll": -8.479
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "phiale",
               "best_dist": 0.683,
-              "ll": -4.583
+              "ll": -12.252
             },
             {
               "concept": "GRAIN",
               "best_match": "puros",
               "best_dist": 0.35,
-              "ll": -3.414
+              "ll": -7.228
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.367,
-              "ll": -3.455
+              "ll": -11.355
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.5,
-              "ll": -4.082
+              "ll": -8.042
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "krater",
               "best_dist": 0.45,
-              "ll": -3.382
+              "ll": -11.112
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.583,
-              "ll": -4.003
+              "ll": -11.851
             }
           ]
         },
         "anatolian": {
-          "ll": -36.8647,
-          "perm_mean": -41.8827,
-          "perm_sd": 2.0403,
-          "z_perm": 2.459,
-          "p_perm": 0.0037,
+          "ll": -86.5217,
+          "perm_mean": -90.6135,
+          "perm_sd": 1.9212,
+          "z_perm": 2.13,
+          "p_perm": 0.009,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "humant",
               "best_dist": 0.838,
-              "ll": -5.23
+              "ll": -8.994
             },
             {
               "concept": "DEFICIT",
               "best_match": "karus",
               "best_dist": 0.35,
-              "ll": -3.216
+              "ll": -6.981
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "ishuzzi",
               "best_dist": 0.583,
-              "ll": -4.073
+              "ll": -7.827
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "palhi",
               "best_dist": 0.583,
-              "ll": -4.542
+              "ll": -12.245
             },
             {
               "concept": "GRAIN",
               "best_match": "halki",
               "best_dist": 0.65,
-              "ll": -4.528
+              "ll": -8.259
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.583,
-              "ll": -4.285
+              "ll": -11.998
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.5,
-              "ll": -4.04
+              "ll": -7.818
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kukup",
               "best_dist": 0.567,
-              "ll": -4.027
+              "ll": -11.597
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.283,
-              "ll": -2.924
+              "ll": -10.804
             }
           ]
         },
         "hurrian": {
-          "ll": -38.776,
-          "perm_mean": -43.8391,
-          "perm_sd": 2.428,
-          "z_perm": 2.085,
-          "p_perm": 0.0317,
+          "ll": -86.6341,
+          "perm_mean": -90.9931,
+          "perm_sd": 2.3233,
+          "z_perm": 1.876,
+          "p_perm": 0.0463,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "heiarunna",
               "best_dist": 0.59,
-              "ll": -4.588
+              "ll": -8.268
             },
             {
               "concept": "DEFICIT",
               "best_match": "kiri",
               "best_dist": 0.175,
-              "ll": -2.31
+              "ll": -5.713
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.65,
-              "ll": -4.768
+              "ll": -8.404
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "turi",
               "best_dist": 0.7,
-              "ll": -5.114
+              "ll": -12.634
             },
             {
               "concept": "GRAIN",
               "best_match": "\u0161ari",
               "best_dist": 0.6,
-              "ll": -4.12
+              "ll": -7.589
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "zallu",
               "best_dist": 0.65,
-              "ll": -4.749
+              "ll": -12.361
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.7,
-              "ll": -5.108
+              "ll": -8.603
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kazi",
               "best_dist": 0.583,
-              "ll": -4.163
+              "ll": -11.713
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.517,
-              "ll": -3.856
+              "ll": -11.349
             }
           ]
         }
@@ -2733,187 +2733,187 @@
         ]
       ],
       "winner": "semitic",
-      "runner_up": "greek",
-      "delta_ll": 3.2585,
-      "bf": 26.01,
+      "runner_up": "anatolian",
+      "delta_ll": 4.7493,
+      "bf": 115.5,
       "languages": {
         "semitic": {
-          "ll": -20.825,
-          "perm_mean": -27.7932,
-          "perm_sd": 2.0423,
-          "z_perm": 3.412,
-          "p_perm": 0.0006,
+          "ll": -54.2003,
+          "perm_mean": -61.3893,
+          "perm_sd": 2.0746,
+          "z_perm": 3.465,
+          "p_perm": 0.0008,
           "details": [
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.0,
-              "ll": -1.71
+              "ll": -5.101
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.617,
-              "ll": -4.762
+              "ll": -12.399
             },
             {
               "concept": "GRAIN",
               "best_match": "barru",
               "best_dist": 0.175,
-              "ll": -2.605
+              "ll": -6.018
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.487,
-              "ll": -4.062
+              "ll": -11.728
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.533,
-              "ll": -4.087
+              "ll": -7.671
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.367,
-              "ll": -3.599
+              "ll": -11.283
             }
           ]
         },
         "greek": {
-          "ll": -24.0835,
-          "perm_mean": -27.4007,
-          "perm_sd": 1.8173,
-          "z_perm": 1.825,
-          "p_perm": 0.0456,
+          "ll": -59.207,
+          "perm_mean": -61.8792,
+          "perm_sd": 1.7086,
+          "z_perm": 1.564,
+          "p_perm": 0.06689,
           "details": [
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.675,
-              "ll": -4.546
+              "ll": -8.479
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "phiale",
               "best_dist": 0.683,
-              "ll": -4.583
+              "ll": -12.252
             },
             {
               "concept": "GRAIN",
               "best_match": "puros",
               "best_dist": 0.35,
-              "ll": -3.414
+              "ll": -7.228
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.367,
-              "ll": -3.455
+              "ll": -11.355
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.5,
-              "ll": -4.082
+              "ll": -8.042
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.583,
-              "ll": -4.003
+              "ll": -11.851
             }
           ]
         },
         "anatolian": {
-          "ll": -24.3915,
-          "perm_mean": -27.5628,
-          "perm_sd": 1.6086,
-          "z_perm": 1.971,
-          "p_perm": 0.025,
+          "ll": -58.9496,
+          "perm_mean": -61.2241,
+          "perm_sd": 1.5403,
+          "z_perm": 1.477,
+          "p_perm": 0.06699,
           "details": [
             {
               "concept": "VESSEL_CUP",
               "best_match": "ishuzzi",
               "best_dist": 0.583,
-              "ll": -4.073
+              "ll": -7.827
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "palhi",
               "best_dist": 0.583,
-              "ll": -4.542
+              "ll": -12.245
             },
             {
               "concept": "GRAIN",
               "best_match": "halki",
               "best_dist": 0.65,
-              "ll": -4.528
+              "ll": -8.259
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.583,
-              "ll": -4.285
+              "ll": -11.998
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.5,
-              "ll": -4.04
+              "ll": -7.818
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.283,
-              "ll": -2.924
+              "ll": -10.804
             }
           ]
         },
         "hurrian": {
-          "ll": -27.7146,
-          "perm_mean": -29.0141,
-          "perm_sd": 1.812,
-          "z_perm": 0.717,
-          "p_perm": 0.23588,
+          "ll": -60.9401,
+          "perm_mean": -61.7809,
+          "perm_sd": 1.7538,
+          "z_perm": 0.479,
+          "p_perm": 0.28197,
           "details": [
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.65,
-              "ll": -4.768
+              "ll": -8.404
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "turi",
               "best_dist": 0.7,
-              "ll": -5.114
+              "ll": -12.634
             },
             {
               "concept": "GRAIN",
               "best_match": "\u0161ari",
               "best_dist": 0.6,
-              "ll": -4.12
+              "ll": -7.589
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "zallu",
               "best_dist": 0.65,
-              "ll": -4.749
+              "ll": -12.361
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.7,
-              "ll": -5.108
+              "ll": -8.603
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.517,
-              "ll": -3.856
+              "ll": -11.349
             }
           ]
         }
@@ -2979,355 +2979,355 @@
         ]
       ],
       "winner": "semitic",
-      "runner_up": "greek",
-      "delta_ll": 17.2379,
-      "bf": 30641084.49,
+      "runner_up": "hurrian",
+      "delta_ll": 16.8522,
+      "bf": 20835483.95,
       "languages": {
         "semitic": {
-          "ll": -35.6862,
-          "perm_mean": -60.3105,
-          "perm_sd": 3.8325,
-          "z_perm": 6.425,
+          "ll": -105.1296,
+          "perm_mean": -130.719,
+          "perm_sd": 3.937,
+          "z_perm": 6.5,
           "p_perm": 0.0001,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "kullu",
               "best_dist": 0.175,
-              "ll": -2.164
+              "ll": -5.603
             },
             {
               "concept": "DEFICIT",
               "best_match": "kilu",
               "best_dist": 0.175,
-              "ll": -2.124
+              "ll": -5.576
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "aganu",
               "best_dist": 0.0,
-              "ll": -1.663
+              "ll": -8.955
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.0,
-              "ll": -1.71
+              "ll": -5.101
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.617,
-              "ll": -4.762
+              "ll": -12.399
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kadu",
               "best_dist": 0.175,
-              "ll": -2.46
+              "ll": -5.9
             },
             {
               "concept": "GRAIN",
               "best_match": "kuni\u0161u",
               "best_dist": 0.0,
-              "ll": -1.583
+              "ll": -8.813
             },
             {
               "concept": "GRAIN",
               "best_match": "barru",
               "best_dist": 0.175,
-              "ll": -2.605
+              "ll": -6.018
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.487,
-              "ll": -4.062
+              "ll": -11.728
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.533,
-              "ll": -4.087
+              "ll": -7.671
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "karpatu",
               "best_dist": 0.275,
-              "ll": -2.746
+              "ll": -10.425
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "suppu",
               "best_dist": 0.367,
-              "ll": -3.599
+              "ll": -11.283
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "qabu",
               "best_dist": 0.175,
-              "ll": -2.12
+              "ll": -5.657
             }
           ]
         },
         "greek": {
-          "ll": -52.9241,
-          "perm_mean": -59.1102,
-          "perm_sd": 2.8676,
-          "z_perm": 2.157,
-          "p_perm": 0.0191,
+          "ll": -124.7385,
+          "perm_mean": -132.0229,
+          "perm_sd": 2.7164,
+          "z_perm": 2.682,
+          "p_perm": 0.0042,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "holos",
               "best_dist": 0.5,
-              "ll": -4.088
+              "ll": -7.921
             },
             {
               "concept": "DEFICIT",
               "best_match": "ophelos",
               "best_dist": 0.583,
-              "ll": -4.303
+              "ll": -8.172
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "amphoreus",
-              "best_dist": 0.65,
-              "ll": -4.686
+              "best_match": "kados",
+              "best_dist": 0.583,
+              "ll": -12.219
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.675,
-              "ll": -4.546
+              "ll": -8.479
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "phiale",
               "best_dist": 0.683,
-              "ll": -4.583
+              "ll": -12.252
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "krater",
-              "best_dist": 0.583,
-              "ll": -4.281
+              "best_match": "kados",
+              "best_dist": 0.175,
+              "ll": -6.627
             },
             {
               "concept": "GRAIN",
               "best_match": "karpos",
               "best_dist": 0.613,
-              "ll": -4.385
+              "ll": -12.051
             },
             {
               "concept": "GRAIN",
               "best_match": "puros",
               "best_dist": 0.35,
-              "ll": -3.414
+              "ll": -7.228
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.367,
-              "ll": -3.455
+              "ll": -11.355
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.5,
-              "ll": -4.082
+              "ll": -8.042
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "krater",
               "best_dist": 0.45,
-              "ll": -3.382
+              "ll": -11.112
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.583,
-              "ll": -4.003
+              "ll": -11.851
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "depas",
               "best_dist": 0.5,
-              "ll": -3.717
+              "ll": -7.429
             }
           ]
         },
         "anatolian": {
-          "ll": -54.2209,
-          "perm_mean": -59.7984,
-          "perm_sd": 2.4856,
-          "z_perm": 2.244,
-          "p_perm": 0.0129,
+          "ll": -123.8458,
+          "perm_mean": -130.6999,
+          "perm_sd": 2.3974,
+          "z_perm": 2.859,
+          "p_perm": 0.0013,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "humant",
               "best_dist": 0.838,
-              "ll": -5.23
+              "ll": -8.994
             },
             {
               "concept": "DEFICIT",
               "best_match": "karus",
               "best_dist": 0.35,
-              "ll": -3.216
+              "ll": -6.981
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "huppar",
-              "best_dist": 0.65,
-              "ll": -4.396
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.791
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "ishuzzi",
               "best_dist": 0.583,
-              "ll": -4.073
+              "ll": -7.827
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "palhi",
               "best_dist": 0.583,
-              "ll": -4.542
+              "ll": -12.245
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kukup",
-              "best_dist": 0.65,
-              "ll": -4.714
+              "best_match": "aganni",
+              "best_dist": 0.533,
+              "ll": -7.921
             },
             {
               "concept": "GRAIN",
               "best_match": "kant",
               "best_dist": 0.567,
-              "ll": -4.528
+              "ll": -12.294
             },
             {
               "concept": "GRAIN",
               "best_match": "halki",
               "best_dist": 0.65,
-              "ll": -4.528
+              "ll": -8.259
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.583,
-              "ll": -4.285
+              "ll": -11.998
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.5,
-              "ll": -4.04
+              "ll": -7.818
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kukup",
               "best_dist": 0.567,
-              "ll": -4.027
+              "ll": -11.597
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "huppar",
               "best_dist": 0.283,
-              "ll": -2.924
+              "ll": -10.804
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kukup",
               "best_dist": 0.483,
-              "ll": -3.718
+              "ll": -7.318
             }
           ]
         },
         "hurrian": {
-          "ll": -54.352,
-          "perm_mean": -62.435,
-          "perm_sd": 2.9902,
-          "z_perm": 2.703,
-          "p_perm": 0.007,
+          "ll": -121.9817,
+          "perm_mean": -131.1369,
+          "perm_sd": 2.9806,
+          "z_perm": 3.072,
+          "p_perm": 0.0027,
           "details": [
             {
               "concept": "TOTAL",
               "best_match": "heiarunna",
               "best_dist": 0.59,
-              "ll": -4.588
+              "ll": -8.268
             },
             {
               "concept": "DEFICIT",
               "best_match": "kiri",
               "best_dist": 0.175,
-              "ll": -2.31
+              "ll": -5.713
             },
             {
               "concept": "VESSEL_CUP",
-              "best_match": "kazi",
-              "best_dist": 0.583,
-              "ll": -4.373
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.776
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.65,
-              "ll": -4.768
+              "ll": -8.404
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "turi",
               "best_dist": 0.7,
-              "ll": -5.114
+              "ll": -12.634
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kazi",
               "best_dist": 0.425,
-              "ll": -3.803
+              "ll": -7.069
             },
             {
               "concept": "GRAIN",
               "best_match": "hini",
               "best_dist": 0.367,
-              "ll": -3.58
+              "ll": -11.287
             },
             {
               "concept": "GRAIN",
               "best_match": "\u0161ari",
               "best_dist": 0.6,
-              "ll": -4.12
+              "ll": -7.589
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "zallu",
               "best_dist": 0.65,
-              "ll": -4.749
+              "ll": -12.361
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.7,
-              "ll": -5.108
+              "ll": -8.603
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "kazi",
               "best_dist": 0.583,
-              "ll": -4.163
+              "ll": -11.713
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.517,
-              "ll": -3.856
+              "ll": -11.349
             },
             {
               "concept": "VESSEL_CUP",
               "best_match": "hupri",
               "best_dist": 0.483,
-              "ll": -3.819
+              "ll": -7.216
             }
           ]
         }

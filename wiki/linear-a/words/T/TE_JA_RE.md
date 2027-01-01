@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "Teyar"
 attestations: ["HT117a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T04:30:33Z
 ---
 
 # TE-JA-RE
@@ -41,16 +41,14 @@ updated: 2026-12-08T14:15:03Z
 
 ### Note
 
-HT 117a (Haghia Triada, Casa Room 9, LM IB): one of ten entries counted 1 each, KU-RO 10, under the heading MA-KA-RI-TE 'merchants', alongside KU-RA-MU Kurmu 'Vineyard', KU-PA₃-NU Kubānu and NA-DA-RE Nadr 'Vow'. Ugarit has the man's name Tiyaru, ti-ya-ru₃ (RS 14.0016 r 3); Linear B has the man's name te-ja-ro (KN V 479). Akkadian names give the sense: tajjāru 'merciful (god)', from târu 'turn, relent', in Aššur-tayyār, Sîn-tayyār and Tayyār-ilu (AHw 1304; CAD T 60), of which Teyar is the short form; tajārtu is the god's 'forgiveness', lit. 'return' (CAD T 59). Rival: tayyār 'trader', √t-w-r 'travel about': Heb. hattārîm 'traders' (1 Kgs 10:15; HALOT 1708), Ug. /t-r/ 'to scour, travel through' (DULAT 862–863), on the qattāl pattern of Heb. ṣayyād 'hunter' (√ṣ-w-d). One attestation.
+HT 117a (Haghia Triada, Casa Room 9, LM IB): one of ten entries counted 1 each, KU-RO 10, under the heading MA-KA-RI-TE 'merchants', alongside KU-RA-MU Kurmu 'Vineyard', KU-PA₃-NU Kubānu and NA-DA-RE Nadr 'Vow'. Ugarit has the man's name Tiyaru, ti-ya-ru₃ (RS 14.0016 r 3); Linear B has the man's name te-ja-ro (KN V 479). Akkadian names give the sense: tajjāru 'merciful (god)', from târu 'turn, relent', in Aššur-tayyār, Sîn-tayyār and Tayyār-ilu (AHw 1304; CAD T 60), of which Teyar is the short form; tajārtu is the god's 'forgiveness', lit. 'return' (CAD T 59). Rival: tayyār 'trader', √t-w-r 'travel about': Heb. hattārîm 'traders', beside rōkəlîm (1 Kgs 10:15 = 2 Chr 9:14; HALOT 1708), Ug. /t-r/ 'to scour, travel through' (DULAT 862–863; GlOS 2, 304), on the qattāl pattern of Heb. ṣayyād 'hunter' (√ṣ-w-d). One attestation.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Akkadian | tajjāru 'merciful; turning back', from târu, in names: aA Aššur-tayyār, aB Ilum-, Marduk-, Sîn-tayyār, Tayyār-ilu, hypocoristic Tayyarītum (CAD T 60; AHw 1303–1304) |
 | Ugarit | ti-ya-ru₃ Tiyaru, a man's name (RS 14.0016 r 3, ORACC aemw/ugarit) |
-| Hebrew | hattārîm 'traders', beside rōkəlîm (1 Kgs 10:15 = 2 Chr 9:14; HALOT 1708) |
-| Ugaritic | t-r 'scour, travel through' (DULAT 862f.; GlOS 2, 304) |
+| Akkadian | tajjāru 'merciful; turning back', from târu, in names: aA Aššur-tayyār, aB Ilum-, Marduk-, Sîn-tayyār, Tayyār-ilu, hypocoristic Tayyarītum (CAD T 60; AHw 1303–1304) |
 
 ### Source
 

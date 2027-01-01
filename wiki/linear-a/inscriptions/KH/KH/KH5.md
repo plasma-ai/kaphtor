@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["A-DA-KI-SI-KA", "A-RA-U-DA", "CYP", "KU-PA-ZU", "NI", "VINb+WI", "WI-NA-DU", "WI-SA-SA-NE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T15:36:37Z
 ---
 
 # KH5
@@ -31,6 +31,7 @@ updated: 2026-12-08T00:04:16Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|KH Scribe 2]] |
+| Scribe source | GORILA V, 105 |
 | Edition | GORILA 3 |
 | Series | KH |
 | SigLA | [KH 5](https://sigla.phis.me/document/KH%205/) |
@@ -62,7 +63,7 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> Ḫadki-šiqā · of Arwad ·: Wiššān, cyperus+E 2; wine (VINb+WI) 2. Inatos · \*301-NA ·: Kapizzi, cyperus 3\[ and a fraction; figs 2 and fractions.
+> Ḫadki-šiqā · of Arwad ·: Wiššān, cyperus+E 2; wine (VINb+WI) 2. Inatos · \*301-NA ·: Kubazu, cyperus 3\[ and a fraction; figs 2 and fractions.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -73,7 +74,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/V/VINb_plus_WI\|VINb+WI]] | wīn | wine (VINb with WI), 2 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/W/WI_NA_DU\|WI-NA-DU]] | Winadu | Inatos, first word of the second heading | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/star/star301_NA\|\*301-NA]] |  | second heading, second word (unread) |  | unread |
-| [[wiki/linear-a/words/K/KU_PA_ZU\|KU-PA-ZU]] | Kapizzi | Kapizzi (personal name); cyperus 3\[ with a fraction | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/K/KU_PA_ZU\|KU-PA-ZU]] | Kubazu | Kubazu (personal name); cyperus 3\[ with a fraction | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/N/NI\|NI]] |  | figs (logogram), 2 with fractions | PROBABLE | CONFIRMED (lexicon) |
 
 ### Notes

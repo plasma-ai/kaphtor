@@ -8,7 +8,7 @@ form: "PI-TA-KA-SE"
 reading: "Bīt-kissē"
 attestations: ["HT21"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T15:37:00Z
 ---
 
 # PI-TA-KA-SE
@@ -32,7 +32,7 @@ updated: 2026-11-11T23:39:03Z
 | Reading's standing | SPECULATIVE |
 | Standing as a place name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; CAD K |
+| Source | di Mino; CAD K; GlOS 1 |
 
 ## Note
 
@@ -47,8 +47,10 @@ HT 21 PI-TA-KA-SE · TE · GRA 161, heading a grain and oil account (GORILA I 39
 | Language | Comparison |
 |---|---|
 | Akkadian | bīt kussî, É.GIŠ.GU.ZA, '1. royal property (real estate), 2. royal service' (CAD K 593); grain to PN ša GIŠ.GU.ZA (CAD K 592) |
-| Ugaritic | ksu 'seat, throne'; Emar /kissu/ (DULAT 456) |
+| Ugaritic | ksu 'seat, throne' (DULAT 456) |
+| Emar | /kissu/ 'seat, throne' (DULAT 456) |
 | Hebrew | kissēʾ כִּסֵּא 'throne' (Gen 41:40) |
+| Eblaite | gú-za, gú-zi 'throne', in names (GlOS 1, 322) |
 
 ## Attestations
 

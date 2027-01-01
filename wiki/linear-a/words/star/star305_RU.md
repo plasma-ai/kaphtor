@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "ḏarʿ(u)"
 attestations: ["HT10a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:36:51Z
 ---
 
 # *305-RU
@@ -50,10 +50,11 @@ HT 10a .3–4 \*305-RU 2½, whole and undotted at the end of .3, the side writte
 | Ugaritic | d/ḏrʕ 'seed, seed-grain, sowing' (DULAT 277–278) |
 | Hebrew | zeraʿ 'seed' (HALOT 282) |
 | Akkadian | zēru (zarʔu) 'seed (of cereals and of other plants); acreage, arable land' (CAD Z 89; AHw 1521) |
+| Eblaite | ʾa₅-dar-tum, a-dar-du 'seed; offspring' (GlOS 1, 167) |
 
 ### Source
 
-di Mino
+di Mino; DULAT; HALOT; CAD Z; GlOS 1
 
 ## Attestations
 

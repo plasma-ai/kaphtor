@@ -12,7 +12,7 @@ confidence_score: 0.2
 reading: "dādī"
 attestations: ["HTWc3008"]
 created: 2026-10-28T21:25:46Z
-updated: 2026-10-28T21:25:46Z
+updated: 2027-01-02T15:11:19Z
 ---
 
 # TA-DI
@@ -51,7 +51,7 @@ TA-DI within RU-JA-TA-DI Ruya-dādī (HT Wc 3008). The Ugaritic PN ddy, syll. ta
 | Hebrew | דּוֹדַי Dōday PN (1 Chr 27:4) |
 | Mari | di-di Didi PN, a carpenter (ARM 21 397; ARCHIBAB T16508) |
 | Amorite | da-di-i, dādī 'my beloved', a Sutean (ARM 23 341; Buck 2018, 327) |
-| Eblaite | da-du, dādu 'beloved', PN (Pagan 1998, row 1401) |
+| Eblaite | da₅-ti dādī 'my beloved', PN (Pagan 1998, row 1513); da-du, dādu 'beloved', PN (row 1401) |
 
 ### Source
 

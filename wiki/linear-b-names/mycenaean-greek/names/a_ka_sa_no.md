@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_ka_sa_no
 title: "a-ka-sa-no"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ἀλχσήνορ, Αλέξανω). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Alksānōr. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-ka-sa-no"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ka-sa-no
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἀλχσήνορ, Αλέξανω, Αλέξινω, Αλξανόρος).
+**Alksānōr** · Man's name
 
 | Field | Value |
 |---|---|
@@ -33,7 +33,12 @@ Male personal name (Unhedged Greek: Ἀλχσήνορ, Αλέξανω, Αλέξ�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἀλχσήνορ, Αλέξανω, Αλέξινω, Αλξανόρος, Αλχογνόρ, αγκε, ἀλκή, ἀνδρ |
 | Consonantal skeleton | `k-s-n` |
+| Root or stratum | Greek ἀλκή 'strength' + ἀνήρ 'man' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 415), and a man at Knossos (KN As 602). DMic has the reading as generally accepted.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #27, p. 195, certain |
 | Ventris & Chadwick 1956 | p. 415, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I 33; Killen 2024, 924; Nakassis 2013, 195 |
 
 <!-- END kaphtor:record -->

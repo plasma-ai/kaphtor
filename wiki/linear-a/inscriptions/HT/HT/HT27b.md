@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["PA-SE", "SI", "VIN", "VIN+WA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T01:19:53Z
 ---
 
 # HT27b
@@ -31,6 +31,8 @@ updated: 2026-12-13T14:34:21Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 11]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989 |
+| Scribe agreed by | Raison and Pope 1971, in Packard 1974, 65 |
 | Edition | GORILA 1 |
 | Series | HT |
 | SigLA | [HT 27b](https://sigla.phis.me/document/HT%2027b/) |

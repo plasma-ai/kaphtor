@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/aegean/names/ta_star22_de_so
 title: "ta-*22-de-so"
-desc: "Linear B male personal name at Thebes: West Cretan stirrup-jar personal name with Linear A AB22 and…. Aegean, Candidate."
+desc: "Linear B male personal name at Thebes: West Cretan man's name in -so, no Semitic source found. Aegean, Candidate."
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ta-*22-de-so"
@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["TH"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-28T03:50:10Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # ta-*22-de-so
@@ -22,7 +22,7 @@ updated: 2026-12-28T03:50:10Z
 
 <!-- BEGIN kaphtor:record -->
 
-**West Cretan stirrup-jar personal name with Linear A AB22 and -so pairing with ta-de-so (TH Z 871, 876, KH Z 39)** · West Cretan transport stirrup-jar personal name (TH Z 870–872, 876, KH Z 39)
+**West Cretan man's name in -so, no Semitic source found (cf. ta-de-so, ta-di-\*22-so)** · West Cretan transport stirrup-jar personal name (TH Z 870–872, 876, KH Z 39)
 
 | Field | Value |
 |---|---|
@@ -32,7 +32,7 @@ updated: 2026-12-28T03:50:10Z
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-*22-d-s` |
-| Root or stratum | Pre-Greek / Minoan ta-\*22-de-so (cf. ta-de-so, ta-di-\*22-so) |
+| Root or stratum | ta-\*22-de- + -so, unexplained |
 | Undeciphered signs | \*22 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Note

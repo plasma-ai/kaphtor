@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/SA_MA_TI
 title: "SA-MA-TI"
-desc: "Ṣamidi: personal name, 'Harnessed'; cf. Amorite Ṣamidum. Semitic, SPECULATIVE."
+desc: "Sāmti: personal name, 'Red'. Semitic, SPECULATIVE."
 tags: ["names", "personal-name", "semitic"]
 kind: "name"
 form: "SA-MA-TI"
-reading: "Ṣamidi"
+reading: "Sāmti"
 attestations: ["HT39"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T15:37:00Z
 ---
 
 # SA-MA-TI
@@ -19,36 +19,35 @@ updated: 2026-11-11T23:39:03Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Ṣamidi** · personal name, 'Harnessed'; cf. Amorite Ṣamidum
+**Sāmti** · personal name, 'Red'
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/names/guide/kinds/people\|Personal name]] |
-| Reading | Ṣamidi |
-| Meaning | personal name, 'Harnessed'; cf. Amorite Ṣamidum |
+| Reading | Sāmti |
+| Meaning | personal name, 'Red' |
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
-| Root | [[wiki/names/semitic/roots/ss-m-d\|ṣ-m-d]] |
-| Proto-Semitic | \*ṣ̂VmVd- (#411) |
+| Root | [[wiki/names/semitic/roots/s-hh-m\|s-ḥ-m]] |
+| Proto-Semitic | \*saḥm- (#1646) |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; Gelb 1980; DULAT; CAD S |
+| Source | di Mino; GlOS 2; Pagan 1998; CAD S; Gelb 1980 |
 
 ## Note
 
-HT 39 .3 SA-MA-TI 10, then KU-RE\[ (GORILA I 75), complete at the left edge. The list runs TA-I-\*123 10\[, KU-RE-JU 8, KU\[, SA-MA-TI 10, KU-RE\[, then KU-RO \*407+A 100\[. SA-MA-TI takes no commodity sign and stands among names. It writes Ṣamidi, cf. the Amorite woman's name ṢAMID-UM (Gelb 1980, no. 6398) and Amorite ṢMD 'to bind, to harness' (Gelb 1980, 34), Ug. ṣmd 'yoked pair'. Weak point: TI for di. Rival: Akk. samīdu B, a groats (CAD S 115), which needs a commodity slot. One attestation.
+HT 39 .3 SA-MA-TI 10, then KU-RE\[ (GORILA I 75), complete at the left edge. The list runs TA-I-\*123 10\[, KU-RE-JU 8, KU\[, SA-MA-TI 10, KU-RE\[, then KU-RO \*407+A 100\[. SA-MA-TI takes no commodity sign and stands among names. It matches sign for sign Eblaite sa-ma-ti 'redness, sunset' (GlOS 2, 210), and the same root is a man's name there, za-mu-du 'red' (Pagan 1998, row 5036). Rival: the Amorite woman's name ṢAMID-UM 'Harnessed' (Gelb 1980, no. 6398). One attestation.
 
 ## As a name
 
-HT39 .3 SA-MA-TI 10, among KU-RE-JU 8 and KU-RE\[, before KU-RO. Amorite personal name ṢAMID-UM (Gelb AS 21 no. 6398); Ug. ṣmd 'yoked pair' (DULAT 773).
+HT39 .3 SA-MA-TI 10, among KU-RE-JU 8 and KU-RE\[, before KU-RO. Eblaite sa-ma-ti 'redness, sunset' (GlOS 2, 210), sign for sign; the Ebla man's name za-mu-du 'red' (Pagan 1998, row 5036). Rival: the Amorite woman's name ṢAMID-UM 'Harnessed' (Gelb 1980, no. 6398).
 
 ## Cognates
 
 | Language | Comparison |
 |---|---|
-| Amorite | ṢAMID-UM (ZA-MI-DU-UM), a woman's name (Gelb 1980, no. 6398); ṢMD 'to bind, to harness' (Gelb 1980, 34) |
-| Ugaritic | ṣmd 'pair; yoked pair; (horse) team' (DULAT 773) |
-| Akkadian | rival samīdu B '(a type of groats)' (CAD S 115) |
+| Eblaite | sa-ma-ti 'redness, sunset' (GlOS 2, 210; ARET 13, 16 v. 3:1); za-mu-du saʾmutu 'red', PN (Pagan 1998, row 5036) |
+| Akkadian | sāmtu 'a red stone, mostly carnelian', cf. sāmu 'red' (CAD S 121) |
 
 ## Attestations
 

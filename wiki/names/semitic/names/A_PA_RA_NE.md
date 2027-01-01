@@ -8,7 +8,7 @@ form: "A-PA-RA-NE"
 reading: "ʿAbrān"
 attestations: ["HT96a", "HT96b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # A-PA-RA-NE
@@ -49,8 +49,8 @@ Rival: ʿAprān 'fawn', Heb. ʿEprôn, ʿēper 'young deer' with -ōn from -ān 
 | Language | Comparison |
 |---|---|
 | Amorite | Ap-ra-an, Alalakh IV, AT 130:2 (Wiseman 1953, 128; ʾAPR-AN, Gelb 1980, no. 863); Ḫa-pí-ra-an, ARM IX 7:4, ḪPR ḫapir-, \*ʿapir- (Huffmon 1965, 36, 202); ḪA-BI-RA-AN ḪABIR-AN (Gelb 1980, no. 1997) |
-| Hebrew | ʿābar (עָבַר) 'to cross over' (HALOT 778) → ʿibrî (עִבְרִי) 'Hebrew' (HALOT 782); ʿEprôn (עֶפְרוֹן), ʿēper with -ōn (HALOT 863) |
-| Ugaritic | /ʕ-b-r/ 'to pass, go through' (DULAT 141); ʿbr (II) PN (DULAT 142); ảbrn PN (KTU 4.617 I 21; DULAT 13) |
+| Hebrew | ʿābar (עָבַר) 'to cross over' (HALOT 778) → ʿibrî (עִבְרִי) 'Hebrew' (HALOT 782) |
+| Ugaritic | /ʕ-b-r/ 'to pass, go through' (DULAT 141); ʿbr (II) PN (DULAT 142) |
 | Akkadian | ebēru A 'to cross (water)' (CAD E 10) |
 
 ## Attestations

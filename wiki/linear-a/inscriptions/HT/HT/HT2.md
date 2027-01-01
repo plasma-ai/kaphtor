@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["A-KA-RU", "KI-RE-TA-NA", "OLE+A", "OLE+E", "OLE+U"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T15:10:59Z
 ---
 
 # HT2
@@ -69,7 +69,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/A/A_KA_RU\|A-KA-RU]] | Agaru | field, estate (heading) | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/O/OLE_plus_U\|OLE+U]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/O/OLE_plus_A\|OLE+A]] | ḫalṣu | first-pressed oil (OLE with A) | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ellu | pure oil (OLE with E) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ellu | pure oil (OLE with E) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/K/KI_RE_TA_NA\|KI-RE-TA-NA]] | Kretan | Cretan (gentilic: 'of Crete') | CONFIRMED | CONFIRMED (lexicon) |
 
 ### Notes

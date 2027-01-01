@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "bittīt"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:36:51Z
 ---
 
 # *312-TE-TE
@@ -49,10 +49,11 @@ HT 26a .1 \*406VAS+KE · \*312-TE-TE ·, unquantified after the vessel heading, 
 |---|---|
 | Ugaritic | bt (III) '"length, piece" (?)' of cloth (KTU 3.13:16; DULAT 247–248) |
 | Hebrew | feminine nisbe -ît: ʾašdôdît, yĕhûdît (Neh 13:24) |
+| Eblaite | bí-ti-i bittiy 'a dress' (GlOS 1, 131) |
 
 ### Source
 
-di Mino; Davis 2026; DULAT
+di Mino; Davis 2026; DULAT; GlOS 1
 
 ## Attestations
 

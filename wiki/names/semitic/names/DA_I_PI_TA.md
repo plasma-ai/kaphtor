@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/DA_I_PI_TA
 title: "DA-I-PI-TA"
-desc: "Ṭayyibat: Good (f.) (personal name). Semitic, SPECULATIVE."
+desc: "Ṭayyibat: Good (f.) (personal name). Semitic, CANDIDATE."
 tags: ["names", "personal-name", "semitic"]
 kind: "name"
 form: "DA-I-PI-TA"
 reading: "Ṭayyibat"
 attestations: ["ZA10a", "ZA8"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T15:11:22Z
 ---
 
 # DA-I-PI-TA
@@ -29,9 +29,9 @@ updated: 2026-11-11T23:39:03Z
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
 | Root | [[wiki/names/semitic/roots/tt-y-b\|ṭ-y-b]] |
 | Proto-Semitic | \*ṭayb- (#2494) |
-| Reading's standing | SPECULATIVE |
-| Standing as a personal name | SPECULATIVE |
-| Standing of the layer | SPECULATIVE (lexicon_reading) |
+| Reading's standing | CANDIDATE |
+| Standing as a personal name | CANDIDATE |
+| Standing of the layer | CANDIDATE (lexicon_reading) |
 | Source | di Mino; Gelb 1980; GlOS 2; DMic I; Uchitel 2016a |
 
 ## Note

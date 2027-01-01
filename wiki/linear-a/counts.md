@@ -5,7 +5,7 @@ desc: "Headline counts of the Linear A record, computed from the data files."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-29T14:26:01Z
+updated: 2027-01-02T15:42:36Z
 ---
 
 # Counts
@@ -22,12 +22,12 @@ Every number on this page is computed from the data files.
 
 | Measure | Count |
 |---|---|
-| Translated inscriptions (complete) | 591 |
+| Translated inscriptions (complete) | 592 |
 | of which one-sign sealing labels | 300 |
-| Translations incomplete | 125 |
+| Translations incomplete | 124 |
 | Corpus records | 1,719 |
 | Documents | 1,603 |
-| Lexicon entries | 804 |
+| Lexicon entries | 805 |
 | Resolved signs (syllabic + logogram) | 5 (2 + 3) |
 | Fraction values resolved | 3 |
 | Onomasticon entries | 398 |
@@ -39,10 +39,10 @@ Share of intact, unbracketed non-numeral tokens in `corpus.json` covered by `lex
 
 | Unit | Lexicon only | Combined (lexicon + onomasticon + translations) |
 |---|---|---|
-| Intact syllabic word types (len >= 2) | 548 / 627 (87.4%) | 548 / 627 (87.4%) |
-| Intact syllabic word tokens (len >= 2) | 833 / 914 (91.1%) | 833 / 914 (91.1%) |
-| All intact non-numeral types | 704 / 834 (84.4%) | 708 / 834 (84.9%) |
-| All intact non-numeral tokens | 2,460 / 2,618 (94.0%) | 2,465 / 2,618 (94.2%) |
+| Intact syllabic word types (len >= 2) | 549 / 627 (87.6%) | 549 / 627 (87.6%) |
+| Intact syllabic word tokens (len >= 2) | 834 / 914 (91.2%) | 834 / 914 (91.2%) |
+| All intact non-numeral types | 705 / 834 (84.5%) | 709 / 834 (85.0%) |
+| All intact non-numeral tokens | 2,460 / 2,617 (94.0%) | 2,465 / 2,617 (94.2%) |
 | Records with >= 1 intact syllabic word (lexicon hit) | 327 / 373 (87.7%) | — |
 | Translated corpus records (all / intact-bearing pool) | 715 / 1,719 (41.6%) | 715 / 762 (93.8%) |
 
@@ -68,8 +68,8 @@ GORILA 1,427 and RILA-S1 107 documents are published to the end of 2023 (1,534 i
 |---|---|---|
 | CONFIRMED | 4 | 19 |
 | PROBABLE | 3 | 80 |
-| CANDIDATE | 2 | 282 |
-| SPECULATIVE | 1 | 423 |
+| CANDIDATE | 2 | 294 |
+| SPECULATIVE | 1 | 412 |
 
 ## Signs by status
 
@@ -86,21 +86,21 @@ GORILA 1,427 and RILA-S1 107 documents are published to the end of 2023 (1,534 i
 | personal name | 266 |
 | title | 51 |
 | theonym | 36 |
-| toponym | 29 |
-| gentilic | 12 |
+| toponym | 28 |
+| gentilic | 13 |
 | toponym gentilic | 4 |
 
 ## Onomasticon by language layer
 
 | Layer | Entries | Share |
 |---|---|---|
-| Semitic | 324 | 81.4% |
-| Hurrian | 38 | 9.5% |
+| Semitic | 328 | 82.4% |
+| Hurrian | 36 | 9.0% |
 | Egyptian | 12 | 3.0% |
 | Unread | 11 | 2.8% |
-| Aegean | 9 | 2.3% |
+| Aegean | 6 | 1.5% |
 | Indo-European | 2 | 0.5% |
-| Anatolian | 1 | 0.3% |
+| Language unknown | 2 | 0.5% |
 | Sumerian | 1 | 0.3% |
 
 ## Unread words by status
@@ -121,7 +121,7 @@ Sites with ten or more records; every site is in [[wiki/linear-a/by_site|by site
 | Khania | 226 | 223 | 60 | 101 |
 | Phaistos | 66 | 48 | 16 | 51 |
 | Knossos | 57 | 51 | 21 | 66 |
-| Zakros | 53 | 40 | 12 | 108 |
+| Zakros | 53 | 40 | 13 | 109 |
 | Palaikastro | 25 | 25 | 11 | 41 |
 | Malia | 22 | 11 | 9 | 24 |
 | Thera | 19 | 18 | 5 | 10 |

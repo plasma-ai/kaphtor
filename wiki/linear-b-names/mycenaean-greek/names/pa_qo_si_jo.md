@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pa_qo_si_jo
 title: "pa-qo-si-jo"
-desc: "Linear B male personal name at Pylos, Knossos (Unhedged Greek: Παμβωτάδαι, Βράχος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos, Knossos: Pangʷōsios, from pa-qo-ta. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pa-qo-si-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pa-qo-si-jo
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Παμβωτάδαι, Βράχος, Πάμ, Πάν) · `𐀞𐀦𐀯𐀍`.
+**Pangʷōsios, from pa-qo-ta** · Man's name · `𐀞𐀦𐀯𐀍`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Παμβωτάδαι, Βράχος, Πάμ, 
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Παμβωτάδαι, Βράχος, Πάμ, Πάν, Παγ, Παγχ, Παγχοί, Παγχόνοιος |
 | Consonantal skeleton | `p-q-s-y` |
+| Root or stratum | Greek πᾶς 'all' + \*gʷō- 'feed cattle', cf. βόσκω |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A man who buys a slave at Knossos (KN B 988) and smiths at Pylos (PY Jn 310, Jn 832). Killen compares the Attic deme Παμβωτάδαι.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -70,5 +75,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1003 |
 | Nakassis 2013 | #593, p. 332, certain |
 | Ventris & Chadwick 1956 | p. 422, Appendix II: Index of Personal Names |
+| Literature | DMic II 79; DMic Supl. 261; Killen 2024, 1003; Nakassis 2013, 332 |
 
 <!-- END kaphtor:record -->

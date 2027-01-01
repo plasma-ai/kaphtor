@@ -8,7 +8,7 @@ form: "SA-DI"
 reading: "šadī"
 attestations: ["HT111b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # SA-DI
@@ -46,7 +46,7 @@ HT 111b .1 SA-DI 4\[, the numeral broken after (GORILA I 181). Ugaritic šdy 'la
 
 | Language | Comparison |
 |---|---|
-| Ugaritic | šdy (I) 'land labourer', nʿrm šdym (KTU 4.868:4; DULAT 799), read 'weaver/spinner' by Watson (2018b, 379); PN šdy (II), syll. ša-du-ya, ša-de₄-ya (DULAT 799), 'Country man' (Watson 1995, 228) |
+| Ugaritic | šdy (I) 'land labourer', nʿrm šdym (KTU 4.868:4; DULAT 799), read 'weaver/spinner' by Watson (2018b, 379) |
 | Hebrew | śādeh שָׂדֶה 'field' (Gen 2:19) |
 
 ## Attestations

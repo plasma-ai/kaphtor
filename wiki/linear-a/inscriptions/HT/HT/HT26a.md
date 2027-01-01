@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*312-TE-TE", "*406VAS+KE", "MI-KI-SE-NA", "TA-TI", "U-NU-*21F"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T23:54:53Z
 ---
 
 # HT26a
@@ -31,6 +31,8 @@ updated: 2026-12-13T14:34:21Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 3]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 84: 3 HT |
+| Scribe agreed by | Montecchi 2019, 68 |
 | Scribe in GORILA V | 3 HT |
 | Edition | GORILA 1 |
 | Series | HT |
@@ -63,11 +65,11 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> Vessels (\*406VAS+KE) · of the cloth lengths: Tati 21; coverings 15; Unuḫu 5 \[…\]
+> Cups (\*406VAS+KE) · of the cloth lengths: Tati 21; coverings 15; Unuḫu 5 \[…\]
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/star/star406VAS_plus_KE\|\*406VAS+KE]] | (logogram) | vessel sign with KE |  | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/star/star406VAS_plus_KE\|\*406VAS+KE]] | kās | cup, drinking vessel (commodity ideogram with KE phonetic complement) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star312_TE_TE\|\*312-TE-TE]] | bittīt | of the cloth lengths (feminine nisbe) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/T/TA_TI\|TA-TI]] | Tati | personal name, 21 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/M/MI_KI_SE_NA\|MI-KI-SE-NA]] | miksēna | coverings, blankets, 15 | SPECULATIVE | SPECULATIVE (lexicon) |

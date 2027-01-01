@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # qo-re-po-u-ti
@@ -40,7 +40,6 @@ Male personal name (No Greek etymology) · `𐀦𐀩𐀡𐀄𐀴`.
 |---|---|---|---|---|---|
 | Linear B, Pylos | qo-re-po-do-ti | control | PY Fn 324.2, DAMOS 4612 (Hand 31). PTT II (Bennett 1955); DMic II 208 n. 1 citing Docs.² 577, Landau, Namen 117, and Palmer, Interpr. 450. Nakassis 2013, 359 no. 705. PTT3. Killen 2024, 1021 | Bennett; Chadwick; Aura Jorro via DMic | Early editions transcribed the fourth sign on PY Fn 324.2 as do, yielding the superseded reading qo-re-po-do-ti. PTT I, Docs.² 577, DMic II 208, Nakassis (2013, 359 no. 705), PTT3, and Killen (2024, 1021) read dative qo-re-po-ụ-ti, a masculine grain recipient (HORD T 2 V 4) with no Greek reading. |
 | Anatolian | Karipati | weak | PY Fn 324.2, DAMOS 4612. LAMAN no. 1805 (Karipati, deity; cf. Karipa, nos. 1802–1803) | di Mino | LAMAN no. 1805 records an Anatolian deity name Karipati beside Karipa, while Hittite verbs karap- 'devour' and kar(a)p- 'lift' share k-r-p. None accounts for initial Mycenaean labiovelar qo-, medial -u-, or human personal-name usage. |
-| Proto-Semitic | \*karp- | rejected | PY Fn 324.2, DAMOS 4612. Semitic comparative root \*karp- 'jar' (no. 2838); DULAT s.v. qrb | di Mino | Aligning qo-re-po-u-ti with Proto-Semitic \*karp- 'jar' or Ugaritic qrb 'inside' drops final -u-ti, flattens labiovelar qo- to plain velar k, and invokes a vessel or spatial noun for a five-syllable Mycenaean dative name. |
 
 ## Pylos prosopography (Nakassis 2013)
 

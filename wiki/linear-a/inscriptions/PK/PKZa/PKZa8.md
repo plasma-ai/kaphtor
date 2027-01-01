@@ -69,7 +69,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Context: Fragmentary Palaikastro libation formula with DUBUR logogram and phonetic complement. Diplomatic sequence: \]NU · PA₃-E · JA-DI-KI-TE-TE-\*307-PU₂-RE · TU-ME-I / JA-SA\[ … \] U-NA-KA-NA-SI\[ … \] / I-PI\[ … \]. Valério 2007 restores JA-SA-\[SA-RA-ME\] \| U-NA-KA-NA-SI, two groups, not one continuous word. JA-SA-\[SA-RA-ME\] and I-PI-\[NA-MA\] remain formulaic restorations, not preserved text. The translation leaves the opening and closing damage visible. TU-ME-I is rendered 'my wholeness' to distinguish √t-m-m completeness from √y-š-r righteousness while retaining their ritual pairing.
+Context: Fragmentary Palaikastro libation formula with DUBUR logogram and phonetic complement. GORILA IV 26 has \]NU · PA₃-Ẹ · JA-NA-KI-TE-TE-DỤ-PỤ₂-RE · TU-ME-I / JA-SA\[ … \] U-NA-KA-NA-SỊ\[ … \] / I-PỊ\[ … \], KỤ not excluded for DỤ. DI is an emendation of NA after PK Za 15 JA-DI-KI-TE-TE-DU-PU₂-RE, and \*307 is di Mino's reading from the drawing (GORILA IV 25). Valério 2007 restores JA-SA-\[SA-RA-ME\] \| U-NA-KA-NA-SI, two groups, not one continuous word. JA-SA-\[SA-RA-ME\] and I-PI-\[NA-MA\] remain formulaic restorations, not preserved text. The translation leaves the opening and closing damage visible. TU-ME-I is rendered 'my wholeness' to distinguish √t-m-m completeness from √y-š-r righteousness while retaining their ritual pairing.
 
 ### Source
 
@@ -81,6 +81,6 @@ Context: Fragmentary Palaikastro libation formula with DUBUR logogram and phonet
 
 ## Corpus note
 
-Fragmentary stone libation table from the Petsophas cave on the lower slope. GORILA IV 24–27; published diplomatic sequence: \]NU · PA₃-E · JA-DI-KI-TE-TE-\*307-PU₂-RE · TU-ME-I / JA-SA\[ … \] U-NA-KA-NA-SI\[ … \] / I-PI\[ … \]. Valério 2007 restores JA-SA-\[SA-RA-ME\] \| U-NA-KA-NA-SI. The normalized readings of DI and TU-ME-I are epigraphically disputed; Younger regards only TU as secure in the latter group. On the GORILA drawing (IV 25) ME is partial and I survives as the tops of three prongs at the broken corner that ends face a, and no divider is preserved before JA-SA\[ on face b.
+Fragmentary stone libation table from the Petsophas cave on the lower slope. GORILA IV 24–27, with the text on p. 26: \]NU · PA₃-Ẹ · JA-NA-KI-TE-TE-DỤ-PỤ₂-RE · TU-ME-I / JA-SA\[ … \] U-NA-KA-NA-SỊ\[ … \] / I-PỊ\[ … \], KỤ not excluded for DỤ. DI is an emendation of NA after PK Za 15 JA-DI-KI-TE-TE-DU-PU₂-RE. \*307 is di Mino's reading from the drawing (IV 25), an arched sign with a projecting central stem and a crossbar. Valério 2007 restores JA-SA-\[SA-RA-ME\] \| U-NA-KA-NA-SI. The normalized reading of TU-ME-I is epigraphically disputed; Younger regards only TU as secure in the latter group. On the GORILA drawing (IV 25) ME is partial and I survives as the tops of three prongs at the broken corner that ends face a, and no divider is preserved before JA-SA\[ on face b.
 
 <!-- END kaphtor:record -->

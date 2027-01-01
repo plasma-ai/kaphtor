@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/aegean/names/di_za_so
 title: "di-za-so"
-desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -so personal name pairing with di-zo and…. Aegean, Candidate."
+desc: "Linear B male personal name at Knossos: Knossos man's name in -so, no Semitic source found. Aegean, Candidate."
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "di-za-so"
@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # di-za-so
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:36Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Knossian Pre-Greek -so personal name pairing with di-zo and Dv 1506 di-za\[** · Knossos personal name (KN Pp 493, Dv 1505) · `𐀇𐀼𐀰`
+**Knossos man's name in -so, no Semitic source found (cf. di-zo, and di-za\[ on Dv 1506)** · Knossos personal name (KN Pp 493, Dv 1505) · `𐀇𐀼𐀰`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,7 @@ updated: 2026-12-17T17:41:36Z
 | Greek certainty | Hedged Greek |
 | Greek candidates | ζας, ζασ |
 | Consonantal skeleton | `d-z-s` |
-| Root or stratum | Pre-Greek / Minoan di-z- + -so/-zo stem |
+| Root or stratum | di-za- + -so, unexplained |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Note

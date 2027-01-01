@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ku_pe_se_ro
 title: "ku-pe-se-ro"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Κύψελος, Κόπαρος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Kupselos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ku-pe-se-ro"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ku-pe-se-ro
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Κύψελος, Κόπαρος, κόπαρον, κόπαρος) · `𐀓𐀟𐀮𐀫`.
+**Kupselos (Κύψελος)** · Man's name · `𐀓𐀟𐀮𐀫`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Κύψελος, Κόπαρος, κόπαρο
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Κύψελος, Κόπαρος, κόπαρον, κόπαρος |
 | Consonantal skeleton | `k-p-s-r` |
+| Root or stratum | Greek κυψέλη 'chest, hollow vessel' |
+
+## Note
+
+A man at Knossos (KN Og 4467). The tyrant of Corinth had the same name.
 
 ## Attestations (DAMOS)
 
@@ -54,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. ku-pe-se-ro; Vol. I, p. 405 |
 | Killen 2024 | Glossary, p. 983 |
 | Ventris & Chadwick 1956 | p. 420, Appendix II: Index of Personal Names |
+| Literature | DMic I 405; Killen 2024, 983 |
 
 <!-- END kaphtor:record -->

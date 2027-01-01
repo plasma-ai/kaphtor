@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/wa_do_me_no
 title: "wa-do-me-no"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: ἥδομαι, ῥάδομαι). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Wādomenos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "wa-do-me-no"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # wa-do-me-no
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: ἥδομαι, ῥάδομαι, ράδομενος, ἡδομαι) · `𐀷𐀈𐀕𐀜`.
+**Wādomenos** · Man's name, 'rejoicing' · `𐀷𐀈𐀕𐀜`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: ἥδομαι, ῥάδομαι, ράδομε
 | Greek certainty | Unhedged Greek |
 | Greek candidates | ἥδομαι, ῥάδομαι, ράδομενος, ἡδομαι, ράδομαι, ραδ |
 | Consonantal skeleton | `w-d-m-n` |
+| Root or stratum | Greek ἥδομαι 'rejoice', Corinna's ϝάδομαι, participle |
+
+## Note
+
+A man on a list of vessels at Pylos, in the dative (PY Vn 130).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1046 |
 | Nakassis 2013 | #896, p. 397, certain |
 | Ventris & Chadwick 1956 | p. 426, Appendix II: Index of Personal Names |
+| Literature | DMic II 397; Killen 2024, 1046; Nakassis 2013, 397 |
 
 <!-- END kaphtor:record -->

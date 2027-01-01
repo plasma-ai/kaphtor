@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Ḫaluti"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:12Z
 ---
 
 # A-RO-TE
@@ -33,13 +33,14 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Reading | Ḫaluti |
 | Meaning | Ḫaluti (woman's name, seal owner) |
+| Root | ḫalu- (Hurrian name element) |
 | Language layer | Hurrian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |
 
 ### Note
 
-CR Zg 4, a steatite reel seal (CMS XII 96), face b A-RO-TE under a lozenge-net relief, face a I-DA-DA, read from the impression, the signs whole (Younger, Linear A Texts, citing Raison–Pope 1994, 242–243). A seal bears its owner's name: Ḫaluti, the Nuzi woman's name Ḫa-lu-ti (NPN 51), on the Hurrian element ḫal(u)- (NPN 212–213), with A for ḫa as in A-RU Ḫaru. Cf. Linear B a-ro-te (PY La 622), obscure (Killen 2024, 935). Rival: ʾālôt 'oaths, curses' on primary values, the plural of ʾālāh (Deut 29:20; 2 Chr 34:24), whose ō needs the Canaanite shift. Nuzi scribes do not keep e and i apart (Wegner 2000, 38), so TE matches -ti; cf. Tigunāni Ḫalut, ḫal=o=t(ta) 'Carry me away!' (Monti 2017, 428). Weak point: A writes ḫa. One witness.
+CR Zg 4, a chlorite reel seal (CMS XII 96), face b A-RO-TE under a lozenge-net relief, face a I-DA-DA, read from the impression, the signs whole (Younger, Linear A Texts, citing Raison–Pope 1994, 242–243). A seal bears its owner's name: Ḫaluti, the Nuzi woman's name Ḫa-lu-ti (NPN 51), on the Hurrian element ḫal(u)- (NPN 212–213), with A for ḫa as in A-RU Ḫaru. Cf. Linear B a-ro-te (PY La 622), obscure (Killen 2024, 935). Rival: ʾālôt 'oaths, curses' on primary values, the plural of Hebrew ʾālāh (Deut 29:20; 30:7; 2 Chr 34:24), whose ō needs the Canaanite shift. Nuzi scribes do not keep e and i apart (Wegner 2000, 38), so TE matches -ti; cf. Tigunāni Ḫalut, ḫal=o=t(ta) 'Carry me away!' (Monti 2017, 428). Weak point: A writes ḫa. One witness.
 
 ### Cognates
 
@@ -47,7 +48,6 @@ CR Zg 4, a steatite reel seal (CMS XII 96), face b A-RO-TE under a lozenge-net r
 |---|---|
 | Nuzi | Ha-lu-ti, var. Ha-lu-u-ti, a woman's name (NPN 51) |
 | Hittite | Ḫaluti (KBo 40.365 1; Hittite Personal Names 0.1) |
-| Hebrew | ʾālāh, pl. ʾālôt 'oaths, curses' (Deut 29:20; 30:7; 2 Chr 34:24), the rival |
 
 ### Source
 

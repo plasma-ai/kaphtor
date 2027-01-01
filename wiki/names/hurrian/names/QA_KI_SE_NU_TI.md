@@ -8,7 +8,7 @@ form: "QA-KI-SE-NU-TI"
 reading: "Kakki-šenuti"
 attestations: ["CRZf1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # QA-KI-SE-NU-TI
@@ -27,6 +27,7 @@ updated: 2026-12-13T14:34:21Z
 | Reading | Kakki-šenuti |
 | Meaning | personal name, Hurrian type in -šenni 'brother' |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/kakk\|kakk-]] + [[wiki/names/hurrian/roots/shena-brother\|šēna 'brother']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Tarinna"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:22Z
 ---
 
 # TA-RI-NA
@@ -33,20 +33,20 @@ updated: 2026-10-24T16:17:50Z
 |---|---|
 | Reading | Tarinna |
 | Meaning | Tarinna (Hurrian personal name), stem tarinn- |
+| Root | tarinn- (Hurrian name element) |
 | Language layer | Hurrian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |
 
 ### Note
 
-HT 10b .1–2 TA-RI-NA 15, TA closing .1 and RI-NA opening .2, whole and undotted, on a face written over an erasure (GORILA I 21); after U-TI 1 and DA-RE 2, before \*312-TA 6½. Hurrian stem tarinn(i): Tarinnam, tarinn(i)=a=m(e/a) (VHN 299; Monti 2017, 351), Tarinam at Šemšara (Monti 2017, 413), Tarinze (Monti 2017, 301). Sign for sign, the final -m unwritten. Rivals: Ugaritic trn 'mast' (#2979), out of place in a grain list; the Ugarit name trn, tu-ra-ni, 'Bearded' (Watson 1990, 126), the vowels differing. One witness.
+HT 10b .1–2 TA-RI-NA 15, TA closing .1 and RI-NA opening .2, whole and undotted, on a face written over an erasure (GORILA I 21); after U-TI 1 and DA-RE 2, before \*312-TA 6½. Hurrian stem tarinn(i): Tarinnam, tarinn(i)=a=m(e/a) (VHN 299; Monti 2017, 351), Tarinam at Šemšara (Monti 2017, 413), Tarinze (Monti 2017, 301). Sign for sign, the final -m unwritten. Rivals: Ugaritic trn 'mast' (#2979; DULAT 866), out of place in a grain list; the Ugarit name trn, tu-ra-ni, 'Bearded' (Watson 1990, 126), the vowels differing. One witness.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Hurrian | Tarinnam, ta-ri-nam, tarinn(i)=a=m(e/a) (VHN 299; Monti 2017, 351); Tarinam, ta-ri-nam, Šemšara 2:98 (Monti 2017, 413); Tarinze, ta-ri-in-ze (VHN 299; Monti 2017, 301) |
-| Ugaritic | trn 'mast' (DULAT 866; semitic_roots no. 2979), the rival; the name trn, tu-ra-ni, 'Bearded' (Watson 1990, 126), a second rival |
 
 ### Source
 

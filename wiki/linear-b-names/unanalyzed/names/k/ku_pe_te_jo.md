@@ -8,10 +8,10 @@ form: "ku-pe-te-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # ku-pe-te-jo
@@ -34,6 +34,12 @@ Personal name (Footnote only) · `𐀓𐀟𐀳𐀍`.
 | Greek certainty | Footnote only |
 | Greek candidates | Κόπαρος, κόπαρος |
 | Consonantal skeleton | `k-p-t-y` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian | Ḫupita | weak | NPN 63 (Nuzi, Ḫu-bi-ta, variant Ḫu-bi-te); Monti 2017, 500 (Dilbat) | di Mino | A common man's name at Nuzi. Its second and third vowels differ, and the Knossos word may be an adjective (DMic I 405). |
 
 ## Attestations (DAMOS)
 

@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Dalqu"
 attestations: ["HT93a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:25Z
 ---
 
 # DE-JU-KU
@@ -49,7 +49,7 @@ HT 93a .6 DE-JU-KU 1½, whole and undotted, in a grain list between VIR+\[·\]-I
 |---|---|
 | Amorite | DALQ-UM, DALAQ-UM (Gelb 1980, nos. 1396, 1462), under DLQ 'burn': dalqum, dalaqum (Gelb AS 21, 17) |
 | Hebrew | dlq 'burn, pursue' (HALOT 223) |
-| Aramaic | dlq 'to burn, kindle' (DJPA 151a apud CAL) |
+| Judaic Aramaic | dlq 'to burn, kindle' (DJPA 151a apud CAL) |
 
 ### Source
 

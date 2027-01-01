@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ku_ru_me_no
 title: "ku-ru-me-no"
-desc: "Linear B male personal name at Knossos, Pylos and 1 more (Unhedged Greek: Κλύμενος, Κλώμενος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos, Pylos and 1 more: Klumenos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ku-ru-me-no"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "PY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ku-ru-me-no
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Κλύμενος, Κλώμενος, κλέω) · `𐀓𐀬𐀕𐀜`.
+**Klumenos (Κλύμενος)** · Man's name, 'Famous' · `𐀓𐀬𐀕𐀜`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Κλύμενος, Κλώμενος, κλέω
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Κλύμενος, Κλώμενος, κλέω |
 | Consonantal skeleton | `k-r-m-n` |
+| Root or stratum | Greek κλύω 'hear' |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Note
+
+Men at Knossos (KN Sc 236), Pylos (PY Aq 64) and Thebes (TH Of 33). The name is Homeric, Odyssey 3.452.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 983 |
 | Nakassis 2013 | #449, p. 302, certain |
 | Ventris & Chadwick 1956 | p. 420, Appendix II: Index of Personal Names |
+| Literature | DMic I 408; DMic Supl. 198; Killen 2024, 983; Nakassis 2013, 302 |
 
 <!-- END kaphtor:record -->

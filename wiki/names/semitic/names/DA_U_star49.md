@@ -36,11 +36,11 @@ updated: 2026-12-08T00:04:16Z
 
 ## Note
 
-HT 120: DA-U-\*49 · A517 20 under the heading DA-QE-RA, between DA-ME (GRA+K+L2 74, GRA+PA 62) and KI-RE-TA-NA (GRA+B 60, GRA+PA 48): a recipient. \*49 is read mi, a proposed value: Dawmi 'the enduring one', √d-w-m 'last, endure' (Arb. dwm 'to last', HALOT 216), as in Hebrew Dūmah (HALOT 216) and Assyrian Adummatu. DA-U writes daw analytically, as KA-U-ZU-NI writes Kawṯuni. Weak point: \*49 = mi is a proposed value. Rival: \*49 as the logogram PALM/TREE after DA-U. One attestation. See DU-ME-DI.
+HT 120: DA-U-\*49 · A517 20 under the heading DA-QE-RA, between DA-ME (GRA+K+L2 74, GRA+PA 62) and KI-RE-TA-NA (GRA+B 60, GRA+PA 48): a recipient. \*49 is read mi, a proposed value: Dawmi 'the enduring one', √d-w-m 'last, endure' (Arb. dwm 'to last', HALOT 216), as in Hebrew Dūmah (HALOT 216) and Assyrian Adummatu. DA-U writes daw analytically, as KA-U-ZU-NI writes Kawṯuni, and the w stands directly before the m. Rival: \*49 as the logogram PALM/TREE after DA-U. One attestation. See DU-ME-DI.
 
 ## As a name
 
-Retained candidate Dawmi, 'the enduring one.' The reading depends on syllabic \*49=/mi/ and U≈/w/. Official \*49 semantics remain PALM/TREE, with TAMIR its candidate Semitic lexical name; DA-U-PALM/TREE remains an unresolved alternative.
+Retained candidate Dawmi, 'the enduring one.' The reading depends on syllabic \*49=/mi/ or rounded /mʷi/, and U≈/w/. Official \*49 semantics remain PALM/TREE, with TAMIR its candidate Semitic lexical name; DA-U-PALM/TREE remains an unresolved alternative.
 
 ## Cognates
 

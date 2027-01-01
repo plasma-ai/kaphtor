@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ne_da_wa_ta
 title: "ne-da-wa-ta"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Νέδα, Νέβα). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Nedwātās. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ne-da-wa-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ne-da-wa-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Νέδα, Νέβα, Νέβρα, Νεβράκις) · `𐀚𐀅𐀷𐀲`.
+**Nedwātās** · Man's name, 'man of the Neda' · `𐀚𐀅𐀷𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Νέδα, Νέβα, Νέβρα, Νεβράκ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Νέδα, Νέβα, Νέβρα, Νεβράκις, Νεβράκτος |
 | Consonantal skeleton | `n-d-w-t` |
+| Root or stratum | River name Νέδα + Greek -tās |
+
+## Note
+
+A man who owes gold at Pylos (PY Jo 438).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. ne-da-wa-ta; Vol. I, p. 467 |
 | Killen 2024 | Glossary, p. 992 |
 | Nakassis 2013 | #525, p. 318, certain |
+| Literature | DMic I 467; Killen 2024, 992; Nakassis 2013, 318 |
 
 <!-- END kaphtor:record -->

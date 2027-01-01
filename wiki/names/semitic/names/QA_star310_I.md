@@ -8,7 +8,7 @@ form: "QA-*310-I"
 reading: "qaynī"
 attestations: ["HT122a", "HT85b", "HT8a", "HT8b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # QA-*310-I
@@ -46,9 +46,11 @@ Recurring Haghia Triada personnel or recipient label. Arabic qayn 'smith, artisa
 
 | Language | Comparison |
 |---|---|
-| Sabaic | qyn 'administrator, governor,' including an administrator of a god or king (Biella 1982, 454) |
 | Arabic | qayn 'smith' (HALOT 1097) |
-| Aramaic | Palmyrene qynyʾ 'smiths', workers of gold and silver (CIS ii 3945), Hatran qyny (DNWSI 1009); Jewish Aramaic qênāʾâ 'metal-worker, smith'; Syriac qaynāyā 'smith, goldsmith' (HALOT 1097) |
+| Palmyrene | qynyʾ 'smiths', workers of gold and silver (CIS ii 3945; DNWSI 1009) |
+| Hatran | qyny (DNWSI 1009) |
+| Judaic Aramaic | qênāʾâ 'metal-worker, smith' (HALOT 1097) |
+| Syriac | qaynāyā 'smith, goldsmith' (HALOT 1097) |
 | Hebrew | Qayin and Tubal-Qayin, names; qênî 'Kenite' (HALOT 1097) |
 
 ## Attestations

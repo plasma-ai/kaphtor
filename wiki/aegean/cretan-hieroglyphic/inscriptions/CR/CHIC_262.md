@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_262
 title: "CHIC_262—Three-sided prism #262"
-desc: "Cretan Hieroglyphic inscription CHIC_262 (Prisme à 3 faces (S)), Crete (provenance uncertain), MM II."
+desc: "Cretan Hieroglyphic inscription CHIC_262 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "cr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_262"
 site: "Crete (provenance uncertain)"
-period: "MM II"
+period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-30T15:25:41Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_262—Three-sided prism #262
@@ -32,7 +32,6 @@ updated: 2026-12-30T15:25:41Z
 | Material | Basalte ? |
 | Site | Crete (provenance uncertain) |
 | Site code | CR (?) |
-| Date | MM II |
 | Museum | Met. Mus. 26.31.175 |
 | CMS reference | CMS XII, 117 |
 | Edition / page ref | CMS XII, 117. |

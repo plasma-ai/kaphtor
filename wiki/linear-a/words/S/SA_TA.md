@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Šata"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:21Z
 ---
 
 # SA-TA
@@ -33,20 +33,20 @@ updated: 2026-10-24T16:17:50Z
 |---|---|
 | Reading | Šata |
 | Meaning | Šata (personal name, heading the second section) |
+| Root | šat- (Hurrian name element) |
 | Language layer | Hurrian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |
 
 ### Note
 
-HT 117a .7 SA-TA ·, whole and undotted, heading the second section over five names with 1 each, in the place MA-KA-RI-TE · KI-RO · U-MI-NA-SI holds in the first (GORILA I 197). ša-ta on primary values, sign for sign as the Nuzi name Ša-a-ta, Ša-ta (NPN 126), which NPN files under the Hurrian element šat (NPN 252). Rival: śadā '(those of) the field', TA writing d as the T class allows, the root of SA-DI šadī (#1804; DULAT 795), since HT 87 and HT 117b put group terms in this slot. One witness.
+HT 117a .7 SA-TA ·, whole and undotted, heading the second section over five names with 1 each, in the place MA-KA-RI-TE · KI-RO · U-MI-NA-SI holds in the first (GORILA I 197). ša-ta on primary values, sign for sign as the Nuzi name Ša-a-ta, Ša-ta (NPN 126), which NPN files under the Hurrian element šat (NPN 252). Rival: śadā '(those of) the field', TA writing d as the T class allows, the root of SA-DI šadī (#1804; Ug. šd 'open field; field, plot, estate', DULAT 795), since HT 87 and HT 117b put group terms in this slot. One witness.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Nuzi | ŠATA, Ša-a-ta, var. Ša-ta, f. of Urḫi-tešup (NPN 126) |
-| Ugaritic | šd (I) 'open field; field, plot, estate' (DULAT 795), the rival |
 
 ### Source
 

@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: []
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T01:19:53Z
 ---
 
 # HT47b
@@ -31,6 +31,7 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 14]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989 |
 | Edition | GORILA 1 |
 | Series | HT |
 | SigLA | [HT 47b](https://sigla.phis.me/document/HT%2047b/) |

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.2
 reading: "Utti"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T04:37:23Z
 ---
 
 # U-TI
@@ -33,6 +33,7 @@ updated: 2026-12-08T14:15:03Z
 |---|---|
 | Reading | Utti |
 | Meaning | Utti (Hurrian personal name), stem utt- |
+| Root | utte 'emmer' (Hurrian) |
 | Language layer | Hurrian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |
@@ -47,7 +48,6 @@ HT 10b .1 U-TI 1, whole; the stroke inside TI is a palimpsest trace (GORILA I 21
 |---|---|
 | Hurrian | Uttija, Ú-ut-ti-\[i\]a, var. Ú-ti-ia, at Nuzi (NPN 169); the stem ut, utt marked H.? (NPN 273) |
 | Alalakh | Utti, Ú-ti (AlT 414.7,17; Niedorf 2008, 309) and Ú-ut-ti (AlT 341.2,3; Niedorf 2008, 492) |
-| Hittite | Utti (LAMAN 4804, after Laroche, NH 1456), the Anatolian name, the rival |
 
 ### Source
 

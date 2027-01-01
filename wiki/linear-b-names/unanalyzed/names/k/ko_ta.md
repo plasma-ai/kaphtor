@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ko-ta
@@ -37,9 +37,9 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Alalakh IV | Kūta (ku-ú-ta) | weak | Niedorf 2008, 490 (352.1, 5) | di Mino | A man who borrows copper. Both signs agree, with o for u, but the second sign at Thebes is damaged and may be wa. |
 | Linear B, Thebes | ko-ẉạ | control | TH Gp 210.2, DAMOS 5408. DMic Supl. 2020, 188, 190 (citing TFC I 297, 393; TFC IV 86) | TFC IV and Aura Jorro | Hand 306's heavily fragmented wine tablet TH Gp 210.2 reads \]1̣ ko-ṭạ Ṿ\[ with a damaged second sign. The TFC IV editors (86, cited in DMic Supl. 2020, 190) judge ko-ṭạ preferable to ko-ẉạ, yet the epigraphic ambiguity prevents treating the two-sign sequence as secure. |
 | Linear B, Knossos and Pylos | ko-to / ko-ta-wo | control | TH Gp 210.2, DAMOS 5408. KN Da 1134.b, DAMOS 1040; PY Jn 431.18, DAMOS 4686. DMic I 385, 387 | di Mino | Linear B men's names built on k-t (ko-to tentatively Κώθων / Κόθος / Κόντος; ko-ta-wo without a consensus Greek reading) illustrate the severe phonological ambiguity of a two-sign Mycenaean spelling across Greek (\*Kōtās, \*Kottās, \*Kostās) and non-Greek stems. |
-| Hurrian (Mari) | Kutate / Kutaya | rejected | TH Gp 210.2, DAMOS 5408. Monti 2017, 263 (ARM XVI/1:140; VHN 186, kud=a=ya 'He/She fell') | di Mino | Hurrian Mari personal names built on kud- require Hurrian suffixes (-te, -aya) absent from two-sign ko-ṭạ and supply no viable Aegean contact parallel. |
 
 ## Attestations (DAMOS)
 

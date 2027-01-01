@@ -1,0 +1,3848 @@
+{
+  "direct_control_passed": false,
+  "failed_or_unavailable": [
+    "omission/arabic/cue_vs_spelling",
+    "plene/arabic/cue_vs_spelling",
+    "plene/hebrew/cue_transfer_vs_arabic"
+  ],
+  "inputs": {
+    "arabic": {
+      "finite_with_group": 13181,
+      "omission_eligible": 4919,
+      "omission_short": 6573,
+      "omission_unrenderable": 1689,
+      "plene_eligible": 6023,
+      "plene_short": 5715,
+      "plene_unrenderable": 1443,
+      "role_root_or_lemma_unresolved": 56,
+      "with_trailing_segment": 7712
+    },
+    "hebrew": {
+      "excluded_nonfinite_or_unknown": 12398,
+      "finite_with_group": 41698,
+      "no_indexed_root": 5,
+      "omission_eligible": 4372,
+      "omission_short": 29585,
+      "omission_unrenderable": 7741,
+      "plene_eligible": 9032,
+      "plene_short": 25951,
+      "plene_unrenderable": 6715,
+      "with_trailing_segment": 4152
+    },
+    "latin": {
+      "excluded_nonfinite_or_unknown": 353675,
+      "finite_with_group": 87948,
+      "no_positive_frequency": 163318,
+      "omission_eligible": 71734,
+      "omission_short": 16146,
+      "omission_unrenderable": 68,
+      "plene_eligible": 84830,
+      "plene_short": 3084,
+      "plene_unrenderable": 34,
+      "with_trailing_segment": 0
+    }
+  },
+  "panels": {
+    "omission": {
+      "development": {
+        "arabic": {
+          "agreements": 21,
+          "all": {
+            "label_transfer_vs_hebrew": {
+              "bits": 0.5838533562670101,
+              "documents": 27,
+              "groups": 284,
+              "losses": 75,
+              "omit_one_max": 0.5992869424990916,
+              "omit_one_min": 0.5709858417540054,
+              "performed": true,
+              "ties": 0,
+              "tokens": 952,
+              "wins": 209
+            },
+            "label_transfer_vs_latin": {
+              "bits": 1.1367613427572956,
+              "documents": 27,
+              "groups": 284,
+              "losses": 51,
+              "omit_one_max": 1.16437128521411,
+              "omit_one_min": 1.1152342158036197,
+              "performed": true,
+              "ties": 0,
+              "tokens": 952,
+              "wins": 233
+            },
+            "label_vs_E": {
+              "bits": 0.3633234413242952,
+              "documents": 27,
+              "groups": 284,
+              "losses": 92,
+              "omit_one_max": 0.3860196937569217,
+              "omit_one_min": 0.3425657264939627,
+              "performed": true,
+              "ties": 0,
+              "tokens": 952,
+              "wins": 192
+            },
+            "label_vs_spelling": {
+              "bits": 0.5106956847045283,
+              "documents": 27,
+              "groups": 284,
+              "losses": 57,
+              "omit_one_max": 0.525134816697643,
+              "omit_one_min": 0.49576460890454727,
+              "performed": true,
+              "ties": 0,
+              "tokens": 952,
+              "wins": 227
+            },
+            "local_vs_frequency": {
+              "bits": 0.3294533518818726,
+              "documents": 27,
+              "groups": 284,
+              "losses": 101,
+              "omit_one_max": 0.3431764403763075,
+              "omit_one_min": 0.3186041079317341,
+              "performed": true,
+              "ties": 0,
+              "tokens": 952,
+              "wins": 183
+            },
+            "spelling_vs_E": {
+              "bits": -0.14737224338023314,
+              "documents": 27,
+              "groups": 284,
+              "losses": 147,
+              "omit_one_max": -0.12788473937200168,
+              "omit_one_min": -0.16513396917924797,
+              "performed": true,
+              "ties": 0,
+              "tokens": 952,
+              "wins": 137
+            },
+            "spelling_vs_hebrew": {
+              "bits": 3.3629654589735427,
+              "documents": 27,
+              "groups": 284,
+              "losses": 38,
+              "omit_one_max": 3.4091652752354586,
+              "omit_one_min": 3.3381361152556437,
+              "performed": true,
+              "ties": 0,
+              "tokens": 952,
+              "wins": 246
+            },
+            "spelling_vs_latin": {
+              "bits": 5.096731484281029,
+              "documents": 27,
+              "groups": 284,
+              "losses": 20,
+              "omit_one_max": 5.142525809195483,
+              "omit_one_min": 5.068584898190585,
+              "performed": true,
+              "ties": 0,
+              "tokens": 952,
+              "wins": 264
+            },
+            "spelling_vs_local": {
+              "bits": -0.06758631032291594,
+              "documents": 27,
+              "groups": 284,
+              "losses": 136,
+              "omit_one_max": -0.05723105132189428,
+              "omit_one_min": -0.0800256606961024,
+              "performed": true,
+              "ties": 0,
+              "tokens": 952,
+              "wins": 148
+            }
+          },
+          "by_kind": {
+            "bare": {
+              "agreements": 10,
+              "cue_vs_spelling": {
+                "bits": 0.608534008119892,
+                "documents": 5,
+                "groups": 9,
+                "losses": 1,
+                "omit_one_max": 0.7193693851260775,
+                "omit_one_min": 0.48936849298294904,
+                "performed": true,
+                "ties": 0,
+                "tokens": 10,
+                "wins": 8
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.5578998841943726,
+                "documents": 5,
+                "groups": 9,
+                "losses": 1,
+                "omit_one_max": 0.6561255574175751,
+                "omit_one_min": 0.44474311786482845,
+                "performed": true,
+                "ties": 0,
+                "tokens": 10,
+                "wins": 8
+              }
+            },
+            "other_prefix": {
+              "agreements": 11,
+              "cue_vs_spelling": {
+                "bits": 1.0730502128696744,
+                "documents": 7,
+                "groups": 11,
+                "losses": 3,
+                "omit_one_max": 1.2129567795168366,
+                "omit_one_min": 0.7451387508593843,
+                "performed": true,
+                "ties": 0,
+                "tokens": 11,
+                "wins": 8
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.8179858860284308,
+                "documents": 7,
+                "groups": 11,
+                "losses": 3,
+                "omit_one_max": 0.9244780943976025,
+                "omit_one_min": 0.5462452722221498,
+                "performed": true,
+                "ties": 0,
+                "tokens": 11,
+                "wins": 8
+              }
+            },
+            "prepositional": {
+              "agreements": 0,
+              "cue_vs_spelling": {
+                "bits": -3.0160767002373614,
+                "documents": 7,
+                "groups": 6,
+                "losses": 6,
+                "omit_one_max": -2.39815184499488,
+                "omit_one_min": -3.557165368672334,
+                "performed": true,
+                "ties": 0,
+                "tokens": 8,
+                "wins": 0
+              },
+              "weighted_vs_spelling": {
+                "bits": -0.4186280797520552,
+                "documents": 7,
+                "groups": 6,
+                "losses": 6,
+                "omit_one_max": -0.3721945177059106,
+                "omit_one_min": -0.4820961958129127,
+                "performed": true,
+                "ties": 0,
+                "tokens": 8,
+                "wins": 0
+              }
+            }
+          },
+          "context": {
+            "cue_minus_shuffle": {
+              "bits": 0.6729004639471731,
+              "documents": 13,
+              "groups": 22,
+              "losses": 9,
+              "omit_one_max": 0.8203482310283201,
+              "omit_one_min": 0.5082103700963766,
+              "performed": true,
+              "ties": 1,
+              "tokens": 29,
+              "wins": 12
+            },
+            "cue_transfer_vs_hebrew": {
+              "bits": 0.39913363808046926,
+              "documents": 13,
+              "groups": 22,
+              "losses": 5,
+              "omit_one_max": 0.8224989537176717,
+              "omit_one_min": 0.150163448092463,
+              "performed": true,
+              "ties": 0,
+              "tokens": 29,
+              "wins": 17
+            },
+            "cue_transfer_vs_latin": {
+              "bits": 0.895779669960917,
+              "documents": 13,
+              "groups": 22,
+              "losses": 5,
+              "omit_one_max": 1.2257701571777428,
+              "omit_one_min": 0.6434469840978362,
+              "performed": true,
+              "ties": 0,
+              "tokens": 29,
+              "wins": 17
+            },
+            "cue_vs_spelling": {
+              "bits": -0.08769179900108139,
+              "documents": 13,
+              "groups": 22,
+              "losses": 9,
+              "omit_one_max": 0.1988800665917132,
+              "omit_one_min": -0.2991135433807794,
+              "performed": true,
+              "ties": 0,
+              "tokens": 29,
+              "wins": 13
+            },
+            "label_vs_spelling": {
+              "bits": 0.7923582987554337,
+              "documents": 13,
+              "groups": 22,
+              "losses": 4,
+              "omit_one_max": 0.8928299979807152,
+              "omit_one_min": 0.6228437018879508,
+              "performed": true,
+              "ties": 0,
+              "tokens": 29,
+              "wins": 18
+            }
+          },
+          "cue_vs_local": {
+            "bits": 0.07550880937054107,
+            "documents": 13,
+            "groups": 22,
+            "losses": 9,
+            "omit_one_max": 0.3328375191564367,
+            "omit_one_min": -0.16359313812888301,
+            "performed": true,
+            "ties": 0,
+            "tokens": 29,
+            "wins": 13
+          },
+          "weighted_vs_E": {
+            "bits": 0.45009410320713833,
+            "documents": 13,
+            "groups": 22,
+            "losses": 8,
+            "omit_one_max": 0.5587602814118795,
+            "omit_one_min": 0.3386363026709721,
+            "performed": true,
+            "ties": 0,
+            "tokens": 29,
+            "wins": 14
+          },
+          "weighted_vs_local": {
+            "bits": 0.5851145640326684,
+            "documents": 13,
+            "groups": 22,
+            "losses": 6,
+            "omit_one_max": 0.7208487469145629,
+            "omit_one_min": 0.40917350051150436,
+            "performed": true,
+            "ties": 0,
+            "tokens": 29,
+            "wins": 16
+          },
+          "weighted_vs_matched_average": {
+            "bits": 0.10021473069826325,
+            "documents": 13,
+            "groups": 22,
+            "losses": 5,
+            "omit_one_max": 0.11193080444268391,
+            "omit_one_min": 0.06164034834865529,
+            "performed": true,
+            "ties": 11,
+            "tokens": 29,
+            "wins": 6
+          },
+          "weighted_vs_prior": {
+            "bits": 0.5100839267184059,
+            "documents": 13,
+            "groups": 22,
+            "losses": 6,
+            "omit_one_max": 0.5868526544626095,
+            "omit_one_min": 0.42355236245886035,
+            "performed": true,
+            "ties": 0,
+            "tokens": 29,
+            "wins": 16
+          },
+          "weighted_vs_spelling": {
+            "bits": 0.4219139556610458,
+            "documents": 13,
+            "groups": 22,
+            "losses": 8,
+            "omit_document_range": [
+              0.22063999916321086,
+              0.539888010119578
+            ],
+            "omit_one_max": 0.47299537688218024,
+            "omit_one_min": 0.27365309525960796,
+            "performed": true,
+            "ties": 0,
+            "tokens": 29,
+            "wins": 14
+          },
+          "without_trailing_segment": {
+            "cue_vs_spelling": {
+              "bits": 0.6625140900864445,
+              "documents": 4,
+              "groups": 3,
+              "losses": 1,
+              "omit_one_max": 1.4899992761087595,
+              "omit_one_min": 0.2128420705219488,
+              "performed": true,
+              "ties": 0,
+              "tokens": 4,
+              "wins": 2
+            },
+            "weighted_vs_spelling": {
+              "bits": 0.9642529465463626,
+              "documents": 4,
+              "groups": 3,
+              "losses": 0,
+              "omit_one_max": 1.199202278215521,
+              "omit_one_min": 0.7148024124041807,
+              "performed": true,
+              "ties": 0,
+              "tokens": 4,
+              "wins": 3
+            }
+          }
+        },
+        "hebrew": {
+          "agreements": 37,
+          "all": {
+            "label_transfer_vs_arabic": {
+              "bits": 0.42190545796881573,
+              "documents": 204,
+              "groups": 393,
+              "losses": 126,
+              "omit_one_max": 0.4345865728700486,
+              "omit_one_min": 0.4096328852739709,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1418,
+              "wins": 267
+            },
+            "label_transfer_vs_latin": {
+              "bits": 0.820311636359017,
+              "documents": 204,
+              "groups": 393,
+              "losses": 111,
+              "omit_one_max": 0.8382314147999967,
+              "omit_one_min": 0.801580640807117,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1418,
+              "wins": 282
+            },
+            "label_vs_E": {
+              "bits": 0.7752233847757335,
+              "documents": 204,
+              "groups": 393,
+              "losses": 101,
+              "omit_one_max": 0.7901563419628242,
+              "omit_one_min": 0.7621811732453163,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1418,
+              "wins": 292
+            },
+            "label_vs_spelling": {
+              "bits": 0.7300996774883521,
+              "documents": 204,
+              "groups": 393,
+              "losses": 72,
+              "omit_one_max": 0.7409169804301673,
+              "omit_one_min": 0.7133746711613493,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1418,
+              "wins": 321
+            },
+            "local_vs_frequency": {
+              "bits": 0.3609901932451285,
+              "documents": 204,
+              "groups": 393,
+              "losses": 161,
+              "omit_one_max": 0.3733879276954283,
+              "omit_one_min": 0.3526674780689324,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1418,
+              "wins": 232
+            },
+            "spelling_vs_E": {
+              "bits": 0.045123707287381354,
+              "documents": 204,
+              "groups": 393,
+              "losses": 177,
+              "omit_one_max": 0.058202260609618445,
+              "omit_one_min": 0.03495206921972183,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1418,
+              "wins": 216
+            },
+            "spelling_vs_arabic": {
+              "bits": 1.658011608013983,
+              "documents": 204,
+              "groups": 393,
+              "losses": 117,
+              "omit_one_max": 1.6841038318210966,
+              "omit_one_min": 1.6359060134886887,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1418,
+              "wins": 276
+            },
+            "spelling_vs_latin": {
+              "bits": 4.14382564807122,
+              "documents": 204,
+              "groups": 393,
+              "losses": 49,
+              "omit_one_max": 4.1787988992341925,
+              "omit_one_min": 4.121433937351689,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1418,
+              "wins": 344
+            },
+            "spelling_vs_local": {
+              "bits": -0.007037407895006806,
+              "documents": 204,
+              "groups": 393,
+              "losses": 185,
+              "omit_one_max": 0.004767568218337504,
+              "omit_one_min": -0.016956837013430714,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1418,
+              "wins": 208
+            }
+          },
+          "by_kind": {
+            "bare": {
+              "agreements": 23,
+              "cue_vs_spelling": {
+                "bits": 0.280092742754321,
+                "documents": 24,
+                "groups": 25,
+                "losses": 7,
+                "omit_one_max": 0.5227345806071672,
+                "omit_one_min": 0.11103127009849634,
+                "performed": true,
+                "ties": 0,
+                "tokens": 26,
+                "wins": 18
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.4420239270956036,
+                "documents": 24,
+                "groups": 25,
+                "losses": 7,
+                "omit_one_max": 0.5770346936606073,
+                "omit_one_min": 0.28921342434245406,
+                "performed": true,
+                "ties": 0,
+                "tokens": 26,
+                "wins": 18
+              }
+            },
+            "conjoined": {
+              "agreements": 14,
+              "cue_vs_spelling": {
+                "bits": 0.8659731602428609,
+                "documents": 11,
+                "groups": 13,
+                "losses": 2,
+                "omit_one_max": 1.06485800737234,
+                "omit_one_min": 0.6742939290564443,
+                "performed": true,
+                "ties": 0,
+                "tokens": 14,
+                "wins": 11
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.8354853881475411,
+                "documents": 11,
+                "groups": 13,
+                "losses": 2,
+                "omit_one_max": 1.0167627596703983,
+                "omit_one_min": 0.6491492275860505,
+                "performed": true,
+                "ties": 0,
+                "tokens": 14,
+                "wins": 11
+              }
+            }
+          },
+          "context": {
+            "cue_minus_shuffle": {
+              "bits": 1.9629511629621434,
+              "documents": 33,
+              "groups": 35,
+              "losses": 6,
+              "omit_one_max": 2.123245003402756,
+              "omit_one_min": 1.8711197054363409,
+              "performed": true,
+              "ties": 1,
+              "tokens": 40,
+              "wins": 28
+            },
+            "cue_transfer_vs_arabic": {
+              "bits": 0.10285485107853279,
+              "documents": 33,
+              "groups": 35,
+              "losses": 13,
+              "omit_one_max": 0.1840323538632961,
+              "omit_one_min": 0.017856991118522014,
+              "performed": true,
+              "ties": 0,
+              "tokens": 40,
+              "wins": 22
+            },
+            "cue_transfer_vs_latin": {
+              "bits": 0.7380524358777655,
+              "documents": 33,
+              "groups": 35,
+              "losses": 10,
+              "omit_one_max": 0.8677524320131509,
+              "omit_one_min": 0.5939801923465136,
+              "performed": true,
+              "ties": 0,
+              "tokens": 40,
+              "wins": 25
+            },
+            "cue_vs_spelling": {
+              "bits": 0.4648721906642134,
+              "documents": 33,
+              "groups": 35,
+              "losses": 8,
+              "omit_one_max": 0.6415834717341605,
+              "omit_one_min": 0.35096937019862817,
+              "performed": true,
+              "ties": 0,
+              "tokens": 40,
+              "wins": 27
+            },
+            "label_vs_spelling": {
+              "bits": 0.9095032602820426,
+              "documents": 33,
+              "groups": 35,
+              "losses": 5,
+              "omit_one_max": 0.9809782092700701,
+              "omit_one_min": 0.8086778242169818,
+              "performed": true,
+              "ties": 0,
+              "tokens": 40,
+              "wins": 30
+            }
+          },
+          "cue_vs_local": {
+            "bits": 0.22522163325475558,
+            "documents": 33,
+            "groups": 35,
+            "losses": 12,
+            "omit_one_max": 0.427649842560788,
+            "omit_one_min": 0.11384968961383514,
+            "performed": true,
+            "ties": 0,
+            "tokens": 40,
+            "wins": 23
+          },
+          "weighted_vs_E": {
+            "bits": 0.8274818845431678,
+            "documents": 33,
+            "groups": 35,
+            "losses": 11,
+            "omit_one_max": 0.9523106783548736,
+            "omit_one_min": 0.698840895586148,
+            "performed": true,
+            "ties": 0,
+            "tokens": 40,
+            "wins": 24
+          },
+          "weighted_vs_local": {
+            "bits": 0.3346401139096603,
+            "documents": 33,
+            "groups": 35,
+            "losses": 12,
+            "omit_one_max": 0.4595489580805574,
+            "omit_one_min": 0.2331949518563229,
+            "performed": true,
+            "ties": 0,
+            "tokens": 40,
+            "wins": 23
+          },
+          "weighted_vs_matched_average": {
+            "bits": 0.54369451639093,
+            "documents": 33,
+            "groups": 35,
+            "losses": 8,
+            "omit_one_max": 0.6535685341271935,
+            "omit_one_min": 0.47862014869734215,
+            "performed": true,
+            "ties": 2,
+            "tokens": 40,
+            "wins": 25
+          },
+          "weighted_vs_prior": {
+            "bits": 0.9497118523946936,
+            "documents": 33,
+            "groups": 35,
+            "losses": 8,
+            "omit_one_max": 1.0653312161273851,
+            "omit_one_min": 0.8918931621283906,
+            "performed": true,
+            "ties": 0,
+            "tokens": 40,
+            "wins": 27
+          },
+          "weighted_vs_spelling": {
+            "bits": 0.5742906713191182,
+            "documents": 33,
+            "groups": 35,
+            "losses": 8,
+            "omit_document_range": [
+              0.47031463244111593,
+              0.67348258725393
+            ],
+            "omit_one_max": 0.6734825872539298,
+            "omit_one_min": 0.4703146324411159,
+            "performed": true,
+            "ties": 0,
+            "tokens": 40,
+            "wins": 27
+          },
+          "without_trailing_segment": {
+            "cue_vs_spelling": {
+              "bits": 1.082059566196094,
+              "documents": 20,
+              "groups": 20,
+              "losses": 3,
+              "omit_one_max": 1.279974885679043,
+              "omit_one_min": 0.9107170124961982,
+              "performed": true,
+              "ties": 0,
+              "tokens": 23,
+              "wins": 17
+            },
+            "weighted_vs_spelling": {
+              "bits": 1.0578485133180782,
+              "documents": 20,
+              "groups": 20,
+              "losses": 3,
+              "omit_one_max": 1.195517967787766,
+              "omit_one_min": 0.89723654069423,
+              "performed": true,
+              "ties": 0,
+              "tokens": 23,
+              "wins": 17
+            }
+          }
+        },
+        "latin": {
+          "agreements": 0,
+          "all": {
+            "label_transfer_vs_arabic": {
+              "bits": 1.039394816351246,
+              "documents": 845,
+              "groups": 845,
+              "losses": 106,
+              "omit_one_max": 1.0436578433598303,
+              "omit_one_min": 1.0329115197750272,
+              "performed": true,
+              "ties": 0,
+              "tokens": 24468,
+              "wins": 739
+            },
+            "label_transfer_vs_hebrew": {
+              "bits": 0.9200108048203929,
+              "documents": 845,
+              "groups": 845,
+              "losses": 81,
+              "omit_one_max": 0.9239126961077974,
+              "omit_one_min": 0.9137830022730657,
+              "performed": true,
+              "ties": 0,
+              "tokens": 24468,
+              "wins": 764
+            },
+            "label_vs_E": {
+              "bits": 0.7418695664902741,
+              "documents": 845,
+              "groups": 845,
+              "losses": 104,
+              "omit_one_max": 0.7471121649523346,
+              "omit_one_min": 0.7389602352085982,
+              "performed": true,
+              "ties": 0,
+              "tokens": 24468,
+              "wins": 741
+            },
+            "label_vs_spelling": {
+              "bits": 1.0848772397627384,
+              "documents": 845,
+              "groups": 845,
+              "losses": 19,
+              "omit_one_max": 1.0869248741415518,
+              "omit_one_min": 1.07891399594819,
+              "performed": true,
+              "ties": 0,
+              "tokens": 24468,
+              "wins": 826
+            },
+            "local_vs_frequency": {
+              "bits": 0.889315175672767,
+              "documents": 845,
+              "groups": 845,
+              "losses": 78,
+              "omit_one_max": 0.8942691912957276,
+              "omit_one_min": 0.8855219928218863,
+              "performed": true,
+              "ties": 0,
+              "tokens": 24468,
+              "wins": 767
+            },
+            "spelling_vs_E": {
+              "bits": -0.3430076732724643,
+              "documents": 845,
+              "groups": 845,
+              "losses": 636,
+              "omit_one_max": -0.3383091658577638,
+              "omit_one_min": -0.34632504863823016,
+              "performed": true,
+              "ties": 0,
+              "tokens": 24468,
+              "wins": 209
+            },
+            "spelling_vs_arabic": {
+              "bits": 4.338010321786699,
+              "documents": 845,
+              "groups": 845,
+              "losses": 9,
+              "omit_one_max": 4.345611266052153,
+              "omit_one_min": 4.328337600256096,
+              "performed": true,
+              "ties": 0,
+              "tokens": 24468,
+              "wins": 836
+            },
+            "spelling_vs_hebrew": {
+              "bits": 5.1780843048138765,
+              "documents": 845,
+              "groups": 845,
+              "losses": 6,
+              "omit_one_max": 5.187424509002993,
+              "omit_one_min": 5.170456662144583,
+              "performed": true,
+              "ties": 0,
+              "tokens": 24468,
+              "wins": 839
+            },
+            "spelling_vs_local": {
+              "bits": -0.36520623013767795,
+              "documents": 845,
+              "groups": 845,
+              "losses": 691,
+              "omit_one_max": -0.3620591170677437,
+              "omit_one_min": -0.36793490957691855,
+              "performed": true,
+              "ties": 0,
+              "tokens": 24468,
+              "wins": 154
+            }
+          },
+          "by_kind": {},
+          "context": {
+            "cue_minus_shuffle": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            },
+            "cue_transfer_vs_arabic": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            },
+            "cue_transfer_vs_hebrew": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            },
+            "cue_vs_spelling": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            },
+            "label_vs_spelling": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            }
+          },
+          "cue_vs_local": {
+            "groups": 0,
+            "performed": false,
+            "tokens": 0
+          },
+          "weighted_vs_E": {
+            "groups": 0,
+            "performed": false,
+            "tokens": 0
+          },
+          "weighted_vs_local": {
+            "groups": 0,
+            "performed": false,
+            "tokens": 0
+          },
+          "weighted_vs_matched_average": {
+            "groups": 0,
+            "performed": false,
+            "tokens": 0
+          },
+          "weighted_vs_prior": {
+            "groups": 0,
+            "performed": false,
+            "tokens": 0
+          },
+          "weighted_vs_spelling": {
+            "groups": 0,
+            "performed": false,
+            "tokens": 0
+          },
+          "without_trailing_segment": {
+            "cue_vs_spelling": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            },
+            "weighted_vs_spelling": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            }
+          }
+        }
+      },
+      "fits": {
+        "development": [
+          {
+            "budget": 1259,
+            "fold": 0,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 8,
+                  "tokens": 9,
+                  "weight": 0.9
+                },
+                "other_prefix": {
+                  "roots": 14,
+                  "tokens": 14,
+                  "weight": 0.6875
+                },
+                "prepositional": {
+                  "roots": 18,
+                  "tokens": 20,
+                  "weight": 0.25
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 22,
+                  "tokens": 23,
+                  "weight": 0.875
+                },
+                "conjoined": {
+                  "roots": 12,
+                  "tokens": 14,
+                  "weight": 0.9285714285714286
+                }
+              },
+              "latin": {}
+            }
+          },
+          {
+            "budget": 1049,
+            "fold": 1,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 8,
+                  "tokens": 8,
+                  "weight": 0.9
+                },
+                "other_prefix": {
+                  "roots": 7,
+                  "tokens": 7,
+                  "weight": 0.7777777777777778
+                },
+                "prepositional": {
+                  "roots": 18,
+                  "tokens": 19,
+                  "weight": 0.35
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 21,
+                  "tokens": 22,
+                  "weight": 0.782608695652174
+                },
+                "conjoined": {
+                  "roots": 12,
+                  "tokens": 13,
+                  "weight": 0.9285714285714286
+                }
+              },
+              "latin": {}
+            }
+          },
+          {
+            "budget": 1105,
+            "fold": 2,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 10,
+                  "tokens": 11,
+                  "weight": 0.8333333333333334
+                },
+                "other_prefix": {
+                  "roots": 9,
+                  "tokens": 9,
+                  "weight": 0.5454545454545454
+                },
+                "prepositional": {
+                  "roots": 17,
+                  "tokens": 18,
+                  "weight": 0.3684210526315789
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 24,
+                  "tokens": 24,
+                  "weight": 0.8461538461538461
+                },
+                "conjoined": {
+                  "roots": 7,
+                  "tokens": 8,
+                  "weight": 0.8888888888888888
+                }
+              },
+              "latin": {}
+            }
+          }
+        ],
+        "training_check": [
+          {
+            "budget": 684,
+            "fold": 0,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 6,
+                  "tokens": 6,
+                  "weight": 0.875
+                },
+                "other_prefix": {
+                  "roots": 8,
+                  "tokens": 8,
+                  "weight": 0.7
+                },
+                "prepositional": {
+                  "roots": 7,
+                  "tokens": 7,
+                  "weight": 0.3333333333333333
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 11,
+                  "tokens": 11,
+                  "weight": 0.7692307692307693
+                },
+                "conjoined": {
+                  "roots": 5,
+                  "tokens": 6,
+                  "weight": 0.8571428571428571
+                }
+              }
+            }
+          },
+          {
+            "budget": 590,
+            "fold": 1,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 6,
+                  "tokens": 6,
+                  "weight": 0.625
+                },
+                "other_prefix": {
+                  "roots": 3,
+                  "tokens": 3,
+                  "weight": 0.6
+                },
+                "prepositional": {
+                  "roots": 10,
+                  "tokens": 10,
+                  "weight": 0.3333333333333333
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 14,
+                  "tokens": 14,
+                  "weight": 0.75
+                },
+                "conjoined": {
+                  "roots": 6,
+                  "tokens": 6,
+                  "weight": 0.875
+                }
+              }
+            }
+          },
+          {
+            "budget": 612,
+            "fold": 2,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 6,
+                  "tokens": 6,
+                  "weight": 0.75
+                },
+                "other_prefix": {
+                  "roots": 5,
+                  "tokens": 5,
+                  "weight": 0.42857142857142855
+                },
+                "prepositional": {
+                  "roots": 9,
+                  "tokens": 9,
+                  "weight": 0.2727272727272727
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 11,
+                  "tokens": 11,
+                  "weight": 0.8461538461538461
+                },
+                "conjoined": {
+                  "roots": 5,
+                  "tokens": 6,
+                  "weight": 0.8571428571428571
+                }
+              }
+            }
+          },
+          {
+            "budget": 678,
+            "fold": 3,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 6,
+                  "tokens": 7,
+                  "weight": 0.875
+                },
+                "other_prefix": {
+                  "roots": 5,
+                  "tokens": 5,
+                  "weight": 0.7142857142857143
+                },
+                "prepositional": {
+                  "roots": 14,
+                  "tokens": 16,
+                  "weight": 0.1875
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 15,
+                  "tokens": 15,
+                  "weight": 0.8823529411764706
+                },
+                "conjoined": {
+                  "roots": 8,
+                  "tokens": 9,
+                  "weight": 0.9
+                }
+              }
+            }
+          },
+          {
+            "budget": 601,
+            "fold": 4,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 5,
+                  "tokens": 5,
+                  "weight": 0.8571428571428571
+                },
+                "other_prefix": {
+                  "roots": 3,
+                  "tokens": 3,
+                  "weight": 0.8
+                },
+                "prepositional": {
+                  "roots": 11,
+                  "tokens": 13,
+                  "weight": 0.38461538461538464
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 12,
+                  "tokens": 12,
+                  "weight": 0.7142857142857143
+                },
+                "conjoined": {
+                  "roots": 5,
+                  "tokens": 6,
+                  "weight": 0.8571428571428571
+                }
+              }
+            }
+          },
+          {
+            "budget": 632,
+            "fold": 5,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 6,
+                  "tokens": 7,
+                  "weight": 0.875
+                },
+                "other_prefix": {
+                  "roots": 5,
+                  "tokens": 5,
+                  "weight": 0.7142857142857143
+                },
+                "prepositional": {
+                  "roots": 11,
+                  "tokens": 12,
+                  "weight": 0.38461538461538464
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 14,
+                  "tokens": 14,
+                  "weight": 0.8125
+                },
+                "conjoined": {
+                  "roots": 3,
+                  "tokens": 3,
+                  "weight": 0.8
+                }
+              }
+            }
+          }
+        ]
+      },
+      "training_check": {
+        "arabic": {
+          "agreements": 74,
+          "all": {
+            "label_transfer_vs_hebrew": {
+              "bits": 0.3485348136248077,
+              "documents": 31,
+              "groups": 83,
+              "losses": 26,
+              "omit_one_max": 0.39127699894021706,
+              "omit_one_min": 0.3102364190678261,
+              "performed": true,
+              "ties": 0,
+              "tokens": 124,
+              "wins": 57
+            },
+            "label_transfer_vs_latin": {
+              "bits": 0.5943769302214672,
+              "documents": 31,
+              "groups": 83,
+              "losses": 21,
+              "omit_one_max": 0.636372886814377,
+              "omit_one_min": 0.5508122244801238,
+              "performed": true,
+              "ties": 0,
+              "tokens": 124,
+              "wins": 62
+            },
+            "label_vs_E": {
+              "bits": 0.41160148966682025,
+              "documents": 31,
+              "groups": 83,
+              "losses": 22,
+              "omit_one_max": 0.4702840825241664,
+              "omit_one_min": 0.38423680908906566,
+              "performed": true,
+              "ties": 0,
+              "tokens": 124,
+              "wins": 61
+            },
+            "label_vs_spelling": {
+              "bits": 0.16823024743422982,
+              "documents": 31,
+              "groups": 83,
+              "losses": 28,
+              "omit_one_max": 0.20826759984955215,
+              "omit_one_min": 0.12417074382874335,
+              "performed": true,
+              "ties": 0,
+              "tokens": 124,
+              "wins": 55
+            },
+            "local_vs_frequency": {
+              "bits": 0.2530493067477286,
+              "documents": 31,
+              "groups": 83,
+              "losses": 31,
+              "omit_one_max": 0.30734114940674,
+              "omit_one_min": 0.21203275689091713,
+              "performed": true,
+              "ties": 0,
+              "tokens": 124,
+              "wins": 52
+            },
+            "spelling_vs_E": {
+              "bits": 0.24337124223259038,
+              "documents": 31,
+              "groups": 83,
+              "losses": 30,
+              "omit_one_max": 0.2891888237123477,
+              "omit_one_min": 0.2135518625895249,
+              "performed": true,
+              "ties": 0,
+              "tokens": 124,
+              "wins": 53
+            },
+            "spelling_vs_hebrew": {
+              "bits": 3.510380812541666,
+              "documents": 31,
+              "groups": 83,
+              "losses": 12,
+              "omit_one_max": 3.6238555466796134,
+              "omit_one_min": 3.43978754359285,
+              "performed": true,
+              "ties": 0,
+              "tokens": 124,
+              "wins": 71
+            },
+            "spelling_vs_latin": {
+              "bits": 5.507583343140451,
+              "documents": 31,
+              "groups": 83,
+              "losses": 8,
+              "omit_one_max": 5.616142465564405,
+              "omit_one_min": 5.450028137896966,
+              "performed": true,
+              "ties": 0,
+              "tokens": 124,
+              "wins": 75
+            },
+            "spelling_vs_local": {
+              "bits": 0.19713133180289039,
+              "documents": 31,
+              "groups": 83,
+              "losses": 35,
+              "omit_one_max": 0.226787375241075,
+              "omit_one_min": 0.17316195623468755,
+              "performed": true,
+              "ties": 0,
+              "tokens": 124,
+              "wins": 48
+            }
+          },
+          "by_kind": {
+            "bare": {
+              "agreements": 32,
+              "cue_vs_spelling": {
+                "bits": 0.4408256154057658,
+                "documents": 20,
+                "groups": 26,
+                "losses": 3,
+                "omit_one_max": 0.511556064127992,
+                "omit_one_min": 0.3772986319622787,
+                "performed": true,
+                "ties": 0,
+                "tokens": 36,
+                "wins": 23
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.38616225710527635,
+                "documents": 20,
+                "groups": 26,
+                "losses": 3,
+                "omit_one_max": 0.44473101560534817,
+                "omit_one_min": 0.32616911404587645,
+                "performed": true,
+                "ties": 0,
+                "tokens": 36,
+                "wins": 23
+              }
+            },
+            "other_prefix": {
+              "agreements": 28,
+              "cue_vs_spelling": {
+                "bits": 0.03796368783694356,
+                "documents": 13,
+                "groups": 27,
+                "losses": 7,
+                "omit_one_max": 0.1673702373025296,
+                "omit_one_min": -0.041534532911163234,
+                "performed": true,
+                "ties": 0,
+                "tokens": 33,
+                "wins": 20
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.07686261439881677,
+                "documents": 13,
+                "groups": 27,
+                "losses": 7,
+                "omit_one_max": 0.15050488555013522,
+                "omit_one_min": 0.013381970467861212,
+                "performed": true,
+                "ties": 0,
+                "tokens": 33,
+                "wins": 20
+              }
+            },
+            "prepositional": {
+              "agreements": 14,
+              "cue_vs_spelling": {
+                "bits": -0.8054805285965643,
+                "documents": 25,
+                "groups": 40,
+                "losses": 25,
+                "omit_one_max": -0.6852530625919678,
+                "omit_one_min": -0.8922756723376127,
+                "performed": true,
+                "ties": 0,
+                "tokens": 55,
+                "wins": 15
+              },
+              "weighted_vs_spelling": {
+                "bits": -0.029762979562073383,
+                "documents": 25,
+                "groups": 40,
+                "losses": 25,
+                "omit_one_max": -0.016161037152533825,
+                "omit_one_min": -0.06494064098784594,
+                "performed": true,
+                "ties": 0,
+                "tokens": 55,
+                "wins": 15
+              }
+            }
+          },
+          "context": {
+            "cue_minus_shuffle": {
+              "bits": 0.4519312934602187,
+              "documents": 31,
+              "groups": 83,
+              "losses": 26,
+              "omit_one_max": 0.5053834669158657,
+              "omit_one_min": 0.4166333189925654,
+              "performed": true,
+              "ties": 3,
+              "tokens": 124,
+              "wins": 54
+            },
+            "cue_transfer_vs_hebrew": {
+              "bits": -0.022606813080129382,
+              "documents": 31,
+              "groups": 83,
+              "losses": 30,
+              "omit_one_max": 0.02546010039830616,
+              "omit_one_min": -0.06247603187415129,
+              "performed": true,
+              "ties": 0,
+              "tokens": 124,
+              "wins": 53
+            },
+            "cue_transfer_vs_latin": {
+              "bits": 0.14064142620245856,
+              "documents": 31,
+              "groups": 83,
+              "losses": 28,
+              "omit_one_max": 0.2127795422054607,
+              "omit_one_min": 0.07507654926432031,
+              "performed": true,
+              "ties": 0,
+              "tokens": 124,
+              "wins": 55
+            },
+            "cue_vs_spelling": {
+              "bits": -0.25624016851157677,
+              "documents": 31,
+              "groups": 83,
+              "losses": 35,
+              "omit_one_max": -0.19236075955713475,
+              "omit_one_min": -0.29082273248494145,
+              "performed": true,
+              "ties": 0,
+              "tokens": 124,
+              "wins": 48
+            },
+            "label_vs_spelling": {
+              "bits": 0.16823024743422982,
+              "documents": 31,
+              "groups": 83,
+              "losses": 28,
+              "omit_one_max": 0.20826759984955215,
+              "omit_one_min": 0.12417074382874335,
+              "performed": true,
+              "ties": 0,
+              "tokens": 124,
+              "wins": 55
+            }
+          },
+          "cue_vs_local": {
+            "bits": -0.05910883670868642,
+            "documents": 31,
+            "groups": 83,
+            "losses": 34,
+            "omit_one_max": 0.0029674331543722253,
+            "omit_one_min": -0.10265790303974795,
+            "performed": true,
+            "ties": 0,
+            "tokens": 124,
+            "wins": 49
+          },
+          "weighted_vs_E": {
+            "bits": 0.3348860705665129,
+            "documents": 31,
+            "groups": 83,
+            "losses": 27,
+            "omit_one_max": 0.37785292489532685,
+            "omit_one_min": 0.3027059737905015,
+            "performed": true,
+            "ties": 0,
+            "tokens": 124,
+            "wins": 56
+          },
+          "weighted_vs_local": {
+            "bits": 0.2886461601368128,
+            "documents": 31,
+            "groups": 83,
+            "losses": 28,
+            "omit_one_max": 0.33680761090368455,
+            "omit_one_min": 0.25787081190591155,
+            "performed": true,
+            "ties": 0,
+            "tokens": 124,
+            "wins": 55
+          },
+          "weighted_vs_matched_average": {
+            "bits": 0.053658556482938415,
+            "documents": 31,
+            "groups": 83,
+            "losses": 23,
+            "omit_one_max": 0.07074685917164719,
+            "omit_one_min": 0.04141947981481218,
+            "performed": true,
+            "ties": 18,
+            "tokens": 124,
+            "wins": 42
+          },
+          "weighted_vs_prior": {
+            "bits": 0.11879699014827017,
+            "documents": 31,
+            "groups": 83,
+            "losses": 30,
+            "omit_one_max": 0.14123350376370364,
+            "omit_one_min": 0.10141395338000453,
+            "performed": true,
+            "ties": 0,
+            "tokens": 124,
+            "wins": 53
+          },
+          "weighted_vs_spelling": {
+            "bits": 0.09151482833392248,
+            "documents": 31,
+            "groups": 83,
+            "losses": 33,
+            "omit_document_range": [
+              0.07621570230733664,
+              0.11700746048423433
+            ],
+            "omit_one_max": 0.11504350228354913,
+            "omit_one_min": 0.07156550481843786,
+            "performed": true,
+            "ties": 0,
+            "tokens": 124,
+            "wins": 50
+          },
+          "without_trailing_segment": {
+            "cue_vs_spelling": {
+              "bits": -0.20306484131531913,
+              "documents": 10,
+              "groups": 13,
+              "losses": 6,
+              "omit_one_max": 0.05723030509742866,
+              "omit_one_min": -0.3418125375259054,
+              "performed": true,
+              "ties": 0,
+              "tokens": 15,
+              "wins": 7
+            },
+            "weighted_vs_spelling": {
+              "bits": -0.03285113887166385,
+              "documents": 10,
+              "groups": 13,
+              "losses": 6,
+              "omit_one_max": 0.11756430251698609,
+              "omit_one_min": -0.10959662362539584,
+              "performed": true,
+              "ties": 0,
+              "tokens": 15,
+              "wins": 7
+            }
+          }
+        },
+        "hebrew": {
+          "agreements": 68,
+          "all": {
+            "label_transfer_vs_arabic": {
+              "bits": 0.11534039202508864,
+              "documents": 67,
+              "groups": 62,
+              "losses": 24,
+              "omit_one_max": 0.19507304277555212,
+              "omit_one_min": 0.05091752392431754,
+              "performed": true,
+              "ties": 0,
+              "tokens": 76,
+              "wins": 38
+            },
+            "label_transfer_vs_latin": {
+              "bits": 0.27837168149539854,
+              "documents": 67,
+              "groups": 62,
+              "losses": 23,
+              "omit_one_max": 0.3742499921253891,
+              "omit_one_min": 0.1889225980120393,
+              "performed": true,
+              "ties": 0,
+              "tokens": 76,
+              "wins": 39
+            },
+            "label_vs_E": {
+              "bits": 0.5129702839622465,
+              "documents": 67,
+              "groups": 62,
+              "losses": 21,
+              "omit_one_max": 0.570967438052903,
+              "omit_one_min": 0.45253282018930735,
+              "performed": true,
+              "ties": 0,
+              "tokens": 76,
+              "wins": 41
+            },
+            "label_vs_spelling": {
+              "bits": 0.49693701857961065,
+              "documents": 67,
+              "groups": 62,
+              "losses": 15,
+              "omit_one_max": 0.5443689485522009,
+              "omit_one_min": 0.43839827706081363,
+              "performed": true,
+              "ties": 0,
+              "tokens": 76,
+              "wins": 47
+            },
+            "local_vs_frequency": {
+              "bits": 0.6284700802741243,
+              "documents": 67,
+              "groups": 62,
+              "losses": 22,
+              "omit_one_max": 0.7040041856748513,
+              "omit_one_min": 0.5807088149338229,
+              "performed": true,
+              "ties": 0,
+              "tokens": 76,
+              "wins": 40
+            },
+            "spelling_vs_E": {
+              "bits": 0.016033265382635845,
+              "documents": 67,
+              "groups": 62,
+              "losses": 27,
+              "omit_one_max": 0.0634686135132352,
+              "omit_one_min": -0.027058175453482658,
+              "performed": true,
+              "ties": 0,
+              "tokens": 76,
+              "wins": 35
+            },
+            "spelling_vs_arabic": {
+              "bits": 2.811807581450578,
+              "documents": 67,
+              "groups": 62,
+              "losses": 14,
+              "omit_one_max": 2.9200887793466457,
+              "omit_one_min": 2.6902258086776474,
+              "performed": true,
+              "ties": 0,
+              "tokens": 76,
+              "wins": 48
+            },
+            "spelling_vs_latin": {
+              "bits": 3.739162998121407,
+              "documents": 67,
+              "groups": 62,
+              "losses": 11,
+              "omit_one_max": 3.9031890278868118,
+              "omit_one_min": 3.622233498608007,
+              "performed": true,
+              "ties": 0,
+              "tokens": 76,
+              "wins": 51
+            },
+            "spelling_vs_local": {
+              "bits": -0.07941937945909223,
+              "documents": 67,
+              "groups": 62,
+              "losses": 29,
+              "omit_one_max": -0.043872198317485296,
+              "omit_one_min": -0.13577398829443235,
+              "performed": true,
+              "ties": 0,
+              "tokens": 76,
+              "wins": 33
+            }
+          },
+          "by_kind": {
+            "bare": {
+              "agreements": 45,
+              "cue_vs_spelling": {
+                "bits": -0.08388203765746773,
+                "documents": 49,
+                "groups": 49,
+                "losses": 17,
+                "omit_one_max": 0.017784982695755996,
+                "omit_one_min": -0.17037541867587805,
+                "performed": true,
+                "ties": 0,
+                "tokens": 53,
+                "wins": 32
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.07564949635790964,
+                "documents": 49,
+                "groups": 49,
+                "losses": 17,
+                "omit_one_max": 0.12645048857872662,
+                "omit_one_min": -0.002823422362647062,
+                "performed": true,
+                "ties": 0,
+                "tokens": 53,
+                "wins": 32
+              }
+            },
+            "conjoined": {
+              "agreements": 23,
+              "cue_vs_spelling": {
+                "bits": 0.7709368068569928,
+                "documents": 22,
+                "groups": 20,
+                "losses": 6,
+                "omit_one_max": 0.9376393077309602,
+                "omit_one_min": 0.6397688233550956,
+                "performed": true,
+                "ties": 0,
+                "tokens": 23,
+                "wins": 14
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.7350235849370577,
+                "documents": 22,
+                "groups": 20,
+                "losses": 6,
+                "omit_one_max": 0.8728637412950592,
+                "omit_one_min": 0.6090918635756858,
+                "performed": true,
+                "ties": 0,
+                "tokens": 23,
+                "wins": 14
+              }
+            }
+          },
+          "context": {
+            "cue_minus_shuffle": {
+              "bits": 0.9882241186617513,
+              "documents": 67,
+              "groups": 62,
+              "losses": 15,
+              "omit_one_max": 1.0492656283521944,
+              "omit_one_min": 0.9108918996626074,
+              "performed": true,
+              "ties": 3,
+              "tokens": 76,
+              "wins": 44
+            },
+            "cue_transfer_vs_arabic": {
+              "bits": -0.1071039329142645,
+              "documents": 67,
+              "groups": 62,
+              "losses": 28,
+              "omit_one_max": -0.031017910441495326,
+              "omit_one_min": -0.17517342929272992,
+              "performed": true,
+              "ties": 0,
+              "tokens": 76,
+              "wins": 34
+            },
+            "cue_transfer_vs_latin": {
+              "bits": -0.05384932938139111,
+              "documents": 67,
+              "groups": 62,
+              "losses": 27,
+              "omit_one_max": 0.036582735168652125,
+              "omit_one_min": -0.1487446589446977,
+              "performed": true,
+              "ties": 0,
+              "tokens": 76,
+              "wins": 35
+            },
+            "cue_vs_spelling": {
+              "bits": 0.13796796890286386,
+              "documents": 67,
+              "groups": 62,
+              "losses": 20,
+              "omit_one_max": 0.22160513256704537,
+              "omit_one_min": 0.07354448886477592,
+              "performed": true,
+              "ties": 0,
+              "tokens": 76,
+              "wins": 42
+            },
+            "label_vs_spelling": {
+              "bits": 0.49693701857961065,
+              "documents": 67,
+              "groups": 62,
+              "losses": 15,
+              "omit_one_max": 0.5443689485522009,
+              "omit_one_min": 0.43839827706081363,
+              "performed": true,
+              "ties": 0,
+              "tokens": 76,
+              "wins": 47
+            }
+          },
+          "cue_vs_local": {
+            "bits": 0.05854858944377165,
+            "documents": 67,
+            "groups": 62,
+            "losses": 27,
+            "omit_one_max": 0.1583016056454772,
+            "omit_one_min": -0.01809821049401789,
+            "performed": true,
+            "ties": 0,
+            "tokens": 76,
+            "wins": 35
+          },
+          "weighted_vs_E": {
+            "bits": 0.2623590899909413,
+            "documents": 67,
+            "groups": 62,
+            "losses": 22,
+            "omit_one_max": 0.3274377902575614,
+            "omit_one_min": 0.20150915838702338,
+            "performed": true,
+            "ties": 0,
+            "tokens": 76,
+            "wins": 40
+          },
+          "weighted_vs_local": {
+            "bits": 0.16690644514921327,
+            "documents": 67,
+            "groups": 62,
+            "losses": 27,
+            "omit_one_max": 0.23652591187653182,
+            "omit_one_min": 0.09573191589973583,
+            "performed": true,
+            "ties": 0,
+            "tokens": 76,
+            "wins": 35
+          },
+          "weighted_vs_matched_average": {
+            "bits": 0.20589519885136676,
+            "documents": 67,
+            "groups": 62,
+            "losses": 18,
+            "omit_one_max": 0.24799204051146134,
+            "omit_one_min": 0.17387300161059605,
+            "performed": true,
+            "ties": 7,
+            "tokens": 76,
+            "wins": 37
+          },
+          "weighted_vs_prior": {
+            "bits": 0.38457332399590705,
+            "documents": 67,
+            "groups": 62,
+            "losses": 19,
+            "omit_one_max": 0.43919723499076774,
+            "omit_one_min": 0.34139786816385237,
+            "performed": true,
+            "ties": 0,
+            "tokens": 76,
+            "wins": 43
+          },
+          "weighted_vs_spelling": {
+            "bits": 0.24632582460830552,
+            "documents": 67,
+            "groups": 62,
+            "losses": 20,
+            "omit_document_range": [
+              0.18737461525852966,
+              0.29872744284360375
+            ],
+            "omit_one_max": 0.2890983484582991,
+            "omit_one_min": 0.1873746152585297,
+            "performed": true,
+            "ties": 0,
+            "tokens": 76,
+            "wins": 42
+          },
+          "without_trailing_segment": {
+            "cue_vs_spelling": {
+              "bits": 1.0090173031836842,
+              "documents": 33,
+              "groups": 27,
+              "losses": 4,
+              "omit_one_max": 1.0701407285934457,
+              "omit_one_min": 0.8913718051820478,
+              "performed": true,
+              "ties": 0,
+              "tokens": 33,
+              "wins": 23
+            },
+            "weighted_vs_spelling": {
+              "bits": 0.9298988041975228,
+              "documents": 33,
+              "groups": 27,
+              "losses": 4,
+              "omit_one_max": 0.9816694492639465,
+              "omit_one_min": 0.8178814660918647,
+              "performed": true,
+              "ties": 0,
+              "tokens": 33,
+              "wins": 23
+            }
+          }
+        }
+      }
+    },
+    "plene": {
+      "development": {
+        "arabic": {
+          "agreements": 21,
+          "all": {
+            "label_transfer_vs_hebrew": {
+              "bits": 0.3911418741884417,
+              "documents": 27,
+              "groups": 322,
+              "losses": 103,
+              "omit_one_max": 0.4020933565666928,
+              "omit_one_min": 0.37911253072348533,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1145,
+              "wins": 219
+            },
+            "label_transfer_vs_latin": {
+              "bits": 0.6315912065475073,
+              "documents": 27,
+              "groups": 322,
+              "losses": 85,
+              "omit_one_max": 0.6474762435956329,
+              "omit_one_min": 0.6172921431137132,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1145,
+              "wins": 237
+            },
+            "label_vs_E": {
+              "bits": 0.43506919027738006,
+              "documents": 27,
+              "groups": 322,
+              "losses": 99,
+              "omit_one_max": 0.4508547625124839,
+              "omit_one_min": 0.41920473353318133,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1145,
+              "wins": 223
+            },
+            "label_vs_spelling": {
+              "bits": 0.42758611690318454,
+              "documents": 27,
+              "groups": 322,
+              "losses": 83,
+              "omit_one_max": 0.4397816650341932,
+              "omit_one_min": 0.4094247944896012,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1145,
+              "wins": 239
+            },
+            "local_vs_frequency": {
+              "bits": 0.6538452339143385,
+              "documents": 27,
+              "groups": 322,
+              "losses": 89,
+              "omit_one_max": 0.676976176800219,
+              "omit_one_min": 0.6431358683133053,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1145,
+              "wins": 233
+            },
+            "spelling_vs_E": {
+              "bits": 0.007483073374195533,
+              "documents": 27,
+              "groups": 322,
+              "losses": 146,
+              "omit_one_max": 0.02217501098658128,
+              "omit_one_min": -0.005315613850674232,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1145,
+              "wins": 176
+            },
+            "spelling_vs_hebrew": {
+              "bits": 3.1219661790452564,
+              "documents": 27,
+              "groups": 322,
+              "losses": 59,
+              "omit_one_max": 3.162492567360358,
+              "omit_one_min": 3.0924182471005675,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1145,
+              "wins": 263
+            },
+            "spelling_vs_latin": {
+              "bits": 6.466725514381477,
+              "documents": 27,
+              "groups": 322,
+              "losses": 30,
+              "omit_one_max": 6.513094916001623,
+              "omit_one_min": 6.434451046722804,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1145,
+              "wins": 292
+            },
+            "spelling_vs_local": {
+              "bits": -0.018228187090330486,
+              "documents": 27,
+              "groups": 322,
+              "losses": 154,
+              "omit_one_max": -0.00665413115245189,
+              "omit_one_min": -0.030200815110658797,
+              "performed": true,
+              "ties": 0,
+              "tokens": 1145,
+              "wins": 168
+            }
+          },
+          "by_kind": {
+            "bare": {
+              "agreements": 10,
+              "cue_vs_spelling": {
+                "bits": 0.6139222783004913,
+                "documents": 5,
+                "groups": 9,
+                "losses": 1,
+                "omit_one_max": 0.6920351924667343,
+                "omit_one_min": 0.4894100109778559,
+                "performed": true,
+                "ties": 0,
+                "tokens": 10,
+                "wins": 8
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.5596797314227298,
+                "documents": 5,
+                "groups": 9,
+                "losses": 1,
+                "omit_one_max": 0.6308287052079911,
+                "omit_one_min": 0.4453263187649533,
+                "performed": true,
+                "ties": 0,
+                "tokens": 10,
+                "wins": 8
+              }
+            },
+            "other_prefix": {
+              "agreements": 11,
+              "cue_vs_spelling": {
+                "bits": 0.637727949858731,
+                "documents": 7,
+                "groups": 11,
+                "losses": 3,
+                "omit_one_max": 0.7243988811915174,
+                "omit_one_min": 0.43630886215753384,
+                "performed": true,
+                "ties": 0,
+                "tokens": 11,
+                "wins": 8
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.5042743234339476,
+                "documents": 7,
+                "groups": 11,
+                "losses": 3,
+                "omit_one_max": 0.5719840001315312,
+                "omit_one_min": 0.33696256088357773,
+                "performed": true,
+                "ties": 0,
+                "tokens": 11,
+                "wins": 8
+              }
+            },
+            "prepositional": {
+              "agreements": 0,
+              "cue_vs_spelling": {
+                "bits": -2.5167827780931225,
+                "documents": 8,
+                "groups": 7,
+                "losses": 7,
+                "omit_one_max": -2.16771188340832,
+                "omit_one_min": -2.850444671118526,
+                "performed": true,
+                "ties": 0,
+                "tokens": 9,
+                "wins": 0
+              },
+              "weighted_vs_spelling": {
+                "bits": -0.30946361357524926,
+                "documents": 8,
+                "groups": 7,
+                "losses": 7,
+                "omit_one_max": -0.28584816043979794,
+                "omit_one_min": -0.33901474266746434,
+                "performed": true,
+                "ties": 0,
+                "tokens": 9,
+                "wins": 0
+              }
+            }
+          },
+          "context": {
+            "cue_minus_shuffle": {
+              "bits": 0.4375440462145544,
+              "documents": 13,
+              "groups": 23,
+              "losses": 2,
+              "omit_one_max": 0.5773790036984715,
+              "omit_one_min": 0.2759033086661089,
+              "performed": true,
+              "ties": 6,
+              "tokens": 30,
+              "wins": 15
+            },
+            "cue_transfer_vs_hebrew": {
+              "bits": 0.30306140116768143,
+              "documents": 13,
+              "groups": 23,
+              "losses": 7,
+              "omit_one_max": 0.4499631608866732,
+              "omit_one_min": 0.19105884264687745,
+              "performed": true,
+              "ties": 0,
+              "tokens": 30,
+              "wins": 16
+            },
+            "cue_transfer_vs_latin": {
+              "bits": 0.23427934489518706,
+              "documents": 13,
+              "groups": 23,
+              "losses": 7,
+              "omit_one_max": 0.39056800566642386,
+              "omit_one_min": 0.1353013248982413,
+              "performed": true,
+              "ties": 0,
+              "tokens": 30,
+              "wins": 16
+            },
+            "cue_vs_spelling": {
+              "bits": -0.1907963471117599,
+              "documents": 13,
+              "groups": 23,
+              "losses": 11,
+              "omit_one_max": -0.001188440145041754,
+              "omit_one_min": -0.3200106732018719,
+              "performed": true,
+              "ties": 0,
+              "tokens": 30,
+              "wins": 12
+            },
+            "label_vs_spelling": {
+              "bits": 0.5679993819875729,
+              "documents": 13,
+              "groups": 23,
+              "losses": 6,
+              "omit_one_max": 0.6033213848307256,
+              "omit_one_min": 0.4732757708565216,
+              "performed": true,
+              "ties": 0,
+              "tokens": 30,
+              "wins": 17
+            }
+          },
+          "cue_vs_local": {
+            "bits": 0.00854551108704474,
+            "documents": 13,
+            "groups": 23,
+            "losses": 6,
+            "omit_one_max": 0.20219714849487713,
+            "omit_one_min": -0.18498298131046506,
+            "performed": true,
+            "ties": 0,
+            "tokens": 30,
+            "wins": 17
+          },
+          "weighted_vs_E": {
+            "bits": 0.8301241678960499,
+            "documents": 13,
+            "groups": 23,
+            "losses": 4,
+            "omit_one_max": 0.9714230068361186,
+            "omit_one_min": 0.7268316176514702,
+            "performed": true,
+            "ties": 0,
+            "tokens": 30,
+            "wins": 19
+          },
+          "weighted_vs_local": {
+            "bits": 0.5183258319308921,
+            "documents": 13,
+            "groups": 23,
+            "losses": 6,
+            "omit_one_max": 0.6065563785847303,
+            "omit_one_min": 0.35031430139770825,
+            "performed": true,
+            "ties": 0,
+            "tokens": 30,
+            "wins": 17
+          },
+          "weighted_vs_matched_average": {
+            "bits": 0.052612209113259575,
+            "documents": 13,
+            "groups": 23,
+            "losses": 2,
+            "omit_one_max": 0.05834938976366535,
+            "omit_one_min": 0.03153407870663307,
+            "performed": true,
+            "ties": 12,
+            "tokens": 30,
+            "wins": 9
+          },
+          "weighted_vs_prior": {
+            "bits": 0.45031740923585634,
+            "documents": 13,
+            "groups": 23,
+            "losses": 6,
+            "omit_one_max": 0.4896728111631262,
+            "omit_one_min": 0.38533031269111684,
+            "performed": true,
+            "ties": 0,
+            "tokens": 30,
+            "wins": 17
+          },
+          "weighted_vs_spelling": {
+            "bits": 0.3189839737320876,
+            "documents": 13,
+            "groups": 23,
+            "losses": 10,
+            "omit_document_range": [
+              0.17416922875084626,
+              0.3748111573278138
+            ],
+            "omit_one_max": 0.3537971173885551,
+            "omit_one_min": 0.2345108839500167,
+            "performed": true,
+            "ties": 0,
+            "tokens": 30,
+            "wins": 13
+          },
+          "without_trailing_segment": {
+            "cue_vs_spelling": {
+              "bits": 0.9984799389334184,
+              "documents": 4,
+              "groups": 3,
+              "losses": 1,
+              "omit_one_max": 2.130969621876139,
+              "omit_one_min": 0.17176049496477575,
+              "performed": true,
+              "ties": 0,
+              "tokens": 4,
+              "wins": 2
+            },
+            "weighted_vs_spelling": {
+              "bits": 1.417888325357764,
+              "documents": 4,
+              "groups": 3,
+              "losses": 0,
+              "omit_one_max": 1.8259494908112939,
+              "omit_one_min": 1.0381365135678227,
+              "performed": true,
+              "ties": 0,
+              "tokens": 4,
+              "wins": 3
+            }
+          }
+        },
+        "hebrew": {
+          "agreements": 78,
+          "all": {
+            "label_transfer_vs_arabic": {
+              "bits": 0.15764598314133607,
+              "documents": 214,
+              "groups": 532,
+              "losses": 212,
+              "omit_one_max": 0.16526923145317415,
+              "omit_one_min": 0.1468271321449806,
+              "performed": true,
+              "ties": 0,
+              "tokens": 2906,
+              "wins": 320
+            },
+            "label_transfer_vs_latin": {
+              "bits": 0.8145257449873456,
+              "documents": 214,
+              "groups": 532,
+              "losses": 135,
+              "omit_one_max": 0.8287840368049101,
+              "omit_one_min": 0.7986248564888879,
+              "performed": true,
+              "ties": 0,
+              "tokens": 2906,
+              "wins": 397
+            },
+            "label_vs_E": {
+              "bits": 0.6962862156811164,
+              "documents": 214,
+              "groups": 532,
+              "losses": 144,
+              "omit_one_max": 0.7085179555008917,
+              "omit_one_min": 0.684357640117618,
+              "performed": true,
+              "ties": 0,
+              "tokens": 2906,
+              "wins": 388
+            },
+            "label_vs_spelling": {
+              "bits": 0.5219375303871966,
+              "documents": 214,
+              "groups": 532,
+              "losses": 115,
+              "omit_one_max": 0.5315659399261091,
+              "omit_one_min": 0.5091916115319056,
+              "performed": true,
+              "ties": 0,
+              "tokens": 2906,
+              "wins": 417
+            },
+            "local_vs_frequency": {
+              "bits": 0.9819350193403883,
+              "documents": 214,
+              "groups": 532,
+              "losses": 134,
+              "omit_one_max": 0.9947565218205126,
+              "omit_one_min": 0.9732073942142011,
+              "performed": true,
+              "ties": 0,
+              "tokens": 2906,
+              "wins": 398
+            },
+            "spelling_vs_E": {
+              "bits": 0.1743486852939197,
+              "documents": 214,
+              "groups": 532,
+              "losses": 217,
+              "omit_one_max": 0.1871339950349765,
+              "omit_one_min": 0.16144288259744452,
+              "performed": true,
+              "ties": 0,
+              "tokens": 2906,
+              "wins": 315
+            },
+            "spelling_vs_arabic": {
+              "bits": 2.8061681649431263,
+              "documents": 214,
+              "groups": 532,
+              "losses": 101,
+              "omit_one_max": 2.82736337078228,
+              "omit_one_min": 2.7891177489206327,
+              "performed": true,
+              "ties": 0,
+              "tokens": 2906,
+              "wins": 431
+            },
+            "spelling_vs_latin": {
+              "bits": 3.6078252852416024,
+              "documents": 214,
+              "groups": 532,
+              "losses": 66,
+              "omit_one_max": 3.6356082977954034,
+              "omit_one_min": 3.586679571231577,
+              "performed": true,
+              "ties": 0,
+              "tokens": 2906,
+              "wins": 466
+            },
+            "spelling_vs_local": {
+              "bits": -8.005568579880124e-05,
+              "documents": 214,
+              "groups": 532,
+              "losses": 258,
+              "omit_one_max": 0.00951103270858722,
+              "omit_one_min": -0.007139638798095782,
+              "performed": true,
+              "ties": 0,
+              "tokens": 2906,
+              "wins": 274
+            }
+          },
+          "by_kind": {
+            "bare": {
+              "agreements": 48,
+              "cue_vs_spelling": {
+                "bits": 0.2713223330089072,
+                "documents": 40,
+                "groups": 45,
+                "losses": 15,
+                "omit_one_max": 0.3495645259039819,
+                "omit_one_min": 0.20371446301956225,
+                "performed": true,
+                "ties": 0,
+                "tokens": 51,
+                "wins": 30
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.3380957711548759,
+                "documents": 40,
+                "groups": 45,
+                "losses": 15,
+                "omit_one_max": 0.39142034756531674,
+                "omit_one_min": 0.2768917034090866,
+                "performed": true,
+                "ties": 0,
+                "tokens": 51,
+                "wins": 30
+              }
+            },
+            "conjoined": {
+              "agreements": 30,
+              "cue_vs_spelling": {
+                "bits": 0.4978085097129889,
+                "documents": 25,
+                "groups": 27,
+                "losses": 6,
+                "omit_one_max": 0.5919021931226821,
+                "omit_one_min": 0.37646694836720973,
+                "performed": true,
+                "ties": 0,
+                "tokens": 30,
+                "wins": 21
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.49290005072772797,
+                "documents": 25,
+                "groups": 27,
+                "losses": 6,
+                "omit_one_max": 0.5790242300927979,
+                "omit_one_min": 0.3748837487020547,
+                "performed": true,
+                "ties": 0,
+                "tokens": 30,
+                "wins": 21
+              }
+            }
+          },
+          "context": {
+            "cue_minus_shuffle": {
+              "bits": 1.724093900944262,
+              "documents": 55,
+              "groups": 62,
+              "losses": 15,
+              "omit_one_max": 1.7809097770514586,
+              "omit_one_min": 1.645214201438432,
+              "performed": true,
+              "ties": 0,
+              "tokens": 81,
+              "wins": 47
+            },
+            "cue_transfer_vs_arabic": {
+              "bits": -0.06768453641611957,
+              "documents": 55,
+              "groups": 62,
+              "losses": 23,
+              "omit_one_max": 0.004561548352426931,
+              "omit_one_min": -0.14796209262255747,
+              "performed": true,
+              "ties": 0,
+              "tokens": 81,
+              "wins": 39
+            },
+            "cue_transfer_vs_latin": {
+              "bits": 0.9355289578446736,
+              "documents": 55,
+              "groups": 62,
+              "losses": 17,
+              "omit_one_max": 1.0284359580372275,
+              "omit_one_min": 0.8154723084261186,
+              "performed": true,
+              "ties": 0,
+              "tokens": 81,
+              "wins": 45
+            },
+            "cue_vs_spelling": {
+              "bits": 0.40056285770511135,
+              "documents": 55,
+              "groups": 62,
+              "losses": 18,
+              "omit_one_max": 0.459118546427726,
+              "omit_one_min": 0.347249312672355,
+              "performed": true,
+              "ties": 0,
+              "tokens": 81,
+              "wins": 44
+            },
+            "label_vs_spelling": {
+              "bits": 0.5634446647336439,
+              "documents": 55,
+              "groups": 62,
+              "losses": 16,
+              "omit_one_max": 0.5990138868114652,
+              "omit_one_min": 0.5128013132587322,
+              "performed": true,
+              "ties": 0,
+              "tokens": 81,
+              "wins": 46
+            }
+          },
+          "cue_vs_local": {
+            "bits": 0.16885583061393958,
+            "documents": 55,
+            "groups": 62,
+            "losses": 24,
+            "omit_one_max": 0.24827969701713257,
+            "omit_one_min": 0.08907850584263485,
+            "performed": true,
+            "ties": 0,
+            "tokens": 81,
+            "wins": 38
+          },
+          "weighted_vs_E": {
+            "bits": 0.44936398658649207,
+            "documents": 55,
+            "groups": 62,
+            "losses": 24,
+            "omit_one_max": 0.511517354642881,
+            "omit_one_min": 0.3590927105209159,
+            "performed": true,
+            "ties": 0,
+            "tokens": 81,
+            "wins": 38
+          },
+          "weighted_vs_local": {
+            "bits": 0.21421811553250908,
+            "documents": 55,
+            "groups": 62,
+            "losses": 25,
+            "omit_one_max": 0.27531761671354976,
+            "omit_one_min": 0.13672753643536187,
+            "performed": true,
+            "ties": 0,
+            "tokens": 81,
+            "wins": 37
+          },
+          "weighted_vs_matched_average": {
+            "bits": 0.6453130484892715,
+            "documents": 55,
+            "groups": 62,
+            "losses": 18,
+            "omit_one_max": 0.6851060501560664,
+            "omit_one_min": 0.6088086084720788,
+            "performed": true,
+            "ties": 0,
+            "tokens": 81,
+            "wins": 44
+          },
+          "weighted_vs_prior": {
+            "bits": 0.7347561165274166,
+            "documents": 55,
+            "groups": 62,
+            "losses": 19,
+            "omit_one_max": 0.7800665018184466,
+            "omit_one_min": 0.70027998769075,
+            "performed": true,
+            "ties": 0,
+            "tokens": 81,
+            "wins": 43
+          },
+          "weighted_vs_spelling": {
+            "bits": 0.4459251426236808,
+            "documents": 55,
+            "groups": 62,
+            "losses": 18,
+            "omit_document_range": [
+              0.3741031600387657,
+              0.48615646612414315
+            ],
+            "omit_one_max": 0.48615646612414315,
+            "omit_one_min": 0.3948530317913603,
+            "performed": true,
+            "ties": 0,
+            "tokens": 81,
+            "wins": 44
+          },
+          "without_trailing_segment": {
+            "cue_vs_spelling": {
+              "bits": 0.5712905635544931,
+              "documents": 45,
+              "groups": 46,
+              "losses": 9,
+              "omit_one_max": 0.6544600017306904,
+              "omit_one_min": 0.5028150404178542,
+              "performed": true,
+              "ties": 0,
+              "tokens": 59,
+              "wins": 37
+            },
+            "weighted_vs_spelling": {
+              "bits": 0.5787222452158628,
+              "documents": 45,
+              "groups": 46,
+              "losses": 9,
+              "omit_one_max": 0.636209086018538,
+              "omit_one_min": 0.5124422083674323,
+              "performed": true,
+              "ties": 0,
+              "tokens": 59,
+              "wins": 37
+            }
+          }
+        },
+        "latin": {
+          "agreements": 0,
+          "all": {
+            "label_transfer_vs_arabic": {
+              "bits": 0.6641545160496587,
+              "documents": 851,
+              "groups": 851,
+              "losses": 38,
+              "omit_one_max": 0.6681718177637925,
+              "omit_one_min": 0.6606995000196256,
+              "performed": true,
+              "ties": 0,
+              "tokens": 29463,
+              "wins": 813
+            },
+            "label_transfer_vs_hebrew": {
+              "bits": 1.0221196225556592,
+              "documents": 851,
+              "groups": 851,
+              "losses": 27,
+              "omit_one_max": 1.0259782727862203,
+              "omit_one_min": 1.0169288010284894,
+              "performed": true,
+              "ties": 0,
+              "tokens": 29463,
+              "wins": 824
+            },
+            "label_vs_E": {
+              "bits": 0.6855141770118478,
+              "documents": 851,
+              "groups": 851,
+              "losses": 23,
+              "omit_one_max": 0.6874500578351301,
+              "omit_one_min": 0.6806789795749624,
+              "performed": true,
+              "ties": 0,
+              "tokens": 29463,
+              "wins": 828
+            },
+            "label_vs_spelling": {
+              "bits": 0.8044261256398147,
+              "documents": 851,
+              "groups": 851,
+              "losses": 4,
+              "omit_one_max": 0.8071893953766301,
+              "omit_one_min": 0.8006095937401465,
+              "performed": true,
+              "ties": 0,
+              "tokens": 29463,
+              "wins": 847
+            },
+            "local_vs_frequency": {
+              "bits": 2.4211879288237874,
+              "documents": 851,
+              "groups": 851,
+              "losses": 4,
+              "omit_one_max": 2.426219912313611,
+              "omit_one_min": 2.419323324695892,
+              "performed": true,
+              "ties": 0,
+              "tokens": 29463,
+              "wins": 847
+            },
+            "spelling_vs_E": {
+              "bits": -0.11891194862796695,
+              "documents": 851,
+              "groups": 851,
+              "losses": 563,
+              "omit_one_max": -0.11555134985552605,
+              "omit_one_min": -0.12185293651573029,
+              "performed": true,
+              "ties": 0,
+              "tokens": 29463,
+              "wins": 288
+            },
+            "spelling_vs_arabic": {
+              "bits": 6.5256863920484705,
+              "documents": 851,
+              "groups": 851,
+              "losses": 1,
+              "omit_one_max": 6.534735608033283,
+              "omit_one_min": 6.518947705351391,
+              "performed": true,
+              "ties": 0,
+              "tokens": 29463,
+              "wins": 850
+            },
+            "spelling_vs_hebrew": {
+              "bits": 5.402848156796173,
+              "documents": 851,
+              "groups": 851,
+              "losses": 3,
+              "omit_one_max": 5.411497555443174,
+              "omit_one_min": 5.394711389321536,
+              "performed": true,
+              "ties": 0,
+              "tokens": 29463,
+              "wins": 848
+            },
+            "spelling_vs_local": {
+              "bits": -0.17960248947400348,
+              "documents": 851,
+              "groups": 851,
+              "losses": 699,
+              "omit_one_max": -0.17607896741256857,
+              "omit_one_min": -0.18105935620575772,
+              "performed": true,
+              "ties": 0,
+              "tokens": 29463,
+              "wins": 152
+            }
+          },
+          "by_kind": {},
+          "context": {
+            "cue_minus_shuffle": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            },
+            "cue_transfer_vs_arabic": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            },
+            "cue_transfer_vs_hebrew": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            },
+            "cue_vs_spelling": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            },
+            "label_vs_spelling": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            }
+          },
+          "cue_vs_local": {
+            "groups": 0,
+            "performed": false,
+            "tokens": 0
+          },
+          "weighted_vs_E": {
+            "groups": 0,
+            "performed": false,
+            "tokens": 0
+          },
+          "weighted_vs_local": {
+            "groups": 0,
+            "performed": false,
+            "tokens": 0
+          },
+          "weighted_vs_matched_average": {
+            "groups": 0,
+            "performed": false,
+            "tokens": 0
+          },
+          "weighted_vs_prior": {
+            "groups": 0,
+            "performed": false,
+            "tokens": 0
+          },
+          "weighted_vs_spelling": {
+            "groups": 0,
+            "performed": false,
+            "tokens": 0
+          },
+          "without_trailing_segment": {
+            "cue_vs_spelling": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            },
+            "weighted_vs_spelling": {
+              "groups": 0,
+              "performed": false,
+              "tokens": 0
+            }
+          }
+        }
+      },
+      "fits": {
+        "development": [
+          {
+            "budget": 1560,
+            "fold": 0,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 9,
+                  "tokens": 10,
+                  "weight": 0.9090909090909091
+                },
+                "other_prefix": {
+                  "roots": 16,
+                  "tokens": 16,
+                  "weight": 0.7222222222222222
+                },
+                "prepositional": {
+                  "roots": 22,
+                  "tokens": 24,
+                  "weight": 0.25
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 22,
+                  "tokens": 24,
+                  "weight": 0.875
+                },
+                "conjoined": {
+                  "roots": 22,
+                  "tokens": 25,
+                  "weight": 0.9583333333333334
+                }
+              },
+              "latin": {}
+            }
+          },
+          {
+            "budget": 1523,
+            "fold": 1,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 13,
+                  "tokens": 13,
+                  "weight": 0.8666666666666667
+                },
+                "other_prefix": {
+                  "roots": 11,
+                  "tokens": 11,
+                  "weight": 0.7692307692307693
+                },
+                "prepositional": {
+                  "roots": 22,
+                  "tokens": 23,
+                  "weight": 0.2916666666666667
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 26,
+                  "tokens": 29,
+                  "weight": 0.8452380952380952
+                },
+                "conjoined": {
+                  "roots": 17,
+                  "tokens": 19,
+                  "weight": 0.9473684210526315
+                }
+              },
+              "latin": {}
+            }
+          },
+          {
+            "budget": 1616,
+            "fold": 2,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 13,
+                  "tokens": 14,
+                  "weight": 0.8666666666666667
+                },
+                "other_prefix": {
+                  "roots": 13,
+                  "tokens": 13,
+                  "weight": 0.6666666666666666
+                },
+                "prepositional": {
+                  "roots": 23,
+                  "tokens": 24,
+                  "weight": 0.28
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 29,
+                  "tokens": 32,
+                  "weight": 0.924731182795699
+                },
+                "conjoined": {
+                  "roots": 13,
+                  "tokens": 16,
+                  "weight": 0.9333333333333333
+                }
+              },
+              "latin": {}
+            }
+          }
+        ],
+        "training_check": [
+          {
+            "budget": 914,
+            "fold": 0,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 6,
+                  "tokens": 6,
+                  "weight": 0.875
+                },
+                "other_prefix": {
+                  "roots": 12,
+                  "tokens": 12,
+                  "weight": 0.7142857142857143
+                },
+                "prepositional": {
+                  "roots": 11,
+                  "tokens": 11,
+                  "weight": 0.3076923076923077
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 14,
+                  "tokens": 14,
+                  "weight": 0.875
+                },
+                "conjoined": {
+                  "roots": 11,
+                  "tokens": 12,
+                  "weight": 0.9230769230769231
+                }
+              }
+            }
+          },
+          {
+            "budget": 880,
+            "fold": 1,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 9,
+                  "tokens": 9,
+                  "weight": 0.7272727272727273
+                },
+                "other_prefix": {
+                  "roots": 6,
+                  "tokens": 6,
+                  "weight": 0.875
+                },
+                "prepositional": {
+                  "roots": 13,
+                  "tokens": 13,
+                  "weight": 0.3333333333333333
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 19,
+                  "tokens": 21,
+                  "weight": 0.888888888888889
+                },
+                "conjoined": {
+                  "roots": 11,
+                  "tokens": 11,
+                  "weight": 0.9230769230769231
+                }
+              }
+            }
+          },
+          {
+            "budget": 951,
+            "fold": 2,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 9,
+                  "tokens": 9,
+                  "weight": 0.7272727272727273
+                },
+                "other_prefix": {
+                  "roots": 10,
+                  "tokens": 10,
+                  "weight": 0.6666666666666666
+                },
+                "prepositional": {
+                  "roots": 11,
+                  "tokens": 11,
+                  "weight": 0.3076923076923077
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 17,
+                  "tokens": 19,
+                  "weight": 0.9298245614035089
+                },
+                "conjoined": {
+                  "roots": 10,
+                  "tokens": 11,
+                  "weight": 0.9166666666666666
+                }
+              }
+            }
+          },
+          {
+            "budget": 867,
+            "fold": 3,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 7,
+                  "tokens": 8,
+                  "weight": 0.8888888888888888
+                },
+                "other_prefix": {
+                  "roots": 5,
+                  "tokens": 5,
+                  "weight": 0.7142857142857143
+                },
+                "prepositional": {
+                  "roots": 19,
+                  "tokens": 21,
+                  "weight": 0.19047619047619047
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 16,
+                  "tokens": 16,
+                  "weight": 0.8333333333333334
+                },
+                "conjoined": {
+                  "roots": 11,
+                  "tokens": 13,
+                  "weight": 0.9230769230769231
+                }
+              }
+            }
+          },
+          {
+            "budget": 850,
+            "fold": 4,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 8,
+                  "tokens": 8,
+                  "weight": 0.9
+                },
+                "other_prefix": {
+                  "roots": 3,
+                  "tokens": 3,
+                  "weight": 0.8
+                },
+                "prepositional": {
+                  "roots": 13,
+                  "tokens": 14,
+                  "weight": 0.3333333333333333
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 16,
+                  "tokens": 16,
+                  "weight": 0.7222222222222222
+                },
+                "conjoined": {
+                  "roots": 5,
+                  "tokens": 6,
+                  "weight": 0.8571428571428571
+                }
+              }
+            }
+          },
+          {
+            "budget": 899,
+            "fold": 5,
+            "weights": {
+              "arabic": {
+                "bare": {
+                  "roots": 8,
+                  "tokens": 9,
+                  "weight": 0.9
+                },
+                "other_prefix": {
+                  "roots": 5,
+                  "tokens": 5,
+                  "weight": 0.7142857142857143
+                },
+                "prepositional": {
+                  "roots": 18,
+                  "tokens": 19,
+                  "weight": 0.25
+                }
+              },
+              "hebrew": {
+                "bare": {
+                  "roots": 20,
+                  "tokens": 20,
+                  "weight": 0.8636363636363636
+                },
+                "conjoined": {
+                  "roots": 9,
+                  "tokens": 10,
+                  "weight": 0.9090909090909091
+                }
+              }
+            }
+          }
+        ]
+      },
+      "training_check": {
+        "arabic": {
+          "agreements": 82,
+          "all": {
+            "label_transfer_vs_hebrew": {
+              "bits": 0.2295015969762166,
+              "documents": 34,
+              "groups": 95,
+              "losses": 27,
+              "omit_one_max": 0.2615349770015046,
+              "omit_one_min": 0.18435163039813823,
+              "performed": true,
+              "ties": 0,
+              "tokens": 145,
+              "wins": 68
+            },
+            "label_transfer_vs_latin": {
+              "bits": 0.33230325966524904,
+              "documents": 34,
+              "groups": 95,
+              "losses": 30,
+              "omit_one_max": 0.37107167109927425,
+              "omit_one_min": 0.2946522644839306,
+              "performed": true,
+              "ties": 0,
+              "tokens": 145,
+              "wins": 65
+            },
+            "label_vs_E": {
+              "bits": 0.544689253254987,
+              "documents": 34,
+              "groups": 95,
+              "losses": 25,
+              "omit_one_max": 0.5929369645036032,
+              "omit_one_min": 0.5088163801379235,
+              "performed": true,
+              "ties": 0,
+              "tokens": 145,
+              "wins": 70
+            },
+            "label_vs_spelling": {
+              "bits": 0.3276443663939054,
+              "documents": 34,
+              "groups": 95,
+              "losses": 26,
+              "omit_one_max": 0.3518375959250279,
+              "omit_one_min": 0.2960556547266146,
+              "performed": true,
+              "ties": 0,
+              "tokens": 145,
+              "wins": 69
+            },
+            "local_vs_frequency": {
+              "bits": 0.4383614181613188,
+              "documents": 34,
+              "groups": 95,
+              "losses": 32,
+              "omit_one_max": 0.47693050885755467,
+              "omit_one_min": 0.40754182503767145,
+              "performed": true,
+              "ties": 0,
+              "tokens": 145,
+              "wins": 63
+            },
+            "spelling_vs_E": {
+              "bits": 0.21704488686108162,
+              "documents": 34,
+              "groups": 95,
+              "losses": 33,
+              "omit_one_max": 0.2637003802174948,
+              "omit_one_min": 0.18614026562598504,
+              "performed": true,
+              "ties": 0,
+              "tokens": 145,
+              "wins": 62
+            },
+            "spelling_vs_hebrew": {
+              "bits": 3.5417012184185674,
+              "documents": 34,
+              "groups": 95,
+              "losses": 15,
+              "omit_one_max": 3.675968507286615,
+              "omit_one_min": 3.463894701135043,
+              "performed": true,
+              "ties": 0,
+              "tokens": 145,
+              "wins": 80
+            },
+            "spelling_vs_latin": {
+              "bits": 6.299439533188653,
+              "documents": 34,
+              "groups": 95,
+              "losses": 7,
+              "omit_one_max": 6.4053590382354715,
+              "omit_one_min": 6.216424088400484,
+              "performed": true,
+              "ties": 0,
+              "tokens": 145,
+              "wins": 88
+            },
+            "spelling_vs_local": {
+              "bits": 0.07854027145334555,
+              "documents": 34,
+              "groups": 95,
+              "losses": 38,
+              "omit_one_max": 0.12330076724113413,
+              "omit_one_min": 0.048936021209264546,
+              "performed": true,
+              "ties": 0,
+              "tokens": 145,
+              "wins": 57
+            }
+          },
+          "by_kind": {
+            "bare": {
+              "agreements": 35,
+              "cue_vs_spelling": {
+                "bits": 0.29398936537145515,
+                "documents": 21,
+                "groups": 28,
+                "losses": 5,
+                "omit_one_max": 0.35968103517165884,
+                "omit_one_min": 0.2001359014439947,
+                "performed": true,
+                "ties": 0,
+                "tokens": 39,
+                "wins": 23
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.28167063429051964,
+                "documents": 21,
+                "groups": 28,
+                "losses": 5,
+                "omit_one_max": 0.3378533365785887,
+                "omit_one_min": 0.1927220372968908,
+                "performed": true,
+                "ties": 0,
+                "tokens": 39,
+                "wins": 23
+              }
+            },
+            "other_prefix": {
+              "agreements": 29,
+              "cue_vs_spelling": {
+                "bits": 0.010635598996853958,
+                "documents": 14,
+                "groups": 28,
+                "losses": 7,
+                "omit_one_max": 0.14046491650977008,
+                "omit_one_min": -0.04062030590876732,
+                "performed": true,
+                "ties": 0,
+                "tokens": 34,
+                "wins": 21
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.07330005986005168,
+                "documents": 14,
+                "groups": 28,
+                "losses": 7,
+                "omit_one_max": 0.14578542130788563,
+                "omit_one_min": 0.03143458425405557,
+                "performed": true,
+                "ties": 0,
+                "tokens": 34,
+                "wins": 21
+              }
+            },
+            "prepositional": {
+              "agreements": 18,
+              "cue_vs_spelling": {
+                "bits": -0.46025392582900143,
+                "documents": 29,
+                "groups": 52,
+                "losses": 33,
+                "omit_one_max": -0.3906799756754806,
+                "omit_one_min": -0.5443288942413216,
+                "performed": true,
+                "ties": 0,
+                "tokens": 72,
+                "wins": 19
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.061464010578935545,
+                "documents": 29,
+                "groups": 52,
+                "losses": 33,
+                "omit_one_max": 0.07317817214258691,
+                "omit_one_min": 0.0159271651350543,
+                "performed": true,
+                "ties": 0,
+                "tokens": 72,
+                "wins": 19
+              }
+            }
+          },
+          "context": {
+            "cue_minus_shuffle": {
+              "bits": 0.40713105873085526,
+              "documents": 34,
+              "groups": 95,
+              "losses": 29,
+              "omit_one_max": 0.4441030768245932,
+              "omit_one_min": 0.3645798459718862,
+              "performed": true,
+              "ties": 4,
+              "tokens": 145,
+              "wins": 62
+            },
+            "cue_transfer_vs_hebrew": {
+              "bits": -0.12747060295732654,
+              "documents": 34,
+              "groups": 95,
+              "losses": 42,
+              "omit_one_max": -0.08917455839777148,
+              "omit_one_min": -0.17110498480597114,
+              "performed": true,
+              "ties": 0,
+              "tokens": 145,
+              "wins": 53
+            },
+            "cue_transfer_vs_latin": {
+              "bits": -0.06686659807934958,
+              "documents": 34,
+              "groups": 95,
+              "losses": 41,
+              "omit_one_max": -0.014492855277828788,
+              "omit_one_min": -0.10988491800324508,
+              "performed": true,
+              "ties": 0,
+              "tokens": 145,
+              "wins": 54
+            },
+            "cue_vs_spelling": {
+              "bits": -0.14122949103931398,
+              "documents": 34,
+              "groups": 95,
+              "losses": 43,
+              "omit_one_max": -0.10008804537315175,
+              "omit_one_min": -0.18345075650993783,
+              "performed": true,
+              "ties": 0,
+              "tokens": 145,
+              "wins": 52
+            },
+            "label_vs_spelling": {
+              "bits": 0.3276443663939054,
+              "documents": 34,
+              "groups": 95,
+              "losses": 26,
+              "omit_one_max": 0.3518375959250279,
+              "omit_one_min": 0.2960556547266146,
+              "performed": true,
+              "ties": 0,
+              "tokens": 145,
+              "wins": 69
+            }
+          },
+          "cue_vs_local": {
+            "bits": -0.06268921958596846,
+            "documents": 34,
+            "groups": 95,
+            "losses": 44,
+            "omit_one_max": -0.005590659256166686,
+            "omit_one_min": -0.11208583971077114,
+            "performed": true,
+            "ties": 0,
+            "tokens": 145,
+            "wins": 51
+          },
+          "weighted_vs_E": {
+            "bits": 0.3273909329375185,
+            "documents": 34,
+            "groups": 95,
+            "losses": 34,
+            "omit_one_max": 0.3725390254861624,
+            "omit_one_min": 0.29614266322746224,
+            "performed": true,
+            "ties": 0,
+            "tokens": 145,
+            "wins": 61
+          },
+          "weighted_vs_local": {
+            "bits": 0.18888631752978238,
+            "documents": 34,
+            "groups": 95,
+            "losses": 39,
+            "omit_one_max": 0.2315234338435771,
+            "omit_one_min": 0.15390046657741124,
+            "performed": true,
+            "ties": 0,
+            "tokens": 145,
+            "wins": 56
+          },
+          "weighted_vs_matched_average": {
+            "bits": 0.06718090172328364,
+            "documents": 34,
+            "groups": 95,
+            "losses": 28,
+            "omit_one_max": 0.09758868672316881,
+            "omit_one_min": 0.051717469904397885,
+            "performed": true,
+            "ties": 14,
+            "tokens": 145,
+            "wins": 53
+          },
+          "weighted_vs_prior": {
+            "bits": 0.06306370986994055,
+            "documents": 34,
+            "groups": 95,
+            "losses": 34,
+            "omit_one_max": 0.0875125238324395,
+            "omit_one_min": 0.041167191502119664,
+            "performed": true,
+            "ties": 0,
+            "tokens": 145,
+            "wins": 61
+          },
+          "weighted_vs_spelling": {
+            "bits": 0.11034604607643683,
+            "documents": 34,
+            "groups": 95,
+            "losses": 41,
+            "omit_document_range": [
+              0.08297437898024469,
+              0.131156159863137
+            ],
+            "omit_one_max": 0.13156041570737195,
+            "omit_one_min": 0.08297437898024469,
+            "performed": true,
+            "ties": 0,
+            "tokens": 145,
+            "wins": 54
+          },
+          "without_trailing_segment": {
+            "cue_vs_spelling": {
+              "bits": -0.4157201619492486,
+              "documents": 15,
+              "groups": 17,
+              "losses": 10,
+              "omit_one_max": -0.22328042370533407,
+              "omit_one_min": -0.5785182907272596,
+              "performed": true,
+              "ties": 0,
+              "tokens": 23,
+              "wins": 7
+            },
+            "weighted_vs_spelling": {
+              "bits": -0.11147380245052527,
+              "documents": 15,
+              "groups": 17,
+              "losses": 10,
+              "omit_one_max": -0.0007031214017165222,
+              "omit_one_min": -0.17818707051068022,
+              "performed": true,
+              "ties": 0,
+              "tokens": 23,
+              "wins": 7
+            }
+          }
+        },
+        "hebrew": {
+          "agreements": 149,
+          "all": {
+            "label_transfer_vs_arabic": {
+              "bits": 0.07395178858122202,
+              "documents": 120,
+              "groups": 98,
+              "losses": 43,
+              "omit_one_max": 0.1179254354943647,
+              "omit_one_min": 0.019206225237352128,
+              "performed": true,
+              "ties": 0,
+              "tokens": 161,
+              "wins": 55
+            },
+            "label_transfer_vs_latin": {
+              "bits": 0.5832209029536811,
+              "documents": 120,
+              "groups": 98,
+              "losses": 35,
+              "omit_one_max": 0.644550799897535,
+              "omit_one_min": 0.5273225595240854,
+              "performed": true,
+              "ties": 0,
+              "tokens": 161,
+              "wins": 63
+            },
+            "label_vs_E": {
+              "bits": 0.797059383413444,
+              "documents": 120,
+              "groups": 98,
+              "losses": 31,
+              "omit_one_max": 0.8340984821440828,
+              "omit_one_min": 0.7544664047707451,
+              "performed": true,
+              "ties": 0,
+              "tokens": 161,
+              "wins": 67
+            },
+            "label_vs_spelling": {
+              "bits": 0.37499928643600733,
+              "documents": 120,
+              "groups": 98,
+              "losses": 31,
+              "omit_one_max": 0.39521322757548877,
+              "omit_one_min": 0.3401618468839201,
+              "performed": true,
+              "ties": 0,
+              "tokens": 161,
+              "wins": 67
+            },
+            "local_vs_frequency": {
+              "bits": 1.0160362895916006,
+              "documents": 120,
+              "groups": 98,
+              "losses": 30,
+              "omit_one_max": 1.076390990284618,
+              "omit_one_min": 0.9720933569557261,
+              "performed": true,
+              "ties": 0,
+              "tokens": 161,
+              "wins": 68
+            },
+            "spelling_vs_E": {
+              "bits": 0.4220600969774367,
+              "documents": 120,
+              "groups": 98,
+              "losses": 41,
+              "omit_one_max": 0.45986573292677907,
+              "omit_one_min": 0.3770378458323837,
+              "performed": true,
+              "ties": 0,
+              "tokens": 161,
+              "wins": 57
+            },
+            "spelling_vs_arabic": {
+              "bits": 3.3623626626578793,
+              "documents": 120,
+              "groups": 98,
+              "losses": 18,
+              "omit_one_max": 3.434640355631133,
+              "omit_one_min": 3.2834886191584607,
+              "performed": true,
+              "ties": 0,
+              "tokens": 161,
+              "wins": 80
+            },
+            "spelling_vs_latin": {
+              "bits": 3.7218995533431976,
+              "documents": 120,
+              "groups": 98,
+              "losses": 17,
+              "omit_one_max": 3.8051527662057634,
+              "omit_one_min": 3.6315683842558175,
+              "performed": true,
+              "ties": 0,
+              "tokens": 161,
+              "wins": 81
+            },
+            "spelling_vs_local": {
+              "bits": 0.11678455654088495,
+              "documents": 120,
+              "groups": 98,
+              "losses": 39,
+              "omit_one_max": 0.1439041918910337,
+              "omit_one_min": 0.08731934046556095,
+              "performed": true,
+              "ties": 0,
+              "tokens": 161,
+              "wins": 59
+            }
+          },
+          "by_kind": {
+            "bare": {
+              "agreements": 92,
+              "cue_vs_spelling": {
+                "bits": 0.15421283470326969,
+                "documents": 84,
+                "groups": 77,
+                "losses": 24,
+                "omit_one_max": 0.21819583142584842,
+                "omit_one_min": 0.10684417564688553,
+                "performed": true,
+                "ties": 0,
+                "tokens": 104,
+                "wins": 53
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.21851983659395682,
+                "documents": 84,
+                "groups": 77,
+                "losses": 24,
+                "omit_one_max": 0.2640454032388946,
+                "omit_one_min": 0.17327262478040867,
+                "performed": true,
+                "ties": 0,
+                "tokens": 104,
+                "wins": 53
+              }
+            },
+            "conjoined": {
+              "agreements": 57,
+              "cue_vs_spelling": {
+                "bits": 0.3056344596303072,
+                "documents": 49,
+                "groups": 40,
+                "losses": 15,
+                "omit_one_max": 0.3549102501050421,
+                "omit_one_min": 0.21267661483008987,
+                "performed": true,
+                "ties": 0,
+                "tokens": 57,
+                "wins": 25
+              },
+              "weighted_vs_spelling": {
+                "bits": 0.3091333757152156,
+                "documents": 49,
+                "groups": 40,
+                "losses": 15,
+                "omit_one_max": 0.35304409428254646,
+                "omit_one_min": 0.21902464350444456,
+                "performed": true,
+                "ties": 0,
+                "tokens": 57,
+                "wins": 25
+              }
+            }
+          },
+          "context": {
+            "cue_minus_shuffle": {
+              "bits": 1.0803532300125018,
+              "documents": 120,
+              "groups": 98,
+              "losses": 17,
+              "omit_one_max": 1.1357886537294273,
+              "omit_one_min": 1.043201057146448,
+              "performed": true,
+              "ties": 1,
+              "tokens": 161,
+              "wins": 80
+            },
+            "cue_transfer_vs_arabic": {
+              "bits": -0.05566463105107493,
+              "documents": 120,
+              "groups": 98,
+              "losses": 48,
+              "omit_one_max": -0.01302723588671883,
+              "omit_one_min": -0.11174644614373139,
+              "performed": true,
+              "ties": 0,
+              "tokens": 161,
+              "wins": 50
+            },
+            "cue_transfer_vs_latin": {
+              "bits": 0.36285917628409103,
+              "documents": 120,
+              "groups": 98,
+              "losses": 40,
+              "omit_one_max": 0.42191730284990797,
+              "omit_one_min": 0.3046890624764583,
+              "performed": true,
+              "ties": 0,
+              "tokens": 161,
+              "wins": 58
+            },
+            "cue_vs_spelling": {
+              "bits": 0.14871555110402498,
+              "documents": 120,
+              "groups": 98,
+              "losses": 36,
+              "omit_one_max": 0.19878988581863055,
+              "omit_one_min": 0.11154528953820601,
+              "performed": true,
+              "ties": 0,
+              "tokens": 161,
+              "wins": 62
+            },
+            "label_vs_spelling": {
+              "bits": 0.37499928643600733,
+              "documents": 120,
+              "groups": 98,
+              "losses": 31,
+              "omit_one_max": 0.39521322757548877,
+              "omit_one_min": 0.3401618468839201,
+              "performed": true,
+              "ties": 0,
+              "tokens": 161,
+              "wins": 67
+            }
+          },
+          "cue_vs_local": {
+            "bits": 0.26550010764490994,
+            "documents": 120,
+            "groups": 98,
+            "losses": 35,
+            "omit_one_max": 0.32104503439629367,
+            "omit_one_min": 0.21518187233984618,
+            "performed": true,
+            "ties": 0,
+            "tokens": 161,
+            "wins": 63
+          },
+          "weighted_vs_E": {
+            "bits": 0.625384614624211,
+            "documents": 120,
+            "groups": 98,
+            "losses": 35,
+            "omit_one_max": 0.6665180337299688,
+            "omit_one_min": 0.5813129446171024,
+            "performed": true,
+            "ties": 0,
+            "tokens": 161,
+            "wins": 63
+          },
+          "weighted_vs_local": {
+            "bits": 0.32010907418765927,
+            "documents": 120,
+            "groups": 98,
+            "losses": 35,
+            "omit_one_max": 0.35670180284349173,
+            "omit_one_min": 0.2713530239867976,
+            "performed": true,
+            "ties": 0,
+            "tokens": 161,
+            "wins": 63
+          },
+          "weighted_vs_matched_average": {
+            "bits": 0.36055091005105694,
+            "documents": 120,
+            "groups": 98,
+            "losses": 19,
+            "omit_one_max": 0.391546233431391,
+            "omit_one_min": 0.34189278357639097,
+            "performed": true,
+            "ties": 8,
+            "tokens": 161,
+            "wins": 71
+          },
+          "weighted_vs_prior": {
+            "bits": 0.3996067485859474,
+            "documents": 120,
+            "groups": 98,
+            "losses": 28,
+            "omit_one_max": 0.4359550336218331,
+            "omit_one_min": 0.372401348423936,
+            "performed": true,
+            "ties": 0,
+            "tokens": 161,
+            "wins": 70
+          },
+          "weighted_vs_spelling": {
+            "bits": 0.20332451764677434,
+            "documents": 120,
+            "groups": 98,
+            "losses": 35,
+            "omit_document_range": [
+              0.16827064441011255,
+              0.24897775504590428
+            ],
+            "omit_one_max": 0.23883738100830101,
+            "omit_one_min": 0.1677164411851574,
+            "performed": true,
+            "ties": 0,
+            "tokens": 161,
+            "wins": 63
+          },
+          "without_trailing_segment": {
+            "cue_vs_spelling": {
+              "bits": 0.5448237666826493,
+              "documents": 90,
+              "groups": 62,
+              "losses": 15,
+              "omit_one_max": 0.5766916258207321,
+              "omit_one_min": 0.4922105346120621,
+              "performed": true,
+              "ties": 0,
+              "tokens": 106,
+              "wins": 47
+            },
+            "weighted_vs_spelling": {
+              "bits": 0.5097025676904383,
+              "documents": 90,
+              "groups": 62,
+              "losses": 14,
+              "omit_one_max": 0.538422194053593,
+              "omit_one_min": 0.4581024797112059,
+              "performed": true,
+              "ties": 0,
+              "tokens": 106,
+              "wins": 48
+            }
+          }
+        }
+      }
+    }
+  },
+  "scope": "Known-language controls. Weighting is retrospective.",
+  "target_performed": false,
+  "test": "E"
+}

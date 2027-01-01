@@ -1,8 +1,8 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/s/si_ja_du_we
 title: "si-ja-du-we"
-desc: "Linear B personal name at Knossos (Hedged Greek: ΣιγαδύFει(ς)). Unanalyzed."
-tags: ["linear-b-names", "unanalyzed", "personal-name", "place-name"]
+desc: "Linear B place name at Knossos (Hedged Greek: ΣιγαδύFει(ς)). Unanalyzed."
+tags: ["linear-b-names", "unanalyzed", "place-name"]
 kind: "lb_name"
 form: "si-ja-du-we"
 language_affiliation: "unknown"
@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:50Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # si-ja-du-we
@@ -22,12 +22,11 @@ updated: 2026-12-17T17:41:50Z
 
 <!-- BEGIN kaphtor:record -->
 
-Personal name (Hedged Greek: ΣιγαδύFει(ς)) · `𐀯𐀊𐀉𐀸`.
+Place name (Hedged Greek: ΣιγαδύFει(ς)) · `𐀯𐀊𐀉𐀸`.
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]], [[wiki/linear-b-names/guide/kinds/places\|Place name]] |
-| Gender | Unspecified |
+| Kind | [[wiki/linear-b-names/guide/kinds/places\|Place name]] |
 | Linear B script | `𐀯𐀊𐀉𐀸` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |

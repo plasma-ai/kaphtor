@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/qo_wi_ro
 title: "qo-wi-ro"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: βοῦς, λος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Gʷowilos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "qo-wi-ro"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # qo-wi-ro
@@ -22,17 +22,22 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: βοῦς, λος, λλος, Βουΐσκος).
+**Gʷowilos** · Man's name, a short name on 'ox'
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
 | Gender | Male |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | βοῦς, λος, λλος, Βουΐσκος, Βόλλα |
 | Consonantal skeleton | `q-w-r` |
+| Root or stratum | Greek βοῦς 'ox' + -ilos |
+
+## Note
+
+A man at Pylos (PY Xn 1481). DMic Supl. prefers a short name to the noun 'cowherd', and Killen has the word as obscure.
 
 ## Attestations (DAMOS)
 
@@ -52,5 +57,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic Supl. 2020 | s.v. qo-wi-ro; p. 301; addition |
 | Killen 2024 | Glossary, p. 1022 |
+| Literature | DMic Supl. 301; Killen 2024, 1022 |
 
 <!-- END kaphtor:record -->

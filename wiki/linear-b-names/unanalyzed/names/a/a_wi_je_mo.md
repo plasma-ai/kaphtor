@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-wi-je-mo
@@ -38,7 +38,6 @@ Personal name (No Greek etymology).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Knossos broken reading | \]a-wi-je-mo | control | KN X 7635+7977.2. DMic I 123. DMic Supl. 2020, 62. Killen 2024, 938 | Aura Jorro (DMic I 123; Supl. 62); Killen 2024, 938 | Unclassified fragment reading \]̣a-wi-je-mo , \[ below \]̣ qa\[ with no ideograms or administrative frame. Aura Jorro (DMic Supl. 2020, 62, citing Olivier, Docs.² 536, and Landenius Enegren 2008, 109) marks masculine personal-name status with a query, and the left break prevents verifying whether a- is word-initial. |
-| Cuneiform Luwian | wayamman- | rejected | Melchert 1993 (CLL), s.v. wayamman- | di Mino | Common noun ('howl, wail') sharing only the prefix w-y-m. Not an attested personal name, lacks initial a-, and diverges in final stem morphology (-an against -o). |
 
 ## Attestations (DAMOS)
 

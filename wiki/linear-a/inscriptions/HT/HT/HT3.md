@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["DA", "DI", "KU-PA₃-NU", "MA-DI", "MU-RU", "SI-TU-RA₂"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:10:59Z
 ---
 
 # HT3
@@ -91,7 +91,7 @@ Unicode (Linear A block):
 | SI-TU-RA₂-RE | šitla le- | shoots, for 5 | SPECULATIVE |  |
 | DI-\[ |  | unread |  |  |
 | [[wiki/linear-a/words/K/KU_PA3_NU\|KU-PA₃-NU]] | Kubānu | devotee of Kubaba (personal name or title) | PROBABLE | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/M/MA_DI\|MA-DI]] | Maʾdi | place name, 2 | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/M/MA_DI\|MA-DI]] | Maʾdi | place name, 2 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/D/DA\|DA]] | damʿu | the sanctuary's share (short form of DA-ME) | SPECULATIVE | SPECULATIVE (lexicon) |
 
 ### Notes

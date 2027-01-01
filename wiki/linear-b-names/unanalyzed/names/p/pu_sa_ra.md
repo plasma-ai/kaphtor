@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pu-sa-ra
@@ -37,7 +37,7 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Kassite | Burzaraš (Bur-za-ra-aš) | rejected | Balkan 1954 p. 124 (List 4), citing Nr. 2:15. KN X 1050 (pu-sa-ra\[), DAMOS 958 | di Mino (corpus evaluation), from Balkan 1954 | Balkan (1954, 124) lists Bur-za-ra-aš in List 4 as a Kassite horse name and coat-color term ('auch Pferde-Farbbezeichnung s. o. S. 28'), not an anthroponym. Comparing it with pu-sa-ra\[ on KN X 1050 ignores the right-edge break after -ra\[, deletes medial -r- in Bur-, and projects a Babylonian equine color term onto an incomplete Knossian fragment. |
+| Old Babylonian | bu-sà-ru-um | weak | De Boer 2014, 346 (TCL I 56:2) | di Mino | Busarum, not marked as Amorite. The consonants fit, but the end of the Knossian word is lost. |
 | Mycenaean Greek context | pu-sa-\[•\] | control | KN Bk 801.4, DAMOS 734, hand 104. DMic II 173; DMic Supl. 2020 p. 287, citing Melena, Studies 68, and Landenius Enegren 2008 p. 156 | Melena and Landenius Enegren via DMic | KN Bk 801.4 lists pu-ṣạ-\[•\] , VIR in a personnel roster, and Melena and Landenius Enegren compare it with pu-sa-ra\[ on KN X 1050 (\]no , / pu-sa-ra\[). Neither fragment preserves the complete word-end, ruling out external etymological assignment. |
 
 ## Attestations (DAMOS)

@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*304", "A-RU-DA-RA", "A-SI-JA-KA", "GRA+QE", "I-TA-JA", "JA-HA", "NI", "OLE", "OLE+DI", "OLE+KI", "OLE+MI", "OLE+TU", "OLE+U", "SA-RA₂", "VIN", "VIR+KA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-29T14:25:40Z
+updated: 2027-01-01T23:54:53Z
 ---
 
 # HT28a
@@ -31,6 +31,8 @@ updated: 2026-12-29T14:25:40Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 13]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 84: 14 HT |
+| Scribe agreed by | Montecchi 2019, 68 |
 | Scribe in GORILA V | 14 HT |
 | Edition | GORILA 1 |
 | Series | HT |
@@ -79,7 +81,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> The consignment: Iah—grain+QE 5, U-oil 2, KI-oil ½, anointing oil 1, TU-oil ¹⁄₂₀. The queen/royal establishment—honey-oil 1, figs 2, wine 3. The priests (VIR+KA)—wine 6. Arum-adal—grain 5, \*304 2, honey-oil 3. ʾIttaya—honey-oil 10.
+> The consignment: Iah—grain+QE 5, pressed oil (OLE+U) 2, genuine oil (OLE+KI) ½, anointing oil (OLE+MI) 1, purified oil (OLE+TU) ¹⁄₂₀. The queen/royal establishment—honey-oil 1, figs 2, wine 3. The priests (VIR+KA)—wine 6. Arum-adal—grain 5, \*304 2, honey-oil 3. ʾIttaya—honey-oil 10.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|

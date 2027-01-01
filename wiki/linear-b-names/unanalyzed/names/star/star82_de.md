@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # *82-de
@@ -40,6 +40,7 @@ Male personal name (Footnote only).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Hittite | Šanta | speculative | HKM 21 rev. 16, HKM 56 lower edge 15, HKM 99 obv. 1 (Hittite Personal Names 0.1, nos. 2163–2165) | di Mino | A man's name at Maşat, beside the god's. It needs \*82 as sa₂, while Judson (2020, 140–144) finds swa the strongest value. |
 | Greek / Anatolian | Σάνδης | speculative | PY Jn 431.12, DAMOS 4686; PY Cn 600.15, DAMOS 4397. DMic II 476 n. 1; Lejeune, Mém. I 206, 209; Ruipérez, Minoica 363–364; Killen 2024, 1056; Nakassis 2013 no. 964, p. 414; cf. Luwian Šanta, KUB 35.145 rev. 12, CHD Š; Judson 2020, 140–144 | Lejeune; Ruipérez via DMic | Nakassis no. 964 assigns only smith at a-pe-ke-e and pig herder at ti-mi-to a-ke-e on Cn 600.15. Under \*82 = sa₂, Lejeune and Ruipérez (apud DMic II 476) compare Σάνδης (connected to Anatolian Šanta/Sandas), yet Judson (2020, 140–144) notes that no internal spelling alternation confirms \*82 = sa₂. |
 | Mycenaean Greek | /Swādēs/ | speculative | PY Jn 431.12, DAMOS 4686; PY Cn 600.15, DAMOS 4397. Melena, Untransliterated p. 53 n. 117; Judson 2020, 140–144 | Melena | Rival: under \*82 = swa (or twa??), Melena proposes /Swādēs/ 'Sweety' (or /Twardēs/ &gt; /Swardēs/). Judson (2020, 140–144) treats swa as the strongest current proposal for \*82 on the strength of pi-\*82 (~ Πῖσα &lt; \*Piswā) while keeping the sign undeciphered. |
 | Linear B | a-na-\*82 | control | MY Fo 101.2, DAMOS 5570; cf. pi-\*82-de PY Vn 20.3, DAMOS 5033; wo-\*82-ni-jo KN Dc 1154.B, DAMOS 1060. Judson 2020, 140–144 | Judson | Pan-Mycenaean \*82 dossier across Pylos, Mycenae, Knossos, and Thebes. Attests a C(C)V syllabogram in both Greek-compatible and obscure names without settling the choice between swa and sa₂. |

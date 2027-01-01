@@ -10,8 +10,8 @@ confidence_tier: "UNANALYZED"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
-created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+created: 2027-01-01T04:52:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # to-pe-si
@@ -38,8 +38,9 @@ Male personal name (No Greek etymology) · `𐀵𐀟𐀯`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Akkadian context at Ugarit | {1}tub-bir₅-ši | weak | RS 15.137:4, Kinlaw 1967 p. 121 (Tubb-Irši, son of Uttuku); ORACC Tubbirši. KN Bk 805.2, DAMOS 738, hand 104; DMic II 363; DMic Supl. 2020 p. 365 | di Mino (corpus evaluation), from Kinlaw | RS 15.137:4 preserves a single Ugarit occurrence with the Hurrian-type patronymic Uttuku, geminate -bb-, and coda -r-. Both stem vowels (u and i) clash with Knossian to-pe-si (o and e) even though the Linear B syllabary possesses signs tu and pi. |
-| Mycenaean Greek context | ki-ri-ja-si | control | KN Bk 801.5, DAMOS 734, hand 104. Killen 2024 p. 975 | di Mino (corpus evaluation) | Hand 104 enters ki-ri-ja-si in the same Bk personnel series as to-pe-si on KN Bk 805.2. That shared-hand parallel shows a masculine -si ending at Knossos without needing an Ugaritic compound. |
+| Hurrian name, Ugarit | tup-pi₂-ir-ši | speculative | RSO 7 no. 5:6 (ORACC P347843) | di Mino | Tuppirši, the owner of a ship, in a letter about the ships of the king of Carchemish. The r before š is supplied, since Linear B leaves it unwritten. |
+| Akkadian context at Ugarit | {1}tub-bir₅-ši | speculative | RS 15.137:4, Kinlaw 1967 p. 121 (Tubb-Irši, son of Uttuku); ORACC Tubbirši. KN Bk 805.2, DAMOS 738, hand 104; DMic II 363; DMic Supl. 2020 p. 365 | di Mino, from Kinlaw | The same name with -bb-, for a son of Uttuku. Linear B o and e stand for u and i, though it has the signs tu and pi. |
+| Mycenaean Greek context | ki-ri-ja-si | control | KN Bk 801.5, DAMOS 734, hand 104. Killen 2024 p. 975 | di Mino | Hand 104 enters ki-ri-ja-si in the same Bk personnel series as to-pe-si on KN Bk 805.2. That shared-hand parallel shows a masculine -si ending at Knossos without needing an Ugaritic compound. |
 
 ## Attestations (DAMOS)
 

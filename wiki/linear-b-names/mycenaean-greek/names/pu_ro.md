@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pu_ro
 title: "pu-ro"
-desc: "Linear B place name at Pylos (Unhedged Greek: Πύλος, αλακότεια). Mycenaean Greek."
+desc: "Linear B place name at Pylos: Pulos, Πύλος. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "place-name"]
 kind: "lb_name"
 form: "pu-ro"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pu-ro
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Unhedged Greek: Πύλος, αλακότεια, φύλον, ἀμφίπολος) · `𐀢𐀫`.
+**Pulos, Πύλος** · Pylos · `𐀢𐀫`
 
 | Field | Value |
 |---|---|
@@ -33,7 +33,12 @@ Place name (Unhedged Greek: Πύλος, αλακότεια, φύλον, ἀμφ�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Πύλος, αλακότεια, φύλον, ἀμφίπολος |
 | Consonantal skeleton | `p-r` |
+| Root or stratum | The place name Πύλος, cf. Greek πύλη 'gate' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]], [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+The palace at Ano Englianos, the most frequent place name of its own tablets (PY Aa 61, Ab 186, Tn 316).
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. pu-ro; Vol. II, p. 172 |
 | Killen 2024 | Glossary, p. 1017 |
 | Ventris & Chadwick 1956 | p. 142, 9. Geographical Names |
+| Literature | DMic II 172; Killen 2024, 1017; Ventris and Chadwick 1956, 142 |
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "dār"
 attestations: ["HT10a", "HT10b", "HT122b", "HT7a", "HT85a", "PK3", "KH104"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2027-01-02T04:30:25Z
 ---
 
 # DA-RE
@@ -49,7 +49,6 @@ Seven documents at Haghia Triada, Khania and Palaikastro: a head count on three 
 |---|---|
 | Hebrew | dôr 'dwelling' (Isa 38:12) |
 | Arabic | dār 'house' |
-| Ugaritic | dr 'circle, group, assembly' (DULAT 277), the rival sense |
 
 ### Source
 

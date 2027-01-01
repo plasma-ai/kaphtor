@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/O/OLE_plus_E
 title: "OLE+E"
-desc: "ellu: pure oil (OLE with E). Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "commodity", "foodstuff", "ligature", "logogram", "oil"]
+desc: "ellu: pure oil (OLE with E). Lexicon, CANDIDATE (tier 2)."
+tags: ["linear-a", "word", "tier-2", "commodity", "foodstuff", "ligature", "logogram", "oil"]
 kind: "word"
 form: "OLE+E"
 datasets: ["lexicon"]
 attestations: ["HT2", "HT21", "HT50a", "HT58"]
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.3
+tier: 2
+confidence: "CANDIDATE"
+confidence_score: 0.4
 reading: "ellu"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-19T00:36:22Z
+updated: 2027-01-02T15:11:16Z
 ---
 
 # OLE+E
@@ -27,7 +27,7 @@ updated: 2026-12-19T00:36:22Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.30
+**CANDIDATE**, tier 2 of 4, score 0.40
 
 | Field | Value |
 |---|---|
@@ -78,9 +78,9 @@ di Mino; GORILA I; Salgarella 2020; Schoep 2002; CAD E; GlOS 1; CAD Ḫ; DULAT
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT2\|HT2]] | ellu | pure oil (OLE with E) | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT21\|HT21]] | ellu | pure oil (OLE with E) | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | ellu | pure oil (OLE with E) | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | ellu | pure oil (OLE with E) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT2\|HT2]] | ellu | pure oil (OLE with E) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT21\|HT21]] | ellu | pure oil (OLE with E) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | ellu | pure oil (OLE with E) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | ellu | pure oil (OLE with E) | CANDIDATE |
 
 <!-- END kaphtor:record -->

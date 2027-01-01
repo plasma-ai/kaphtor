@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/aegean/names/ja_pe_re_so
 title: "ja-pe-re-so"
-desc: "Linear B place name at Knossos: Knossian Fs-series Pre-Greek -so sanctuary/recipient. Aegean, Candidate."
+desc: "Linear B place name at Knossos: Place or recipient of offerings in -so at Knossos, no Semitic…. Aegean, Candidate."
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "ja-pe-re-so"
@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # ja-pe-re-so
@@ -22,7 +22,7 @@ updated: 2026-12-17T21:48:24Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Knossian Fs-series Pre-Greek -so sanctuary/recipient (KN Fs 23.1, DAMOS 23; beside pa-de, e-ti-wa, sa-na-to-de)** · Cretan offering sanctuary or recipient (KN Fs 23.1) · `𐀊𐀟𐀩𐀰`
+**Place or recipient of offerings in -so at Knossos, no Semitic source found (beside pa-de, e-ti-wa, sa-na-to-de)** · Cretan offering sanctuary or recipient (KN Fs 23.1) · `𐀊𐀟𐀩𐀰`
 
 | Field | Value |
 |---|---|
@@ -32,11 +32,11 @@ updated: 2026-12-17T21:48:24Z
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `y-p-r-s` |
-| Root or stratum | Pre-Greek / Minoan ja- + -so toponymic/cult stem |
+| Root or stratum | ja-pe-re-so, unexplained |
 
 ## Note
 
-Stands in the Knossos Fs sanctuary series alongside pa-de, e-ti-wa, and sa-na-to-de with Pre-Greek -so morphology and zero Greek etymology (DMic I:296; Killen 2024).
+Stands in the Knossos Fs sanctuary series alongside pa-de, e-ti-wa, and sa-na-to-de, without a Greek etymology (DMic I:296; Killen 2024).
 
 ## Compared forms
 

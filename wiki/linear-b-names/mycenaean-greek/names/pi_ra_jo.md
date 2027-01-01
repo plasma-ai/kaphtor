@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pi_ra_jo
 title: "pi-ra-jo"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Φίλαιος, Φιλόκυπρος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Philaios. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pi-ra-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pi-ra-jo
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Φίλαιος, Φιλόκυπρος) · `𐀠𐀨𐀍`.
+**Philaios** · Man's name · `𐀠𐀨𐀍`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Φίλαιος, Φιλόκυπρος) · `�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Φίλαιος, Φιλόκυπρος |
 | Consonantal skeleton | `p-r-y` |
+| Root or stratum | Greek φίλος 'dear' + -aios |
 | Morphology | [[wiki/linear-b-names/guide/morphology/pastoral_occupational_name\|Pastoral occupational names]] |
+
+## Note
+
+A man at Pylos (PY Ae 264, Un 249). Φίλαιος is a later Greek name.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1009 |
 | Nakassis 2013 | #631, p. 342, certain |
 | Ventris & Chadwick 1956 | p. 423, Appendix II: Index of Personal Names |
+| Literature | DMic II 121; Killen 2024, 1009; Nakassis 2013, 342 |
 
 <!-- END kaphtor:record -->

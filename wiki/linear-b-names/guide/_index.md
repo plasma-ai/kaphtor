@@ -3,7 +3,7 @@ name: wiki/linear-b-names/guide
 title: "Guide"
 desc: "Guide to the Linear B onomasticon: how to read a page, Aegean find-site map, kinds, strata, morphology, Linear A overlaps, and classified ledger."
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2027-01-02T00:29:15Z
 ---
 
 # Guide
@@ -20,7 +20,7 @@ updated: 2026-12-13T14:02:17Z
 
 [[wiki/linear-b-names/guide/linear_a_overlaps|linear_a_overlaps]]: Active intact Linear B names with a read-only exact or stem-level counterpart in Linear A.
 
-[[wiki/linear-b-names/guide/map|map]]: Map of 13 Mycenaean Linear B archives (2,476 localized active intact names), coloured by language layer with Cretan and mainland zero-Greek baselines.
+[[wiki/linear-b-names/guide/map|map]]: Map of 13 Mycenaean Linear B archives (2,482 localized active intact names), coloured by language layer with Cretan and mainland zero-Greek baselines.
 
 [[wiki/linear-b-names/guide/morphology/_index|morphology/]]: Vetted morphological and Graeco-Anatolian contact registries across the Linear B onomasticon.
 

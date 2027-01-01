@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_pi_ja_ta
 title: "e-pi-ja-ta"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ἐπιδάλας, Ἐφιάλτας). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Epihaltās. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-pi-ja-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-pi-ja-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἐπιδάλας, Ἐφιάλτας, Ἐφιάλτης, Ἐπι) · `𐀁𐀠𐀊𐀲`.
+**Epihaltās (Ἐφιάλτης)** · Man's name · `𐀁𐀠𐀊𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Ἐπιδάλας, Ἐφιάλτας, Ἐφ�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἐπιδάλας, Ἐφιάλτας, Ἐφιάλτης, Ἐπι, άλτας, ἐφιάλτης, ἄλλομαι, Ἐπάλτης |
 | Consonantal skeleton | `p-y-t` |
+| Root or stratum | The name Ἐφιάλτης, Iliad 5.385 |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+A man at Pylos (PY An 31). DMic Supl. has Epialtās or Ephialtās, and Killen has Epihaltās.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 954 |
 | Nakassis 2013 | #220, p. 248, certain |
 | Ventris & Chadwick 1956 | p. 418, Appendix II: Index of Personal Names |
+| Literature | DMic I 224; DMic Supl. 105; Killen 2024, 954; Nakassis 2013, 248 |
 
 <!-- END kaphtor:record -->

@@ -8,7 +8,7 @@ form: "TU-QE-NU"
 reading: "Tuqnu"
 attestations: ["HT25a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:37:30Z
 ---
 
 # TU-QE-NU
@@ -47,7 +47,8 @@ HT 25a .3 TU-QE-NU at the line end with no numeral, then .4 ZU-JU-PU₂ 1 ṯulp
 | Language | Comparison |
 |---|---|
 | Ugaritic | tqn PN, syll. táq-qa-na (DULAT 862) |
-| Old Syrian | ta-qa-an (Alalakh, AT 149); il-taq-nu (Ugarit) (GlOS 2, 294) |
+| Alalakh | ta-qa-an (AT 149; GlOS 2, 294) |
+| Ugarit | il-taq-nu (GlOS 2, 294) |
 | Akkadian | tuqnu 'safety, security'; PN Tuqunu-ēreš (CAD T 480) |
 | Emar | the names tuqani, tuqnu (Watson 2003, 247) |
 

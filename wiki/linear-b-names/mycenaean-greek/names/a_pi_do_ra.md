@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_pi_do_ra
 title: "a-pi-do-ra"
-desc: "Linear B female personal name at Mycenae (Unhedged Greek: Αμφιδόρα, δίδωμι). Mycenaean Greek."
+desc: "Linear B female personal name at Mycenae: Amphidōrā. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-pi-do-ra"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-pi-do-ra
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Female personal name (Unhedged Greek: Αμφιδόρα, δίδωμι, ἀμφί) · `𐀀𐀠𐀈𐀨`.
+**Amphidōrā** · Woman's name · `𐀀𐀠𐀈𐀨`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Female personal name (Unhedged Greek: Αμφιδόρα, δίδωμι, ἀμφί)
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Αμφιδόρα, δίδωμι, ἀμφί |
 | Consonantal skeleton | `p-d-r` |
+| Root or stratum | Greek ἀμφί + δῶρον 'gift' |
+
+## Note
+
+On the wool tablets of Mycenae (MY Oe 124). DMic has the reading as generally accepted. The man's name is a-pi-do-ro.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. a-pi-do-ra; Vol. I, p. 80 |
 | Killen 2024 | Glossary, p. 930 |
 | Ventris & Chadwick 1956 | p. 97, IV.1 Names ending in -o (compounds) |
+| Literature | DMic I 80; Killen 2024, 930 |
 
 <!-- END kaphtor:record -->

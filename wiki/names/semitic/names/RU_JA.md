@@ -8,7 +8,7 @@ form: "RU-JA"
 reading: "Ruya"
 attestations: ["KNWc26"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # RU-JA
@@ -47,7 +47,8 @@ KN Wc 26, a roundel, RU-JA on face a and NI-PI nīb 'fruit' on face b (GORILA II
 | Language | Comparison |
 |---|---|
 | Ugaritic | rwy PN, bn rwy, etym. unc. (DULAT 738) |
-| Amorite | ia-ar-wi-um, \|r-w-y\| 'to be well watered'; ru₂-ya \|rôya / rūya\| in an Egyptian place name (GlOS 2, 178) |
+| Amorite | ia-ar-wi-um, \|r-w-y\| 'to be well watered' (GlOS 2, 178) |
+| Egyptian | ru₂-ya \|rôya / rūya\|, in a place name (GlOS 2, 178) |
 | Linear A | RU-JA-TA-DI Ruya-dādī |
 
 ## Attestations

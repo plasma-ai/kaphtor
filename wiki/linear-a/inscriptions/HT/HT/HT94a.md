@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*86", "*306", "*318", "CYP", "KA-PA", "KU-RO", "NI", "SA-RA₂", "TA", "TI+A", "VIR+*313", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-01T01:19:53Z
 ---
 
 # HT94a
@@ -31,6 +31,8 @@ updated: 2026-12-08T00:04:16Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 9]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 85: 9 HT |
+| Scribe agreed by | Schoep 2002, 169 n. 269; Montecchi 2019, 68; Raison and Pope 1971, in Packard 1974, 66 |
 | Scribe in GORILA V | 9 HT |
 | Edition | GORILA 1 |
 | Series | HT |

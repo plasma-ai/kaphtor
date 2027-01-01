@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Djed-ka(.s)"
 attestations: ["ZAZb3"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T04:37:13Z
 ---
 
 # DI-DI-KA-SE
@@ -33,7 +33,7 @@ updated: 2026-12-08T14:15:03Z
 |---|---|
 | Reading | Djed-ka(.s) |
 | Meaning | personal name, 'Her Ka endures' (Egyptian) |
-| Root | ḏd-kꜣ |
+| Root | ḏdj 'to endure' + kꜣ 'ka' (Egyptian) |
 | Language layer | Middle Egyptian |
 | Tags | compound, hapax, personal_name |
 | Semantic field | personal_name |

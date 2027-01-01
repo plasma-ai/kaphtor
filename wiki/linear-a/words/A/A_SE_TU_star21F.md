@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Aštuḫḫa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-30T18:37:33Z
+updated: 2027-01-02T04:37:12Z
 ---
 
 # A-SE-TU-*21F
@@ -33,6 +33,7 @@ updated: 2026-12-30T18:37:33Z
 |---|---|
 | Reading | Aštuḫḫa |
 | Meaning | Female (Hurrian personal name) |
+| Root | ašte 'woman' (Hurrian) |
 | Language layer | Hurrian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |

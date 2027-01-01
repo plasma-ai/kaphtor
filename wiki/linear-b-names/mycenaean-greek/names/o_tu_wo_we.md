@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/o_tu_wo_we
 title: "o-tu-wo-we"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ὀρθ, ώμης). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Orthwōwēs, 'with upright ears'. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "o-tu-wo-we"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # o-tu-wo-we
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ὀρθ, ώμης, ρορθ, ὄρθος) · `𐀃𐀶𐀺𐀸`.
+**Orthwōwēs, 'with upright ears'** · Man's name · `𐀃𐀶𐀺𐀸`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Ὀρθ, ώμης, ρορθ, ὄρθος) ·
 | Gender | Male |
 | Linear B script | `𐀃𐀶𐀺𐀸` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ὀρθ, ώμης, ρορθ, ὄρθος, οὖς |
 | Consonantal skeleton | `t-w-w` |
+| Root or stratum | Greek ὀρθός 'upright' + οὖς 'ear' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 658, Jn 725). o-to-wo-o and o-to-wo-wi-je are forms of the same name. Killen queries the reading.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -71,5 +76,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #578, p. 329, certain |
 | Ventris & Chadwick 1956 | p. 422, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 55; Killen 2024, 1000; Nakassis 2013, 329 |
 
 <!-- END kaphtor:record -->

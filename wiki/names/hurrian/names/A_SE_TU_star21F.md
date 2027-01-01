@@ -8,7 +8,7 @@ form: "A-SE-TU-*21F"
 reading: "Aštuḫḫa"
 attestations: ["PH2"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # A-SE-TU-*21F
@@ -27,6 +27,7 @@ updated: 2026-11-11T23:39:03Z
 | Reading | Aštuḫḫa |
 | Meaning | Female (Hurrian personal name) |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/ashte-woman\|ašte 'woman']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

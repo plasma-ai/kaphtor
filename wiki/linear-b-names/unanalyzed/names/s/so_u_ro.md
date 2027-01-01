@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # so-u-ro
@@ -39,6 +39,7 @@ Male personal name (Hedged Greek: Σούρος) · `𐀰𐀄𐀫`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Semitic, Ebla texts | zu-ḫu-ri₂ | weak | ARET 9 43 r. III 1, EbDA; Pagan 1998 (ṣuġurī, "my youth") | di Mino | The vowels agree, with Greek -os for the last. The middle consonant would have to be unwritten. |
 | Greek / Phoenician / Phrygian | Σοῦρος / Σούρων / Σοῦλος | weak | PY Eo 224.2, En 609.12, DAMOS 4564, 4560. DMic II 301 n. 1. Killen 2024, 1032. Nakassis 2013, 376 no. 790 | Georgiev, Suppl. I s.v.; Landau 1958, 129; Doria 1965, 245; critiqued by Ilievski 1972, 273–274 via DMic II 301 n. 1 | Earlier scholars compared \*Σοῦρος (Landau; Doria) and Σούρων (Georgiev, also citing Cretan Σουλία). Ilievski (Acta Myc. II 273–274) rejects a Greek etymology—pointing out that Σοῦρος is Roman-period, Σούρων Phoenician, and Σοῦλος Phrygian—and Lejeune (Mém. II 73–74) classes so-u-ro as probably Pre-Hellenic; Killen (2024, 1032) and Nakassis (2013, 376 no. 790) leave this te-o-jo do-e-ro at pa-ki-ja-ne uninterpreted. |
 | Anatolian / Near Eastern toponymy | Σοῦρα / Σούριον / Sūru | control | PY Eo 224.2, En 609.12, DAMOS 4564, 4560. DMic II 301 n. 1. LAMAN no. 3821 (Šura); RGTC 5, no. 0969 (Sūru) | Doria 1965, 245 via DMic II 301 n. 1; di Mino | Doria cited Mediterranean toponyms Σοῦρα and Σούριον, while Near Eastern geographical indexes list Hittite Šura and Middle Babylonian Sūru. Place-name homophony in the two consonants s-r alone neither establishes the Pylian servant's origin nor accounts for the spelling so-u-ro. |
 

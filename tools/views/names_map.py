@@ -40,7 +40,8 @@ SAME = {"Kophinas (?)": "Kophinas"}   # a doubtful attribution is drawn at the s
 OFF_CRETE = {"Lachish", "Miletos", "Milos", "Samothrace", "Thera", "Troy"}
 NO_SITE = "Crete"   # a find on Crete with no site on record
 COLORS = {"semitic": "#e8e4dc", "hurrian": "#87bfab", "egyptian": "#d69897", "aegean": "#89afd6",
-          "anatolian": "#b499c1", "indo_european": "#aebf92", "sumerian": "#d5a77b", "unknown": "#77777c"}
+          "anatolian": "#b499c1", "indo_european": "#aebf92", "sumerian": "#d5a77b", "language_unknown": "#c9c27e",
+          "unknown": "#77777c"}
 W, H, PAD, TOP = 900, 452, 26, 58
 LON0, LON1, LAT1 = 23.45, 26.40, 35.72
 SCALE = (W - 2 * PAD) / ((LON1 - LON0) * math.cos(math.radians(35.25)))

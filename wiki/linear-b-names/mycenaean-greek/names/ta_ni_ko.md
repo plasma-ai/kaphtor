@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-26T04:17:13Z
-updated: 2026-12-26T04:17:13Z
+updated: 2027-01-02T15:36:54Z
 ---
 
 # ta-ni-ko
@@ -49,7 +49,7 @@ Pylos, a man in a coastal guard, and a man at a shrine of Potnia. DMic and Nakas
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Linear A | TA-NI-KA | speculative | HT Wc 3004, HT Wc 3005 | di Mino | It has KA for ko. The Linear A lexicon has it as the town Taanach, with a personal name as rival. |
+| Linear A | TA-NI-KA | speculative | HT Wc 3004, HT Wc 3005 | di Mino | It has KA for ko. The Linear A lexicon has it as the personal name Daniga. |
 
 ## Pylos prosopography (Nakassis 2013)
 

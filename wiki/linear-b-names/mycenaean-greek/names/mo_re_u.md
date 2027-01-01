@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/mo_re_u
 title: "mo-re-u"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Μολίξος, Μορεύς). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Mōleus. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "mo-re-u"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # mo-re-u
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Μολίξος, Μορεύς, Μόλος, Μόρος) · `𐀗𐀩𐀄`.
+**Mōleus** · Man's name · `𐀗𐀩𐀄`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Μολίξος, Μορεύς, Μόλος, Μ
 | Gender | Male |
 | Linear B script | `𐀗𐀩𐀄` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Μολίξος, Μορεύς, Μόλος, Μόρος, μολίξο, μόλος |
 | Consonantal skeleton | `m-r` |
+| Root or stratum | Greek μῶλος 'toil of war', cf. the name Μῶλος, + -eus |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+Three smiths at Pylos, each in another place (PY Jn 389, 431, 750). Killen queries the reading.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. mo-re-u; Vol. I, p. 457 |
 | Killen 2024 | Glossary, p. 991 |
 | Nakassis 2013 | #507, p. 315, certain |
+| Literature | DMic I 457; Killen 2024, 991; Nakassis 2013, 315 |
 
 <!-- END kaphtor:record -->

@@ -420,7 +420,7 @@
       "site": "Haghia Triada",
       "class": "Wa",
       "numbering": "GORILA V",
-      "source": "GORILA V, Concordance générale, pp. 91–92",
+      "source": "GORILA V, Concordance générale, p. 92",
       "note": ""
     },
     "HT Wa Scribe 75": {
@@ -434,8 +434,8 @@
       "site": "Haghia Triada",
       "class": "Wa",
       "numbering": "GORILA V",
-      "source": "GORILA V, Concordance générale, p. 92",
-      "note": ""
+      "source": "GORILA V, Concordance générale, pp. 92–93",
+      "note": "HT Wa 1308 is on p. 93 of GORILA V, not checked; that attribution stands as Younger 2023 gives it."
     },
     "HT Wa Scribe 77": {
       "site": "Haghia Triada",
@@ -490,7 +490,7 @@
       "site": "Haghia Triada",
       "class": "Wa",
       "numbering": "GORILA V",
-      "source": "GORILA V, Concordance générale, pp. 95–99",
+      "source": "GORILA V, Concordance générale, pp. 96–99",
       "note": ""
     },
     "HT Wa Scribe 85": {
@@ -687,7 +687,15 @@
       "class": "Zd",
       "numbering": "GORILA V",
       "source": "GORILA V, Concordance générale, p. 87",
-      "note": ""
+      "note": "HT Zd 157+156 is marked doubtful: GORILA V has '112 HT Zd' for 157 and '112 HT Zd (?)' for 156."
+    },
+    "IO Scribe A": {
+      "site": "Iouktas",
+      "also_at": ["KO"],
+      "class": "Za",
+      "numbering": "none",
+      "source": "Godart and Sacconi 2025, 50",
+      "note": "IO Za 2, 3 and 6 and KO Za 1, from Kophinas: 'une même main'. All four are marked doubtful: Karetsou, Godart and Olivier 1985, 125–126, hold that the likenesses do not allow any two Iouktas inscriptions to be given to one person, nor KO Za 1 to an engraver of Iouktas."
     },
     "KH Scribe 1": {
       "site": "Khania",
@@ -808,6 +816,13 @@
       "source": "GORILA V, Concordance générale, pp. 107–108",
       "note": ""
     },
+    "KN Scribe A": {
+      "site": "Knossos",
+      "class": "Zf",
+      "numbering": "none",
+      "source": "Godart and Sacconi 2025, 51",
+      "note": "The gold ring KN Zf 13 and the silver pin KN Zf 31: 'une même main'."
+    },
     "PS Scribe 1": {
       "site": "Psykhro",
       "class": "Za",
@@ -827,7 +842,7 @@
       "class": "tablet",
       "numbering": "GORILA V",
       "source": "GORILA V, Concordance générale, pp. 112–113",
-      "note": ""
+      "note": "The pithos ZA Zb 3 is added from Godart and Sacconi 2025, 51–52, whose scribe 'ZA P 1' wrote ZA 4, 5, 6, 10, 15 and 21. GORILA V gives ZA 10 to scribe 4 and ZA 15 to scribe 5, as here."
     },
     "ZA Scribe 2": {
       "site": "Zakros",

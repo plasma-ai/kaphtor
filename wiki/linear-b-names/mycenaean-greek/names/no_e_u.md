@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/no_e_u
 title: "no-e-u"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: θακός, νεδτ). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Noheus. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "no-e-u"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # no-e-u
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: θακός, νεδτ, νεσ, νόος) · `𐀜𐀁𐀄`.
+**Noheus** · Man's name · `𐀜𐀁𐀄`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: θακός, νεδτ, νεσ, νόος) · `
 | Greek certainty | Unhedged Greek |
 | Greek candidates | θακός, νεδτ, νεσ, νόος |
 | Consonantal skeleton | `n` |
+| Root or stratum | Greek νόος 'mind' + -eus |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 431). DMic has the reading as unanimous.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -66,5 +71,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. no-e-u; Vol. I, p. 477 |
 | Nakassis 2013 | #537, p. 321, certain |
+| Literature | DMic I 477; Nakassis 2013, 321 |
 
 <!-- END kaphtor:record -->

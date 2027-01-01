@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_qi_ti_ta
 title: "a-qi-ti-ta"
-desc: "Linear B female personal name at Mycenae (Unhedged Greek: ἀφθίτος). Mycenaean Greek."
+desc: "Linear B female personal name at Mycenae: Akʷhthitā. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-qi-ti-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-qi-ti-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Female personal name (Unhedged Greek: ἀφθίτος).
+**Akʷhthitā** · Woman's name
 
 | Field | Value |
 |---|---|
@@ -33,6 +33,11 @@ Female personal name (Unhedged Greek: ἀφθίτος).
 | Greek certainty | Unhedged Greek |
 | Greek candidates | ἀφθίτος |
 | Consonantal skeleton | `q-t-t` |
+| Root or stratum | Greek ἄφθιτος 'imperishable' |
+
+## Note
+
+At Mycenae (MY Oe 103) and Knossos (KN Ap 639). The reading is Heubeck's.
 
 ## Attestations (DAMOS)
 
@@ -54,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. a-qi-ti-ta; p. 54; modification |
 | Killen 2024 | Glossary, p. 933 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic Supl. 54; Killen 2024, 933 |
 
 <!-- END kaphtor:record -->

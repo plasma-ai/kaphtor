@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_te_i_ja_ta
 title: "a-te-i-ja-ta"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: θεϊάτος, της). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Anthehiātās. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-te-i-ja-ta"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-te-i-ja-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: θεϊάτος, της, Ἀνθεία, Ἀνθεϊά) · `𐀀𐀳𐀂𐀊𐀲`.
+**Anthehiātās (\*Ἀνθεhιάτας)** · Man's name, 'man of Antheia' · `𐀀𐀳𐀂𐀊𐀲`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: θεϊάτος, της, Ἀνθεία, Ἀν
 | Gender | Male |
 | Linear B script | `𐀀𐀳𐀂𐀊𐀲` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | θεϊάτος, της, Ἀνθεία, Ἀνθεϊά, Ἀνθεϊάσι, Ἀνθεϊάτος, Ἀντασθ |
 | Consonantal skeleton | `t-y-t` |
+| Root or stratum | The place name Ἄνθεια |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
+
+## Note
+
+A shepherd at ku-ta-to on Crete (KN Dd 1468, Dk 1064). DMic derives the name from an ethnic and queries this form.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. a-te-i-ja-ta; Vol. I, p. 115 |
 | Killen 2024 | Glossary, p. 936 |
+| Literature | DMic I 115; Killen 2024, 936 |
 
 <!-- END kaphtor:record -->

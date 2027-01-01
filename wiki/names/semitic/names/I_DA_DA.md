@@ -32,11 +32,15 @@ updated: 2026-11-11T23:39:03Z
 | Reading's standing | SPECULATIVE |
 | Standing as a divine name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; DULAT; Huffmon 1965; Pagan 1998; Gelb 1980; ARM 26/1; Kinlaw 1967 |
+| Source | di Mino; DULAT; Huffmon 1965; Pagan 1998; Gelb 1980; ARM 26/1; Kinlaw 1967; Gentili 2018 |
 
 ## Note
 
-CR Zg 4: I-DA-DA, with A-RO-TE on line 2. Cf. Ugaritic dd 'love', by metonymy 'loved one' (DULAT 262), ydd 'loved' (DULAT 943); Amorite dad- 'favorite' (Huffmon 1965, 181). I- is the prosthetic vowel of I-DA-MA-TE beside DA-MA-TE. Rival: a personal name. See TA-DI and DU-DA-MA.
+CR Zg 4: I-DA-DA, with A-RO-TE on line 2. Cf. Ugaritic dd 'love', by metonymy 'loved one' (DULAT 262), ydd 'loved' (DULAT 943); Amorite dad- 'favorite' (Huffmon 1965, 181). I- is the prosthetic vowel of I-DA-MA-TE beside DA-MA-TE. Rival: a personal name, as Old Akkadian Idada, written i-da-da, the same three signs (Gentili 2018, 38). See TA-DI and DU-DA-MA.
+
+## As a name
+
+dādā 'beloved', with prosthetic i-. Rival: a personal name, as Old Akkadian Idada, written i-da-da (Gentili 2018, 38).
 
 ## Cognates
 

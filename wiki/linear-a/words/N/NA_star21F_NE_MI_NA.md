@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "naḫnemina"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T18:49:28Z
+updated: 2027-01-02T04:37:17Z
 ---
 
 # NA-*21F-NE-MI-NA
@@ -33,7 +33,7 @@ updated: 2026-12-13T18:49:28Z
 |---|---|
 | Reading | naḫnemina |
 | Meaning | nẖnm-oil, one of the seven sacred oils (Egyptian loanword) |
-| Root | nẖnm |
+| Root | nẖnm 'a sacred oil' (Egyptian) |
 | Language layer | Middle Egyptian |
 | Tags | commodity, hapax, noun, oil, ritual |
 | Semantic field | commodity |

@@ -12,6 +12,7 @@ Attribution: di Mino
 from __future__ import annotations
 
 import collections
+import itertools
 import math
 import random
 import sys
@@ -19,7 +20,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE / "render"))
-import c_align as a  # noqa: E402
+import c_align as a
 
 Word = tuple
 Edge = tuple[tuple, str | None, tuple]  # (prefix_keys, boundary_vowel, suffix_keys)
@@ -56,13 +57,15 @@ def _polarity(e1: Edge, e2: Edge) -> Polarity:
     )
 
 
-def extract_transitions(
+def extract_pairs(
     words: list[Word],
     min_run: int = 2,
     max_side: int = 2,
     max_total: int = 3,
     max_partners: int = 12,
-) -> list[Transition]:
+    *,
+    sources: dict[Word, set] | None = None,
+) -> list[tuple[Word, Word, Transition]]:
     """Unsupervised extraction of stem-sharing morphological transitions from distinct word types.
 
     Finds:
@@ -70,9 +73,12 @@ def extract_transitions(
       2. 2+-sign stem-final vowel alternations sharing w[:-1] and final consonant series (e.g. SA-RU ~ SA-RO ~ SA-RA2).
 
     Each word keeps at most `max_partners` partners (longest shared runs first) to prevent noisy hubs.
-    Returns canonicalized (polarity, edge1, edge2) transitions.
+    Return both types with the canonical transition. Corpus callers supply source IDs.
+    Without sources, this is a type-only operation for synthetic examples.
     """
     types = sorted(set(words))
+    if sources is not None and any(not sources.get(w) for w in types):
+        raise ValueError("Every type needs at least one source")
     if len(types) < 2:
         return []
 
@@ -81,15 +87,19 @@ def extract_transitions(
 
     for idx, w in enumerate(types):
         if len(w) >= min_run:
-            for bg in set(zip(w, w[1:])):
+            for bg in dict.fromkeys(itertools.pairwise(w)):  # in word order: a set's order varies with the hash seed
                 by_bigram[bg].append(idx)
         if len(w) >= 2 and isinstance(w[-1], tuple) and w[-1][0]:
             by_stem_cons[(w[:-1], w[-1][0])].append(idx)
 
-    # Candidate pairs per word, keeping longest run first
-    partner_hits: dict[int, dict[int, tuple[int, Transition]]] = collections.defaultdict(dict)
+    # One hit per unordered pair, keeping its longest run
+    hits: dict[tuple[int, int], tuple[int, Transition]] = {}
 
     def _register(i: int, j: int, run_len: int, e1: Edge, e2: Edge) -> None:
+        if sources is not None:
+            left, right = sources[types[i]], sources[types[j]]
+            if len(left) == 1 and left == right:
+                return
         if e1 == e2:
             return
         pair = (e1, e2) if e1 < e2 else (e2, e1)
@@ -97,17 +107,13 @@ def extract_transitions(
         if not any(pol):
             return
         tr: Transition = (pol, pair[0], pair[1])
-        prev = partner_hits[i].get(j)
+        prev = hits.get((i, j))
         if prev is None or run_len > prev[0]:
-            partner_hits[i][j] = (run_len, tr)
-            partner_hits[j][i] = (run_len, tr)
+            hits[i, j] = (run_len, tr)
 
     # 1. Bigram-indexed alignments (run >= min_run)
     seen_pairs: set[tuple[int, int]] = set()
     for idxs in by_bigram.values():
-        if len(idxs) > 80:
-            # Extremely high-frequency bigrams are sampled deterministically to stay O(N)
-            idxs = idxs[:80]
         for p in range(len(idxs)):
             i = idxs[p]
             wi = types[i]
@@ -128,8 +134,6 @@ def extract_transitions(
     for idxs in by_stem_cons.values():
         if len(idxs) < 2:
             continue
-        if len(idxs) > 40:
-            idxs = idxs[:40]
         for p in range(len(idxs)):
             i = idxs[p]
             wi = types[i]
@@ -142,52 +146,32 @@ def extract_transitions(
                 e2: Edge = ((), wj[-1][1], ())
                 _register(i, j, len(wi) - 1, e1, e2)
 
-    # Cap partners per word (longest shared runs first) and collect unique (i < j) transitions
-    kept_pairs: set[tuple[int, int]] = set()
-    transitions: list[Transition] = []
-    for i, nbrs in partner_hits.items():
-        ranked = sorted(nbrs.items(), key=lambda kv: (-kv[1][0], kv[0]))[:max_partners]
-        for j, (_, tr) in ranked:
-            pair_id = (i, j) if i < j else (j, i)
-            if pair_id not in kept_pairs:
-                kept_pairs.add(pair_id)
-                transitions.append(tr)
-    return transitions
+    # Select once on the unpermuted graph. Break ties in sorted type order.
+    degrees = collections.Counter()
+    pairs = []
+    for i, j in sorted(hits, key=lambda ij: (-hits[ij][0], ij)):
+        if degrees[i] < max_partners and degrees[j] < max_partners:
+            pairs.append((types[i], types[j], hits[i, j][1]))
+            degrees[i] += 1
+            degrees[j] += 1
+    return pairs
 
 
-def extract_clusters(words: list[Word], min_run: int = 2) -> list[list[Word]]:
-    """Connected components of stem-sharing words (Kober pairs/trios/n-tuples), sorted largest first."""
-    types = sorted(set(words))
-    adj: dict[int, set[int]] = collections.defaultdict(set)
-    by_bigram: dict[tuple, list[int]] = collections.defaultdict(list)
-    by_stem_cons: dict[tuple, list[int]] = collections.defaultdict(list)
-    for idx, w in enumerate(types):
-        if len(w) >= min_run:
-            for bg in set(zip(w, w[1:])):
-                by_bigram[bg].append(idx)
-        if len(w) >= 2 and isinstance(w[-1], tuple) and w[-1][0]:
-            by_stem_cons[(w[:-1], w[-1][0])].append(idx)
+def extract_transitions(
+    words: list[Word], min_run: int = 2, max_side: int = 2, max_total: int = 3,
+    max_partners: int = 12, *, sources: dict[Word, set] | None = None,
+) -> list[Transition]:
+    return [tr for _, _, tr in extract_pairs(words, min_run, max_side, max_total, max_partners, sources=sources)]
 
-    for idxs in by_bigram.values():
-        if len(idxs) > 80:
-            idxs = idxs[:80]
-        for p in range(len(idxs)):
-            for q in range(p + 1, len(idxs)):
-                i, j = idxs[p], idxs[q]
-                al = a.align(types[i], types[j], m=min_run)
-                if al and _valid_affix(al.f) and _valid_affix(al.g):
-                    adj[i].add(j)
-                    adj[j].add(i)
-    for idxs in by_stem_cons.values():
-        if 2 <= len(idxs) <= 40:
-            for p in range(len(idxs)):
-                for q in range(p + 1, len(idxs)):
-                    i, j = idxs[p], idxs[q]
-                    if types[i][-1][1] != types[j][-1][1]:
-                        adj[i].add(j)
-                        adj[j].add(i)
 
-    visited: set[int] = set()
+def extract_clusters(words: list[Word], min_run: int = 2, *, sources=None, max_partners=12) -> list[list[Word]]:
+    """Connected components of exactly the graph used to score the transitions."""
+    adj = collections.defaultdict(set)
+    for x, y, _ in extract_pairs(words, min_run, max_partners=max_partners, sources=sources):
+        adj[x].add(y)
+        adj[y].add(x)
+
+    visited: set[Word] = set()
     clusters: list[list[Word]] = []
     for i in sorted(adj):
         if i in visited:
@@ -196,7 +180,7 @@ def extract_clusters(words: list[Word], min_run: int = 2) -> list[list[Word]]:
         visited.add(i)
         while stack:
             u = stack.pop()
-            comp.append(types[u])
+            comp.append(u)
             for v in adj[u]:
                 if v not in visited:
                     visited.add(v)
@@ -206,17 +190,32 @@ def extract_clusters(words: list[Word], min_run: int = 2) -> list[list[Word]]:
     return clusters
 
 
+def _suffix_class(suffix):
+    if not suffix:
+        return None
+    c, v = suffix[0]
+    return c or ("", v)
+
+
+def _state(edge):
+    # Only signs adjacent to the shared run can extend it. A boundary vowel
+    # already accounts for the following sign, so the suffix then cannot clash.
+    p, v, s = edge
+    return (bool(p), v is not None, bool(s)), p[-1] if p else None, v or _suffix_class(s)
+
+
 class KoberModel:
     """Hierarchical Witten-Bell model over extracted morphological transitions (polarity, edge1, edge2).
 
     P(pol, e1, e2) = P(pol) * P(e1, e2 | pol)
-    where P(e1, e2 | pol) backs off via Witten-Bell to P(e1) * P(e2), and each unseen edge backs off
-    to an affix-sign unigram model over the fixed CV alphabet (so unseen edges receive well-calibrated
-    probabilities proportional to their length and sign distribution).
+    The edge product is conditioned on polarity and compatible, distinct unordered edges.
     """
 
     def __init__(self, transitions: list[Transition], alphabet: list):
-        self.v_signs = len(alphabet)
+        self.alphabet = frozenset(alphabet)
+        if not self.alphabet:
+            raise ValueError("Empty sign inventory")
+        self.v_signs = len(self.alphabet)
         self.v_vowels = 5
         self.pol_counts: collections.Counter = collections.Counter()
         self.pair_by_pol: dict[Polarity, collections.Counter] = collections.defaultdict(collections.Counter)
@@ -228,6 +227,8 @@ class KoberModel:
         self.bv_counts: collections.Counter = collections.Counter()
 
         for pol, e1, e2 in transitions:
+            if not self._valid(pol, e1, e2):
+                raise ValueError(f"Unsupported transition: {(pol, e1, e2)}")
             self.pol_counts[pol] += 1
             self.pair_by_pol[pol][(e1, e2)] += 1
             self.pair_totals[pol] += 1
@@ -245,6 +246,69 @@ class KoberModel:
         self.total_edges = sum(self.edge_counts.values())
         self.total_signs = sum(self.sign_counts.values())
 
+        self.normalizers = self._normalizers()
+
+    def _valid(self, pol, x, y):
+        if not any(pol) or pol != _polarity(x, y) or (x[1] is None) != (y[1] is None):
+            return False
+        for pre, v, suf in (x, y):
+            if len(pre) > 2 or len(suf) > 2 or len(pre) + len(suf) > 3:
+                return False
+            if v not in (None, "a", "e", "i", "o", "u") or any(k not in self.alphabet for k in pre + suf):
+                return False
+        if x >= y:
+            return False
+        _, a1, b1 = _state(x)
+        _, a2, b2 = _state(y)
+        return (a1 is None or a1 != a2) and (b1 is None or b1 != b2)
+
+    def _normalizers(self):
+        """Sum edge products by polarity without enumerating every affix pair.
+
+        For each shape retain only the two possible conflicts. Internal signs
+        integrate to one. Subtract mass sharing either end, add back the joint
+        conflict, and halve the ordered sum. The all-empty pair is excluded.
+        """
+        mass = collections.Counter()
+        t = len(self.edge_counts) or 1
+        for e, count in self.edge_counts.items():
+            mass[_state(e)] += count / (self.total_edges + t)
+        prefixes = {k: self._p_sign(k) for k in sorted(self.alphabet)}
+        suffixes = collections.Counter()
+        for sign, weight in prefixes.items():
+            suffixes[_suffix_class((sign,))] += weight
+        for lp, ls in itertools.product(range(3), repeat=2):
+            if lp + ls > 3:
+                continue
+            for v in (None, *"aeiou"):
+                flags = (bool(lp), v is not None, bool(ls))
+                base = t / (self.total_edges + t) * self._shape(lp, v, ls)
+                for p, wp in (prefixes if lp else {None: 1}).items():
+                    for end, we in (suffixes if ls and v is None else {v: 1}).items():
+                        mass[flags, p, end] += base * wp * we
+
+        totals, left, right = (collections.Counter() for _ in range(3))
+        for (f, p, end), w in mass.items():
+            totals[f] += w
+            left[f, p] += w
+            right[f, end] += w
+        z = collections.Counter()
+        for (f, p, end), w in mass.items():
+            for g, total in totals.items():
+                if f[1] != g[1]:
+                    continue
+                pol = (f[0] or g[0], f[1], f[2] or g[2])
+                if not any(pol):
+                    continue
+                if p is not None:
+                    total -= left[g, p]
+                if end is not None:
+                    total -= right[g, end]
+                if p is not None and end is not None:
+                    total += mass[g, p, end]
+                z[pol] += 0.5 * w * total
+        return z
+
     def _p_sign(self, sk) -> float:
         p0 = 1.0 / self.v_signs
         if not self.total_signs:
@@ -252,13 +316,15 @@ class KoberModel:
         t = len(self.sign_counts)
         return (self.sign_counts.get(sk, 0) + t * p0) / (self.total_signs + t)
 
+    def _shape(self, lp, bv, ls):
+        # Independent smoothed lengths conditioned on lp + ls <= 3.
+        denom = (self.total_edges + 3) ** 2 - (self.pre_len_counts[2] + 1) * (self.suf_len_counts[2] + 1)
+        lengths = (self.pre_len_counts[lp] + 1) * (self.suf_len_counts[ls] + 1) / denom
+        return lengths * (self.bv_counts[bv] + 1) / (self.total_edges + self.v_vowels + 1)
+
     def _p_edge_backoff(self, edge: Edge) -> float:
         pre, bv, suf = edge
-        # Length priors (0, 1, 2)
-        p_pre_len = (self.pre_len_counts.get(len(pre), 0) + 1.0) / (self.total_edges + 3.0)
-        p_suf_len = (self.suf_len_counts.get(len(suf), 0) + 1.0) / (self.total_edges + 3.0)
-        p_bv = (self.bv_counts.get(bv, 0) + 1.0) / (self.total_edges + self.v_vowels + 1.0)
-        p = p_pre_len * p_suf_len * p_bv
+        p = self._shape(len(pre), bv, len(suf))
         for sk in pre:
             p *= self._p_sign(sk)
         for sk in suf:
@@ -274,6 +340,8 @@ class KoberModel:
 
     def prob(self, tr: Transition) -> float:
         pol, e1, e2 = tr
+        if not self._valid(pol, e1, e2):
+            return 0.0
         # Polarity probability
         p0_pol = 1.0 / len(POLARITIES)
         if self.total_tr:
@@ -283,7 +351,7 @@ class KoberModel:
             p_pol = p0_pol
 
         # Pair probability given polarity, backing off to independent edges
-        p_indep = self._p_edge(e1) * self._p_edge(e2)
+        p_indep = self._p_edge(e1) * self._p_edge(e2) / self.normalizers[pol]
         seen = self.pair_by_pol.get(pol)
         if seen:
             t_pair = len(seen)
@@ -291,7 +359,7 @@ class KoberModel:
             p_pair = (seen.get((e1, e2), 0) + t_pair * p_indep) / (n_pair + t_pair)
         else:
             p_pair = p_indep
-        return max(p_pol * p_pair, 1e-300)
+        return p_pol * p_pair
 
     def log2(self, tr: Transition) -> float:
         return math.log2(self.prob(tr))
@@ -317,3 +385,81 @@ def draw_transitions(member_transitions: dict[str, list[Transition]], total: int
         left -= take
         waiting -= 1
     return out
+
+
+def grid_groups(alphabet):
+    """Consonant rows can exchange places exactly when their vowel inventories agree."""
+    vowels = collections.defaultdict(set)
+    for c, v in alphabet:
+        if c:
+            vowels[c].add(v)
+    groups = collections.defaultdict(list)
+    for c in sorted(vowels):
+        groups[frozenset(vowels[c])].append(c)
+    return sorted(tuple(g) for g in groups.values())
+
+
+def _relabel(tr, mapping):
+    def word(w):
+        return tuple((mapping[c] if c else c, v) for c, v in w)
+
+    x, y = sorted((word(p), v, word(s)) for p, v, s in tr[1:])
+    return tr[0], x, y
+
+
+def exact_grid(transitions, models, target, alphabet):
+    """Exact right tail on a fixed graph. Refit neither the graph nor the models.
+
+    Cache each partial assignment of rows actually read by an edge pair.
+    The identity is first. Re-select the best convention and rival for every grid.
+    """
+    if not transitions or target not in {arm for arm, _ in models}:
+        raise ValueError("Need observed pairs and a target arm")
+    groups = grid_groups(alphabet)
+    rows = sum(groups, ())
+    grids = [sum(gs, ()) for gs in itertools.product(*(itertools.permutations(g) for g in groups))]
+    buckets = collections.defaultdict(collections.Counter)
+    for tr in transitions:
+        used = {c for p, _, s in tr[1:] for c, _ in p + s if c}
+        buckets[tuple(i for i, c in enumerate(rows) if c in used)][tr] += 1
+
+    totals = [[0.0] * len(grids) for _ in models]
+    for indices, counts in buckets.items():
+        keys = tuple(rows[i] for i in indices)
+        lookup = {}
+        # Every restricted assignment extends to a full legal permutation.
+        choices = [itertools.permutations(g, len(set(keys).intersection(g))) for g in groups]
+        for parts in itertools.product(*choices):
+            values = sum(parts, ())
+            mapping = dict(zip(keys, values, strict=True))
+            relabeled = [(_relabel(tr, mapping), n) for tr, n in counts.items()]
+            lookup[values] = [sum(n * bits_per_transition(ms, [t]) for t, n in relabeled)
+                              for ms in models.values()]
+        for j, grid in enumerate(grids):
+            costs = lookup[tuple(grid[i] for i in indices)]
+            for series, cost in zip(totals, costs):
+                series[j] += cost
+
+    margins = []
+    for j in range(len(grids)):
+        scores = {}
+        for (arm, _), series in zip(models, totals):
+            scores[arm] = min(scores.get(arm, math.inf), series[j] / len(transitions))
+        if j == 0:
+            observed = scores
+        margins.append(min(s for a, s in scores.items() if a != target) - scores[target])
+    mean = math.fsum(margins) / len(grids)
+    sd = math.sqrt(math.fsum((m - mean) ** 2 for m in margins) / len(grids))
+    ge = sum(m >= margins[0] - 1e-12 for m in margins)
+    return {
+        "bits": {a: round(s, 4) for a, s in observed.items()},
+        "winner": min(observed, key=observed.get),
+        "margin": round(margins[0], 4),
+        "perm_mean": round(mean, 4),
+        "z_perm": round((margins[0] - mean) / sd, 3) if sd > 1e-12 else 0.0,
+        "p_perm": round(ge / len(grids), 8),
+        "method": "exact legal row permutations including identity on fixed pairs",
+        "groups": ["".join(g) for g in groups],
+        "ge": ge,
+        "grids": len(grids),
+    }

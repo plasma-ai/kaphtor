@@ -10,8 +10,8 @@ confidence_tier: "UNANALYZED"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
-created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+created: 2027-01-01T04:52:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-de-ra2
@@ -44,6 +44,7 @@ Female personal name (No Greek etymology).
 | Eblaite personal names | a-da-ra, 'a3-ti-ra2?(\*DU) | weak | KN Ap(1) 639.11, DAMOS 582. ARET 15 0043 v.2,15 (EbDA tablet 2913, word 207646), Pagan 1998 row 558 ('adara ‘the strong one’); Pagan 1998 row 82 (h.adira ‘the thick one’). Cf. Ugarit ad-da-ru, RS 17.319:22, DULAT s.v. ʾdrdn | di Mino | Pagan’s reading h.adira rests on an uncertain sign ra2?(\*DU), while a-da-ra has medial a rather than e. Both Ebla witnesses predate Knossos by a millennium and leave the palatalized ra₂ ending unexplained. |
 | Linear A | A-DA-RA | control | KN Ap(1) 639.11, DAMOS 582. KN Zf 31, GORILA IV 155 | di Mino | Silver pin from Knossos inscribed A-DA-RA, sharing the outer consonants with medial DA rather than DE and plain RA rather than RA₂. The object inscription provides no personal-name match for the textile woman on Ap 639B.11. Project reading (SPECULATIVE, material): ʾadra—the fibula, the pin (di Mino, data/linear-a/lexicon.json s.v. A-DA-RA) |
 | Linear B, earlier reading | \[.\]-de-ra₂ | control | KN Ap(1) 639.11, DAMOS 582. DMic I 26 n. 1, Supl. 34. Lejeune, Mém. I 276; Ruijgh, Études 274; Heubeck, Coll. Myc. 248 | DMic I | DMic I 26 and DAMOS 582 dot initial ạ-, reflecting the earlier bracketed reading \[.\]-de-ra₂. Ruijgh and Heubeck note the -ra₂ (/rja/ or /lla/) feminine ending without proposing a Greek root. |
+| Ugaritic | ʿ-ḏ-r | speculative | DULAT 149 | Buck on Ad-i-ra | 'To help, rescue', the root Buck proposes for the Alalaḫ name. The e beside i and the value of ra₂ are not explained, and the first sign is doubtful (ạ on KN Ap 639B.11). |
 
 ## Attestations (DAMOS)
 

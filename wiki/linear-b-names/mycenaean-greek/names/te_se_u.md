@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/te_se_u
 title: "te-se-u"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Θησεύς, Θησι). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Thēseus, Θησεύς. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "te-se-u"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # te-se-u
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Θησεύς, Θησι, τίθημι) · `𐀳𐀮𐀄`.
+**Thēseus, Θησεύς** · Man's name · `𐀳𐀮𐀄`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Θησεύς, Θησι, τίθημι) · `�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Θησεύς, Θησι, τίθημι |
 | Consonantal skeleton | `t-s` |
+| Root or stratum | The Greek name Θησεύς, without an agreed etymology |
+
+## Note
+
+A servant of the god with land at Pylos (PY En 74, Eo 276). Theseus is in Iliad 1.265. DMic has the reading as unanimous.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1038 |
 | Nakassis 2013 | #829, p. 385, certain |
 | Ventris & Chadwick 1956 | p. 426, Appendix II: Index of Personal Names |
+| Literature | DMic II 341; Killen 2024, 1038; Nakassis 2013, 385 |
 
 <!-- END kaphtor:record -->

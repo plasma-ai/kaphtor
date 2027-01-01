@@ -41,7 +41,7 @@ updated: 2026-12-08T14:15:03Z
 
 ### Note
 
-ZA Wc 2, a Zakros roundel: .1 A-TI-KA-A, .2 DỤ-KO-⟦MI⟧, the signs of .1 evenly spaced; GORILA divides A-TI-KA · A-DU-KO-⟦MI⟧ (GORILA II 98). Perna and Anastasiadou, after autopsy, read the last sign as the numeral 2 (Anastasiadou 2026, 37–39). Ugaritic ʿtq 'durable', syllabic at-qá (DULAT 189); Safaitic personal name ʿtq (Harding 1971, 405). Linear B a-ti-ka is a man at Knossos (KN V 831.4; DMic I 119). One attestation. See \*306-TI-KA-A-RE.
+ZA Wc 2, a Zakros roundel: .1 A-TI-KA-A, .2 DỤ-KO-⟦MI⟧, the signs of .1 evenly spaced; GORILA divides A-TI-KA · A-DU-KO-⟦MI⟧ (GORILA II 98). Perna and Anastasiadou, after autopsy, read the last sign as the numeral 2 (Anastasiadou 2026, 37–39). Ugaritic ʿtq 'durable', syllabic at-qá (DULAT 189); Ebla a-ti-gu /ʿatiq/ 'ancient' (Catagnoti 2012, 192); Safaitic personal name ʿtq (Harding 1971, 405). Linear B a-ti-ka is a man at Knossos (KN V 831.4; DMic I 119). One attestation. See \*306-TI-KA-A-RE.
 
 ### Cognates
 
@@ -53,7 +53,7 @@ ZA Wc 2, a Zakros roundel: .1 A-TI-KA-A, .2 DỤ-KO-⟦MI⟧, the signs of .1 ev
 
 ### Source
 
-di Mino; DULAT; Harding 1971; DMic I 119; CMS II,7; Anastasiadou 2026, 37–39, in Salgarella & Petrakis (eds.) 2026; GlOS 1; EbDA
+di Mino; DULAT; Harding 1971; DMic I 119; CMS II,7; Anastasiadou 2026, 37–39, in Salgarella & Petrakis (eds.) 2026; GlOS 1; EbDA; Catagnoti 2012
 
 ## Attestations
 
@@ -81,6 +81,6 @@ di Mino; DULAT; Harding 1971; DMic I 119; CMS II,7; Anastasiadou 2026, 37–39, 
 
 ### Note
 
-First word on the roundel, before A-DU-KO 2, the numeral read by Perna and Anastasiadou over GORILA's erased MI (Anastasiadou 2026, 37–39). Ugaritic ʿtq "durable" (DULAT 189); Linear B a-ti-ka, a man at Knossos (DMic I 119).
+First word on the roundel, before A-DU-KO 2, the numeral read by Perna and Anastasiadou over GORILA's erased MI (Anastasiadou 2026, 37–39). Ugaritic ʿtq "durable" (DULAT 189); Ebla a-ti-gu /ʿatiq/ 'ancient' (Catagnoti 2012, 192); Linear B a-ti-ka, a man at Knossos (DMic I 119).
 
 <!-- END kaphtor:record -->

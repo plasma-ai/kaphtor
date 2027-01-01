@@ -1,11 +1,11 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon_index
 title: "Cretan Hieroglyphic lexicon index"
-desc: "All 306 tiered Cretan Hieroglyphic word-level lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), linked to sign, inscription, and Linear A pages."
+desc: "All 309 tiered Cretan Hieroglyphic word-level lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), linked to sign, inscription, and Linear A pages."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "index"]
 kind: "cretan_hieroglyphic_index"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-29T21:02:47Z
+updated: 2026-12-31T18:10:22Z
 ---
 
 # Cretan Hieroglyphic lexicon index
@@ -66,10 +66,10 @@ Strictly isolated from Linear A (`merge_into_linear_a: false`, `promotion_allowe
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DI_NA_I\|DI-NA\*-I\*]] | `039-070-068` | T1 SPECULATIVE | Dīnay / \*Dīnāy(i) | Dīnay (personal name, an account holder) | [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Ha_003\|PE_Ha_003]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hh_016\|PE_Hh_016]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DI_RA\|DI-RA]] | `039-013` | T1 SPECULATIVE | dīr- / dār- | circle, association | [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_304\|CHIC_304]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_KA_RE\|DU-KA-RE]] | `056-047-031` | T2 CANDIDATE | dakar / \*ḏakar- | male (animal or person) | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_032\|CHIC_032]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_166\|CHIC_166]] |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA\|DU-NA\*]] | `056-070` | T1 SPECULATIVE | dunn- / \*du-na | vat, storage vessel | [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_118\|CHIC_118]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_328\|CHIC_328]] |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA\|DU-NA\*]] | `056-070` | T1 SPECULATIVE | dunn- / \*du-na | fortified estate; strength | [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_118\|CHIC_118]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_328\|CHIC_328]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/TE_SA\|TE-SA]] | `025-019` | T1 SPECULATIVE | teśśaʾ | you lift up | [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_328\|CHIC_328]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA_MI\|DU-NA\*-MI\*]] | `056-070-040` | T1 SPECULATIVE | ḏū-naʿmi | He of Grace (personal name) | [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_298\|CHIC_298]] |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA_NA\|DU-NA\*-NA\*]] | `056-070-070` | T1 SPECULATIVE | dunnān- / \*du-na-na | vats (plural of du-na\*, with the bar's count of 12) | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_061\|CHIC_061]] |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA_NA\|DU-NA\*-NA\*]] | `056-070-070` | T1 SPECULATIVE | dunnān- / \*du-na-na | estates (plural of du-na\*, with the bar's count of 12) | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_061\|CHIC_061]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_RE\|DU-RE]] | `056-031` | T2 CANDIDATE | dūr / \*dūr- | circle, association | [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_He_007\|PE_He_007]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/DU\|DU-Ṯ]] | `056-005` | T1 SPECULATIVE | dūṯ / \*du-ṯ | threshing, threshed grain | [[wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Hh_016\|PE_Hh_016]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KU_RI\|KU-RI\*]] | `073-090` | T1 SPECULATIVE | kūri | crucible, kiln, brazier | [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_113\|CHIC_113]] |
@@ -312,6 +312,7 @@ Strictly isolated from Linear A (`merge_into_linear_a: false`, `promotion_allowe
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/167\|\*167]] | `\*167` | T1 SPECULATIVE | dabl- | fig cake | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_065\|CHIC_065]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_066\|CHIC_066]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/171\|\*171]] | `\*171` | T1 SPECULATIVE | šamn- | olive oil | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_067\|CHIC_067]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_118\|CHIC_118]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/SY_Hf_001\|SY_Hf_001]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/180\|\*180]] | `\*180` | T1 SPECULATIVE | ḥemʾat | butter, ghee | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_065\|CHIC_065]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_066\|CHIC_066]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_067\|CHIC_067]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_118\|CHIC_118]] |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/154\|\*154]] | `\*154` | T2 CANDIDATE | zayt- | olives | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_006\|CHIC_006]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_068\|CHIC_068]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_122\|CHIC_122]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/158\|\*158]] | `\*158` | T1 SPECULATIVE | šamn- | olive oil | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_065\|CHIC_065]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_122\|CHIC_122]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/JU_MU\|JU\*-MU\*]] | `088-003` | T1 SPECULATIVE | yumu | day(s) | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_049\|CHIC_049]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_SU\|JA-SU]] | `038-034` | T1 SPECULATIVE | Yašuʿ | Yašuʿ, 'he helps' (personal name) | [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_204\|CHIC_204]] |
@@ -326,5 +327,7 @@ Strictly isolated from Linear A (`merge_into_linear_a: false`, `promotion_allowe
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/KI_DA_RA\|KI-DA\*-RA]] | `016-057-013` | T1 SPECULATIVE | qidra | pot, cooking pot | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_053\|CHIC_053]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/WA_SI\|WA\*-SI\*]] | `085-011` | T1 SPECULATIVE | wāṣiʾ | going out, departing | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_041\|CHIC_041]] |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/I_I_SI\|I\*-I\*-SI\*]] | `068-009-011` | T1 SPECULATIVE | Yišʿ | Yišʿ, 'Help' (personal name) | [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_225\|CHIC_225]] |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/161\|\*161]] | `\*161` | T1 SPECULATIVE | rVqḥ- | perfumed oil, ointment | [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_065\|CHIC_065]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_066\|CHIC_066]], [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_118\|CHIC_118]] |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/163\|\*163]] | `\*163` | T1 SPECULATIVE | šsr | linen cloth | [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_103\|CHIC_103]] |
 
 <!-- END kaphtor:record -->

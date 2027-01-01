@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/di_wa_jo
 title: "di-wa-jo"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Δίγας, Δίγειος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Diwaios. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "di-wa-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # di-wa-jo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Δίγας, Δίγειος, Δίγιος, Διγαγδράς) · `𐀇𐀷𐀍`.
+**Diwaios** · Man's name · `𐀇𐀷𐀍`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Δίγας, Δίγειος, Δίγιος, Δ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Δίγας, Δίγειος, Δίγιος, Διγαγδράς |
 | Consonantal skeleton | `d-w-y` |
+| Root or stratum | Greek Diw-, the stem of Zeus |
+
+## Note
+
+A man at Knossos (KN Vs 1523). DMic has the reading as generally accepted. Killen gives no reading.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. di-wa-jo; Vol. I, p. 180 |
 | DMic Supl. 2020 | s.v. di-wa-jo; p. 85; modification |
 | Killen 2024 | Glossary, p. 947 |
+| Literature | DMic I 180; Killen 2024, 947 |
 
 <!-- END kaphtor:record -->

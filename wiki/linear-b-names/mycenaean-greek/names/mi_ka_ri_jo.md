@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/mi_ka_ri_jo
 title: "mi-ka-ri-jo"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Μικ, Μικάλι). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Mikalios. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "mi-ka-ri-jo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # mi-ka-ri-jo
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Μικ, Μικάλι, Μικάλιος, Μικαλίον) · `𐀖𐀏𐀪𐀍`.
+**Mikalios** · Man's name · `𐀖𐀏𐀪𐀍`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Μικ, Μικάλι, Μικάλιος, Μι
 | Gender | Male |
 | Linear B script | `𐀖𐀏𐀪𐀍` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Μικ, Μικάλι, Μικάλιος, Μικαλίον, Μικαλλιόν, Μικαλλιός, Μικαλος, άλιον |
 | Consonantal skeleton | `m-k-r-y` |
+| Root or stratum | Greek μικκός 'small', cf. Μικκαλίων |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]], [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A man with sheep and a smith at Pylos (PY Cn 600, Jn 605), two people. Ventris and Chadwick query Mikkaliōn, and Killen gives no reading.
 
 ## Compared forms
 
@@ -75,5 +80,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 990 |
 | Nakassis 2013 | #501, p. 313, certain |
 | Ventris & Chadwick 1956 | p. 421, Appendix II: Index of Personal Names |
+| Literature | DMic I 452; DMic Supl. 220; Killen 2024, 990; Nakassis 2013, 313 |
 
 <!-- END kaphtor:record -->

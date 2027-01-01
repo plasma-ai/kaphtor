@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # sa-na-so
@@ -37,6 +37,7 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Eblaite, place name | sa-na-šuᵏⁱ | speculative | ARET 2 14 r. X 2, ARET 3 887, ARET 12 1050, 1119 and three more texts in EbDA | di Mino | A town in seven Ebla texts. With Greek -os it gives every sign, and a man may bear the name of a town. The Knossos tablet breaks off after so. |
 | Linear B, Knossos | sa-na-to-de | held | KN Nc 5787, DAMOS 2006. DMic II 279. KN Fs 2.B, DAMOS 2. DMic II 279 | di Mino | The directional ending -de points to a place in -to. Nc 5787 breaks immediately after so. The pair would require both a complete name and alternation of -to with -so. |
 | Anatolian onomastic context | Šana | control | KN Nc 5787, DAMOS 2006. DMic II 279. LAMAN no. 3507 | di Mino | The index lists Šana as a place. The spelling offers no evidence that the bearer on Nc 5787 came from there. |
 | Neo-Assyrian onomastic context | sa-na-a | control | KN Nc 5787, DAMOS 2006. DMic II 279. BATSH 6 049 rev. 11, ORACC P527174.32 | di Mino | Sana is a witness in a much later text. The two open syllables carry little weight alone. |

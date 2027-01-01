@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PE/PE_Ha_005
 title: "PE_Ha_005—PE Ha 005"
-desc: "Cretan Hieroglyphic inscription PE_Ha_005 (Nodule (Ha)), Petras, date unspecified."
+desc: "Cretan Hieroglyphic inscription PE_Ha_005 (Nodule (Ha)), Petras, MM IIB."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pe"]
 kind: "cretan_hieroglyphic_inscription"
 id: "PE_Ha_005"
 site: "Petras"
-period: null
+period: "MM IIB"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-31T04:02:06Z
 ---
 
 # PE_Ha_005—PE Ha 005
@@ -31,6 +31,7 @@ updated: 2026-12-07T22:45:49Z
 | Material | clay |
 | Site | Petras |
 | Site code | PE |
+| Date | MM IIB |
 | Transcription confidence | high |
 | Review status | SOURCE_BACKED |
 

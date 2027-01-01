@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # *34-zo
@@ -22,7 +22,7 @@ updated: 2026-12-28T03:50:10Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Knossian personal name combining undeciphered \*34 with Pre-Greek -zo suffix** · Knossos personal name (KN Dv 1249.b)
+**Knossian personal name combining undeciphered \*34 with Pre-Greek -zo suffix** · Knossos personal name (KN Da 1253+7153)
 
 | Field | Value |
 |---|---|

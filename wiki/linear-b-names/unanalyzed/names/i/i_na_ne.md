@@ -8,10 +8,10 @@ form: "i-na-ne"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["PY"]
-created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+created: 2027-01-01T04:52:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # i-na-ne
@@ -34,6 +34,13 @@ Place name (Footnote only) · `𐀂𐀙𐀚`.
 | Greek candidates | άνες, γοφίον, δνομα, ινάς, ινα, πόλεως |
 | Consonantal skeleton | `n-n` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hebrew | ʿÊnān | speculative | Num 1:15. HALOT 820 | di Mino | From ʿayin 'spring' + -ān. A man's name, and a place in Ḥaṣar ʿÊnān. The Samaritan form has ī, as in Akkadian īnu. i-na-ne is the nominative plural of a place in the kingdom of Pylos, with Greek -ānes as in pa-ki-ja-ne (Bartoněk 2003, 250), so one syllable carries the comparison. |
+| Aegean / Greek toponym | Ἴνα | speculative | Landau, Namen 221, and Pugliese Carratelli, SCO 7 (1958), 49, via DMic I 280 | Landau and Pugliese Carratelli via DMic | A Cretan place, without an etymology. |
 
 ## Attestations (DAMOS)
 

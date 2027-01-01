@@ -3,7 +3,7 @@ name: wiki/names/hurrian/names
 title: "Hurrian names"
 desc: "The Hurrian names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:23:58Z
+updated: 2027-01-02T15:36:58Z
 ---
 
 # Hurrian names
@@ -40,13 +40,9 @@ updated: 2026-12-08T14:23:58Z
 
 [[wiki/names/hurrian/names/KA_QA|KA_QA]]: Kakka: Kakka (Hurrian woman's name). Hurrian, SPECULATIVE.
 
-[[wiki/names/hurrian/names/KA_U_DE_TA|KA_U_DE_TA]]: Kaw-tatta: Kaw-tatta (Hurrian personal name), kaw- + tatt- 'love'. Hurrian, SPECULATIVE.
-
 [[wiki/names/hurrian/names/KA_U_ZU_NI|KA_U_ZU_NI]]: Kawṯuni: Kawṯuni (Hurrian personal name Kaw-šuni). Hurrian, SPECULATIVE.
 
 [[wiki/names/hurrian/names/KU_KU_DA_RA|KU_KU_DA_RA]]: Kukkadal: Kukkadal (Hurrian personal name), kukk- + adal 'strong'. Hurrian, SPECULATIVE.
-
-[[wiki/names/hurrian/names/KU_PA_ZU|KU_PA_ZU]]: Kapizzi: Kapizzi (Hurrian personal name), 'kapizzi-jewel'. Hurrian, SPECULATIVE.
 
 [[wiki/names/hurrian/names/KU_TU_KO_RE|KU_TU_KO_RE]]: Kutukkore: Kutukkore (Hurrian personal name). Hurrian, SPECULATIVE.
 
@@ -78,7 +74,7 @@ updated: 2026-12-08T14:23:58Z
 
 [[wiki/names/hurrian/names/TE_KE|TE_KE]]: Tegi: Tegi (personal name; spelling of TE-KI). Hurrian, SPECULATIVE.
 
-[[wiki/names/hurrian/names/TE_KI|TE_KI]]: Tegi: Tegi 'Beautiful' (personal name; Hurrian tagi/tegi 'beautiful'). Hurrian, SPECULATIVE.
+[[wiki/names/hurrian/names/TE_KI|TE_KI]]: Tegi: Tegi 'Beautiful' (personal name; Hurrian tagi/tegi 'beautiful'). Hurrian, CANDIDATE.
 
 [[wiki/names/hurrian/names/TU_NU|TU_NU]]: Tunu: Tunu (Hurrian personal name, owner's name on a double axe). Hurrian, SPECULATIVE.
 

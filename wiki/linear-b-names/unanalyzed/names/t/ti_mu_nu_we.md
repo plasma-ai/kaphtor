@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-31T18:10:22Z
 ---
 
 # ti-mu-nu-we
@@ -38,6 +38,7 @@ Male personal name (No Greek etymology) · `𐀴𐀘𐀝𐀸`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Alalakh VII, language uncertain | ti-mu-un-na | weak | Draffkorn 1959, 143. Monti 2017, 485 | di Mino | Timunna, a woman. The first three syllables fit. The final a does not explain the u of the Knossos dative. |
 | Mycenaean Greek | sa-nu-we | control | KN Od 539, 683.2, DAMOS 494, 620. DMic II 349, Supl. 360. PY Vn 851.8, DAMOS 5038. Killen 2024, 1029, 1039 | Killen on the Pylian dative, comparison by di Mino | Compare the dative in -nu-we. For ti-mu-nu-we after o-pi with LANA 2\[ and before \*146 30, Aura Jorro takes a woman, Killen a man. |
 | Earlier scholarly spelling | ti-mi-nu-we | control | KN Od 539, 683.2, DAMOS 494, 620. DMic II 349, Supl. 360. Morpurgo, Acta Myc. II 109 apud DMic II 349 n. 1. DMic Supl. 360 | Aura Jorro, collation by di Mino | Both wool accounts have mu. The citation under mi adds no third occurrence on clay. Read Od 683 for M 683. |
 

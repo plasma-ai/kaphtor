@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "lalʾu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:36:47Z
 ---
 
 # RE-RO
@@ -50,10 +50,11 @@ HT Wc 3012, a roundel: ZU-DI-RA on face a, RE-RO on face b, both whole and undot
 | Ugaritic | llủ, llỉ, llả, pl. llỉm 'suckling (lamb or kid)', // ỉmr: k llỉ b ṯbrn qnh 'like a suckling in the opening of his oesophagus', KTU 1.4 VIII 19 (DULAT 494) |
 | Akkadian | lalû B (laliʾu, lalaʾu) 'kid', OB on, in Nuzi and MB lists of sheep and goats (CAD L 51–52) |
 | Soqotri | lúloh 'ewe' (LS 231) |
+| Eblaite | la-lu, la-li 'suckling (lamb or kid)', PN (GlOS 2, 14) |
 
 ### Source
 
-di Mino; DULAT; CAD L
+di Mino; DULAT; CAD L; GlOS 2
 
 ## Attestations
 

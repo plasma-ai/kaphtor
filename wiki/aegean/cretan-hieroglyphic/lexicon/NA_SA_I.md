@@ -12,7 +12,7 @@ reading: "naśīʾ-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-07T17:00:05Z
-updated: 2026-12-09T20:12:21Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # NA*-SA-I* (070-019-009)
@@ -61,6 +61,6 @@ updated: 2026-12-09T20:12:21Z
 
 ## Notes
 
-Face c of the Knossos clay bar CHIC_061, \]• \[1\] \| na\*-sa-i\* 1, with 009 in italics, as doubtful (HM 1297; CHIC 1996, 115). Every surviving entry on faces a–d counts 1, a-du-re 'noble' among them, and face e has du-na\*-na\* 12 'vats'. Without 009 the stem is the Myrtos–Pyrgos seal impression na\*-sa (CMS II, 6, 230). Rival: Punic nšʾ 'offering': nšʾ lʾlm 'offering to the gods' (Hofra 87:2; DNWSI 763); Akkadian nišū 'people … serfs, retainers' (CAD N/2 283).
+Face c of the Knossos clay bar CHIC_061, \]• \[1\] \| na\*-sa-i\* 1, with 009 in italics, as doubtful (HM 1297; CHIC 1996, 115). Every surviving entry on faces a–d counts 1, a-du-re 'noble' among them, and face e has du-na\*-na\* 12 'estates'. Without 009 the stem is the Myrtos–Pyrgos seal impression na\*-sa (CMS II, 6, 230). Rival: Punic nšʾ 'offering': nšʾ lʾlm 'offering to the gods' (Hofra 87:2; DNWSI 763); Akkadian nišū 'people … serfs, retainers' (CAD N/2 283).
 
 <!-- END kaphtor:record -->

@@ -8,7 +8,7 @@ form: "TU-NU"
 reading: "Tunu"
 attestations: ["KAZf1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # TU-NU
@@ -27,6 +27,7 @@ updated: 2026-11-11T23:39:03Z
 | Reading | Tunu |
 | Meaning | Tunu (Hurrian personal name, owner's name on a double axe) |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/tun\|tun-]] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

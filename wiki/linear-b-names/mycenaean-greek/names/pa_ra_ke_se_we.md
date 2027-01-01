@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pa_ra_ke_se_we
 title: "pa-ra-ke-se-we"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Πραξέος, Πραξάς). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Prākseus, in the dative. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pa-ra-ke-se-we"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pa-ra-ke-se-we
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Πραξέος, Πραξάς, Πραξιτέλης, Πράξανδρος) · `𐀞𐀨𐀐𐀮𐀸`.
+**Prākseus, in the dative** · Man's name · `𐀞𐀨𐀐𐀮𐀸`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Πραξέος, Πραξάς, Πραξιτέ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Πραξέος, Πραξάς, Πραξιτέλης, Πράξανδρος |
 | Consonantal skeleton | `p-r-k-s-w` |
+| Root or stratum | Greek πράσσω 'do, achieve', stem prāks- + -eus |
+
+## Note
+
+A recipient of barley at Pylos (PY Fn 324).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -65,5 +70,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. pa-ra-ke-se-we; Vol. II, p. 81 |
 | Killen 2024 | Glossary, p. 1003 |
 | Nakassis 2013 | #596, p. 333, certain |
+| Literature | DMic II 81; Killen 2024, 1003; Nakassis 2013, 333 |
 
 <!-- END kaphtor:record -->

@@ -1,10 +1,10 @@
 ---
 name: models/language-id-kernel/kernel-f-sensitivity-expansion
 title: "Hypothetical Tests F′ & F″: Post-Registration Ligature Expansion & Multi-Domain Model (n = 10 → 36)"
-desc: "Exploratory post-registration sensitivity and multi-domain ligature study (n = 10 → 36 clean pre-linguistic ligatures across 9 domains, 380 primary-verified equal-capacity synset entries, exact Z_59/Z_3481 normalization, 13-series + 59-sign + domain-shuffle nulls, and 18-item Linear B Greek calibration) without altering signed acrophony_f.py."
+desc: "Two exploratory extensions of Test F to more ligatures and commodities, with a fitted background model, commodity omissions and a check of the wine words."
 tags: [linear-a, kernel-f, acrophony, ligatures, sensitivity, exploratory]
 created: 2026-12-08T16:40:00Z
-updated: 2026-12-08T17:38:21Z
+updated: 2027-01-02T15:42:35Z
 ---
 
 # Hypothetical Tests F′ & F″: Post-Registration Ligature Expansion & Multi-Domain Model (n = 10 → 36)
@@ -16,10 +16,10 @@ updated: 2026-12-08T17:38:21Z
 > **Methodological Status—Post-Registration Exploratory Sensitivity & Multi-Domain Study:**
 > Frozen [[models/language-id-kernel/kernels/f-acrophony|Test F]] (`acrophony_f.py`, `n = 10`, gated by `SIGNATURE.txt`) remains **100% unmodified** to preserve pre-registration integrity (`SHA-256: c01ff2ed5a025b3577ec8cd3722e328c5b8daeb40bfb9c9c600c16154855c4b8`). This study pairs two read-only evaluations in `sensitivity_f_prime.py`:
 > 1. **Test F′** tests all newly catalogued Core-4 ligatures (`n = 10 → 26`) against `acrophony_f.py`'s **100% frozen `COMMODITY_SYNSETS`** (zero synset edits).
-> 2. **Test F″** introduces a **5-language equal-capacity steelman model** (`semitic`, `greek`, `anatolian`, `hurrian`, `egyptian`; `380` primary-source-verified entries across `10` pictographically fixed domains in `steelman_ligature_synsets.json`) with **unique-acrophone deduplication**, **exact partition-function normalization (`log Z_59` / `log Z_3481`)**, **`13`-series (`+ZERO`) + `59`-sign + domain-assignment + `Uniform-59` nulls**, and an expanded **`18`-ligature Linear B → Greek calibration gate**.
+> 2. **Test F″** introduces a **5-language equal-capacity steelman model** (`semitic`, `greek`, `anatolian`, `hurrian`, `egyptian`; `380` candidate entries across `10` pictographically fixed domains in `steelman_ligature_synsets.json`) with **unique-acrophone deduplication**, **exact partition-function normalization (`log Z_59` / `log Z_3481`)**, **`13`-series (`+ZERO`) + `59`-sign + domain-assignment + `Uniform-59` nulls**, and an expanded **`18`-ligature Linear B → Greek calibration gate**.
 
 - **Script:** `models/language-id-kernel/sensitivity_f_prime.py` (unit tests: `tests/test_sensitivity_f_prime.py`)
-- **Synsets:** `models/language-id-kernel/steelman_ligature_synsets.json` (`380/380` live-verified through `render/c_render.py`)
+- **Synsets:** `models/language-id-kernel/steelman_ligature_synsets.json` (`380/380` renderings checked through `render/c_render.py`)
 - **Reproduce bit-for-bit:** `uv run --no-sync python models/language-id-kernel/sensitivity_f_prime.py --check models/language-id-kernel/runs/kernel-f-sensitivity-2026-12-08.json`
 - **Ledger:** [`runs/kernel-f-sensitivity-2026-12-08.json`](runs/kernel-f-sensitivity-2026-12-08.json) (`B = 10,000`, `seed = 20261122`, SHA-256 pins of frozen `acrophony_f.py`, `SIGNATURE.txt`, and `steelman_ligature_synsets.json`)
 - **Companion Sensitivity Study:** [[models/language-id-kernel/kernel-d-sensitivity-expansion|Test D′]] (`sensitivity_d_prime.py`)
@@ -43,8 +43,8 @@ Every ligature added to the clean ladder is fixed pre-linguistically by a pictog
 
 Every domain has strictly equal capacity `K` across all `5` languages (`OIL 10, GRAIN 10, WINE 6, TEXTILE 8, HIDE 6, LIVESTOCK 8, VESSEL 8, PERSONNEL 8, OLIVE 6, WOOL 6` = `380` entries, `76` per language):
 
-- **Zero lexicon-derived retro-projections:** Semitic `VESSEL` uses Bronze Age `sappu` (`SA`, `CAD S:167`, `DULAT 753–754`) rather than retro-projected `*suppu`; `PERSONNEL` uses `malku` (`MA`) alongside `kāhinu` (`KA`) rather than `kāribu`; `HIDE` uses `nādu` (`NA`, `CAD N/1:99`) rather than mistranslated `ṣarīpu`; `WINE` omits vessel `kadu`, beer `šikaru`, and Iron Age `raqḥu` (`K = 6` symmetrically across all 5 languages) and keeps Bronze Age NWS `yaynu` (`JA`, post-`*w > y` shift) rather than tuning to Minoan `*waynu`; `TEXTILE` uses Bronze Age `saqqu` (`CAD S:168`) rather than Iron Age Egyptian loan `šēšu`; `LIVESTOCK` contains strictly live-animal/herd qualifiers across all `5` arms (excluding `'flesh/meat'` from both Semitic and Hurrian).
-- **Zero untranslated (`o.Ü.`) Hurrian fillers:** All `76` Hurrian entries are verified translated lemmas in Richter (2012, *BGH*) and Laroche (1980, *GLH*).
+- **Lexical choices.** Semitic `VESSEL` uses Bronze Age `sappu` (`SA`, `CAD S:167`, `DULAT 753–754`) rather than retro-projected `*suppu`; `PERSONNEL` uses `malku` (`MA`) alongside `kāhinu` (`KA`) rather than `kāribu`; `HIDE` uses `nādu` (`NA`, `CAD N/1:99`) rather than mistranslated `ṣarīpu`; `WINE` omits vessel `kadu`, beer `šikaru`, and Iron Age `raqḥu` (`K = 6` symmetrically across all 5 languages) and keeps Bronze Age NWS `yaynu` (`JA`, post-`*w > y` shift) rather than tuning to Minoan `*waynu`; `TEXTILE` uses Bronze Age `saqqu` (`CAD S:168`) rather than Iron Age Egyptian loan `šēšu`; `LIVESTOCK` contains strictly live-animal/herd qualifiers across all `5` arms (excluding `'flesh/meat'` from both Semitic and Hurrian).
+- **Hurrian coverage.** A gloss can support a word’s general meaning while leaving its commodity use open. The six WINE candidates include four such adjectives and two vine or fruit terms.
 - **Exact discrete probability normalization:** Each domain/language synset is deduplicated to unique `(C, V)` acrophones (eliminating `+log m` duplicate-acrophone bonuses) and normalized by its exact partition function `log Z_59(dom, lang)` over the `59`-sign Linear A CV grid (and `log Z_3481` over all `59 × 59` 2-sign sequences for `SUS+SI+RE` and `MA+RU`).
 
 ---
@@ -110,13 +110,52 @@ Unverified `VAS+PO` (Killen 2024, 764: vessel name unknown) and unattested `OLIV
 
 1. **Zero-LB-Overlap hygiene strengthens Semitic (`+4.41` nats):** Removing the `5` ligatures with Linear B overlap (`OLE+A, OLE+RA, TELA+KU, TELA+TE`, plus partial-overlap `SUS+SI+RE`) lifts Semitic from `10^3.23 : 1` (`F2_FULL_36`) to `10^5.15 : 1` (`F2_ALL_ZERO_LB_31`), ruling out Linear B borrowing as the source of the Semitic signal.
 2. **Where new ligatures genuinely add power:** Excluding Salgarella's (2020) fraction rivals (`OLE+E, VIN+SA, HIDE+SA`), **`F2_ALL_NO_FRAC_RIVAL_27`** rises from `F2_BASE_10`'s `ΔLL = +14.60` (`10^6.34 : 1`, `p_domain = 0.00750`) to **`ΔLL = +15.85` (`10^6.88 : 1` [`~7.6M : 1`], `~3.5×` higher odds, `p_13 = 0.00060`, `p_59 = 0.00010`, `p_domain = 0.00130`)**, reinforced by clean blind hits on **`GRA+DA`** (*daganu*, `+3.34`), **`VIR+KA`** (*kāhinu*, `+2.09`), `*404/*407+A` (*ʾagānu*, `+0.06`), and `VIN+KA` (*karānu*, `+0.03`).
-3. **Why new non-Core-4 ligatures do NOT independently replicate Semitic:** Once `lexicon.json`-linked and circular terms (`*suppu`, `kāribu`, `ṣarīpu`, `šiʾru`, `kadu`, `šēšu`) are scrubbed from the synsets and Hurrian's `o.Ü.` placeholders are replaced with Richter *BGH* lemmas, the strictly held-out `F2_OOS_NEW_DOMAINS_10` and `F2_OOS_ALL_NEW_ULTRA_19` slices do not win `#1` for Semitic on their own (Hurrian edges Semitic by `+2.78–4.11` nats, and `LODO Drop OIL` flips to Hurrian). This confirms `kaphtor`'s original epistemic classification: single-syllable ligature acrophony is a **valid, Linear-B-calibrated auxiliary channel** anchored primarily by `OIL`, `GRAIN`, and `VIR+KA`, sitting cleanly behind multi-syllable anchors ([[models/language-id-kernel/kernels/d-anchors|Test D]] + [[models/language-id-kernel/kernels/j-auto-anchors|Test J]]) and lexicon-free bound-affix morphology ([[models/language-id-kernel/kernels/i-morphology|Test I]]).
+3. **Why new non-Core-4 ligatures do NOT independently replicate Semitic:** Once `lexicon.json`-linked and circular terms (`*suppu`, `kāribu`, `ṣarīpu`, `šiʾru`, `kadu`, `šēšu`) are scrubbed from the synsets and Hurrian's `o.Ü.` placeholders are replaced with Richter *BGH* lemmas, the strictly held-out `F2_OOS_NEW_DOMAINS_10` and `F2_OOS_ALL_NEW_ULTRA_19` slices do not win `#1` for Semitic on their own (Hurrian edges Semitic by `+2.78–4.11` nats, and `LODO Drop OIL` flips to Hurrian). This confirms `kaphtor`'s original epistemic classification: single-syllable ligature acrophony is a **valid, Linear-B-calibrated auxiliary channel** anchored primarily by `OIL`, `GRAIN`, and `VIR+KA`, sitting cleanly behind multi-syllable anchors ([[models/language-id-kernel/kernels/d-anchors|Test D]] + [[models/language-id-kernel/kernels/j-auto-anchors|Test J]]).
 
 ---
 
+### Partial acrophony
+
+This analysis adapts the partial-acrophony model developed by [@Dionysus8535](https://github.com/Dionysus8535).
+
+Run `python3 models/language-id-kernel/sensitivity_f_prime.py --mixture` for the retrospective comparison at β = 6. The command checks Linear B and prints JSON. It leaves the original scores and ledger intact.
+
+For each language fit the share π between zero and one that maximizes the summed log gain over uniform. Each observation has probability π times its normalized model probability plus (1 − π) times the uniform probability. Two-sign observations use 1/3,481. The fit counts each commodity and rendered sequence once and repeats after removing each domain.
+
+| Sample | Fixed Semitic gain | Fitted Semitic gain | Fitted lead over Hurrian | Lead without oil |
+| --- | ---: | ---: | ---: | ---: |
+| Original 10 | +7.759 | +7.973 | +7.219 | +0.052 |
+| Primary 29 | −1.548 | +7.129 | +5.058 | +0.085 |
+| Ligatures and adjacent signs, 31 | −4.159 | +6.454 | +3.718 | −1.174 |
+| 19 additions alone | −9.307 | +1.424 | +0.093 | +0.069 |
+| Full 36 | −6.734 | +5.755 | +2.649 | −0.554 |
+
+Greek leads on the 18 Linear B examples by 20.780 nats and keeps a lead of at least three nats after every domain omission. None of the five Linear A samples meets that descriptive stability criterion. The fitted share of 0.505 for the primary 29 is a model parameter. It cannot establish how often scribes used acrophony.
+
+### Two wine sequences from Zakros
+
+[The expanded record](runs/acrophony-f-mixture.json) preserves the 29-item comparison. Its additional `F2_LIGATURES_AND_SIGNS_31` sample includes two sequences under the existing WINE category. Each contributes one prediction. Their placement next to VIN is visible. Their role as phonetic qualifiers remains a hypothesis.
+
+| Transcription | Corpus record and token (one-based) | SigLA logogram and position | GORILA III |
+| --- | --- | --- | --- |
+| `ME-VIN` | ZA15a, 10 | A507, 14 | p. 183, line 3 |
+| `VIN-SU` | ZA5a, 3 | A593, 3 | pp. 152–153, line 1 |
+
+The drawings separate the signs. The broader score allows either order while preserving the original transcriptions. The two rows come from one site. ZA 15b also has `VIN+RA`, already represented on other objects. This addition does not constitute an independent replication. Omitting `VIN-SU` leaves a fitted Semitic lead of 5.214 nats. Omitting `ME-VIN` leaves 3.497. Omitting all wine reproduces the same result for both samples.
+
+In the Hurrian wine list, `šuḫi` gives the exact initial SU. Richter, *Bibliographisches Glossar des Hurritischen* (2012), p. 403, s.v. šuḫi [Ug], gives “new” with Sumerian [GI]BIL and Akkadian eššu. **“New wine” is a proposed application.** That entry provides no wine phrase. The model gives the same weight to an initial from a proposed qualifier as to one from an attested commodity term. On the fixed distributions, Greek gives the highest probability to ME and Hurrian to SU. These are comparisons of initials. They cannot identify either sign’s meaning.
+
+Two pairs in the original 29 reuse a rendered prediction from the 18-item Linear B calibration despite different written hosts. `*404/*407+A` shares VESSEL/A with `VAS+A` and `QI+SI` shares LIVESTOCK/SI with `SUS+SI`. Historical tier names refer to the earlier exclusions. Neither Zakros addition repeats a calibration key.
+
+### Which candidates are documented for wine?
+
+The [row-level audit](kernels/f-wine-attestation.md) applies the same rule to all five languages. Ugaritic `yn ṭb`, Greek `ἐρυθρός` with `οἶνος` and Egyptian `jrp nḏm` support three modifiers. Six other descriptions lack comparable support in the sources checked. Removing all six gives a Semitic lead of 4.228 nats overall and a Hurrian lead of 0.173 without oil. In the latter comparison, omitting `VIN+KA` reverses the order. Restricting the supplied words to names and documented modifiers leaves the Hurrian list empty.
+
+The [audit ledger](runs/wine-attestation-f.json) includes all single wine omissions without oil, equal-size subsets, the original scores and separate encodings for a disputed Hurrian witness. These are retrospective diagnostics within F. No wine observation occurs in the 18-item Linear B control.
+
 ## 6. Run It Yourself
 
-Both scripts use the Python 3.10+ standard library only—no packages, API keys, or downloads beyond cloning the repo:
+The scripts use the Python 3.10+ standard library only—no packages, API keys, or downloads beyond cloning the repo:
 
 ```bash
 git clone https://github.com/plasma-ai/kaphtor.git

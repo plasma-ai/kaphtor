@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ke_ra_so
 title: "ke-ra-so"
-desc: "Linear B female personal name at Mycenae (Unhedged Greek: κέρασος, Γέλασος). Mycenaean Greek."
+desc: "Linear B female personal name at Mycenae: Kerasō. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ke-ra-so"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ke-ra-so
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Female personal name (Unhedged Greek: κέρασος, Γέλασος, Γελάσιος, Κέρασος) · `𐀐𐀨𐀰`.
+**Kerasō** · Woman's name, 'Cherry' · `𐀐𐀨𐀰`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Female personal name (Unhedged Greek: κέρασος, Γέλασος, Γελάσ
 | Gender | Female |
 | Linear B script | `𐀐𐀨𐀰` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | κέρασος, Γέλασος, Γελάσιος, Κέρασος, Κερασό, κερασός |
 | Consonantal skeleton | `k-r-s` |
+| Root or stratum | Greek κέρασος 'cherry tree' |
+
+## Note
+
+A woman at Mycenae (MY V 659, Fo 101). DMic has Kerasō as generally admitted, and Killen queries both it and Kerasos. The tree's name has no Greek etymology.
 
 ## Attestations (DAMOS)
 
@@ -56,5 +61,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. ke-ra-so; p. 165; modification |
 | Killen 2024 | Glossary, p. 972 |
 | Ventris & Chadwick 1956 | p. 420, Appendix II: Index of Personal Names |
+| Literature | DMic I 346; DMic Supl. 165; Killen 2024, 972 |
 
 <!-- END kaphtor:record -->

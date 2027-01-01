@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.4
 reading: "ṯa(ġ)ra"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # TA
@@ -64,7 +64,7 @@ di Mino; GORILA I; DULAT; Killen 2024; Corazza et al. 2021
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT94a\|HT94a]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT109\|HT109]] | Haghia Triada | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | incomplete |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | complete |
 | [[wiki/linear-a/inscriptions/MA/MA/MA4a\|MA4a]] | Malia | Tablet | complete |
 
 ## In translations
@@ -75,5 +75,6 @@ di Mino; GORILA I; DULAT; Killen 2024; Corazza et al. 2021
 | [[wiki/linear-a/inscriptions/KH/KH/KH8\|KH8]] | ṯa(ġ)ra | wardens, work-group supervisors (abbreviation of TA-RA) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/MA/MA/MA4a\|MA4a]] | ṯa(ġ)ra | wardens, heading the hide line | CANDIDATE |
 | [[wiki/linear-a/inscriptions/THE/THEZg/THEZg5\|THEZg5]] | ṯa(ġ)ra | wardens, work-group supervisors (abbreviation of TA-RA) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | ṯa(ġ)ra | wardens: TA-RA written by its first sign | CANDIDATE |
 
 <!-- END kaphtor:record -->

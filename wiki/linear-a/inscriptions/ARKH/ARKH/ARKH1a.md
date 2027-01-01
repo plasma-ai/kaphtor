@@ -11,7 +11,7 @@ period: "LMI"
 translation: "none"
 words: []
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T00:14:59Z
 ---
 
 # ARKH1a
@@ -31,6 +31,7 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMI |
 | Scribe | [[wiki/linear-a/by_scribe\|ARKH Scribe 1]] |
+| Scribe source | GORILA V, 83 |
 | Edition | GORILA 3 |
 | Series | ARKH |
 | SigLA | [ARKH 1a](https://sigla.phis.me/document/ARKH%201a/) |

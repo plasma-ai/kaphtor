@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.35
 reading: "qemāḥu parīsu"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:36:46Z
 ---
 
 # QE+GRA+PA
@@ -43,7 +43,7 @@ updated: 2026-12-13T14:34:21Z
 
 ZA 11a .4 has QE+GRA+PA 4, QE written at the lower left of GRA+PA, with plain GRA+PA ending .1 and in KU-PA · GRA+PA 1 on .5 (GORILA III 173).
 
-GRA+PA is the parīsu, half a gur, and QE abbreviates qemāḥu 'flour', as in GRA+QE: a parīsu of flour, the measure and commodity of Ugaritic prs qmḥ. On the tablet grain goes out by the parīsu on .1 and .5, and flour by the same measure on .4.
+GRA+PA is the parīsu, half a gur, and QE abbreviates qemāḥu 'flour', as in GRA+QE: a parīsu of flour, the measure and commodity of Ugaritic prs qmḥ, as in ṯlṯ ʿšrh prs qmḥ 'thirteen parīsu of flour' in a list of allocations (KTU 4.795:2). On the tablet grain goes out by the parīsu on .1 and .5, and flour by the same measure on .4.
 
 Salgarella lists the group as A 555, 'QE' with 'GRA+PA', a hapax (2020, 135).
 
@@ -60,10 +60,11 @@ One tablet.
 | Ugaritic | prs qmḥ 'a parīsu of flour' (KTU 1.41:23; 1.87:25; 4.795:2; DULAT 692–693), prś/s a dry measure (DULAT 671–672) |
 | Akkadian | parīsu B 'a measure of capacity, one half of a gur', abbreviated pa in GIŠ pa ZID.DA ŠE, of barley flour at Alalakh (JCS 8 23 No. 279:6; CAD P 186) |
 | Hebrew | qemaḥ 'flour' (HALOT 1107–1108) |
+| Eblaite | ba-rí-zu parīs, a dry measure (GlOS 2, 135) |
 
 ### Source
 
-di Mino; GORILA III; Salgarella 2020; Ventris and Chadwick 1956; DULAT; CAD P; HALOT
+di Mino; GORILA III; Salgarella 2020; Ventris and Chadwick 1956; DULAT; CAD P; HALOT; GlOS 2
 
 ## Attestations
 

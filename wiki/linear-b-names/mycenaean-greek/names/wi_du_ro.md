@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/wi_du_ro
 title: "wi-du-ro"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Ἰδύρος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Widulos. Mycenaean Greek, Speculative."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "wi-du-ro"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "SPECULATIVE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # wi-du-ro
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἰδύρος) · `𐀹𐀉𐀫`.
+**Widulos** · Man's name · `𐀹𐀉𐀫`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,19 @@ Male personal name (Unhedged Greek: Ἰδύρος) · `𐀹𐀉𐀫`.
 | Gender | Male |
 | Linear B script | `𐀹𐀉𐀫` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Speculative |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἰδύρος |
 | Consonantal skeleton | `w-d-r` |
+| Root or stratum | Greek \*wid- 'see, know' + -ulos |
+
+## Note
+
+One of a list of men at Knossos (KN Bk 799). The reading is Milani's, in a note of DMic, and Killen gives none.
+
+## Rival readings
+
+- Rival: the river name Ἴδυρος (Killen)
 
 ## Attestations (DAMOS)
 
@@ -57,5 +66,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1050 |
 | Ventris & Chadwick 1956 | p. 427, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 429; DMic Supl. 395; Killen 2024, 1050 |
 
 <!-- END kaphtor:record -->

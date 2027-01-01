@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "Qōya"
 attestations: ["HT119"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:16Z
 ---
 
 # KO-JA
@@ -50,7 +50,6 @@ HT 119 KO-JA 10, after RI-MI-SI 13, in a personnel list (Scribe 9). Qōya, a hyp
 | Amorite | Gelb AS 21 root QWJ (unglossed): Quwyum KU-IA-UM (no. 4109), KU-WU-UM (no. 4188); -at- form Kuyatum KU-IA-TUM (no. 4108); theophorics Quwi-Dagan KU-U₂-D-DA-GAN (no. 4145), Quwi-Haddu KU-U₂-D-IM (no. 4146, Mari), Quwi-Yaraḫ KU-WE-RA-AH (no. 4187), KU-UM-D-U (no. 4162, Ugarit MRS XVI 9:7) |
 | Hebrew | קָוָה qāwāh 'wait for, hope' (HALOT 1082); קַוֵּה אֶל־יְהוָה 'wait for YHWH' (Ps 27:14) |
 | Akkadian | quʾʾû 'to wait' (CAD Q 328) |
-| Arabic | قوي qawiya 'be strong' (Lane 2997) |
 
 ### Source
 

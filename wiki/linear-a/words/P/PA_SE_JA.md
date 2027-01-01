@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Paššiya"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:19Z
 ---
 
 # PA-SE-JA
@@ -33,6 +33,7 @@ updated: 2026-10-24T16:17:50Z
 |---|---|
 | Reading | Paššiya |
 | Meaning | Paššiya (personal name; Hurrian hypocoristic on pašš- 'send') |
+| Root | pašš- 'to send' (Hurrian) |
 | Language layer | Hurrian |
 | Tags | personal_name |
 | Semantic field | personal_name |

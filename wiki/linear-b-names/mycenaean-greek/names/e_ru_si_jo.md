@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_ru_si_jo
 title: "e-ru-si-jo"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ἐρύσσιος, Ἐκώσιος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Erussiōi, dative of Erussios. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-ru-si-jo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-ru-si-jo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἐρύσσιος, Ἐκώσιος, Ἠλᾶσιος) · `𐀁𐀬𐀯𐀍`.
+**Erussiōi, dative of Erussios** · Man's name · `𐀁𐀬𐀯𐀍`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,19 @@ Male personal name (Unhedged Greek: Ἐρύσσιος, Ἐκώσιος, Ἠλᾶ
 | Gender | Male |
 | Linear B script | `𐀁𐀬𐀯𐀍` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἐρύσσιος, Ἐκώσιος, Ἠλᾶσιος |
 | Consonantal skeleton | `r-s-y` |
+| Root or stratum | The name Ἐρύσσιος |
+
+## Note
+
+A man at Pylos (PY Vn 130). DMic prefers Erussios, and Nakassis is uncertain.
+
+## Rival readings
+
+- Rival: Greek Ēlusios
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -66,5 +75,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. e-ru-si-jo; Vol. I, p. 250 |
 | Killen 2024 | Glossary, p. 958 |
 | Nakassis 2013 | #239, p. 254, certain |
+| Literature | DMic I 250; Killen 2024, 958; Nakassis 2013, 254 |
 
 <!-- END kaphtor:record -->

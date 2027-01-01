@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/MI/MI/MI2
 title: "MI2"
-desc: "Tablet, Milos, LBI. Translation: none."
+desc: "Tablet, Milos, LMI. Translation: none."
 tags: ["linear-a", "inscription", "translation-none", "tablet"]
 kind: "inscription"
 id: "MI2"
 site: "Milos"
 support: "Tablet"
-period: "LBI"
+period: "LMI"
 translation: "none"
 words: ["*401", "*401+RA", "KA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # MI2
@@ -29,7 +29,7 @@ updated: 2026-12-08T00:04:16Z
 | Site | Milos |
 | Findspot |  |
 | Support | Tablet |
-| Period | LBI |
+| Period | LMI |
 | Scribe |  |
 | Edition | GORILA 5 |
 | Series | MI |

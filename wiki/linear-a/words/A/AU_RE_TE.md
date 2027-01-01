@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾawrēt"
 attestations: ["KH6"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:12Z
 ---
 
 # AU-RE-TE
@@ -48,7 +48,7 @@ KH 6, a Khania cyperus distribution tablet: a personal name or epithet. √ʾ-w-
 | Language | Comparison |
 |---|---|
 | Hebrew | ʾôrâ 'light, brightness', feminine, Esth 8:16 (HALOT 25) |
-| Ugaritic | ár 'light' (DULAT 91); rival the name ủrt(n), ú-ri-te (DULAT 107; Watson 1996b, 97) |
+| Ugaritic | ár 'light' (DULAT 91) |
 | Phoenician | ʾr 'light' (Krahmalkov 70) |
 | Amorite | ʾWR 'shine': ʾūrum 'light', jāʾwir (Gelb AS 21, 14); the names ia-wi-ru-um, mi-i-rum (GlOS 1, 54) |
 | Eblaite | ʔūr 'light' in names: ù-rí, ù-rí-a, ù-ra-an, ù-rí-lum (GlOS 1, 54) |

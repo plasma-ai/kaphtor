@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-re-ke
@@ -37,7 +37,7 @@ Male personal name (No Greek etymology).
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Hurrian onomastic context, Karana | ir-ri-gi | rejected | KN Bk 801 + 5132.2, DAMOS 734. DMic I 240 s.v. e-re-ke. Sasson 1979, 7 apud Monti 2017, 388 s.v. Irri-ki | di Mino | Each of the three written vowels differs. At Knossos, e-re-ke\[ is preserved at a break. |
+| Hurrian onomastic context, Karana | ir-ri-gi | weak | KN Bk 801 + 5132.2, DAMOS 734. DMic I 240 s.v. e-re-ke. Sasson 1979, 7 apud Monti 2017, 388 s.v. Irri-ki | di Mino | Irri-ki, a name at Karana, gives every sign, with e for i three times. At Knossos the word breaks off after ke, so its ending is unknown. |
 
 ## Attestations (DAMOS)
 

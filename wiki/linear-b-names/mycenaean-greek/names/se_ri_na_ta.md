@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/se_ri_na_ta
 title: "se-ri-na-ta"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Σελινάτᾱς, σέλινον). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Selinātās. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "se-ri-na-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # se-ri-na-ta
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Σελινάτᾱς, σέλινον) · `𐀮𐀪𐀙𐀲`.
+**Selinātās** · Man's name · `𐀮𐀪𐀙𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Σελινάτᾱς, σέλινον) · `�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Σελινάτᾱς, σέλινον |
 | Consonantal skeleton | `s-r-n-t` |
+| Root or stratum | Greek σέλινον 'celery' + -ātās |
+
+## Note
+
+One of a list of men at Knossos (KN U 4478). se-ri-no 'celery' is on the tablets of Mycenae.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. se-ri-na-ta; Vol. II, p. 288 |
 | Killen 2024 | Glossary, p. 1030 |
 | Ventris & Chadwick 1956 | p. 425, Appendix II: Index of Personal Names |
+| Literature | DMic II 288; Killen 2024, 1030 |
 
 <!-- END kaphtor:record -->

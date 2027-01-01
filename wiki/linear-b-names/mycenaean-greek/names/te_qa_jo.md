@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/te_qa_jo
 title: "te-qa-jo"
-desc: "Linear B male personal name at Thebes (Unhedged Greek: Θητᾶσιος, Θηβαῖος). Mycenaean Greek."
+desc: "Linear B male personal name at Thebes: Thēgʷaios, 'Theban'. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "te-qa-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # te-qa-jo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Θητᾶσιος, Θηβαῖος).
+**Thēgʷaios, 'Theban'** · Man's name, 'Theban'
 
 | Field | Value |
 |---|---|
@@ -33,6 +33,11 @@ Male personal name (Unhedged Greek: Θητᾶσιος, Θηβαῖος).
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Θητᾶσιος, Θηβαῖος |
 | Consonantal skeleton | `t-q-y` |
+| Root or stratum | Place name Θῆβαι + Greek ethnic suffix -aios |
+
+## Note
+
+On one sealing at Thebes, in the dative (TH Wu 47).
 
 ## Attestations (DAMOS)
 
@@ -53,5 +58,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. te-qa-jo; Vol. II, p. 334 |
 | Killen 2024 | Glossary, p. 1037 |
+| Literature | DMic II 334; Killen 2024, 1037 |
 
 <!-- END kaphtor:record -->

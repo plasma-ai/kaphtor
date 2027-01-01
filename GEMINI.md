@@ -13,8 +13,9 @@ repository layout, editorial conventions, compound-name methodology, and hard bo
   `cretan_hieroglyphic_translations.json`, `MANIFEST.json`, and `_index.md` in lockstep.
 - **Model test suites:** `pyproject.toml` sets `testpaths = ["tests"]`, so `kaphtor gate` and default `pytest` do not
   run the probabilistic model suites. When modifying `models/`, run them explicitly:
-  - Linear A (`Kernels A–L`): `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/language-id-kernel uv run --no-sync python -m pytest -q models/language-id-kernel/tests/`
+  - Linear A (`Tests A–M`): `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/language-id-kernel uv run --no-sync python -m pytest -q models/language-id-kernel/tests/`
   - Cypro-Minoan (`CM-G/E/O/B/I/H`): `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/cypro-minoan-kernel uv run --no-sync python -m pytest -q models/cypro-minoan-kernel/tests/`
+  - Cretan Hieroglyphic (`CH-I/L`): `PYTHONDONTWRITEBYTECODE=1 uv run --no-sync python -m pytest -q tests/linear_a/test_cretan_hieroglyphic_kernel.py`
 - **T3 anti-circularity firewall:** Linear A kernels never read `lexicon.json`, `translations.json`, `onomasticon.json`,
   or Cypro-Minoan datasets; Cypro-Minoan kernels never read `data/linear-a/` or `models/language-id-kernel/`.
 - **Gate & layout rules:** Stage new files before running `uv run --no-sync kaphtor gate` (pre-commit inspects tracked

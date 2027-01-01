@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # ma-mi-di-zo
@@ -38,14 +38,13 @@ updated: 2026-12-17T21:48:24Z
 
 ## Note
 
-Hand 111 Knossian -zo name (Davis 2026b:130 n. 480; Aura Jorro, DMic I:420, rejects Georgiev's \*Μα(ι)μι-δίζο(ς)).
+Hand 111 Knossian -zo name (Davis 2026b, 130 n. 480). DMic I 420 reports Georgiev's Greek reading, a compound in -διζος, without judging it.
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Knossos | du-pu₂-ra-zo / di-zo / je-zo / ri-ma-zo | candidate | KN C(2) 911.1, DAMOS 842; KN Da 1173, V(3) 479.1, Db 1274.B, Da 1415.B, DAMOS 1079, 443, 1173, 1289. DMic I 420. Killen 2024, 985. Davis 2026b, 130 n. 480. Civitillo 2025, 5 n. 17 | Lejeune, Mém. II 117 via DMic I 420 n. 1; Davis 2026b, 130 n. 480; Civitillo 2025, 5 n. 17 | Lejeune (Mém. II 117) classifies ma-mi-di-zo as Pre-Hellenic, and Davis (2026b, 130 n. 480) places it directly inside the Knossian -zo onomastic series (including du-pu₂-ra-zo, di-zo, je-zo, qi-zo, ra-wi-zo, ri-ma-zo, and sa-zo, Civitillo 2025, 5 n. 17). Killen (2024, 985) leaves this Hand 111 herdsman without a Greek interpretation. |
-| Greek | \*Μα(ι)μι-δίζο(ς) | rejected | KN C(2) 911.1, DAMOS 842. DMic I 420 n. 1 | Georgiev, Minoica 153 via DMic I 420 n. 1 | Georgiev reconstructs a compound of μαιμάω and Laconian δίζα 'goat'. Line 1 of KN C(2) 911 records forty ewes (OVIS:f 40\[) rather than goats, and the ending -zo aligns with the productive Knossian non-Greek name class. |
 
 ## Attestations (DAMOS)
 

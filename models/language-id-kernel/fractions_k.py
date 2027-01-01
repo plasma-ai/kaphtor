@@ -1,6 +1,6 @@
-"""Kernel K: Corazza-Ferrara Metrological Fraction Verification & Blind Accounting Language ID.
+"""Test K. Fractions, accounting roles and dictionary comparisons.
 
-Three strictly insulated stages building directly on Corazza, Ferrara, Montecchi, Tamburini,
+Three stages drawing on Corazza, Ferrara, Montecchi, Tamburini,
 and Valério (2021, Journal of Archaeological Science 125: 105214):
 
   - Stage K0 (Language-Free Arithmetic & 3D Autopsy Ledger):
@@ -13,11 +13,11 @@ and Valério (2021, Journal of Archaeological Science 125: 105214):
       Scans all 1,719 corpus records with zero lexicon or linguistic assumptions for tokens
       followed by a numeral equal to the sum of preceding contiguous quantities. Surfaces
       KU-RO cleanly at rank #1 using Corazza et al.'s language-independent fraction table.
-  - Stage K2 (Calibrated Accounting-Register Language ID):
-      Evaluates ONLY the mathematically discovered accounting triad (KU-RO, PO-TO-KU-RO,
-      KI-RO) against Kernel J's zero-curation open dictionaries (including CC0 ePSD2 Sumerian
-      and LSJ Greek), calibrated on Mycenaean Linear B (TO-SO, O-PE-RO -> Greek). Gated by
-      SIGNATURE.txt.
+      --predict tests amount forecasts using other objects, then checks the
+      strongest association across raw markers under two reassignments.
+  - Stage K2 (Accounting-Register Language ID):
+      The pair and triad use supplied roles. The new --direct-margin option
+      tests the normalized lead over the best rival on Linear B first.
 
 Attribution: di Mino
 """
@@ -306,6 +306,21 @@ def run_stage_k0_k1(corpus_path: Path = CORPUS_PATH) -> dict:
     }
 
 
+def calibration_passed(control: dict) -> bool:
+    """Require a unique Greek lead, Greek grid p ≤ .05 and Semitic grid p > .05."""
+    arms = control["languages"]
+    if control["winner"] != "greek" or not {"greek", "semitic", "sumerian"} <= arms.keys():
+        return False
+    greek = arms["greek"]
+    return (
+        greek["p_perm"] is not None
+        and 0 < greek["p_perm"] <= 0.05
+        and arms["semitic"]["p_perm"] is not None
+        and arms["semitic"]["p_perm"] > 0.05
+        and all(greek["ll"] > row["ll"] for arm, row in arms.items() if arm != "greek")
+    )
+
+
 def run_stage_k2(cap: int = 40, n_perm: int = 5000, seed: int = 20261124, beta: float = 6.0) -> dict:
     """Stage K2: Calibrated Kernel J open-dictionary LID on accounting-only words (deduplicated pair & triad)."""
     tables, signs = r.load_tables(), lid.sign_keys()
@@ -321,7 +336,11 @@ def run_stage_k2(cap: int = 40, n_perm: int = 5000, seed: int = 20261124, beta: 
             LB_ACCOUNTING_PAIR, synsets, sign_table, n_perm=n_perm, seed=seed, beta=beta
         ),
     }
-    if SIGNATURE.exists():
+    if not calibration_passed(out["calibration_linear_b"]):
+        out["reason"] = "Linear B calibration failed"
+    elif not SIGNATURE.is_file():
+        out["reason"] = "Linear A disabled"
+    else:
         out["linear_a_accounting_pair_dedup"] = aj.run_battery(
             LA_ACCOUNTING_PAIR, synsets, sign_table, n_perm=n_perm, seed=seed, beta=beta
         )
@@ -332,15 +351,37 @@ def run_stage_k2(cap: int = 40, n_perm: int = 5000, seed: int = 20261124, beta: 
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Kernel K: Corazza-Ferrara Fractions & Blind Accounting LID.")
-    ap.add_argument("--autopsy-conflicts", action="store_true", help="Print Stage K0 language-free conflict ledger only")
+    ap = argparse.ArgumentParser(description="Test K. Fraction arithmetic, hidden amounts and dictionary checks.")
+    ap.add_argument(
+        "--autopsy-conflicts", action="store_true", help="Print Stage K0 language-free conflict ledger only"
+    )
     ap.add_argument("--no-lid", action="store_true", help="Run strictly language-free Stages K0-K1 only")
     ap.add_argument("--cap", type=int, default=40)
     ap.add_argument("--n-perm", type=int, default=5000)
     ap.add_argument("--seed", type=int, default=20261124)
+    ap.add_argument("--predict", action="store_true", help="Predict tablet quantities and rescan all markers and rules")
+    ap.add_argument("--direct-margin", action="store_true", help="Test normalized dictionary leads after calibration")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
 
+    if args.predict or args.direct_margin:
+        mode = "--predict" if args.predict else "--direct-margin"
+        if any(arg not in (mode, "--json") for arg in sys.argv[1:]):
+            ap.error(f"{mode} uses fixed settings. Only --json can be combined with it.")
+        import accounting_k
+
+        try:
+            result = accounting_k.run(load_corpus_records()) if args.predict else accounting_k.direct_margin()
+        except (ImportError, ValueError) as exc:
+            ap.error(str(exc))
+        if args.json or args.direct_margin:
+            print(json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False))
+        else:
+            accounting_k.display(result)
+        return 0
+
+    if args.n_perm < 1:
+        ap.error("--n-perm must be positive")
     if args.autopsy_conflicts:
         print(json.dumps({"autopsy_conflicts": AUTOPSY_CONFLICTS}, indent=2))
         return 0
@@ -363,6 +404,8 @@ def main() -> int:
 
     if "stage_k2_accounting_lid" in out:
         k2 = out["stage_k2_accounting_lid"]
+        if "reason" in k2:
+            print("Stage K2: " + k2["reason"])
         for key in ("calibration_linear_b", "linear_a_accounting_pair_dedup", "linear_a_accounting_triad"):
             if key not in k2:
                 continue

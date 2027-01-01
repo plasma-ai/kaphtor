@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/po_si_da_e_ja
 title: "po-si-da-e-ja"
-desc: "Linear B divine name at Pylos (Unhedged Greek: Ποσιδάηκα). Mycenaean Greek."
+desc: "Linear B divine name at Pylos: Posidāheia, the goddess beside Poseidon. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "theonym"]
 kind: "lb_name"
 form: "po-si-da-e-ja"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # po-si-da-e-ja
@@ -22,17 +22,22 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Divine name (Unhedged Greek: Ποσιδάηκα) · `𐀡𐀯𐀅𐀁𐀊`.
+**Posidāheia, the goddess beside Poseidon** · Goddess's name · `𐀡𐀯𐀅𐀁𐀊`
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/linear-b-names/guide/kinds/gods\|Divine name]] |
 | Linear B script | `𐀡𐀯𐀅𐀁𐀊` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ποσιδάηκα |
 | Consonantal skeleton | `p-s-d-y` |
+| Root or stratum | The stem of po-se-da-o + Greek -eia |
+
+## Note
+
+She receives a gold bowl and a woman at Pylos, in the dative (PY Tn 316). Killen has her as 'seemingly' the wife of Poseidon. The name takes the grade of po-se-da-o.
 
 ## Attestations (DAMOS)
 
@@ -53,5 +58,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. po-si-da-e-ja; Vol. II, p. 155 |
 | Killen 2024 | Glossary, p. 1014 |
+| Literature | DMic II 155; Killen 2024, 846, 1014 |
 
 <!-- END kaphtor:record -->

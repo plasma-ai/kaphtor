@@ -8,7 +8,7 @@ form: "A-RE-TU-MI"
 reading: "ʾarṣ̂-ummī"
 attestations: ["ZA7a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # A-RE-TU-MI
@@ -46,7 +46,8 @@ ZA 7a: U-JU 5, A-RA-TU 4, A-RE-TU-MI; MI opens line 3, which runs on into the br
 | Ugaritic | ʾarṣ 'earth'; ủm 'mother' (DULAT 67); X-ummī name Anati-umme, RS 14.16:7 (Kinlaw 1967, 24) |
 | Akkadian | erṣetu 'earth'; ummu 'mother' |
 | Greek | Ἄρτεμις (Artemis)—widely agreed pre-Greek; no convincing Greek etymology |
-| Lydian | Artimuś (dat. artimuλ)—u after the m, not in TU's slot; Aramaic (Letoon) ʾrtmwš likewise |
+| Lydian | Artimuś (dat. artimuλ)—u after the m, not in TU's slot |
+| Aramaic | ʾrtmwš (Letoon), w after the m likewise |
 | Linear B | a-te-mi-to (PY Es 650, genitive)—drops pre-consonantal /r/ per standard LB orthography |
 | Etruscan | Artumes (oldest), Artam\[e\]s, Aritimi, gen. Artmsl (Nielsen & Rathje 2009: 261–262)—u before the m, as in TU-MI; Cristofani's cited Aretume unverified |
 

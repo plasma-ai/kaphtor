@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Dāru-ʿAnēt"
 attestations: ["HT98b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:25Z
 ---
 
 # DA-RU-NE-TE
@@ -41,18 +41,17 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 98b .2 DA-RU-NE-TE 1/10, after \]VIN ¾ (GORILA I 161); face a lists TA-NA-TI ¾. DA-RU dāru 'lasting' (#40), as DA-RU-\*329 Dārum and Amorite Šumī-dāru 'my name is lasting' (Buck 2018, 349); -NE-TE ʿAnat (#2771), as Šum-Anati and Abdi-Anati at Ugarit (Kinlaw 1967, 111, 7). Anat is NA-TA in I-NA-TA-I and NA-TI on face a: the lost ʿa- and the e of -NE-TE are unexplained. Rivals: Dūr-ʿAnat 'Wall of Anat', as Ili-dūri 'my god is my wall' (de Boer 2014, 351) and the town Dūr-Addu (MTT I/1, s.v. Dūr-Addu); Egyptian Neith (n.t), as sꜣ-n.t 'son of Neith', wsr-n.t 'Neith is powerful' (Ilin-Tomich 2025, s.v. n.t). One attestation.
+HT 98b .2 DA-RU-NE-TE 1/10, after \]VIN ¾ (GORILA I 161); face a lists TA-NA-TI ¾. DA-RU dāru 'lasting' (#40), as DA-RU-\*329 Dārum and Amorite Šumī-dāru 'my name is lasting' (Buck 2018, 349); -NE-TE ʿAnat (#2771), as Šum-Anati and Abdi-Anati at Ugarit (Kinlaw 1967, 111, 7). Anat is NA-TA in I-NA-TA-I and NA-TI on face a: the lost ʿa- and the e of -NE-TE are unexplained. Rivals: Dūr-ʿAnat 'Wall of Anat', Akk. dūru 'wall, fortress' (CAD D 196), as Ili-dūri 'my god is my wall' (de Boer 2014, 351) and the town Dūr-Addu (MTT I/1, s.v. Dūr-Addu); Egyptian Neith (n.t), as sꜣ-n.t 'son of Neith', wsr-n.t 'Neith is powerful', rdj-n.t, ḥtp-n.t (Ilin-Tomich 2025, s.v. n.t; PNM v6). One attestation.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Amorite | dāru 'generation; lasting' (40); Šumī-dāru 'my name is lasting' (Buck 2018, 349); ʿAnat second in ʿAmmī-ʿAnat, Mut-ʿAnat, ʿAbd-ʿAnat, written ḪA-NA-AT (Gelb 1980, nos. 2132, 4857, 1844); Tuttul ʿabdu-ʿanata (Buck 2018, 320) |
-| Akkadian | dārû 'everlasting' (CAD D 115); dūru 'wall, fortress' (CAD D 196) |
+| Akkadian | dārû 'everlasting' (CAD D 115) |
 | Akkadian (Ugarit) | Šum-Anati, Abdi-Anati (Kinlaw 1967, 111, 7) |
 | Ugaritic | ʿnt 'Anat' (DULAT 167); dr 'circle, assembly; generation' (DULAT 277) |
 | Hebrew | dôr (דּוֹר) 'generation' (HALOT 217) |
-| Egyptian | n.t 'Neith' as the second element of personal names: sꜣ-n.t, wsr-n.t, rdj-n.t, ḥtp-n.t (PNM v6) |
 
 ### Source
 

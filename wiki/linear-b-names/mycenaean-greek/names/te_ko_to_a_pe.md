@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/te_ko_to_a_pe
 title: "te-ko-to-a-pe"
-desc: "Linear B place name at Pylos: Mycenaean Greek compound toponym variant of te-ko-to-na-pe. Mycenaean Greek, Probable."
+desc: "Linear B place name at Pylos: Mycenaean Greek compound toponym variant of te-ko-to-na-pe. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "place-name"]
 kind: "lb_name"
 form: "te-ko-to-a-pe"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-17T17:41:39Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # te-ko-to-a-pe
@@ -29,7 +29,7 @@ updated: 2026-12-17T21:48:24Z
 | Kind | [[wiki/linear-b-names/guide/kinds/places\|Place name]] |
 | Linear B script | `𐀳𐀒𐀵𐀀𐀟` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-k-t-p` |
 | Root or stratum | Greek τέκτων + ἄπης (cf. te-ko-to-na-pe) |

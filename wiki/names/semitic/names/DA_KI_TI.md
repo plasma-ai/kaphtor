@@ -8,7 +8,7 @@ form: "DA-KI-TI"
 reading: "Daqqiti"
 attestations: ["KNZc6"]
 created: 2026-11-14T20:14:15Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # DA-KI-TI
@@ -38,7 +38,7 @@ updated: 2026-12-13T14:34:21Z
 
 KN Zc 6, an inked cup from the sanctuary deposit above the Basement of the Monolithic Pillars: register .2, after QI-TI-RI 'my incense' and A-DI 'unto', written as one unit with PA-KU 'flask' (DA-KI-TI-PA-KU, closed by a divider before NI-JA-NU; GORILA IV 121). Daqqiti, the genitive of Daqqitu, every vowel written: the goddess who receives a ewe after Pidray at Ugarit (KTU 1.39:15–16; Pardee 2000, 976) and stands in the Hittite offering lists as ᵈda-ki-tu₄, A-NA ᵈda-ki-tu₄ 'to Dakitu' (KBo 14.142+ I 25); Pardee takes the name as Semitic (Pardee 2000, 79). Astour vocalises the Ugaritic name daqqatu or diqqatu, 'as its Arabic and Akkadian cognates' (Astour 1966, 283–84): DA-KI-TI writes the first, JA-DI-KI-TU the second. On the paired cup KN Zc 7 the scribe names the vessel, the offering and A-ZU-RA Athirat; on this cup, the offering, the goddess and the flask.
 
-DA- beside the DI- of JA-DI-KI-TU is the dialect alternation of TA-NA-TI beside TI-NI-TA. Younger reads A-DI-DA-KI-TI-PA-KU as a muddled A-DI-KI-TE (Younger, Linear A Texts, Other Texts: Knossos). Cf. SKO Zc 2 \]DE-KI-TI\[ (Skoteino cave, a painted vessel), broken on both sides. Rival: daqqati 'fine (powder)', incense ground fine, Hebrew qəṭōret … daqqâ (Lev 16:12), which needs KI for qa and a feminine beside the masculine QI-TI-RI. One attestation. See JA-DI-KI-TU; cf. TI-NI-TA and TA-NA-TI.
+DA- beside the DI- of JA-DI-KI-TU is the dialect alternation of TA-NA-TI beside TI-NI-TA. Younger reads A-DI-DA-KI-TI-PA-KU as a muddled A-DI-KI-TE (Younger, Linear A Texts, Other Texts: Knossos). Cf. SKO Zc 2 \]DE-KI-TI\[ (Skoteino cave, a painted vessel), broken on both sides. Rival: daqqati 'fine (powder)', incense ground fine, Hebrew qəṭōret sammîm daqqâ (דַּקָּה) 'finely ground sweet incense' (Lev 16:12) and hādēq 'very fine', of the sanctuary incense (Exod 30:36), which needs KI for qa and a feminine beside the masculine QI-TI-RI. One attestation. See JA-DI-KI-TU; cf. TI-NI-TA and TA-NA-TI.
 
 ## As a name
 
@@ -51,7 +51,6 @@ KN Zc 6, an inked cup: QI-TI-RI · A-DI DA-KI-TI-PA-KU · NI-JA-NU, 'My incense,
 | Ugaritic | dqt, the goddess Daqqitu: a ewe after Pidray (KTU 1.39:15–16), in the god list (KTU 1.102:8), offerings in the Hurrian rites (KTU 1.132:7) (Pardee 2000, 976); pronounced daqqatu or diqqatu (Astour 1966, 283–84); 'the Little One' (DULAT 276) |
 | Hittite | ᵈda-ki-tu₄, ᵈda-ki-tum; A-NA ᵈda-ki-tu₄ 'to Dakitu', in offering lists (KBo 14.142+ I 25) |
 | Eblaite | du-gu-um duqq 'powder' (GlOS 1, 143) |
-| Hebrew | daq, f. daqqâ (דַּקָּה) 'fine, crushed': qəṭōret sammîm daqqâ 'finely ground sweet incense' (Lev 16:12); hādēq 'very fine', of the sanctuary incense (Exod 30:36), rival |
 
 ## Attestations
 

@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "Kidata"
 attestations: ["HT40"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:28Z
 ---
 
 # KI-DA-TA
@@ -40,15 +40,7 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-HT 40: NU-DU-\*331 · TE · GRA 207 / KI-DA-TA · GRA 134 / KU-RO; KI-DA-TA holds the slot of NU-DU-\*331, a party, with its own GRA entry. HT 27a .4 KI-DA-\[, broken after DA, where the editors of GORILA prefer KI-DA-TẸ\[ (GORILA I 49), is a damaged second witness. Rival: kaddat 'jar' (Ug. kd, a jar and a measure for liquids, ca. 22 l, DULAT 424), which does not account for KI as ka or fit a grain entry.
-
-### Cognates
-
-| Language | Comparison |
-|---|---|
-| Ugaritic | kd "jar, jug" (ubiquitous in admin texts) |
-| Hebrew | כַּד (kad) "jar, pitcher" (Gen 24:14, 1 Kgs 17:12) |
-| Akkadian | kaddu "lid, cover" |
+HT 40: NU-DU-\*331 · TE · GRA 207 / KI-DA-TA · GRA 134 / KU-RO; KI-DA-TA holds the slot of NU-DU-\*331, a party, with its own GRA entry. HT 27a .4 KI-DA-\[, broken after DA, where the editors of GORILA prefer KI-DA-TẸ\[ (GORILA I 49), is a damaged second witness. Rival: kaddat 'jar' (Ug. kd, a jar and a measure for liquids, ca. 22 l, DULAT 424; Heb. kad (כַּד) 'jar, pitcher', Gen 24:14, 1 Kgs 17:12; Akk. kaddu 'lid, cover'), which does not account for KI as ka or fit a grain entry.
 
 ### Source
 

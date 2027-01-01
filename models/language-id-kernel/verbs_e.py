@@ -1,15 +1,8 @@
-"""Kernel E: Verbal-Frame Forward Model (Prefix + Suffix Edge Distribution on >=4-Sign Words).
+"""Test E. Predict a final sign in known languages or replay the Linear A edge comparison.
 
-Trains a Witten-Bell edge-frame model P_L(pre_1, pre_2, suf_1, suf_2) on equal budgets of
-forward-spelled >=4-sign words (using OSHB HV* finite verbs for Hebrew, plus sister Semitic
-corpora vs. Greek, Anatolian, Hurrian, and Latin).
-
-Calibration Gate:
-  Held-out dev-split >=4-sign finite Hebrew verbs vs. dev-split Greek/Hittite/Hurrian/Latin.
-
-Target (requires SIGNATURE.txt):
-  All undamaged >=4-sign words on non-administrative Linear A supports (Za, Zb, Zc, Zf, Zg)
-  under strict Linear B sign values, tested against 1,000 consonant-series grid permutations.
+--context displays the saved control results. Give both external source directories to
+refit the models. Context controls never read Linear A forms. The original command
+retains its broad Hebrew verb class and its original five comparison arms.
 
 Attribution: di Mino
 """
@@ -19,6 +12,7 @@ import argparse
 import collections
 import json
 import math
+import os
 import random
 import sys
 import time
@@ -32,7 +26,6 @@ import c_render as r    # noqa: E402
 import c_texts as ct    # noqa: E402
 import lid              # noqa: E402
 
-import os
 SIGNATURE = HERE / "SIGNATURE.txt"
 CORPUS_PATH = Path(
     os.environ.get("KAPHTOR_CORPUS_JSON", str(HERE.parents[1] / "data/linear-a/corpus.json"))
@@ -93,7 +86,7 @@ class EdgeFrameModel:
 
 
 def hebrew_verb_docs(conv: str, tables: r.Tables, signs: set) -> list[tuple[str, list[Word]]]:
-    """OSHB finite verbs only (morphology starting with HV), grouped by chapter."""
+    """Historical HV* selection, including participles and infinitives. See verbal_sources_e for finite forms."""
     docs: dict[str, list] = collections.OrderedDict()
     for row in ct._rows(ct.OSHB):
         morph = str(row.get("morphology") or "")
@@ -115,7 +108,7 @@ def load_linear_a_votive_long(corpus_path: Path = CORPUS_PATH) -> list[Word]:
         if not any(tag in doc_id for tag in ("Za", "Zb", "Zc", "Zf", "Zg")):
             continue
         for tok in rec.get("transliteratedWords") or []:
-            if not isinstance(tok, str) or any(ch in tok for ch in "[]?*+0123456789/\· "):
+            if not isinstance(tok, str) or any(ch in tok for ch in "[]?*+0123456789/\\· "):
                 continue
             w = a.keys(tok, sign_table)
             if len(w) >= 4 and lid.valid(w, valid_signs) and w not in seen:
@@ -124,11 +117,42 @@ def load_linear_a_votive_long(corpus_path: Path = CORPUS_PATH) -> list[Word]:
     return out
 
 
+def context_report(ingest: Path | None, latin_dir: Path | None) -> dict:
+    """Read the shipped aggregate, or rerun the controls directly from local inputs."""
+    if ingest is None and latin_dir is None:
+        return json.loads((HERE / "runs" / "verbal-context-e.json").read_text(encoding="utf-8"))
+    if ingest is None or latin_dir is None:
+        raise ValueError("Supply both --ingest and --latin-dir to refit E.")
+    from verbal_sources_e import paths
+
+    inputs = paths(ingest, latin_dir)
+    missing = [p.name for p in inputs.values() if not p.is_file()]
+    if missing:
+        raise ValueError("Missing E control files: " + ", ".join(missing))
+    from verbal_context_e import run
+
+    return run(inputs)
+
+
 def main() -> int:
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--context", action="store_true", help="Show the saved known-language controls, or refit with both input directories.")
+    ap.add_argument("--ingest", type=Path, help="Directory containing hebrew/derived and quran")
+    ap.add_argument("--latin-dir", type=Path, help="Directory containing the LatInfLexi forms and cells CSVs")
     ap.add_argument("--n-perm", type=int, default=1000)
     ap.add_argument("--conv", choices=("plene", "omission"), default="plene")
     args = ap.parse_args()
+    if args.context:
+        try:
+            result = context_report(args.ingest, args.latin_dir)
+        except (ImportError, ValueError) as exc:
+            ap.error(str(exc))
+        print(json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True, allow_nan=False))
+        return 0
+    if args.ingest is not None or args.latin_dir is not None:
+        ap.error("Use --context with the external input directories.")
+    if args.n_perm < 1:
+        ap.error("--n-perm must be positive")
     if not SIGNATURE.is_file():
         print("REFUSED: SIGNATURE.txt missing.", file=sys.stderr)
         return 2
@@ -160,16 +184,24 @@ def main() -> int:
         for arm, ws in train_sets.items()
     }
 
-    # Calibration check on dev sets (100 random >=4-sign words per language)
+    if not budget or not all(dev_sets.values()):
+        print("REFUSED: empty training or calibration arm.", file=sys.stderr)
+        return 2
+
+    # Calibration check on dev sets (up to 80 random >=4-sign words per language)
     print(f"=== Kernel E Calibration (budget={budget} >=4-sign types/arm, {args.conv}) ===")
     cal_ok = True
     for arm, dws in dev_sets.items():
         sample = random.Random(f"cal:{arm}").sample(dws, min(80, len(dws)))
         fits = {m: round(mod.bits_per_word(sample), 3) for m, mod in models.items()}
         win = min(fits, key=fits.get)
-        if win != arm:
+        if win != arm or sum(v == fits[win] for v in fits.values()) != 1:
             cal_ok = False
         print(f"  dev {arm:14s} -> winner={win:14s} | fits={fits}")
+
+    if not cal_ok:
+        print("REFUSED: Test E calibration failed.", file=sys.stderr)
+        return 2
 
     # Target: Linear A non-administrative >=4-sign words + consonant-grid permutation
     la_long = load_linear_a_votive_long()

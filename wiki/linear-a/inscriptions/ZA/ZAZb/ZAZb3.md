@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["A-RE-PI-RE-NA", "A-SA-MU-NE", "A-SE", "A-TA-I-*301-DE-KA", "DI-DI-KA-SE", "TI-TI-KU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T00:14:59Z
 ---
 
 # ZAZb3
@@ -30,7 +30,8 @@ updated: 2026-10-24T16:17:50Z
 | Findspot | Storeroom of the villa, Epano Zakros |
 | Support | Clay vessel |
 | Period | LMIB |
-| Scribe |  |
+| Scribe | [[wiki/linear-a/by_scribe\|ZA Scribe 1]] |
+| Scribe source | Godart and Sacconi 2025, 51–52 |
 | Edition | GORILA 4 |
 | Series | ZAZb |
 | Images | © École Française d'Athènes |

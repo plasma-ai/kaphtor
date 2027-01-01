@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/aegean/names/tu_qa_ni_ja_so
 title: "tu-qa-ni-ja-so"
-desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -σσος name/toponym. Aegean, Candidate."
+desc: "Linear B male personal name at Knossos: Knossos name in -so, no Semitic source found. Aegean, Candidate."
 tags: ["linear-b-names", "aegean", "personal-name", "place-name"]
 kind: "lb_name"
 form: "tu-qa-ni-ja-so"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # tu-qa-ni-ja-so
@@ -22,7 +22,7 @@ updated: 2026-12-17T21:48:24Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Knossian Pre-Greek -σσος name/toponym** · Knossos name / toponym (KN Db 1279.B, Np(2) 5721) · `𐀶𐀣𐀛𐀊𐀰`
+**Knossos name in -so, no Semitic source found** · Knossos name / toponym (KN Db 1279.B, Np(2) 5721) · `𐀶𐀣𐀛𐀊𐀰`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,7 @@ updated: 2026-12-17T21:48:24Z
 | Greek certainty | Unhedged Greek |
 | Greek candidates | πανέαι |
 | Consonantal skeleton | `t-q-n-y-s` |
-| Root or stratum | Pre-Greek / Minoan -σσος formation tu-qa-ni-ja-so |
+| Root or stratum | tu-qa-ni-ja- + -so, unexplained |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 

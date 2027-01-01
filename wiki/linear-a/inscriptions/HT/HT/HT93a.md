@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*406-VS", "A-SE", "DA-RI-DA", "DE-JU-KU", "DI-RI-NA", "GRA+PA", "I", "KA", "KI-DI-NI", "PA₃-NI-NA", "QA-QA-RU", "SA-RA₂", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T15:10:59Z
 ---
 
 # HT93a
@@ -31,6 +31,8 @@ updated: 2026-12-08T00:04:16Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 5]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 85: 5 HT |
+| Scribe agreed by | Montecchi 2019, 68; Raison and Pope 1971, in Packard 1974, 66 |
 | Scribe in GORILA V | 5 HT |
 | Edition | GORILA 1 |
 | Series | HT |
@@ -81,7 +83,7 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> Our builder (PA₃-NI-NA) · grain PA₃ · RE+SE 12. Households (DI-RI-NA) · DA+RE+SE 43½. Kidinni 5 J H. Physician (A-SE) · ration: parīsu (GRA+PA) 26¾. The queen's establishment 20. Qaqqaru · ration: parīsu (GRA+PA) 5. Men-I 6. Dalqu 1½. O-TI-\[…\] 3. Dardaʿ cup (\*406-VS) 2, \*343 2. Our builder (PA₃-NI-NA) · \[…\]PA-SE-JA 20. Men 10 F\[…\] \[…\]KA 4.
+> Our builder (PA₃-NI-NA) · grain PA₃ · RE+SE 12. Households (DI-RI-NA) · DA+RE+SE 43½. Kidinni 5 J H. Physician (A-SE) · ration: parīsu (GRA+PA) 26¾. The queen's establishment 20. Qaqqaru · ration: parīsu (GRA+PA) 5. Men-I 6. Dalqu 1½. O-TI-\[…\] 3. Dārīta cup (\*406-VS) 2, \*343 2. Our builder (PA₃-NI-NA) · \[…\]PA-SE-JA 20. Men 10 F\[…\] \[…\]KA 4.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -98,7 +100,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/Q/QA_QA_RU\|QA-QA-RU]] | Qaqqaru | personal name, 'Ground'; recipient of I GRA+PA | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/D/DE_JU_KU\|DE-JU-KU]] | Dalqu | personal name, 'burning, kindled' | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/O/O_TI_q_broken_end\|O-TI-&#91;?&#93;]] |  | unread |  | unread |
-| [[wiki/linear-a/words/D/DA_RI_DA\|DA-RI-DA]] | Dardaʿ | personal name | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/D/DA_RI_DA\|DA-RI-DA]] | Dārīta | personal name (f.), 'Lasting' | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star406_VS\|\*406-VS]] | kās | cup, drinking vessel (\*406VAS without KE) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/P/PA3_NI_NA\|PA₃-NI-NA]] | banīna | our builder | PROBABLE | PROBABLE (lexicon) |
 | \]PA-SE-JA |  | unread |  |  |

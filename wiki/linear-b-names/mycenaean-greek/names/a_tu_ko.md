@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_tu_ko
 title: "a-tu-ko"
-desc: "Linear B male personal name at Pylos, Knossos (Unhedged Greek: Ατοχος, τόχη). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos, Knossos: Atukhos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-tu-ko"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-tu-ko
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ατοχος, τόχη) · `𐀀𐀶𐀒`.
+**Atukhos** · Man's name, 'luckless' · `𐀀𐀶𐀒`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Ατοχος, τόχη) · `𐀀𐀶𐀒`.
 | Gender | Male |
 | Linear B script | `𐀀𐀶𐀒` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ατοχος, τόχη |
 | Consonantal skeleton | `t-k` |
+| Root or stratum | Greek ἀ- 'without' + τύχη 'luck' |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]], [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+An armourer of the king and smiths at Pylos (PY En 609, Jn 658, Jn 725), and a shepherd at Knossos (KN Dg 1102). Killen has the reading with 'perhaps'.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 937 |
 | Nakassis 2013 | #111, p. 217, certain |
 | Ventris & Chadwick 1956 | p. 97, IV.1 Names ending in -o (compounds) |
+| Literature | DMic I 121; Killen 2024, 937; Nakassis 2013, 217 |
 
 <!-- END kaphtor:record -->

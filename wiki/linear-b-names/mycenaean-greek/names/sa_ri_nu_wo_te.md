@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/sa_ri_nu_wo_te
 title: "sa-ri-nu-wo-te"
-desc: "Linear B place name at Pylos (Unhedged Greek: Σελινούς, Σαβλῆδον). Mycenaean Greek."
+desc: "Linear B place name at Pylos: Salinwontei, cf. Σελινοῦς. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "place-name"]
 kind: "lb_name"
 form: "sa-ri-nu-wo-te"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # sa-ri-nu-wo-te
@@ -22,18 +22,23 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Unhedged Greek: Σελινούς, Σαβλῆδον, τει, ροντ) · `𐀭𐀪𐀝𐀺𐀳`.
+**Salinwontei, cf. Σελινοῦς** · Place, 'rich in celery' · `𐀭𐀪𐀝𐀺𐀳`
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/linear-b-names/guide/kinds/places\|Place name]] |
 | Linear B script | `𐀭𐀪𐀝𐀺𐀳` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Σελινούς, Σαβλῆδον, τει, ροντ, Σελινοῦς |
 | Consonantal skeleton | `s-r-n-w-t` |
+| Root or stratum | Greek σέλινον 'celery' + -went- 'rich in', dative-locative |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+A place in the kingdom of Pylos (PY An 424, Mn 456). Selinous is a stream of Triphylia. Killen queries the match, as the first vowel is a.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. sa-ri-nu-wo-te; Vol. II, p. 283 |
 | Killen 2024 | Glossary, p. 1030 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 283; Killen 2024, 1030 |
 
 <!-- END kaphtor:record -->

@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/D
 desc: "Words whose first sign begins with D."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-29T14:25:51Z
+updated: 2027-01-02T15:11:13Z
 ---
 
 # wiki/linear-a/words/D
@@ -21,7 +21,7 @@ updated: 2026-12-29T14:25:51Z
 
 [[wiki/linear-a/words/D/DA_I|DA_I]]: dayu: good, sufficient—commodity quality designation on oil/fat allocation tablets. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/D/DA_I_PI_TA|DA_I_PI_TA]]: Ṭayyibat: Good (f.) (personal name). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/D/DA_I_PI_TA|DA_I_PI_TA]]: Ṭayyibat: Good (f.) (personal name). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/D/DA_JU_TE|DA_JU_TE]]: dalut: writing tablet, the scribe naming it in the heading. Lexicon, CANDIDATE (tier 2).
 
@@ -61,7 +61,7 @@ updated: 2026-12-29T14:25:51Z
 
 [[wiki/linear-a/words/D/DA_RE_KU_broken_end|DA_RE_KU_broken_end]]: Unread (edge overlap): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/D/DA_RI_DA|DA_RI_DA]]: Dardaʿ: personal name, 'thistle' (Hebrew Dardaʿ). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/D/DA_RI_DA|DA_RI_DA]]: Dārīta: personal name (f.), 'Lasting'. Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/D/DA_RO_PA|DA_RO_PA]]: Unread (unread): no role; 1 occurrence(s).
 

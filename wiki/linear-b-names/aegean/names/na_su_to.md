@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T19:33:56Z
 ---
 
 # na-su-to
@@ -44,12 +44,13 @@ Threefold Mycenae -to name anchored by Knossian base match na-su-wo (Bk 799 v.5)
 ## Rival readings
 
 - Rival: Greek \*Νασωτος / \*Νασυτος (weak; Georgiev via DMic I:465)
+- Rival: Nazūtum, a Kassite name with an Akkadian ending (Balkan 1954, 74), with s for its z
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Aegean | na-su-wo | candidate | KN Bk 799 v. 5, DAMOS 732. MY Au 102.2, 657.8, 660.1, DAMOS 5562, 5565, 5567. DMic I 465. Killen 2024 pp. 464–465, 992. Jiménez Delgado 2024 p. 441 | di Mino (corpus evaluation), on the Aegean stem; cf. Jiménez Delgado 2024 p. 441 | KN Bk 799 v. 5 lists the uninterpreted anthroponym na-su-wo on a roster headed by Minoan da-i-pi-ta, matching the opening na-su- of Mycenae na-su-to (three Au records by Hands 52 and 62). Both forms lack a convincing Greek etymology and point to a recurring Aegean base na-su- taking -to and -wo. |
+| Linear B | na-su-wo | candidate | KN Bk 799 v. 5, DAMOS 732. MY Au 102.2, 657.8, 660.1, DAMOS 5562, 5565, 5567. DMic I 465. Killen 2024 pp. 464–465, 992. Jiménez Delgado 2024 p. 441 | di Mino (corpus evaluation), on the Aegean stem; cf. Jiménez Delgado 2024 p. 441 | KN Bk 799 v. 5 lists the uninterpreted anthroponym na-su-wo on a roster headed by Minoan da-i-pi-ta, matching the opening na-su- of Mycenae na-su-to (three Au records by Hands 52 and 62). Both forms lack a convincing Greek etymology and point to a recurring Aegean base na-su- taking -to and -wo. |
 | Aegean | ra-su-to | control | KN As(1) 604.2, Cg 979, Da 1189, Dn 1200.2, DAMOS 552, 896, 1095, 1106. MY Au 102.2, DAMOS 5562. DMic II 225–226. Jiménez Delgado 2024 pp. 434, 441 | di Mino (corpus evaluation) | Despite rhyming in -su-to, Knossian ra-su-to is a frequent Cretan -ntʰo- toponym (\*Lasunthos, modern Lasithi, confirmed by Hellenistic Λασύνθιοι). Mycenae na-su-to has initial n- and designates a man, showing no demonstrable link to the Cretan district. |
 | Greek | \*Νασωτος / \*Νασυτος | weak | MY Au 102.2, DAMOS 5562. DMic I 465 n. 1 (citing Georgiev, Suppl. I s.v. na-su-to) | Georgiev, Suppl. I s.v. na-su-to, via DMic I 465 n. 1 | Georgiev proposed \*Νασωτος or \*Νασυτος (comparing Greek Νήσιχος, Νήσιος from νῆσος 'island', and Latin Naso). Early Greek onomastics attests neither -υτος nor -ωτος on νᾶσος; both DMic I (465) and Killen (2024, 992) leave na-su-to uninterpreted. |
 

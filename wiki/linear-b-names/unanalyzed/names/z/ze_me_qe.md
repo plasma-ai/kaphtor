@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # ze-me-qe
@@ -38,7 +38,7 @@ Male personal name (No Greek etymology).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek context | ru-si-qe / zo-ta-qe | candidate | KN L 588 + 644 + 5777 + fr. lines 1–2, DAMOS 538. CoMIK I 218. DMic II 456 n. 1 citing Killen, Cambridge Coll. 54 and Risch, Tractata Myc. 290. Killen 2024, 1054 | Killen via DMic | KN L 588.1–.2 lists i-ku-tu-re , ru-si-qe, a-pa-i-ti-jo , ze-me-qe\[, and a-qo-ta ... zo-ta-qe in pairs joined by enclitic -qe (-kʷe 'and'). Segmenting off -qe isolates a two-syllable base ze-me, with the right-hand break after -qe leaving Risch's query on full completeness open. |
-| Ugaritic / Eblaite | šỉm / zi-ma | weak | KN L 588.1, DAMOS 538. KTU 4.181:7, DULAT 785 s.v. šỉm. ARET 03 0347 r?.1,1', EbDA ebda-pn-008387 (zi-ma) | di Mino | After removing enclitic -qe, two open syllables ze-me resemble Ugaritic personal name šỉm (etymology uncertain, DULAT 785) and third-millennium Eblaite zi-ma. Mycenaean z- writes a palatalized stop or affricate rather than a plain sibilant, and neither parallel matches the e-e vocalism or bridges the chronological gap. |
+| Ugaritic / Eblaite | šỉm / zi-ma | weak | KN L 588.1, DAMOS 538. KTU 4.181:7, DULAT 785 s.v. šỉm. ARET 03 0347 r?.1,1', EbDA ebda-pn-008387 (zi-ma) | di Mino | After removing enclitic -qe, two open syllables ze-me resemble Ugaritic personal name šỉm (etymology uncertain, DULAT 785) and third-millennium Eblaite zi-ma. Mycenaean z- writes a palatalized stop or affricate rather than a plain sibilant, and neither parallel has the vowels e-e. |
 
 ## Attestations (DAMOS)
 

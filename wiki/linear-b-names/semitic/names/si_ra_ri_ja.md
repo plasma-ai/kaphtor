@@ -1,0 +1,71 @@
+---
+name: wiki/linear-b-names/semitic/names/si_ra_ri_ja
+title: "si-ra-ri-ja"
+desc: "Linear B ethnonym at Knossos: The place si-ra-ro, Semitic Ṣilalu, + Greek -iā. Semitic, Speculative."
+tags: ["linear-b-names", "semitic", "ethnonym"]
+kind: "lb_name"
+form: "si-ra-ri-ja"
+language_affiliation: "semitic"
+confidence_tier: "SPECULATIVE"
+greek_certainty: "none"
+substantive: true
+sites: ["KN"]
+created: 2027-01-01T04:52:10Z
+updated: 2027-01-01T19:33:56Z
+---
+
+# si-ra-ri-ja
+
+[[wiki/linear-b-names/semitic/names/_index|..]]
+
+***
+
+<!-- BEGIN kaphtor:record -->
+
+**The place si-ra-ro, Semitic Ṣilalu, + Greek -iā** · Of si-ra-ro (feminine textile ethnic on KN Lc(2) 512.B)
+
+| Field | Value |
+|---|---|
+| Kind | [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
+| Language layer | [[wiki/linear-b-names/semitic/_index\|Semitic]] |
+| Standing | Speculative |
+| Greek certainty | No Greek etymology |
+| Consonantal skeleton | `s-r-r-y` |
+| Root or stratum | Semitic ẓ-l-l 'shade' + Greek ethnic suffix -iā |
+
+## Note
+
+The feminine ethnic of si-ra-ro, a place in western Crete (DMic II 296; DMic Supl. 2020, 337–338; Killen 2024, 1031). The ending is Greek, and the base is the place name.
+
+## Rival readings
+
+- Rival: the same ethnic on a Cretan place name of unknown origin.
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B | si-ra-ro | candidate | KN C 902.4 and Co 907.1, DAMOS 833 and 838. KN Lc(2) 512.B, DAMOS 468. DMic II 296. DMic Supl. 2020 pp. 337–338. Killen 2024 p. 1031 | DMic and Killen on the western Cretan place name | Standard Greek feminine ethnic in -iā formed from the western Cretan toponym si-ra-ro, attested in livestock and ko-re-te lists on C 902.4 and Co 907.1. Wool and cloth allocations on Lc(2) 512.B mirror the textile-group pattern of other Knossos ethnics in -i-ja. |
+| Mycenaean Greek | si-ra-\]ṛị-jo | held | TI Z 29, DAMOS 5849. DMic II 296. Killen 2024 p. 1031 | DMic on the restored stirrup-jar ethnic | Stirrup jar TI Z 29 preserves si-ra-\]ṛị-jo wa-na-ḳạ\[-te-ro, supplying a masculine counterpart to si-ra-ri-ja if the restoration holds. Damage across the first two syllables keeps this witness provisional. |
+
+## Attestations (DAMOS)
+
+| Field | Value |
+|---|---|
+| Occurrences | 1 (1 DAMOS/PTT3 verified) |
+| Sites | Knossos (1) |
+| Tablet series | Lc(2) |
+| Administrative domains | textile |
+| Scribal hands | H113 / H115 |
+| Tablets | KN Lc(2) 512+$fr.\[+\]7438+$frr.2 |
+
+The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
+
+## Authorities
+
+| Work | Citation |
+|---|---|
+| Killen 2024 | Glossary, p. 1032 |
+| Literature | DMic II:296; DMic Supl. 2020:337-338; Killen 2024:1031 |
+
+<!-- END kaphtor:record -->

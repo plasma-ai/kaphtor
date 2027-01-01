@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "tumtiṣa-se"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:22Z
 ---
 
 # TU-MI-TI-ZA-SE
@@ -47,7 +47,7 @@ ZA 14 .3–4 TU-MI-TI-ZA-SE 45\[ \], the largest share on a list of names, wheat
 
 | Language | Comparison |
 |---|---|
-| Ugaritic | tmtḫṣ n. m. 'fight' (&lt; m-ḫ-ṣ); tmtt n. f. 'group of men, team, crew', rival (DULAT 859) |
+| Ugaritic | tmtḫṣ n. m. 'fight' (&lt; m-ḫ-ṣ; DULAT 859) |
 | Akkadian | mitḫuṣu 'fight, combat, clash of weapons', ana mitḫuṣi 'for battle' (KBo 1 1:41) (CAD M/2 138) |
 | Eblaite | ma-ḫa-zi /maḫāḍi/ 'to strike' (VE 531a; Krebernik 1983, 20) |
 

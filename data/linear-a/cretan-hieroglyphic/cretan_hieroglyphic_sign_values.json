@@ -96,7 +96,11 @@
         "CAD M/2 313; DULAT 590–591; HALOT 653; Sanmartín 2024, 57–58",
         "RS 8.303; RS 16.200",
         "di Mino (value, reading)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_041",
+        "period": "[MM II]"
+      }
     },
     "002": {
       "value": "pu",
@@ -122,7 +126,11 @@
             "Linear A PO seldom stands last in a word, where 002 stands in four of its seven tokens, and su-po and ka-po-ta₂ make no Linear A word."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_058",
+        "period": "[MM II]"
+      }
     },
     "003": {
       "value": "mu",
@@ -135,7 +143,11 @@
         "Del Freo 2017, 4–6 (GO Yb 01, MA/V Yb 04)",
         "CAD M/2 313; DULAT 590–591; HALOT 653; Buck 2019, 329",
         "di Mino (corpus evaluation)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_049",
+        "period": "[MM II]"
+      }
     },
     "004": {
       "value": "a",
@@ -151,7 +163,11 @@
         "Ferrara, Montecchi & Valério 2022, n. 27",
         "DULAT 126–127; CAD A/2 462; HALOT 93",
         "di Mino (value, reading)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_049",
+        "period": "[MM II]"
+      }
     },
     "005": {
       "value": "ṯ",
@@ -180,7 +196,11 @@
             "Mirabello prism CHIC_273 α ma-005-ti* as mazati, the personal name mzt of Ugarit (KTU 3.28:6; DULAT 600)."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_309",
+        "period": "MM II"
+      }
     },
     "006": {
       "value": "qa",
@@ -210,7 +230,11 @@
             "Facchetti & Negri (2003, 149) also list *06/nwa (fuori griglia homomorph, after CHIC p. 19)."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_316",
+        "period": "MM II"
+      }
     },
     "007": {
       "value": "mi",
@@ -254,7 +278,11 @@
             "de completes no Linear A word in a 007 group, and the pairs it makes that Linear A attests stand only where CHIC prints 007 in italics (su-de and de-mi in a-su-[007]-mi* on the cone CHIC_070, and mi-de, since CHIC marks that group 0, to be begun at any sign and read either way; ta-de in u*-ta*-[007]-a[ on face dB of the bar CHIC_059) or where the group reads either way (u-de on the prism CHIC_296, su-de on the prism CHIC_308). In the three groups whose start CHIC marks with X, ki-ja-[007]-051 (CHIC_090), ja-[007]-ki (CHIC_098) and ti*-[007]-018 (CHIC_314), de makes no pair Linear A attests, and 036 holds de as an alternate."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_090",
+        "period": "MM II"
+      }
     },
     "008": {
       "value": "i",
@@ -269,7 +297,11 @@
         "CAD I/J, 10–11; DULAT 938; Melchert 1993, 95",
         "CHIC 1996, 297; CMS II.8, 15",
         "Krebernik 1988, 50; Sommerfeld 2021, 575; Kouwenberg 2017, 18; Tropper 2000, 38–39"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_076",
+        "period": "MM II"
+      }
     },
     "009": {
       "value": "i",
@@ -300,7 +332,12 @@
             "Soldani (2013) compares AB 61 (Ferrara, Montecchi & Valério 2022, App. 1). o completes a Linear A word only in two-sign groups beside an unassigned sign, and the corpus test weighs against the value."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_075",
+        "period": "MM II",
+        "earlier_possible": "CHIC_225 (MM IB–II, by style)"
+      }
     },
     "010": {
       "value": "wi",
@@ -337,7 +374,12 @@
             "Ferrara, Montecchi and Valério (2022, Appendix 1) give 010 as ri; on CHIC_043 α the same scribe writes 010 and 023 = ri side by side (CHIC 1996, 94–95)."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_172",
+        "period": "MM II",
+        "earlier_possible": "CHIC_267 (MM IB–II, by style)"
+      }
     },
     "011": {
       "value": "si",
@@ -386,7 +428,12 @@
             "Facchetti & Negri (2003, 149) uncertain m-series mnemonic homomorph (unverified; positional profile diverges from LA MU)."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_072",
+        "period": "MM II",
+        "earlier_possible": "CHIC_225 (MM IB–II, by style)"
+      }
     },
     "012": {
       "value": "u",
@@ -408,7 +455,11 @@
             "Ferrara, Montecchi & Valério (2022, App. 2) compare AB 23, after Ventris and Chadwick (Documents², 33 fig. 6), Soldani (2013) and Younger. mu completes no Linear A word in the 012 groups, and Linear A MU ends a word half the time, where 012 opens four of its five words."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_080",
+        "period": "MM II"
+      }
     },
     "013": {
       "value": "ra",
@@ -423,7 +474,11 @@
         "HALOT 1216; DNWSI 1068; Lane 1059; CAD L 42",
         "Meissner & Salgarella 2024, Table 7.2; Ferrara, Montecchi & Valério 2021, § 3.2; Shapland 2009, 69",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_076",
+        "period": "MM II"
+      }
     },
     "014": {
       "value": "ḥi",
@@ -436,7 +491,11 @@
         "Pentiuc 2001, 70",
         "DULAT 358; HALOT 327; CAD I/J 110 (donkey)",
         "di Mino (value, logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_245",
+        "period": "MM II (-?)"
+      }
     },
     "015": {
       "value": "u",
@@ -449,7 +508,11 @@
         "Ferrara, Montecchi & Valério 2021, § 3.2 and Fig. 5",
         "Wb 1, 326.2",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_079",
+        "period": "MM II"
+      }
     },
     "016": {
       "value": "ki",
@@ -470,7 +533,11 @@
             "Facchetti & Negri (2003, 149) uncertain m-series mnemonic homomorph."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_082",
+        "period": "MM II"
+      }
     },
     "017": {
       "value": "ḫu",
@@ -503,14 +570,19 @@
             "Facchetti & Negri (2003, 149) also list *17/au (fuori griglia homomorph)."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_128",
+        "period": "MM II",
+        "earlier_possible": "CHIC_234 (MM IB–II, by style, sign doubtful)"
+      }
     },
     "018": {
       "value": "ka",
       "tier": "SPECULATIVE",
       "pictograph": "canid or feline head with protruding tongue (CHIC 1996, 392)",
       "evidence": "Read ka, the head gives the first sound of kalbu 'dog', and like the other k-signs it writes q too, as 047 writes qī in pe*-ka-i*-du-je* Peqīdye. It writes mu-pe-ka mupīq- 'provider' on four seals, three times after the cross that opens a face (CHIC_255 α, CHIC_300 γ, PE S (1/3) 02 b) and once on PE S (2/3) 01 a, of p-w-q 'to obtain, provide': Hebrew məpîqîm 'providing' (Ps 144:13; HALOT 920). On face δ of the Malia gold prism CHIC_306 it writes da-ka-ti daqqati 'ewe', as da-ka-ta₂ on the Knossos medallion CHIC_032 b, Ugaritic dqt 'sacrificial ewe' (DULAT 276). On CHIC_301 γ it writes ka-na, the name Qanay, and on CHIC_314 γ ti-mi-ka, a name of t-m-k 'to grasp, hold' (HALOT 1751–1752), and on η and θ ka-qa, the name Kakka. The Malia prism CHIC_271 α has u-ki-je-ka u-qiyeka 'he protects you', of w-q-y (Lane 3059); the Knossos nodule CHIC_142, its three signs set in a ring, ṯ-di-ka ṣidqa 'justice, legitimacy' (DULAT 768; HALOT 1004–1005); and the broken Knossos bar CHIC_055 α ]da-ka-na[ dagān 'grain' (DULAT 265). On CHIC_296 α it opens ka-mi-u kāmiyu 'captor', of k-m-y 'to bind, capture' (CAD K 128–130). On the Chamaizi vase CHIC_324 it closes da-ri-na-ka ḏā-rīḥ-nakaʾa(t) 'that of the scent of ladanum', Hebrew nəkōʾt (HALOT 697), where the head has the bared teeth and protruding tongue that no other animal sign shows together (Ferrara, Montecchi and Valério 2021). CHIC prints 018 as doubtful on CHIC_314 η2, and Jasink and Weingarten (2024, 86) take that head for another sign, 014 or 017.",
-      "logogram": "DOG: the head stands alone, marked by a stiktogram, on three stamp seals, CMS VIII 103, CMS VI 127 and TUOS06/104 from Petras, and alone on the Knossos sealings CMS II.8, 37 and 38, the second with a stiktogram (Ferrara and Weingarten 2022, 118 nn. 6, 9). Jasink and Weingarten (2024, 92 n. 53) call CMS II.8, 38 'a dog-head with protruding tongue, the Hieroglyph CH 018'. Read kalbu 'dog': Akkadian kalbu (CAD K 68), Ugaritic klb (DULAT 433), Hebrew keleb (HALOT 476). 018 descends to Linear A *336, counted 2 on KH 14 (Ferrara, Montecchi and Valério 2022, Appendix 1). Rival: qašʿ 'hyena', Arabic qašʿ 'male hyena' (BK 2 742).",
+      "logogram": "DOG: the head stands alone, marked by a stiktogram, on three stamp seals, CMS VIII 103, CMS VI 127 and TUOS06/104 from Petras, and alone on the Knossos sealings CMS II.8, 37 and 38, the second with a stiktogram (Ferrara and Weingarten 2022, 118 nn. 6, 9). Jasink and Weingarten (2024, 92 n. 53) call CMS II.8, 38 'a dog-head with protruding tongue, the Hieroglyph CH 018'. The earliest heads of dogs on Cretan seals are MM IIB, in Yule's class of dogs and/or wolves (1980, 129). Read kalbu 'dog': Akkadian kalbu (CAD K 68), Ugaritic klb (DULAT 433), Hebrew keleb (HALOT 476). 018 descends to Linear A *336, counted 2 on KH 14 (Ferrara, Montecchi and Valério 2022, Appendix 1). Rival: qašʿ 'hyena', Arabic qašʿ 'male hyena' (BK 2 742).",
       "rivals": [
         {
           "value": "qe",
@@ -524,11 +596,16 @@
         "CHIC 1996, 87 (#032), 107 (#055), 195 (#142), 255 (#255), 263 (#271), 281 (#300), 284–285 (#306), 392 (sign 018)",
         "Krzyszkowska 2017, MoDIA 21, 149–151 (PE S (2/3) 01, PE S (1/3) 02)",
         "Ferrara & Weingarten 2022, 118 nn. 6, 9",
+        "Yule 1980, 129 (dogs' heads on seals)",
         "Jasink & Weingarten 2024, 86, 92 n. 53, in Civitillo, Ferrara & Meissner (eds.)",
         "Ferrara, Montecchi & Valério 2022, Appendix 1 (018 → A 336), Appendix 2 (077 → AB 78)",
         "CAD K 68; DULAT 265, 276, 433, 768; HALOT 476, 955, 1004–1005; Lane 3059; BK 2 742",
         "di Mino (corpus evaluation)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "PE_S_1_3_002",
+        "period": "MM II"
+      }
     },
     "019": {
       "value": "sa",
@@ -542,21 +619,26 @@
         "Facchetti & Negri 2003, 149, 151; Facchetti 2008, 279 Fig. 5",
         "Ferrara 2018, §§13, 49",
         "Kazimirski I, 1142; Sanmartín 2024, 199; HALOT 759; DNWSI 792; CHIC 1996, 392–393 (support)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_202",
+        "period": "MM IA",
+        "range": "EM III–MM IA"
+      }
     },
     "020": {
       "value": "pi",
       "tier": "SPECULATIVE",
       "pictograph": "bee",
-      "evidence": "The corpus test ranks it first against the full syllabary, on clay and on the whole corpus, with clean positional alignment to Linear A PI. On the plates, Brice (1989, 6 Fig. 2) joins CH 020, Evans's bee with a spotted abdomen (Scripta Minoa I no. 86e, misprinted 'P 85', which is Evans's spider), through I-PI-NA-MA on the Iouktas table IO Za 2d.1 to Linear A AB 39 pi, the sign Karetsou, Godart and Olivier (1985, 120) give as AB 39 = L 56; the AB 13 of Ferrara, Montecchi and Valério (2022, App. 2) is me, L 84. Egyptian bj.t 'bee, honey' opens with the same labial, as PD 34 = pi does. me pairs better with 020's neighbours over all Linear A tokens only because 11 of the 13 RA-ME pairs come from (J)A-SA-SA-RA-ME, which 009-077-013-020 meets twice (CHIC_003, CHIC_139); of the six distinct pairs 020 makes with valued signs, pi gives four found in Linear A (pi-ka, pi-ru, pi-ki, si-pi) and me two (ra-me, me-ki). Held at SPECULATIVE on ten occurrences, five of them beside firmly valued signs, with 020-016-041 weak under pi. Nosch and Ulanowska (2021, 98) note that CMS III 239 pairs a lone CH 020 with a loom-weight motif that is not a sign. Rival: Facchetti and Negri (2003, 149) list *20/du as a mnemonic homomorph.",
-      "logogram": "BEE: Egyptian bj.t 'bee' and 'honey' (Wb 1, 434.1–12), written with the bee sign, which also stands in the royal title nswt-bj.tj 'king of Upper and Lower Egypt', as in Sinuhe; pi writes bi too. Coptic ebit 'honey dealer' has i after the b (Peust 1999, 175). Evans compares the royal title (1909, 212–213). Valério traces the Cretan bee to Egyptian button seals of about 2200–2118 BC (2024, 43–44); Ferrara, Montecchi and Valério had derived it from the insect itself (2021, 22). No Semitic word for the bee begins with p or b. On the prism CHIC_262 a bee stands alone before mu-ṯ 'boy', in CHIC's braces, as possible decoration. In its groups the sign writes its syllable.",
+      "evidence": "The corpus test ranks it first against the full syllabary, on clay and on the whole corpus, with clean positional alignment to Linear A PI. No published comparison of forms supports it: Ferrara, Montecchi and Valério (2022, App. 2) compare AB 13 me. Brice (1989, 6 and Fig. 2) joins what he calls 'the \"bee\" sign' to Linear A L 56, AB 39 pi, but his P 85 is Evans's spider, no. 85, drawn from above, and not the bee, no. 86, seen from the side (Evans 1909, 212). Egyptian bj.t 'bee, honey' opens with the same labial, as PD 34 = pi does. me pairs better with 020's neighbours over all Linear A tokens only because 11 of the 13 RA-ME pairs come from (J)A-SA-SA-RA-ME, which 009-077-013-020 meets twice (CHIC_003, CHIC_139); of the six distinct pairs 020 makes with valued signs, pi gives four found in Linear A (pi-ka, pi-ru, pi-ki, si-pi) and me two (ra-me, me-ki). Held at SPECULATIVE on ten occurrences, five of them beside firmly valued signs, with 020-016-041 weak under pi. Nosch and Ulanowska (2021, 98) note that CMS III 239 pairs a lone CH 020 with a loom-weight motif that is not a sign. Rival: Facchetti and Negri (2003, 149) list *20/du as a mnemonic homomorph.",
+      "logogram": "BEE: Egyptian bj.t 'bee' and 'honey' (Wb 1, 434.1–12), written with the bee sign, which also stands in the royal title nswt-bj.tj 'king of Upper and Lower Egypt', as in Sinuhe; pi writes bi too. Coptic ebit 'honey dealer' has i after the b (Peust 1999, 175). Evans compares the royal title (1909, 212–213). Valério traces the Cretan bee to Egyptian button seals of about 2200–2118 BC (2024, 43–44); Ferrara, Montecchi and Valério had derived it from the insect itself (2021, 22). No Semitic word for the bee begins with p or b. On the prism CHIC_262 a bee stands alone before mu-ṯ 'boy', in CHIC's braces, as possible decoration. The gold pendant from Chrysolakkos at Malia, of Middle Minoan date, has two insects about a granulated ball: honeybees with pollen for Kitchell, drawn as the hieroglyph is (1981, 10–14), mammoth wasps for Nelson, Mavrofridis and Anagnostopoulos (2021). Bees or wasps are also on an ivory ring, tentatively of EM II–MM IA, and two Phaistos sealings of MM IIB (Yule 1980, 134). The Linear B tablets of Knossos record honey for all the gods, the Lady of the Labyrinth and Eleuthia (KN Gg 702, 705). In its groups the sign writes its syllable.",
       "sources": [
         "Ferrara, Montecchi & Valério 2022 Appendices 1–2",
         "di Mino (corpus evaluation, logogram)",
         "Wb 1, 434.1–12; Peust 1999, 175; Evans 1909, 212–213; Valério in Civitillo, Ferrara & Meissner 2024, 43–44; Ferrara, Montecchi & Valério 2021, BASOR 386, postprint 22 (bee)",
+        "Kitchell 1981, 10–14; Nelson, Mavrofridis & Anagnostopoulos 2021; Yule 1980, 134; KN Gg 702, 705 (bees in gold, on seals, honey)",
         "Phaistos Disc PD 34 BEE = pi (Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 3; superseding rejected CH 021 in Table 7.1)",
-        "Brice 1989, 6 Fig. 2 (Evans 86e bee [misprinted 'P 85'] → IO Za 2d.1 → L 56 = AB 39 pi)",
-        "Karetsou, Godart & Olivier 1985, Kadmos 24, 120 (IO Za 2d.1 AB 39 = L 56 pi)",
+        "Brice 1989, 6 and Fig. 2 (P 85, Evans's spider, with L 56 = AB 39 pi)",
         "Facchetti & Negri 2003, 149 (*20/du rival)"
       ],
       "rejected": [
@@ -564,7 +646,7 @@
           "value": "me",
           "evidence": [
             "Ferrara, Montecchi & Valério (2022, App. 2) compare AB 13, a new proposal. me completes a whole Linear A word only where both neighbours are unassigned (CHIC_303); Linear A ME ends a word two times in three, where 020 opens as many words as it ends, and the corpus test weighs against the value.",
-            "AB 13, me, is L 84, and the sign Karetsou, Godart and Olivier (1985, 120) set on IO Za 2d.1 is L 56, AB 39 pi. me leads among the Linear A pairs only through (J)A-SA-SA-RA-ME, the source of 11 of the 13 RA-ME pairs, and it gives two of the six distinct pairs 020 makes with valued signs, where pi gives four."
+            "me leads among the Linear A pairs only through (J)A-SA-SA-RA-ME, the source of 11 of the 13 RA-ME pairs, and it gives two of the six distinct pairs 020 makes with valued signs, where pi gives four."
           ]
         },
         {
@@ -581,7 +663,11 @@
             "Facchetti & Negri (2003, 149) mnemonic homomorph; 056 holds du."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_082",
+        "period": "MM II"
+      }
     },
     "021": {
       "value": "pu₂",
@@ -602,7 +688,11 @@
             "Meissner and Salgarella's graphic comparison with Phaistos Disc and Linear A AB 39 (pi; 2024, Table 7.1). Rejected as an active duplicate of CH 020 = pi (bee), which the corpus test ranks first on clay and on the whole corpus: 021 (symmetric triangular-winged moth) coexists synchronically with 020 in both the Knossos clay-bar archive (#050, #059 vs. #039, #052, #063) and Malia Quartier Mu (#149, #197 vs. #090, #107), appears solely in medial position across two word types (031-021-061 4×, 049-021-061 1×; its positions differ from 020's), and is indeterminate on corpus bigrams."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "PE_S_3_4_002",
+        "period": "MM II"
+      }
     },
     "022": {
       "value": "a",
@@ -617,7 +707,11 @@
         "HALOT 83; CAD E 256; DULAT 96 (locust)",
         "Unicode Character Database 18.0: Unikemet, U+131A7 (Egyptian L4); U+14491 (Anatolian *120)",
         "di Mino (value, logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_071",
+        "period": "MM II"
+      }
     },
     "023": {
       "value": "ri",
@@ -628,7 +722,11 @@
       "sources": [
         "extended speculative set Domino & Cross-Media Dossier",
         "CAD R 368; DULAT 735; Evans 1909, 213, no. 88; CHIC 1996, 394 (aromatic plant)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_089",
+        "period": "MM II"
+      }
     },
     "024": {
       "value": "ni",
@@ -642,7 +740,11 @@
         "Evans 1909, 220, no. 103; Meissner & Salgarella 2024, Table 7.2, 151",
         "Negri 2000; Facchetti & Negri 2003, 149–150 (nikule- acrophony)",
         "Del Freo 2023, 70, 76 (KI-TA-NI-TE / ki-ta-ne-to)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_043",
+        "period": "[MM II]"
+      }
     },
     "025": {
       "value": "te",
@@ -669,7 +771,11 @@
             "Linear A *314 ḥa is three wavy strokes, the shape of 071, and *21F ha is an animal's head; neither resembles 025."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_316",
+        "period": "MM II"
+      }
     },
     "026": {
       "value": "se",
@@ -683,7 +789,11 @@
         "CAD Š/3 136–138 (balance)",
         "HALOT 1344–1345; DULAT 787; CAD Š/2 125; Bonechi 2008, 9 (hair)",
         "di Mino (reading, logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_056",
+        "period": "[MM II]"
+      }
     },
     "027": {
       "value": "da",
@@ -705,7 +815,11 @@
           ]
         }
       ],
-      "rejected": []
+      "rejected": [],
+      "first_attestation": {
+        "record": "CHIC_073",
+        "period": "MM II"
+      }
     },
     "028": {
       "value": "u",
@@ -753,7 +867,11 @@
             "Soldani (2013) sets 028 beside AB 09 SE (Ferrara, Montecchi & Valério 2022, Appendix 1). se completes a Linear A word only beside an unread or unassigned sign (CHIC_049, CHIC_296) or the emblem 044 (PE_S_3_4_002); Linear A SE ends more words than it opens, and 028 opens most of its own."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_081",
+        "period": "MM II"
+      }
     },
     "029": {
       "value": "te",
@@ -767,7 +885,11 @@
         "Beekes 2010, 1471; Beekes 2014, 57; Egetmeyer 2010, 197, 305, 410 (τέρχνος)",
         "Evans 1909, 219, no. 101; Meissner & Salgarella 2024, Table 7.2 (tree branch)",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "PE_Hh_016",
+        "period": "MM IIB"
+      }
     },
     "030": {
       "value": "te",
@@ -780,24 +902,32 @@
         "Ferrara, Montecchi & Valério 2021, § 3.3 and Fig. 6",
         "Beekes 2010, 1471 (τέρχνος)",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_083",
+        "period": "MM II"
+      }
     },
     "031": {
       "value": "re",
       "tier": "PROBABLE",
       "pictograph": "knobbed three-pronged stem (Ψ) / flax (Linum usitatissimum; Nosch & Ulanowska 2021)",
       "evidence": "Four independent streams: (1) graphic and syllabotactic pedigree CH 031 -> AB 27 re (CHIC 1996 p. 19; FMV 2022 Appendix 1; Davis 2024 Table 8.2; Younger 2000–2023); (2) with the formulas set aside, the corpus test ranks it first, without 005 and 056 as well, on clay and on seals separately, and on the unseen post-CHIC inscriptions; (3) the commonest detachable word-final suffix (50 of 67 tokens final; 5 of its stems also stand bare), replicating Linear A's -RE back/low-vowel law 6/6 on firm penults (9/10 all valued); (4) dual-use counterpart of *174 (#045 b *174 1; merged in FMV 2021), matching the Aegean lily word preserved in later Greek as λείριον (< *leili-). Priority credit: Facchetti & Negri (2003, 149, 152) and Facchetti (2008, 280 Fig. 6) first isolated the 5-stem -031 suffix paradigm (de-ru/-re, *47-ro/-re, *76-*13/-re, a-sa/-re, ja-*10/-re). Nosch & Ulanowska (2021, 79, 83–85, Fig. 5.3) identify the iconic referent as flax (Linum usitatissimum; 48/49 seals, 68 depictions). Backward-projection caveat: re is DF-T3 in Del Freo (2023).",
-      "logogram": "LILY: an Aegean word, preserved in later Greek as λείριον 'lily'. Beekes marks it Pre-Greek, with a question mark, derives it from an eastern Mediterranean language, and compares Latin lilium, Coptic hrēri, hlēli, Egyptian ḥrr.t and Hittite alil- (2010, 845). The sign stands alone as *174, counted 1, on CHIC_045 b. On CHIC_212 and CHIC_214 lilies are engraved beside the leg of 038-010, where 031 follows in 038-010-031 (Łapińska 2023). Scholars see flax in the drawings (Nosch and Ulanowska 2021, 83–85) or a clump of papyrus (Ferrara, Montecchi and Valério 2021, § 3.3 n. 1).",
+      "logogram": "LILY: an Aegean word, preserved in later Greek as λείριον 'lily'. Beekes marks it Pre-Greek, with a question mark, derives it from an eastern Mediterranean language, and compares Latin lilium, Coptic hrēri, hlēli, Egyptian ḥrr.t and Hittite alil- (2010, 845). The sign stands alone as *174, counted 1, on CHIC_045 b. On CHIC_212 and CHIC_214 lilies are engraved beside the leg of 038-010, where 031 follows in 038-010-031 (Łapińska 2023). Lilies begin on seals of MM IB–II, and on those of the MM II Hieroglyphic Deposit Group they 'appear as fill motifs and/or as hieroglyphs' (Yule 1980, 142). Scholars see flax in the drawings (Nosch and Ulanowska 2021, 83–85) or a clump of papyrus (Ferrara, Montecchi and Valério 2021, § 3.3 n. 1).",
       "sources": [
         "Beekes 2010, 845; Beekes 2014, 68 (λείριον)",
-        "CHIC 1996, 232 (#212, #214), 396–397 (the drawings of 031); Łapińska 2023 (the lily on seals)",
+        "CHIC 1996, 232 (#212, #214), 396–397 (the drawings of 031); Łapińska 2023 and Yule 1980, 142 (the lily on seals)",
         "di Mino (logogram)",
         "CHIC 1996 p. 19; Ferrara, Montecchi & Valério 2021, 2022 Appendix 1",
         "Davis 2024 Table 8.2; Younger (Linear A Texts & SignNotes, 2000–2023)",
         "di Mino (corpus evaluation; the -RE back/low-vowel law)",
         "Facchetti & Negri 2003, 149, 152; Facchetti 2008, 280 Fig. 6 (5-stem -031 suffix paradigm)",
         "Nosch & Ulanowska 2021, 79, 83–85, Fig. 5.3 (flax, Linum usitatissimum)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_309",
+        "period": "MM II"
+      }
     },
     "032": {
       "value": "ṣu",
@@ -821,7 +951,11 @@
             "Its neighbours read against Linear A ZU, zu-su and zu-ra; with three vowels it fits them best of all syllables and better than AB 29 pu₂ of Ferrara, Montecchi & Valério 2022 (di Mino, corpus evaluation)."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_092",
+        "period": "MM II ?"
+      }
     },
     "033": {
       "value": "da",
@@ -846,7 +980,11 @@
             "CHIC takes 033 as a possible variant of AB 79 ZU on IO Za 6, and Younger compares AB 47, which has no value (Ferrara, Montecchi & Valério 2022, Appendix 1). zu completes no Linear A word in any 033 group, and 032 writes ṣu."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "PE_S_1_1_001",
+        "period": "MM II"
+      }
     },
     "034": {
       "value": "su",
@@ -871,7 +1009,11 @@
             "Facchetti & Negri (2003, 149) list *34/ta while explicitly flagging it as uncertain."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_070",
+        "period": "MM II"
+      }
     },
     "035": {
       "value": "su",
@@ -886,7 +1028,11 @@
         "Soldani 2013, 96, 113",
         "HALOT 1453; CAD S 396; CAD A/1 135",
         "di Mino (corpus evaluation)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_105",
+        "period": "MM III"
+      }
     },
     "036": {
       "value": "pe",
@@ -925,7 +1071,12 @@
             "Younger (1996–97, 397) reads 036-092 as SA-RU and 036-092-031 as SA-RA-RA (HT 30.3), by Linear A words; 019 holds sa."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "PE_I_1_3_001",
+        "period": "MM IIA",
+        "earlier_possible": "CHIC_229 (MM IB–II, by style)"
+      }
     },
     "037": {
       "value": "wa",
@@ -950,7 +1101,11 @@
             "Facchetti & Negri (2003, 149) homomorph; 069 holds ke."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_042",
+        "period": "[MM II]"
+      }
     },
     "038": {
       "value": "ja",
@@ -966,7 +1121,12 @@
         "Facchetti & Negri 2003, 149, 152",
         "Nosch & Ulanowska 2021, 81, 92–94, Fig. 5.8 (tentative rigid heddle)",
         "Ferrara 2018, §37"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_072",
+        "period": "MM II",
+        "earlier_possible": "CHIC_251 (EM III–MM IA (-?), by style, sign doubtful)"
+      }
     },
     "039": {
       "value": "di",
@@ -979,17 +1139,21 @@
         "CMS II.5 nos. 242–243; Monnier 2022, 58, Fig. 6; Evans 1909, 200",
         "CHIC 1996, p. 400 (Block VII Edifices)",
         "di Mino (corpus evaluation), with the unseen post-CHIC PE_Ha_003"
-      ]
+      ],
+      "first_attestation": {
+        "record": "PE_Ha_003",
+        "period": "MM IIB"
+      }
     },
     "040": {
       "value": "mi",
       "tier": "SPECULATIVE",
       "pictograph": "ship",
       "evidence": "Remains strictly SPECULATIVE (T1): the corpus test ranks it first against all the CH values (bigrams a-mi, sa-mi, mi-na, mi-da, mi-ta; re-mi dropped after CH 013 moved to ra, since Linear A has no RA-MI), but it does not hold on the PROBABLE and CANDIDATE values alone. Six of its seven T1 lexicon entries stack two or more speculative signs (SA-RA-MI* is the sole non-circular anchor). Davis (2026, Table 9.2 trio 21, 343) pairs CH 040 with LA AB *86 on boat shape (zero clean word-internal pair hits; LA *86 syllabically unvalued), while mi? remains an alternate for Phaistos Disc PD 25. Rival: Facchetti & Negri (2003, 151) and Facchetti (2008, 279 Fig. 5) moot a combinatorial value close to a/wa (perhaps ha?) from four alternations (042/040-070-038, 042-041/040-049, *28-049-007-042 vs. 042-034-007-040), explicitly labeling it 'caso incertissimo'.",
-      "logogram": "SHIP: Akkadian makurru 'deep-going boat', a loan from Sumerian, Old Akkadian on (CAD M/1 141), with a in its first syllable where the sign writes mi. Egyptian mk 'a boat' (Wb 2, 161.14–15) has no written vowel. The ship stands alone on seals, 'as an ideograph' (Evans 1909, 204), and before the numeral 703 on the Petras medallion PE_He_001, where a second sign may sit on its mast. Linear A *86 is the ship as a logogram.",
+      "logogram": "SHIP: Akkadian makurru 'deep-going boat', a loan from Sumerian, Old Akkadian on (CAD M/1 141), with a in its first syllable where the sign writes mi. Egyptian mk 'a boat' (Wb 2, 161.14–15) has no written vowel. The ship stands alone on seals, 'as an ideograph' (Evans 1909, 204), and before the numeral 703 on the Petras medallion PE_He_001, where a second sign may sit on its mast. Ships are engraved on Cretan seals from EM III–MM IA, most of them in MM IB–II (Yule 1980, 166). Linear A *86 is the ship as a logogram.",
       "sources": [
         "CHIC 1996 p. 17 ('ship'); Davis 2026, Table 9.2 trio 21, p. 343 (AB86)",
-        "CAD M/1 141; Wb 2, 161.14–15; Evans 1909, 203–204; Tsipopoulou & Hallager 1996 (PE He 001)",
+        "CAD M/1 141; Wb 2, 161.14–15; Evans 1909, 203–204; Tsipopoulou & Hallager 1996 (PE He 001); Yule 1980, 166",
         "di Mino (corpus evaluation)",
         "Facchetti & Negri 2003, 151; Facchetti 2008, 279 Fig. 5 (a/wa/ha? combinatorial rival)"
       ],
@@ -1000,7 +1164,11 @@
             "Facchetti & Negri (2003, 151) / Facchetti (2008, 279 Fig. 5) combinatorial proposal from 4 alternations, explicitly called 'caso incertissimo'."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_070",
+        "period": "MM II"
+      }
     },
     "041": {
       "value": "nu",
@@ -1038,14 +1206,18 @@
             "As frequent as 041, but se stands in no frame with na and completes no Linear A word in the 041 groups."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_082",
+        "period": "MM II"
+      }
     },
     "042": {
       "value": "a",
       "tier": "PROBABLE",
       "pictograph": "double-axe / labrys",
-      "evidence": "Ferrara's correspondence of the sign's form (2022), the corpus test (holding with each of its four parts removed in turn) and its place in the Archanes formula. On #065 b, 042 *161 Θ initiates the unbroken three-script chain CH 042 *161 → LA OLE+A → LB OLE+A (12×). Priority credits: Buchholz (1967, 1981) first linked 042 / AB 08 to Greek ἄορ (aor) ahead of Meissner & Salgarella (2024); Facchetti & Negri (2003, 149–150) and Facchetti (2008, 279 Fig. 5) established *42 = a from its place at the head of 39 of its 49 words, as a vowel stands, and from its likeness to AB 08. Ferrara (2018, §13, §38, Fig. 7) raised a determinative or logogram from the sign's rotation by 90° and its bracketing on seals, which the corpus test speaks against.",
-      "logogram": "AXE: a-sa-na-i ʾaṣanay 'axe', on the prism CHIC_222; Greek ἀξίνη 'axe', in Hesychius δίστομος πέλεκυς 'two-edged axe' (Beekes 2010, 111); Akkadian ḫaṣṣinnu 'axe' (CAD Ḫ 133). As *175 the axe is counted 1 on the Knossos tablet CHIC_068. Standing alone it is also the emblem of the Goddess, before the divider and the name Kiya on the Lastros prism CHIC_305, and in a square of its own on the Knossos seal KN S (4/4) 01, whose four signs can also be syllables. Two of her titles begin with this syllable, a-ja, alone on a face of CHIC_276 and CHIC_310, and Linear A A-ZU-RA Athira. An emblem that writes a deity's name and also a syllable has a parallel in the Anatolian stag, CERVUS for Runtiya and rú. The single axe 043 never stands alone.",
+      "evidence": "Ferrara's correspondence of the sign's form (2022), the corpus test (holding with each of its four parts removed in turn) and its place in the Archanes formula. 042 stands before *161 on #065 b; an a with oil recurs in Linear A OLE+A (HT 2) and Linear B OLE+A. Priority credits: Buchholz (1967, 1981) first linked 042 / AB 08 to Greek ἄορ (aor) ahead of Meissner & Salgarella (2024); Facchetti & Negri (2003, 149–150) and Facchetti (2008, 279 Fig. 5) established *42 = a from its place at the head of 39 of its 49 words, as a vowel stands, and from its likeness to AB 08. Ferrara (2018, §13, §38, Fig. 7) raised a determinative or logogram from the sign's rotation by 90° and its bracketing on seals, which the corpus test speaks against.",
+      "logogram": "AXE: a-sa-na-i ʾaṣanay 'axe', on the prism CHIC_222; Greek ἀξίνη 'axe', in Hesychius δίστομος πέλεκυς 'two-edged axe' (Beekes 2010, 111); Akkadian ḫaṣṣinnu 'axe' (CAD Ḫ 133). As *175 the axe is counted 1 on the Knossos tablet CHIC_068. The earliest double axes on Cretan seals, EM III–MM IA, 'appear at this time as a sign of the Archanes script' (Yule 1980, 167). Standing alone it is also the emblem of the Goddess, before the divider and the name Kiya on the Lastros prism CHIC_305, and in a square of its own on the Knossos seal KN S (4/4) 01, whose four signs can also be syllables. Two of her titles begin with this syllable, a-ja, alone on a face of CHIC_276 and CHIC_310, and Linear A A-ZU-RA Athira. An emblem that writes a deity's name and also a syllable has a parallel in the Anatolian stag, CERVUS for Runtiya and rú. The single axe 043 never stands alone.",
       "sources": [
         "CAD Ḫ 133; Beekes 2010, 111 (axe words)",
         "Kanta, Palaima & Perna 2022 (KN S (4/4) 01)",
@@ -1053,8 +1225,14 @@
         "di Mino (corpus evaluation)",
         "Buchholz 1967, 1981 (042 / AB 08 = aor priority)",
         "Facchetti & Negri 2003, 149–150; Facchetti 2008, 279 Fig. 5",
-        "Ferrara 2018, §§13, 38, Fig. 7 (determinative hypothesis)"
-      ]
+        "Ferrara 2018, §§13, 38, Fig. 7 (determinative hypothesis)",
+        "Yule 1980, 167 (the double axe on seals)"
+      ],
+      "first_attestation": {
+        "record": "CHIC_202",
+        "period": "MM IA",
+        "range": "EM III–MM IA"
+      }
     },
     "043": {
       "value": "qa",
@@ -1104,7 +1282,11 @@
             "to completes no Linear A word in a 043 group. TO-NA, from [043]-na* on the medallions CHIC_039 and CHIC_042, occurs in none, and ja-[043]-ta* on the prism CHIC_256, a group CHIC marks 0, to be begun at any sign and read either way, and [043]-i* on the prism CHIC_265, whose direction is uncertain, meet JA-TO, TO-JA and TO-I or I-TO only inside longer words (JA-TO-JA, ZA 4a; A-SI-DA-TO-I, ARKH 2; PA-I-TO, HT 97a). The other pairs to makes on CHIC_256, TO-TA and TA-TO, stand in no Linear A word."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_039",
+        "period": "[MM II]"
+      }
     },
     "044": {
       "value": "mu",
@@ -1142,7 +1324,12 @@
             "Younger (Web SignNotes, cited Waal 2023, 189 n. 20: inverted AB 70); the corpus test speaks against the value."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_074",
+        "period": "MM II",
+        "earlier_possible": "CHIC_231 (MM IB–II, by style)"
+      }
     },
     "045": {
       "value": "sa",
@@ -1167,7 +1354,11 @@
           ]
         }
       ],
-      "evidence": "Read sa, the saw gives the first sound of šaššāru 'saw' (CAD Š/2, 174). It writes ša in ki-sa-du kišādu 'neck; necklace' on the Petras prism PE S (3/4) 002 and in a-sa-te ʾaššat 'wife' on the Knossos nodule CHIC_023 γ, and -ša 'her' in ṣi-ṣu-na-ri-sa 'rosettes of her retainers' on the Knossos bar CHIC_058 d. It writes ša in the names Šašana, in na-ta₂-sa-sa-na 'Šašana gave' (CHIC_298 β), and Šūšān- 'Lily', su-sa-a-ne, in a ring (CHIC_125 a). A logogram used for its first syllable, it repeats the sa of 019, as 051 repeats the pa of 072 and 018 the ka of 047. ze is rejected. Weingarten (2025, 311–325, in Alberti, Dionisio & Jasink eds.) traces CH 045, a saw, through Linear A AB 74 to Linear B *235, the wool-plucking comb of Melena (1987), as on the Khania and Hagia Triada nodules of Group II that join A 301 and AB 74; Del Freo (2023, 68 n. 17) notes that AB 74 is only a logogram in Linear A. Nosch and Ulanowska (2021, 87–88) set the comb motif of the seals (CHIC_160, CHIC_223 γ) apart from the signs. In Linear A, AB 74 (ZE) stands alone all 47 times it occurs, on 40 Hagia Triada and 6 Khania nodules and once after SA-PO on the tablet HT 16, and never inside a word. CH 045 stands inside a word all five times it occurs: between two signs on three faces, last in 078-032-070-023-045 on face d of the bar CHIC_058, whose 078-032- opens 078-032-034 on face b, and in the ring 042-052-034-045 0 on CHIC_125 a, which has no first or last sign. CHIC prints 023-045 in italics, as doubtful, on CHIC_058 d, and 045 again in X 042-045-029 on CHIC_023 γ: two of its four CHIC faces. The *159bis on face δ of the nodule CHIC_023, also printed as doubtful, is barley, HORD, not Linear B *159 TELA. The wool comb that Melena and Weingarten trace from Linear A to Linear B thus does not account for 045's use as a syllable."
+      "evidence": "Read sa, the saw gives the first sound of šaššāru 'saw' (CAD Š/2, 174). It writes ša in ki-sa-du kišādu 'neck; necklace' on the Petras prism PE S (3/4) 002 and in a-sa-te ʾaššat 'wife' on the Knossos nodule CHIC_023 γ, and -ša 'her' in ṣi-ṣu-na-ri-sa 'rosettes of her retainers' on the Knossos bar CHIC_058 d. It writes ša in the names Šašana, in na-ta₂-sa-sa-na 'Šašana gave' (CHIC_298 β), and Šūšān- 'Lily', su-sa-a-ne, in a ring (CHIC_125 a). A logogram used for its first syllable, it repeats the sa of 019, as 051 repeats the pa of 072 and 018 the ka of 047. ze is rejected. Weingarten (2025, 311–325, in Alberti, Dionisio & Jasink eds.) traces CH 045, a saw, through Linear A AB 74 to Linear B *235, the wool-plucking comb of Melena (1987), as on the Khania and Hagia Triada nodules of Group II that join A 301 and AB 74; Del Freo (2023, 68 n. 17) notes that AB 74 is only a logogram in Linear A. Nosch and Ulanowska (2021, 87–88) set the comb motif of the seals (CHIC_160, CHIC_223 γ) apart from the signs. In Linear A, AB 74 (ZE) stands alone all 47 times it occurs, on 40 Hagia Triada and 6 Khania nodules and once after SA-PO on the tablet HT 16, and never inside a word. CH 045 stands inside a word all five times it occurs: between two signs on three faces, last in 078-032-070-023-045 on face d of the bar CHIC_058, whose 078-032- opens 078-032-034 on face b, and in the ring 042-052-034-045 0 on CHIC_125 a, which has no first or last sign. CHIC prints 023-045 in italics, as doubtful, on CHIC_058 d, and 045 again in X 042-045-029 on CHIC_023 γ: two of its four CHIC faces. The *159bis on face δ of the nodule CHIC_023, also printed as doubtful, is the crocus flower (Meissner and Salgarella 2024, 154), not Linear B *159 TELA. The wool comb that Melena and Weingarten trace from Linear A to Linear B thus does not account for 045's use as a syllable.",
+      "first_attestation": {
+        "record": "PE_S_3_4_002",
+        "period": "MM II"
+      }
     },
     "046": {
       "value": "na",
@@ -1203,7 +1394,11 @@
             "Soldani (2013, 89) reads jo, through Linear A *301 and Linear B 36. Cretan Hieroglyphic has no o-series."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_255",
+        "period": "MM II (-?)"
+      }
     },
     "047": {
       "value": "ka",
@@ -1215,7 +1410,11 @@
         "Meissner & Salgarella 2024, ch. 7 Table 7.1 (p. 145), in Civitillo, Ferrara & Meissner (eds.)",
         "CAD K 59; CHIC 1996, 406; Evans 1909, 202; Allen 2014, sign list V31 (basket)",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_126",
+        "period": "MM II"
+      }
     },
     "048": {
       "value": "qa",
@@ -1264,7 +1463,12 @@
             "Meissner and Salgarella set AB 20 zo first for 049, then AB 37 ti and A 304, in decreasing order of likelihood (2024, 150; Table 7.2, 152). Linear A ZO stands only as a lone sign, so no CH group with 049 can be set against a Linear A word, and none of the nine words that end in 049 keeps its feminine -t."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_089",
+        "period": "MM II",
+        "earlier_possible": "CHIC_231 (MM IB–II, by style)"
+      }
     },
     "050": {
       "value": "ti",
@@ -1278,7 +1482,12 @@
         "Smith and Pitard 2009 (KTU 1.4 II 3–4)",
         "Pope 1999, 217; CHIC 1996 (#053), 408; Ferrara, Montecchi & Valério 2021 (*176 = 050) (arrow)",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_234",
+        "period": "MM II",
+        "earlier_possible": "CHIC_267 (MM IB–II, by style)"
+      }
     },
     "051": {
       "value": "pa",
@@ -1295,17 +1504,24 @@
         "Krzyszkowska 2017, MoDIA 21, 151 and n. 33 (PE S (2/3) 01)",
         "Pagan 1998 (Ebla ba-ra, ma ba-ru₁₂)",
         "di Mino (corpus evaluation)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_089",
+        "period": "MM II"
+      }
     },
     "052": {
       "value": "ne",
       "tier": "PROBABLE",
       "pictograph": "footed pot with neck, handle and spout (Ferrara, Montecchi and Valério 2021, 24–25)",
       "evidence": "Three independent lines: graphic correspondence with AB 24 (FMV 2021b), Davis's syllabotactic analysis (2024), and di Mino (corpus evaluation, recovered blind). CHIC prints 052 in italics, as doubtful, on two of its twelve CHIC faces, both in 019-095-052 (CHIC_251 α, CHIC_315 H). Facchetti & Negri (2003, 149, 151) place *52/ne in their homomorph grid while suspecting *52 = me on p. 151 to match Linear A (j)a-sa-sa-ra-me (after Grumach 1968; me is corpus-falsified). Brice (1989, 5–6 Fig. 1) traces high ewer P 40 via the Mavro Spelio ring/pin (KN Zf 13/31) to Linear A L 61. Backward-projection caveat: ne is DF-T3 in Del Freo (2023).",
+      "logogram": "LIBATION: *nisk-, from n-s-k 'to pour out'. Hebrew nesek, with suffix niskô, is a 'drink offering, libation' (HALOT 703), and Num 4:7 has qəśôt hannāsek 'the jugs of libation'. Ugaritic has /n-s-k/ 'to pour (out)' (DULAT 635), and a man in a Mari text is called na-ás-qú-um, Amorite nasku 'drink offering' (Buck 2019, 309, 330). In Linear A OLE+NE is neseku, libation oil. Evans saw in the sign a 'spouted vessel, perhaps for libations' (1909, 197, no. 40), and its closest counterparts are silver spouted pots from tombs at Byblos, about 1830–1770 BC, and a clay one from Phaistos (Ferrara, Montecchi and Valério 2021, 25, Fig. 11). Egyptian has a pouring pot, W16, for qbḥw 'libation' (Gardiner 1957, 529), and Akkadian maqqītu 'libation' is once the vessel itself (CAD M/1 253). 052 writes ni in ne-du-ta*-su niditta-šu 'his gift' too. In its groups the sign writes its syllable.",
       "sources": [
         "FMV 2021b",
         "Davis 2024",
-        "di Mino (corpus evaluation)",
+        "di Mino (corpus evaluation; logogram)",
+        "HALOT 703; DULAT 635; Buck 2019, 309, 330; CAD M/1 253; Gardiner 1957, 529",
+        "Evans 1909, 197, no. 40; Ferrara, Montecchi & Valério 2021, 25, Fig. 11",
         "Facchetti & Negri 2003, 149, 151 (*52/ne grid; p. 151 me rival)",
         "Brice 1989, 5–6 Fig. 1 (P 40 Mavro Spelio intermediate bridge)"
       ],
@@ -1316,21 +1532,26 @@
             "Facchetti & Negri (2003, 151) moot *52 = me for Archanes (j)a-sa-sa-ra-me (after Grumach 1968), though their p. 149 grid retains *52/ne; corpus-falsified."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_202",
+        "period": "MM IA",
+        "range": "EM III–MM IA"
+      }
     },
     "053": {
       "value": "se",
       "tier": "SPECULATIVE",
       "pictograph": "one-handled spouted jug",
       "evidence": "042-053 a-se on the Phaistos seal CHIC_151 is Linear A A-SE ʾāsē 'physician' (HT 81, HT 93a, HT 132, ZA Zb 3). 047-053 ka-se, counted 1 on the Knossos bar CHIC_065 a, is the Hurrian name Kase, spelled Qa-si and Qa-si-e at Nuzi (Gelb, Purves and MacRae 1943, 80). Linear A has no such word in si: A-SI is one dotted witness (HT 9b) whose apparatus does not exclude A-RU (GORILA I 19), and KA-SI joins two faces of a nodule that give no reading order (HT Wa 1027).",
-      "logogram": "JUG: *sīr-, a vessel of pottery or metal. The Ebla texts have zi-ru₁₂ 'cooking pot, cauldron' (Sanmartín 2024, 211), and in one the making of a gold zi-ru₁₂, kin₅-ak zi-ru₁₂ ku₃-gi, stands beside a smith (ARET 15 11 r. 2:7–9). In a letter from Gezer sí-ri glosses the word for a copper pot (EA 297:13), and Hebrew sîr is a cooking pot or basin, in later Hebrew also a jar, beside Arabic zīr 'large jug' (HALOT 752). The word begins with si, the alternate value of the sign. The sign is a jug with one handle and a beaked spout: Evans gives the object 'an independent ideographic sense' (1909, 200, no. 47), and Meissner and Salgarella compare the one-handled jug A 412, Linear B *204 (2024, Table 7.2). Egyptian W22 is a beer jug and Anatolian *345 a jug, URCEUS. In its groups the sign writes its syllable. Rival: Akkadian ṣēru 'snake', also a jug, dug.muš in the word lists (CAD Ṣ 150). Rival: Hurrian zizzuḫi 'jug', a vessel for wine (Laroche 1980, 306), glossed 'spouted jar' beside the variant zuzzuḫḫe (Richter 2012, 398); at Ugarit zu-zu-ḫé stands beside Ugaritic ku-ku-pa-n[u], 'a jug' with a query in the edition (Ug 5 130 III 9′).",
+      "logogram": "JUG: *sīr-, a vessel of pottery or metal. The Ebla texts have zi-ru₁₂ 'cooking pot, cauldron' (Sanmartín 2024, 211), and in one the making of a gold zi-ru₁₂, kin₅-ak zi-ru₁₂ ku₃-gi, stands beside a smith (ARET 15 11 r. 2:7–9). In a letter from Gezer sí-ri glosses the word for a copper pot (EA 297:13), and Hebrew sîr is a cooking pot or basin, in later Hebrew also a jar, beside Arabic zīr 'large jug' (HALOT 752). The word begins with si, the alternate value of the sign. The sign is a jug with one handle and a beaked spout: Evans gives the object 'an independent ideographic sense' (1909, 200, no. 47), and Meissner and Salgarella compare the one-handled jug A 412, Linear B *204 (2024, Table 7.2). Egyptian W22 is a beer jug and Anatolian *345 a jug, URCEUS. The pitcher is one of the two commonest vessels on early Cretan seals, where most vessels are of MM IB–II (Yule 1980, 166). In its groups the sign writes its syllable. Rival: Akkadian ṣēru 'snake', also a jug, dug.muš in the word lists (CAD Ṣ 150). Rival: Hurrian zizzuḫi 'jug', a vessel for wine (Laroche 1980, 306), glossed 'spouted jar' beside the variant zuzzuḫḫe (Richter 2012, 398); at Ugarit zu-zu-ḫé stands beside Ugaritic ku-ku-pa-n[u], 'a jug' with a query in the edition (Ug 5 130 III 9′).",
       "sources": [
         "extended speculative set Domino & Cross-Media Dossier",
         "di Mino (corpus evaluation)",
         "Gelb, Purves & MacRae 1943, 80 (Kase)",
         "di Mino (logogram)",
         "Sanmartín 2024, 211 (Sīr A); HALOT 752 (sîr); CAD Ṣ 150 (ṣēru B); Laroche 1980, 306, 310; Richter 2012, 398; Ug 5 130",
-        "Evans 1909, 200, no. 47; Meissner & Salgarella 2024, Table 7.2"
+        "Evans 1909, 200, no. 47; Meissner & Salgarella 2024, Table 7.2; Yule 1980, 166"
       ],
       "alternates": [
         {
@@ -1339,20 +1560,29 @@
             "The name on CHIC_065 fits ka-si as well as ka-se, Qa-si beside Qa-si-e at Nuzi. 011 holds si on Younger's chain (2019, 334), and two signs may share a value, as 013 and 095 share ra."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_128",
+        "period": "MM II"
+      }
     },
     "054": {
       "value": "ma",
       "tier": "CANDIDATE",
       "pictograph": "two-handled jug",
       "evidence": "The corpus word-match test supports ma, stable in the fourteen-sign test and weaker on sign pairs alone. Meissner & Salgarella (2024, Table 7.2) give a two-handled jug, and CHIC p. 410 and FMV 2021 merge the two-handled spotted amphora *160 into 054 (SM 50, distinct from the one-handled jug 053, SM 47). Rival: Meissner & Salgarella (2024, Table 7.2) pair CH 054 with AB 16 qa.",
-      "logogram": "AMPHORA: *mašīḫ-, from mšḫ 'to measure'. Egyptian scribes of the Ramesside age wrote the Semitic loan ma-sa-ḫi 'amphora, a large vessel' for wine and sesame oil (Hoch 1994, 152–153, no. 198), and Akkadian has mašīḫu 'measure, container' (CAD M/1 366). The same jar as a logogram, *160, is counted 170 and 110 on the Knossos bar CHIC_053. Inside its groups 054 writes its syllable. Rival: Luwian *muKa-.",
+      "logogram": "AMPHORA: *mašīḫ-, from mšḫ 'to measure'. Egyptian scribes of the Ramesside age wrote the Semitic loan ma-sa-ḫi 'amphora, a large vessel' for wine and sesame oil (Hoch 1994, 152–153, no. 198), and Akkadian has mašīḫu 'measure, container' (CAD M/1 366). The same jar as a logogram, *160, is counted 170 and 110 on the Knossos bar CHIC_053. With the pitcher, the two-handled neck amphora is the commonest vessel on early Cretan seals (Yule 1980, 166). Inside its groups 054 writes its syllable. Rival: Luwian *muKa-.",
       "sources": [
         "di Mino (corpus evaluation, logogram)",
         "Meissner & Salgarella 2024, Table 7.2; CHIC 1996 p. 410; FMV 2021",
         "CHIC 1996 (#053)",
-        "Hoch 1994, 152–153, no. 198; CAD M/1 366 (amphora)"
-      ]
+        "Hoch 1994, 152–153, no. 198; CAD M/1 366; Yule 1980, 166 (amphora)"
+      ],
+      "first_attestation": {
+        "record": "CHIC_130",
+        "period": "MM II",
+        "earlier_possible": "CHIC_267 (MM IB–II, by style)"
+      }
     },
     "055": {
       "value": "ma",
@@ -1379,7 +1609,11 @@
             "Soldani (2013) sets 055 beside B 68 RO₂ (Ferrara, Montecchi & Valério 2022, Appendix 1), a Linear B sign with no Linear A counterpart."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_077",
+        "period": "MM II"
+      }
     },
     "056": {
       "value": "du",
@@ -1427,7 +1661,11 @@
             "Inverted AB 70 comparison; 073 holds ku in the active CH bridge."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_071",
+        "period": "MM II"
+      }
     },
     "057": {
       "value": "da",
@@ -1464,20 +1702,24 @@
             "Facchetti & Negri (2003, 149, 151–152) homomorphic rival (u-ru-we, u-ta, u-rja); 012 holds u."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_173",
+        "period": "MM II"
+      }
     },
     "058": {
       "value": "tu",
       "tier": "SPECULATIVE",
       "pictograph": "hatched oval / shield or loom-weight",
-      "logogram": "SHIELD: Akkadian tukšu 'shield' (CAD T 460), Old Babylonian tu-uk-šu-um ṣillašu 'his protection is a shield' (OECT 3 59:13), Mari tu-uk-ši-šu-nu 'their shields' (ARM 14 104+:32) and Emar tu-uk-šu (Emar 6 546:14); Arabic turs 'shield' (Lane 302) is another word with the same first sound. Anatolian has a shield sign, SCUTUM (*272), and Egyptian its own word, jkm (Wb 1, 139). The picture may also be a loom-weight. In every group the sign writes its syllable, and it is not found alone.",
+      "logogram": "SHIELD: Akkadian tukšu 'shield' (CAD T 460), Old Babylonian tu-uk-šu-um ṣillašu 'his protection is a shield' (OECT 3 59:13), Mari tu-uk-ši-šu-nu 'their shields' (ARM 14 104+:32) and Emar tu-uk-šu (Emar 6 546:14); Arabic turs 'shield' (Lane 302) is another word with the same first sound. Anatolian has a shield sign, SCUTUM (*272), and Egyptian its own word, jkm (Wb 1, 139). A shield is engraved on a Cretan seal of MM IB–II (Yule 1980, 172). The picture may also be a loom-weight. In every group the sign writes its syllable, and it is not found alone.",
       "evidence": "Soldani sets 058 beside AB 69 TU, and Ferrara, Montecchi and Valério keep the pair, drawing 058 from #053, #123 and #283 β against Linear A TU on PH 2.1, AP Za 2.1, IO Za 2b.1 and KO Za 1b; they give 058 > 69 as a clear case of an outline kept while its inner strokes shrink to one triangular mark or vanish (2022, 84–85). It opens and ends words, as Linear A TU does. 058-002 22 on the Knossos bar CHIC_053 reads tu-pu, tuppūḥ 'apples': Ugaritic tpḥ (DULAT 861–862), Hebrew tappûaḥ 'apple, apple tree' (HALOT 1773–1774), Arabic tuffāḥ, and Egyptian tpḥ, a Semitic loan (Hoch 1994, no. 563). On CHIC_053 ε the pu stands in italics, as doubtful. 056-013-058 on the jasper prism CHIC_283 reads du-ra-tu, the Ugaritic name drt (DULAT 280), and 092-058 on the seal impression CHIC_123 ru-tu, Ugaritic rt (DULAT 737) and Hebrew Rūt (HALOT 1209). No whole Linear A word confirms the value.",
       "sources": [
         "Soldani 2013, in Ferrara, Montecchi & Valério 2022 Appendix 1",
         "Ferrara, Montecchi & Valério 2022, 84–85 and Appendix 2",
         "di Mino (corpus evaluation)",
         "Facchetti & Negri 2003, 149, 151 (*58/bu = pu₂)",
-        "CAD T 460; Lane 302; Wb 1, 139"
+        "CAD T 460; Lane 302; Wb 1, 139; Yule 1980, 172"
       ],
       "alternates": [
         {
@@ -1507,7 +1749,11 @@
             "Facchetti & Negri (2003, 149, 151) also list *58/bu (= AB 29 pu₂, ru-bu ~ ro-bu)."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_053",
+        "period": "[MM II]"
+      }
     },
     "059": {
       "value": "ka",
@@ -1528,7 +1774,11 @@
             "Soldani (2013) sets 059 beside AB 10 U (Ferrara, Montecchi & Valério 2022, Appendix 1). u completes no Linear A word in any 059 group, and 012 writes u. CHIC's comparison with the fraction sign A 704 does not suit a sign that stands inside words: sa-ja-[059] (CHIC_004), [059]-ma-re (CHIC_017), du-[059] (CHIC_242)."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_320",
+        "period": "MM II"
+      }
     },
     "060": {
       "value": "ta",
@@ -1563,7 +1813,11 @@
             "pu gives i-na-pu on CHIC_112, ʿinab- 'grape', beside pe-re 'fruit', but 002 writes pu and the other groups gain no word."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_074",
+        "period": "MM II"
+      }
     },
     "061": {
       "value": "ta₂",
@@ -1585,7 +1839,11 @@
             "Facchetti & Negri (2003, 149, 151–152) / Facchetti (2008, 280 Fig. 6) homomorph; Del Freo (2023, 68 n. 17) excludes AB 75 we from Linear A."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_071",
+        "period": "MM II"
+      }
     },
     "062": {
       "value": "je",
@@ -1637,22 +1895,33 @@
             "qe-pi-[028] on the seal CHIC_303 meets Linear A QE-PI-TA only if 028 were ta, which 049 writes. No other 062 group gives a Linear A word."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_095",
+        "period": "MM II",
+        "earlier_possible": "CHIC_252 (MM IA, sign doubtful)"
+      }
     },
     "063": {
       "value": "me",
       "tier": "SPECULATIVE",
       "pictograph": "spindle with whorl (vertical shaft with central bulge/whorl; Nosch & Ulanowska 2021)",
       "evidence": "Read me, the sign gives the seal legend me*-re mārē 'lord' on CHIC_141, the title Linear A has as MA-RE (HT 55a.1), and me*-ka-ta₂*-re migdal 'tower', counted 40 on the Knossos bar CHIC_052, with the k for g, t for d and r for l of Egyptian mktr (Hoch 1994, no. 224). On the twin Malia bars it writes a-me*-ta* ʾamita 'handmaid', Linear A A-MI-TA (ZA 10b), alone on CHIC_112 d and in da*-ri*-a-me*-ta* 'seed of the handmaid' on CHIC_113 d. On the Knossos bar CHIC_065 it ends pa*-ta*-ḥa*-ti*-ṯ-me* 'Ptah, (son of) Titham'. On CHIC_112 c it writes the name Rāmeya in ti*-na*-ra-me*-ja 'figs, of Rāmeya', with 013 in CHIC's italics. No other CH sign holds me. Three groups have no reading, the broken ]ma*-me* (CHIC_009), na*-me*[ (CHIC_049) and ]ṯ-me* (CHIC_066). 063 does not descend to AB 13 ME: Ferrara, Montecchi and Valério derive AB 13 from 020 and set 063 beside 070 as a possible ancestor of AB 02 (2022, 90 n. 21; Appendix 2). The sign depicts a spindle with whorl, shown on CHIC_141 itself (Nosch & Ulanowska 2021, 79, 89–90, 97, Fig. 5.6 a–c). CHIC keeps 063 apart from 062, and no word is written with both, though both were cut on seals and written by hand on clay, and both at Knossos. Rival: Meissner and Salgarella take 063 for a variant of 062, one spindle sign with its whorl set lower, and derive AB 70 KO from it (2024, 159–160).",
+      "logogram": "SPINDLE: *miġzal-, the tool of ġ-z-l 'to spin'. Arabic miġzal, also muġzal and maġzal, is a 'spindle', the 'thing with which one spins' (Lane 2256), and Syriac has maʿzlā (Payne Smith 1903, 288). At Prov 31:19 the Targum renders Hebrew pelek, the word of 064, as mʿzlʾ. The root is Proto-Semitic: Ugaritic ġzl 'spinner', four of them in KTU 4.358:9 (DULAT 324), with the verb in Syriac, Arabic, Mehri, Soqotri and Jibbali. 063 writes mi in migdal 'tower' and ʾamita 'handmaid' too, and miqtal is a pattern of Arabic tool nouns (Fox 2003, 40). For Nosch and Ulanowska the sign 'seems to be the most exact rendering of a real spindle with whorl' (2021, 99), and on CHIC_141 narrow crescents beside it resemble loops of spun thread. Egyptian has the spindle signs U34 and U35, and Anatolian *305 FUSUS. In its groups the sign writes its syllable.",
       "sources": [
         "CHIC 1996, 105 (#052), 119 (#065), 121 (#066), 162–163 (#112), 164–165 (#113), 195 (#141), 414",
-        "di Mino (corpus evaluation)",
-        "Nosch & Ulanowska 2021, 79, 89–90, 97, Fig. 5.6 a–c (spindle with whorl on CHIC #141)",
+        "di Mino (corpus evaluation; logogram)",
+        "Lane 2256; Payne Smith 1903, 288; DULAT 324; Fox 2003, 40",
+        "Nosch & Ulanowska 2021, 79, 89–90, 97, 99, Fig. 5.6 a–c (spindle with whorl on CHIC #141)",
         "Ferrara, Montecchi & Valério 2022, 90 n. 21, Appendix 2",
         "Hoch 1994, no. 224; DULAT 524; HALOT 543–544",
         "Meissner & Salgarella 2024, ch. 7 Table 7.2 (p. 152), 159–160, in Civitillo, Ferrara & Meissner (eds.)"
       ],
-      "alternates": []
+      "alternates": [],
+      "first_attestation": {
+        "record": "CHIC_009",
+        "period": "[MM II]"
+      }
     },
     "064": {
       "value": "pa",
@@ -1666,7 +1935,11 @@
         "Younger 2000–2021, Notes to Hieroglyphic Signs; Ferrara, Montecchi & Valério 2022, Appendix (064 and AB 01)",
         "HALOT 933; CAD P 371–372; DULAT 661; DNWSI 915",
         "di Mino (value, logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_087",
+        "period": "MM II ?"
+      }
     },
     "065": {
       "value": "ma",
@@ -1681,7 +1954,11 @@
         "DULAT 594; HALOT 573; CAD M/2 147",
         "Meissner & Salgarella 2024, Table 7.2, 152 (beside A 319, a logogram); Younger 2000–2020, in Ferrara, Montecchi & Valério 2022 Appendix 1 (AB 55?)",
         "di Mino (corpus evaluation)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "PE_S_1_3_001",
+        "period": "MM II"
+      }
     },
     "066": {
       "value": "word divider",
@@ -1692,7 +1969,11 @@
         "Ferrara, Montecchi & Valério 2021 (Kadmos 60), § 3.6",
         "CHIC 1996, 113, 285, 414",
         "di Mino (CHIC_059)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_095",
+        "period": "MM II"
+      }
     },
     "067": {
       "value": "i",
@@ -1705,7 +1986,11 @@
         "Ferrara, Montecchi & Valério 2021, § 3.7",
         "Allen 2014, § 2.3 and sign list M17",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_027",
+        "period": "[MM II]"
+      }
     },
     "068": {
       "value": "i",
@@ -1722,7 +2007,12 @@
         "Facchetti & Negri 2003, 152 (ja-*10-*68)",
         "Pagan 1998 (Ebla names); Allen 2014, § 2.3 and sign list M17; Hoch 1994, 13",
         "di Mino (corpus evaluation)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_079",
+        "period": "MM II",
+        "earlier_possible": "CHIC_225 (MM IB–II, by style, sign doubtful)"
+      }
     },
     "069": {
       "value": "ke",
@@ -1745,8 +2035,18 @@
             "Davis's trio of CH 069 with AB *76, Linear B ra₂ (2026, Table 9.2, trio 20, p. 343). None of the three words reads under it.",
             "Facchetti & Negri (2003, 149, 152) list *69/rja (= ra₂, fuori griglia homomorph, in u-rja ~ u-rja-ro)."
           ]
+        },
+        {
+          "value": "ku",
+          "evidence": [
+            "ku-ta₂-na on CHIC_287 is kutānu, a cloth, with u at Mari and in Old Assyrian (CAD K 607–608), and da-ku-na on CHIC_038 is the Linear A name DA-KU-NA (HT 103). 073 holds ku, and in shape 069 is nearer to AB *76 than to AB 81 KU."
+          ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_038",
+        "period": "[MM II]"
+      }
     },
     "070": {
       "value": "na",
@@ -1769,21 +2069,30 @@
             "Facchetti & Negri (2003, 149, 151–152) propose *70 = ro from AB 02 homomorphy and three alternations with 092 = ru (u-ru-we / u-ro-we-*05-sa, ru-bu / ro-bu, *47-ru / *47-ro); Davis (2024, Table 8.2, trio #11) retains AB 02 ro. The corpus test speaks against the value."
           ]
         }
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_071",
+        "period": "MM II",
+        "earlier_possible": "CHIC_199 (MM IB–II, by style)"
+      }
     },
     "071": {
       "value": "ḥa",
       "tier": "SPECULATIVE",
       "pictograph": "three wavy vertical lines",
-      "evidence": "Read ḥa, 071 gives the name Ptah on the Knossos bar CHIC_065, pa-ta-ḥa-ti-ṯ-me Ptaḥ Tiṯam 'Ptah, (son of) Titham', counted 1. Its shape is that of Linear A *314, ḥa, also three wavy strokes (Ferrara, Montecchi and Valério 2022, 107). In its one other group, ja-ḥa, it stands before the word divider 066 (CHIC_059 aB). The sign can also write ha, as one Ebla sign, É, writes both ha and ḥa (Kogan and Krebernik 2021, 720).",
+      "evidence": "Read ḥa, 071 gives the name Ptah on the Knossos bar CHIC_065, pa-ta-ḥa-ti-ṯ-me Ptaḥ Tiṯam 'Ptah, (son of) Titham', counted 1. Three parallel wavy strokes, uncrossed and with no base, are clear on both bars, and the shape is that of Linear A *314, ḥa (Ferrara, Montecchi and Valério 2022, 107). In its one other group, ja-ḥa, it stands before the word divider 066 (CHIC_059 aB). The sign can also write ha, as one Ebla sign, É, writes both ha and ḥa (Kogan and Krebernik 2021, 720).",
       "logogram": "CORDS: *ḥabl- 'rope', Ugaritic ḥbl 'cord, rope, mooring rope' (DULAT 347), Akkadian eblu (CAD E 15). The three wavy lines are cords hanging side by side. Egyptian ḥ is also drawn as a cord, a 'wick of twisted flax' (Gardiner 1957, 525, V28). In both its groups the sign writes its syllable. Rival: SNAKES, Arabic ḥayyat 'a serpent' (Lane 681), Old Aramaic ḥwh (DNWSI 353).",
       "sources": [
         "Ferrara, Montecchi & Valério 2022, 107",
-        "CHIC 1996, 113 (#059), 119 (#065)",
+        "CHIC 1996, 112–113 (#059), 118–119 (#065)",
         "DULAT 347; CAD E 15; Gardiner 1957, 525 (cords)",
         "Lane 681; DNWSI 353 (snakes)",
         "di Mino (value, logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_059",
+        "period": "[MM II]"
+      }
     },
     "072": {
       "value": "pa",
@@ -1793,7 +2102,11 @@
       "sources": [
         "CHIC 1996 p. 416 (EtCret_31-0_1996_422.jpg) + #040 a (p. 92), #059 dA (p. 112), #065 a/d (p. 119)",
         "di Mino (corpus evaluation)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_028",
+        "period": "[MM II]"
+      }
     },
     "073": {
       "value": "ku",
@@ -1809,7 +2122,12 @@
         "Allen 2014, sign list, S21",
         "CHIC 1996, 416 (drawings of 073)",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_069",
+        "period": "[MM II]",
+        "earlier_possible": "CHIC_207 (MM IB–II, by style, sign doubtful)"
+      }
     },
     "074": {
       "value": "number, 20",
@@ -1821,7 +2139,11 @@
         "Ferrara, Montecchi & Valério 2021, § 3.8",
         "Facchetti & Negri 2003, 149",
         "Davis 2026, 25 (Table 1.8)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_053",
+        "period": "[MM II]"
+      }
     },
     "075": {
       "value": "number, 30",
@@ -1831,7 +2153,11 @@
       "sources": [
         "CHIC 1996, 104–105 (#053)",
         "Ferrara, Montecchi & Valério 2021, § 3.8"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_053",
+        "period": "[MM II]"
+      }
     },
     "076": {
       "value": "ze",
@@ -1843,7 +2169,11 @@
         "CHIC 1996, 283 (#304), 285 (#306), 289 (#312), 417 (sign 076)",
         "CAD Z 86, 89, 95; DULAT 278; HALOT 282",
         "di Mino (corpus evaluation)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_304",
+        "period": "MM II (-?)"
+      }
     },
     "077": {
       "value": "ru",
@@ -1854,7 +2184,11 @@
       "sources": [
         "HALOT 1241–1242; DULAT 499; CAD N/2 345–346; CAD L 255; Sanmartín 2024, 16; Hoch 1994, no. 12",
         "Younger (Linear A Texts & SignNotes, 2000–2023); di Mino (corpus evaluation); FMV 2021 (*178 merger)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_095",
+        "period": "MM II"
+      }
     },
     "078": {
       "value": "ṣi",
@@ -1867,7 +2201,11 @@
         "Tsipopoulou & Hallager 2010, 70–71 (PE Hh 016)",
         "HALOT 1023; CAD Ṣ 214; Hoch 1994, no. 595",
         "di Mino (value and logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "PE_Hh_016",
+        "period": "MM IIB"
+      }
     },
     "079": {
       "value": "i",
@@ -1879,7 +2217,11 @@
         "CHIC 1996, 110 (#057), 417",
         "Ferrara, Montecchi & Valério 2021, § 3.9 and Fig. 19",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_057",
+        "period": "[MM II]"
+      }
     },
     "080": {
       "value": "na",
@@ -1893,7 +2235,11 @@
         "Tsipopoulou & Hallager 2010, 72",
         "Wb 2, 216.1",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_092",
+        "period": "MM II ?"
+      }
     },
     "081": {
       "value": "sa",
@@ -1907,7 +2253,11 @@
         "CAD Š/1 335; Buck 2018, 347 (sun)",
         "CAD Š/3 8–9; DULAT 904 (fennel)",
         "di Mino (value, reading, logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_077",
+        "period": "MM II"
+      }
     },
     "082": {
       "value": "nu",
@@ -1921,7 +2271,11 @@
         "CAD N/2 347, 351; CAD U/W 227; DULAT 633; HALOT 723; Sanmartín 2024, 115",
         "Rueff 2026, ch. 2, types 4 and 4 bis",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_080",
+        "period": "MM II"
+      }
     },
     "083": {
       "value": "nu",
@@ -1934,7 +2288,11 @@
         "Ferrara, Montecchi & Valério 2021, 22–24; 2022, 108",
         "Rueff 2026, ch. 2, types 3 bis and 4 bis",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_078",
+        "period": "MM II"
+      }
     },
     "084": {
       "value": "sa",
@@ -1948,7 +2306,11 @@
         "Nosch & Ulanowska 2021",
         "DULAT 788–789",
         "di Mino (value, reading)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_089",
+        "period": "MM II"
+      }
     },
     "085": {
       "value": "wa",
@@ -1962,7 +2324,11 @@
         "CAD A/2 495–496 (atmanu, watmanu)",
         "di Mino (corpus evaluation)",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_041",
+        "period": "[MM II]"
+      }
     },
     "086": {
       "value": "i",
@@ -1975,7 +2341,12 @@
         "Ferrara, Montecchi & Valério 2021, § 3.7",
         "Tsipopoulou & Hallager 2010, 70–71, 84, 241",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "PE_Hh_016",
+        "period": "MM IIB",
+        "earlier_possible": "IO_S_2_2_001 (MM IB–II)"
+      }
     },
     "087": {
       "value": "na",
@@ -1988,7 +2359,11 @@
         "Ferrara, Montecchi & Valério 2021, § 3.10",
         "Wb 2, 216.1",
         "di Mino (logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_319",
+        "period": "MM II ?"
+      }
     },
     "088": {
       "value": "ju",
@@ -2001,34 +2376,49 @@
         "di Mino (reading)"
       ],
       "alternates": [],
-      "rejected": []
+      "rejected": [],
+      "first_attestation": {
+        "record": "CHIC_049",
+        "period": "[MM II]"
+      }
     },
     "089": {
       "value": "da",
       "tier": "SPECULATIVE",
       "pictograph": "curved blade crossed by a straight stroke",
       "evidence": "Read da, it gives da-mu, dāmu 'blood', before the wine logogram *156 and the number 441 on the Knossos medallion CHIC_047, whose other face has se-se-ru 'red'. The Hebrew poets call red wine the blood of grapes (Gen 49:11; Deut 32:14), and Ugaritic dm ʿṣm is the juice of vines (KTU 1.4 IV 38; DULAT 270). 027, 033 and 057 write da too. In its one other use, on the Knossos bar CHIC_065, it stands alone before one of two calves for dabḥ 'sacrifice', Ugaritic dbḥ, in syllables da-ab-ḫu (DULAT 259–260), as sa marks the sacrificial animals on KN C 394 (Hiller 2011, 176).",
-      "logogram": "KNIFE: Egyptian dm.t 'knife', from dm 'to be sharp' (Wb 5, 448–451). The Egyptian spelling leaves its vowels unwritten; Coptic has ⲧⲱⲙ for the root. In da-mu the sign writes its syllable. Before the calf the picture suits the word too, as Mesopotamian scribes wrote 'slaughterer, butcher' with the knife sign, LÚ.GÍR.LÁ (CAD Ṭ 6).",
+      "logogram": "KNIFE: Egyptian dm.t 'knife', from dm 'to be sharp' (Wb 5, 448–451). The Egyptian spelling leaves its vowels unwritten; Coptic has ⲧⲱⲙ for the root. The knife is also a motif on a Cretan seal of MM IB–II (Yule 1980, 172). In da-mu the sign writes its syllable. Before the calf the picture suits the word too, as Mesopotamian scribes wrote 'slaughterer, butcher' with the knife sign, LÚ.GÍR.LÁ (CAD Ṭ 6).",
       "sources": [
         "CHIC 1996, 96–97 (#047), 118–119 (#065)",
         "Wb 5, 448–451 (dm, dm.t)",
         "DULAT 259–260, 270; HALOT 224–225; CAD Ṭ 6",
         "Hiller 2011, 176 (KN C 394)",
+        "Yule 1980, 172 (the knife on a seal)",
         "di Mino (reading, logogram)"
       ],
       "alternates": [],
-      "rejected": []
+      "rejected": [],
+      "first_attestation": {
+        "record": "CHIC_047",
+        "period": "[MM II]"
+      }
     },
     "090": {
       "value": "ri",
       "tier": "SPECULATIVE",
       "pictograph": "long slanting stroke through a burst of five short strokes",
+      "logogram": "AROMATIC PLANT: Akkadian riqqu 'aromatic plant' (CAD R 368), as for 023, of which 090 is a form. The short strokes stand loose around the long one, as the petals do in the 023 of the Knossos medallion CHIC_039 and beside the bud of 096 on the Malia label CHIC_087. Riqqu covers aromatic plants in general. In its one group the sign writes its syllable.",
       "evidence": "A form of 023, the flowering sprig, as 096 is. It occurs once, second in ku-ri kūru 'crucible, kiln, brazier' on the Malia bar CHIC_113, at the end of a crowded line. The 023 of the Knossos medallion CHIC_039 is a like burst of loose strokes. On face d of the same bar 023 has its usual shape, a flower on a wavy stem, and in 090 the long stroke runs through the burst. Chapouthier (1930, no. 18) describes an eight-branched star; the CHIC drawing has six strokes. No Linear A match is published.",
       "sources": [
         "CHIC 1996, 164–165 (#113), 394 (023), 419 (090)",
         "Ferrara, Montecchi & Valério 2022, Appendix",
-        "di Mino (value, reading)"
-      ]
+        "CAD R 368 (riqqu)",
+        "di Mino (value, reading, logogram)"
+      ],
+      "first_attestation": {
+        "record": "CHIC_113",
+        "period": "MM III"
+      }
     },
     "091": {
       "value": "unassigned",
@@ -2046,7 +2436,7 @@
       "tier": "SPECULATIVE",
       "pictograph": "lyre?",
       "evidence": "Evans 1921, Documents², Davis 1964, CHIC, Perna 2016 and Younger 2000–2020 set 092 beside AB 26 ru, and Soldani 2013 adds A 361 (Ferrara, Montecchi & Valério 2022, Appendix 1, 100). Ferrara, Montecchi and Valério (2022, 84–85) derive LA 26 from 092 by their tendency e, dots at the edges of strokes discarded; Davis keeps the pair as trio 12 (2024, Table 8.2, 169; 2026, Table 9.2, 343). Meissner and Salgarella find in 092 'exactly the shape of the lyre' and call ru 'very plausibly acrophonic' (2024, Table 7.2, 153; 160 n. 89). No Cretan text has a lyre word in ru-; the lyre of CHIC_294 is ka-na*-ru*, Semitic kinnār. In the corpus its positional profile fits ru; •-su-du-ru-• on the worn Palaikastro prism CHIC_289, damaged at both ends and read leftward by Younger as Seal 484 (2019, 334), may be the start of su-du-ru-ta (034-056-077-049), the word of the Malia libation table CHIC_328, and da-ru-ta₂ on the Knossos bar CHIC_052 matches Ugaritic drt. With 011 = si, X 011-092 on the Knossos nodule CHIC_026 reads si-ru, Linear A SI-RU at HT 55a.2. 077, the pomegranate, also holds ru: CHIC's plates (276–277, #293–295) show no graphic descent between the two signs, and their one shared document, #294, is italicized on face γ1. Facchetti & Negri (2003, 149, 151) also list *92 = ru (supported by three alternations with *70).",
-      "logogram": "LYRE: an Aegean word, preserved in later Greek as λύρα 'lyre', a Pre-Greek 'technical loan from the Mediterranean area' (Beekes 2010, 879). Linear B has ru-ra-ta-e 'two lyre-players' (TH Av 106.7; Hiller 2011, 192). Franklin, after M. Schwartz, considers λύρα a possible cognate of kinýra, the lyre name of Semitic knr, by way of 'some pre-Greek Aegean language, for instance Minoan', a question that 'needs further investigation' (2016, ch. 17 n. 63); CHIC_294 has the Semitic form, ka-na*-ru*. Meissner and Salgarella find in the sign 'exactly the shape of the lyre' (2024, 160 n. 89). No Cretan text has a lyre word in ru-. In its groups the sign writes its syllable.",
+      "logogram": "LYRE: an Aegean word, preserved in later Greek as λύρα 'lyre', a Pre-Greek 'technical loan from the Mediterranean area' (Beekes 2010, 879). Linear B has ru-ra-ta-e 'two lyre-players' (TH Av 106.7; Hiller 2011, 192). Franklin, after M. Schwartz, considers λύρα a possible cognate of kinýra, the lyre name of Semitic knr, by way of 'some pre-Greek Aegean language, for instance Minoan', a question that 'needs further investigation' (2016, ch. 17 n. 63); CHIC_294 has the Semitic form, ka-na*-ru*. Meissner and Salgarella find in the sign 'exactly the shape of the lyre' (2024, 160 n. 89). Yule (1980, 172) has a harp on a Cretan seal of MM IB–II and, more clearly, on a sealing from the Hieroglyphic Deposit at Knossos. No Cretan text has a lyre word in ru-. In its groups the sign writes its syllable.",
       "sources": [
         "Ferrara, Montecchi & Valério 2022",
         "Davis 2024 in Civitillo, Ferrara & Meissner (eds.)",
@@ -2055,18 +2445,25 @@
         "di Mino (corpus evaluation)",
         "Facchetti & Negri 2003, 149, 151",
         "di Mino (logogram)",
-        "Beekes 2010, 879 (λύρα); Hiller 2011, 192; Franklin 2016, ch. 17 n. 63; Meissner & Salgarella 2024, 160 n. 89"
-      ]
+        "Beekes 2010, 879 (λύρα); Hiller 2011, 192; Franklin 2016, ch. 17 n. 63; Meissner & Salgarella 2024, 160 n. 89; Yule 1980, 172"
+      ],
+      "first_attestation": {
+        "record": "PE_I_1_3_001",
+        "period": "MM IIA",
+        "earlier_possible": "CHIC_229 (MM IB–II, by style)"
+      }
     },
     "093": {
       "value": "ta",
       "tier": "SPECULATIVE",
       "pictograph": "three descending strokes, broken by a crack",
+      "logogram": "APPLE: *tVpVḥ-, Hebrew tappûaḥ 'apple, apple tree' (HALOT 1773–1774), Ugaritic tpḥ (DULAT 861–862), as for 049, of which 093 is a damaged form. Three strokes fall from one point, as in the forms of 049 without dots at the ends. In its one group the sign writes its syllable.",
       "evidence": "A damaged 049, whose record holds the evidence. It occurs once, on the Malia pithos CHIC_317, where CHIC (295) prints it in italics, as doubtful, and asks '093, 031 ou 049 ?'. Ferrara, Montecchi and Valério (2021, § 3.13) merge it into 049, finding the match with the forms of 049 that lack dots 'very convincing', and call its one attestation damaged and dubious (2022, n. 20). Read ta, it gives u-ta-ma 'sealed', from ḫ-t-m.",
       "sources": [
         "CHIC 1996, 294–295 (#317)",
         "Ferrara, Montecchi & Valério 2021; 2022, n. 20",
-        "di Mino (reading)"
+        "HALOT 1773–1774; DULAT 861–862",
+        "di Mino (reading, logogram)"
       ]
     },
     "094": {
@@ -2097,14 +2494,23 @@
     "095": {
       "value": "ra",
       "tier": "PROBABLE",
-      "pictograph": "hooked curl",
+      "pictograph": "human head in profile with long hair",
+      "logogram": "HEAD: *raʾš-, Hebrew rōš, from *raʾšu 'head' (HALOT 1164); Ugaritic rỉš, plural rảšm (DULAT 713–714); Arabic raʾs; Akkadian rēšu, rarely rāšu (CAD R 277). The sign shows a human head in profile with long hair, clearest on KN S (4/4) 01 (Kanta, Palaima and Perna 2022, 74–76, Figs. 16a, 16c) and CHIC_202 (Figs. 17a, 20b). A wingless sphinx on a seal found near Archanes has the same streaming lock (CMS VI 128). The Proto-Sinaitic letter r is also a head, from its Canaanite name reš (Goldwasser 2006, 134). In its groups the sign writes its syllable.",
       "evidence": "Three independent lines: Davis's syllabotactic analysis (2024), di Mino (corpus evaluation), and position in the Archanes formula. 095 follows 019 on all nine CHIC faces that hold it and on KN S (4/4) 01 α, and 052 follows it wherever the group is whole, as it is everywhere but 019-095[ on the sealing CHIC_179. CHIC prints 095 in italics, as doubtful, on eight of the nine (CHIC_179, 202, 205, 251, 252, 292, 313 and 315), upright only on CHIC_203 β. The same evaluation gives the rival u (FMV) no support. Priority credit: Facchetti & Negri (2003, 151, after Grumach 1968) read *95 = ra from Archanes a-sa-sa-*95-ne ↔ LA (j)a-sa-sa-ra-me. Ferrara (2018, §49) cautions that the Archanes formula is split across seal faces and absent from clay archives.",
       "sources": [
         "Davis 2024",
         "di Mino (corpus evaluation)",
         "Facchetti & Negri 2003, 151 (after Grumach 1968)",
-        "Ferrara 2018, §49 (Archanes split-face caveat)"
-      ]
+        "Ferrara 2018, §49 (Archanes split-face caveat)",
+        "Kanta, Palaima & Perna 2022, 74–77, Figs. 16a, 16c, 17a, 20b (the head)",
+        "CMS VI 128 (the sphinx); Goldwasser 2006, 134 (reš)",
+        "HALOT 1164; DULAT 713–714; CAD R 277",
+        "di Mino (logogram)"
+      ],
+      "first_attestation": {
+        "record": "CHIC_203",
+        "period": "EM III–MM IA (-?)"
+      }
     },
     "096": {
       "value": "ri",
@@ -2118,7 +2524,11 @@
         "Younger 2000–2021, Notes to Hieroglyphic Signs; Ferrara, Montecchi & Valério 2022, Appendix (096 and AB 16)",
         "CAD R 368 (riqqu); Evans 1909, 214, no. 89",
         "di Mino (value, reading, logogram)"
-      ]
+      ],
+      "first_attestation": {
+        "record": "CHIC_087",
+        "period": "MM II ?"
+      }
     }
   },
   "dual_use_logograms": {
@@ -2179,7 +2589,7 @@
         "value": "e",
         "icon": "gabled A-frame / arch",
         "fmv_2021": "094_merged_into_037",
-        "note": "Broken hapax (#118 a 1[); agricultural vat context rules out literal tent/shrine."
+        "note": "Broken hapax (#118 a 1[); its place among oil and wheat rules out literal tent/shrine."
       },
       {
         "logogram": "*174",
@@ -2226,7 +2636,7 @@
       {
         "sequence": "042 *161 Θ",
         "inscription": "CHIC_065 b",
-        "note": "Unbroken three-script adjunct chain: CH 042 *161 → Linear A OLE+A (HT 2) → Linear B OLE+A (12×)."
+        "note": "042 stands before *161; an a with oil recurs in Linear A OLE+A (HT 2) and Linear B OLE+A."
       },
       {
         "sequence": "089 *152 1 / 089-044 *156 441",

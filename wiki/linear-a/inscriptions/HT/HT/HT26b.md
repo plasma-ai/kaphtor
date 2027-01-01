@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*188", "*308", "*406VAS+KE", "KA-U-ZU-NI", "KI+MU", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2027-01-01T23:54:53Z
 ---
 
 # HT26b
@@ -31,6 +31,8 @@ updated: 2026-12-07T02:51:06Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 3]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 84: 3 HT |
+| Scribe agreed by | Montecchi 2019, 68 |
 | Scribe in GORILA V | 3 HT |
 | Edition | GORILA 1 |
 | Series | HT |
@@ -65,7 +67,7 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, complete.
 
-> · Vessels (\*406VAS+KE) · men (VIR+\[?\]) 9; \[…\]RO-NI 3; Kawṯuni 4; priests (KI+MU) 12; I-\*308 2; \*188-\*86 7 \[…\].
+> · Cups (\*406VAS+KE) · men (VIR+\[?\]) 9; \[…\]RO-NI 3; Kawṯuni 4; priests (KI+MU) 12; I-\*308 2; \*188-\*86 7 \[…\].
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|

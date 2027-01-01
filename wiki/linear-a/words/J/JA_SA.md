@@ -41,7 +41,7 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-MA Zb 8, bare JA-SA on a clay vessel, and PH 16b, on a fragmentary lame: two standalone witnesses at two sites, the clipped yašar 'righteous, upright' without the mimated -am of the formula word JA-SA-SA-RA-ME, an epithet in short votive texts. Rival: the healer, read with s, as SA allows: a \*y-s 'to heal' set beside Greek ἰάομαι, though no Semitic language has the root with y-, only ʾ-s-y (Aramaic ʾāsyā 'physician'). Beekes counts Ἰᾱ́σων among the words in which Pre-Greek initial ya- may stand as ἰα- (2014, 7), while Astour derives Iasion and Jason from ἰάομαι itself (1965, 276, 280). A name \*yasān would write its n, as KI-RE-TA-NA and KA-DU-MA-NE do (Gordon 1966, §155), and LB i-ja-te iatēr 'surgeon' at Pylos (PY Eq 146) has the Greek root with -τήρ. Against the rival, neither Malia nor Phaistos has an Iasion cult. Cf. SI-RU-TE, where the same merger joins √š-r-t and √š-y-r. See JA-SA-RA, JA-SA-SA-RA-ME and JA-SA-SA-RA-MA-NA.
+MA Zb 8, bare JA-SA on a clay vessel, and PH 16b, on a fragmentary lame: two standalone witnesses at two sites, the clipped yašar 'righteous, upright' without the mimated -am of the formula word JA-SA-SA-RA-ME, an epithet in short votive texts. At Ebla the short form stands alone as a name, a-sa-ar yašar 'just' (Pagan 1998, row 801). Rival: the healer, read with s, as SA allows: a \*y-s 'to heal' set beside Greek ἰάομαι, though no Semitic language has the root with y-, only ʾ-s-y (Aramaic ʾāsyā 'physician'). Beekes counts Ἰᾱ́σων among the words in which Pre-Greek initial ya- may stand as ἰα- (2014, 7), while Astour derives Iasion and Jason from ἰάομαι itself (1965, 276, 280). A name \*yasān would write its n, as KI-RE-TA-NA and KA-DU-MA-NE do (Gordon 1966, §155), and LB i-ja-te iatēr 'surgeon' at Pylos (PY Eq 146) has the Greek root with -τήρ. Against the rival, neither Malia nor Phaistos has an Iasion cult. Cf. SI-RU-TE, where the same merger joins √š-r-t and √š-y-r. See JA-SA-RA, JA-SA-SA-RA-ME and JA-SA-SA-RA-MA-NA.
 
 ### Cognates
 
@@ -55,7 +55,7 @@ MA Zb 8, bare JA-SA on a clay vessel, and PH 16b, on a fragmentary lame: two sta
 
 ### Source
 
-di Mino; Beekes 2014; Astour 1965; Gordon 1966
+di Mino; Beekes 2014; Astour 1965; Gordon 1966; Pagan 1998
 
 ## Attestations
 

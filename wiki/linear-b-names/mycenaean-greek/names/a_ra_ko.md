@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_ra_ko
 title: "a-ra-ko"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Ἄρακος, Αλαχος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Arakos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-ra-ko"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ra-ko
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἄρακος, Αλαχος, Αλκων, Αρα) · `𐀀𐀨𐀒`.
+**Arakos** · Man's name · `𐀀𐀨𐀒`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,20 @@ Male personal name (Unhedged Greek: Ἄρακος, Αλαχος, Αλκων, Α�
 | Gender | Male |
 | Linear B script | `𐀀𐀨𐀒` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἄρακος, Αλαχος, Αλκων, Αρα, Αρχων, εγι, κος, ταγιδί |
 | Consonantal skeleton | `r-k` |
+| Root or stratum | Greek ἄρακος, a wild pulse |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
+
+## Note
+
+A man and shepherds at Knossos (KN As 607, Db 1236, De 1307). Beekes has the plant name as Pre-Greek.
+
+## Rival readings
+
+- Rival: Greek \*Alakhos
 
 ## Attestations (DAMOS)
 
@@ -57,5 +66,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. a-ra-ko; p. 54; modification |
 | Killen 2024 | Glossary, p. 933 |
 | Ventris & Chadwick 1956 | p. 416, Appendix II: Index of Personal Names |
+| Literature | DMic I 94; Killen 2024, 933; Beekes 2010, 122 |
 
 <!-- END kaphtor:record -->

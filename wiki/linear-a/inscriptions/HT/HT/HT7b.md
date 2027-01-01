@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*21F-TU-NE", "DA-RU-*329"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T01:19:53Z
 ---
 
 # HT7b
@@ -31,6 +31,8 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 11]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 83: 11 HT |
+| Scribe agreed by | Montecchi 2019, 68; Raison and Pope 1971, in Packard 1974, 65 |
 | Scribe in GORILA V | 11 HT |
 | Edition | GORILA 1 |
 | Series | HT |

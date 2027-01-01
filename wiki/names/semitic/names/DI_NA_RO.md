@@ -8,7 +8,7 @@ form: "DI-NA-RO"
 reading: "Dīnalu"
 attestations: ["HT108"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T23:25:09Z
 ---
 
 # DI-NA-RO
@@ -32,7 +32,7 @@ updated: 2026-12-13T14:34:21Z
 | Reading's standing | CANDIDATE |
 | Standing as a personal name | CANDIDATE |
 | Standing of the layer | CANDIDATE (lexicon_reading) |
-| Source | di Mino; Wiseman 1953; Gelb 1980; Buck 2018; GlOS 1; Pagan 1998 |
+| Source | di Mino; Wiseman 1953; Gelb 1980; Buck 2018; GlOS 1; Pagan 1998; Catagnoti 2012 |
 
 ## Note
 
@@ -40,7 +40,7 @@ HT 108 (Scribe HT 2, LM IB), a grain list that KI-RE-TA-NA 'Cretan' heads: DI-NA
 
 The same two words make Lā-dīn-ʾIl on the Euphrates, la-di-in-ìl (Gelb 1980, 291–92), and Ladīn-ʾiluma at Tuttul (Buck 2018, 341). With the participle they make Dānī-ʾilu, da-ni-AN, at Tuttul (Buck 2018, 327), Ugaritic dnỉl, Danel the father of Aqhat (DULAT 274), and Hebrew Dānīʾēl (Ezek 14:14); Ugaritic has the god first in ỉldn (DULAT 52). DI-NA-U Dīnāyu is the short form of a dīn name, and the tablet's heading and this entry carry the names of Kirta and Danel.
 
-Rival: Dānīlu, the participle name, with DI for dā-. Weak point: -lu is written RO here and JU in SA-RE-JU and QA-TI-JU. One attestation. See DI-NA-U, DI-RE-DI-NA and SA-RE-JU.
+Rival: Dānīlu, the participle name, with DI for dā-. RO writes -lu here and JU in SA-RE-JU and QA-TI-JU, as the Ebla scribes spelled one word i-sa-ri, i-sa-i and i-sa-lum, yisarum 'right, favourable' (Catagnoti 2012, 41). One attestation. See DI-NA-U, DI-RE-DI-NA and SA-RE-JU.
 
 ## Cognates
 

@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pu_ko_wo
 title: "pu-ko-wo"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Πυρκόοι, Πύρ). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Purkowos, cf. πυρκόοι. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pu-ko-wo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pu-ko-wo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Πυρκόοι, Πύρ, χορος, πυρκός) · `𐀢𐀒𐀺`.
+**Purkowos, cf. πυρκόοι** · Man's name, 'who watches the fire' · `𐀢𐀒𐀺`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: Πυρκόοι, Πύρ, χορος, πυρκ
 | Gender | Male |
 | Linear B script | `𐀢𐀒𐀺` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Πυρκόοι, Πύρ, χορος, πυρκός, πῦρ, κοέω |
 | Consonantal skeleton | `p-k-w` |
+| Root or stratum | Greek πῦρ 'fire' + κοέω 'observe' |
+
+## Note
+
+A servant of the god with land at Pylos (PY Ep 705). The πυρκόοι of Delphi are seers by fire. Killen queries the reading.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -70,5 +75,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #679, p. 353, certain |
 | Ventris & Chadwick 1956 | p. 392, Appendix I: Mycenaean Vocabulary |
 | linearb.xyz | the guardian of the fire |
+| Literature | DMic II 170; DMic Supl. 286; Killen 2024, 1016; Nakassis 2013, 353 |
 
 <!-- END kaphtor:record -->

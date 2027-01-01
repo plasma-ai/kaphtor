@@ -10,7 +10,7 @@ sign_number: "AB31"
 status: "conventional"
 value: "sa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:36:42Z
 ---
 
 # SA
@@ -87,7 +87,7 @@ Davis takes the s-series for Minoan /s/ or /ʃ/, pronounced \[ʃ\] (2026b, 153, 
 | [[wiki/linear-a/words/S/SA_JA_MA\|SA-JA-MA]] | śaymā | SPECULATIVE |
 | [[wiki/linear-a/words/S/SA_MA\|SA-MA]] | samm- | CANDIDATE |
 | [[wiki/linear-a/words/S/SA_MA_RO\|SA-MA-RO]] | Samarō | SPECULATIVE |
-| [[wiki/linear-a/words/S/SA_MA_TI\|SA-MA-TI]] | Ṣamidi | SPECULATIVE |
+| [[wiki/linear-a/words/S/SA_MA_TI\|SA-MA-TI]] | Sāmti | SPECULATIVE |
 | [[wiki/linear-a/words/S/SA_MI_DA_E\|SA-MI-DA-E]] | samidē | CANDIDATE |
 | [[wiki/linear-a/words/S/SA_QE_RI\|SA-QE-RI]] | Šaqeli | CANDIDATE |
 | [[wiki/linear-a/words/S/SA_RA_DI\|SA-RA-DI]] | šalardi | CANDIDATE |

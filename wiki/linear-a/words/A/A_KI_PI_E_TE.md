@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Akipe-te"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:12Z
 ---
 
 # A-KI-PI-E-TE
@@ -33,6 +33,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Reading | Akipe-te |
 | Meaning | Akipe-te, '(Teššup) brought' (Hurrian personal name, hypocoristic) |
+| Root | ag- 'to bring' (Hurrian) |
 | Language layer | Hurrian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |

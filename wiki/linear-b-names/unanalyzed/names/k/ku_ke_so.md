@@ -10,8 +10,8 @@ confidence_tier: "UNANALYZED"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
-created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:44Z
+created: 2027-01-01T04:52:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ku-ke-so
@@ -40,6 +40,8 @@ Male personal name (No Greek etymology) · `𐀓𐀐𐀰`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Ugarit, syllabic and alphabetic | Girgišu (gir-gi-šu), grgš, grgs | speculative | RS 18.02, 14, ORACC P503707. RS 16.257+ III 33. DULAT 304 | di Mino | Several men have the name. The r is supplied, and the first vowel is i at Ugarit and u at Knossos. DULAT has the etymology as uncertain, and HALOT 202 asks about a name from Asia Minor. |
+| Hebrew | Girgāšî | speculative | Gen 10:16. HALOT 202 | di Mino | A people of Canaan, Γεργεσαῖος in the Septuagint. HALOT compares the Ugaritic name. |
 | Linear B, Knossos | ku-ke-to | candidate | KN Dd 1306.B, DAMOS 1205. DMic I 401. KN Da 1392.B, DAMOS 1276. DMic Supl. 194. Jiménez Delgado 2024, Ariadne suppl. 5, 445 | Jiménez Delgado | Two herders, one at do-ti-ja, the other at se-to-i-ja. The alternation supports a base ku-ke-. |
 | Linear B, Knossos | ku-ke-ṃọ\[ | held | KN Dd 1306.B, DAMOS 1205. DMic I 401. KN Vs 5946.2, DAMOS 2076. Jiménez Delgado 2024, Ariadne suppl. 5, 445 | Jiménez Delgado, reading from DAMOS | A possible third ending, -mo. The last visible sign is doubtful and the right edge is lost. |
 | Hurrian onomastic context, Šubat-Enlil | ku-uk-ki | weak | KN Dd 1306.B, DAMOS 1205. DMic I 401. Vincente 1991, 519 apud Monti 2017, 347 s.v. Kukki | di Mino | Kukki with Greek -σ(σ)ο- would require e for i. The local alternation leaves that change unexplained. |

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_re_ta_wo
 title: "a-re-ta-wo"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: ἀρετή, Ἀρετάων). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Aretāwōn. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-re-ta-wo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-re-ta-wo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: ἀρετή, Ἀρετάων).
+**Aretāwōn (Ἀρετάων)** · Man's name
 
 | Field | Value |
 |---|---|
@@ -33,6 +33,11 @@ Male personal name (Unhedged Greek: ἀρετή, Ἀρετάων).
 | Greek certainty | Unhedged Greek |
 | Greek candidates | ἀρετή, Ἀρετάων |
 | Consonantal skeleton | `r-t-w` |
+| Root or stratum | Greek ἀρετή 'excellence' |
+
+## Note
+
+A man at Knossos (KN As 645). The name is in Iliad 6.31.
 
 ## Attestations (DAMOS)
 
@@ -53,5 +58,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. a-re-ta-wo; Vol. I |
 | Ventris & Chadwick 1956 | p. 416, Appendix II: Index of Personal Names |
+| Literature | DMic I 102; Killen 2024, 934; Ventris and Chadwick 1956, 416 |
 
 <!-- END kaphtor:record -->

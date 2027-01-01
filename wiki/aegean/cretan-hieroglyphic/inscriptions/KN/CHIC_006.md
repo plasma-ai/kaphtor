@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-31T15:22:00Z
 ---
 
 # CHIC_006—Nodule #006
@@ -50,6 +50,12 @@ updated: 2026-12-07T22:45:49Z
 ## Signs attested
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_154|CH_\*154]] (olive / fruit cluster logogram (CHIC \*154)).
+
+## Lexicon entries attested
+
+| Word | Sequence | Tier | Meaning |
+|---|---|---|---|
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/154\|\*154]] | `\*154` | Tier 2 (CANDIDATE) | olives |
 
 ## Apparatus
 

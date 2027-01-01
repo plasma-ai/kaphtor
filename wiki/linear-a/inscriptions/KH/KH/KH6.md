@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*22M", "*306", "AU-RE-TE", "CYP", "MU", "PI-SA", "RI-TA-JE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T00:14:59Z
 ---
 
 # KH6
@@ -31,6 +31,7 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|KH Scribe 2]] |
+| Scribe source | GORILA V, 105 |
 | Edition | GORILA 3 |
 | Series | KH |
 | SigLA | [KH 6](https://sigla.phis.me/document/KH%206/) |

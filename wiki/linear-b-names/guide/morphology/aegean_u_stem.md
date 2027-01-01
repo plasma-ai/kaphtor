@@ -5,7 +5,7 @@ desc: "Pre-Hellenic personal names in -u documented in Linear B (Jiménez Delgad
 tags: ["linear-b-names", "morphology"]
 kind: "lb_guide"
 created: 2026-12-17T17:41:38Z
-updated: 2026-12-17T17:41:38Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # Aegean -u stems
@@ -20,7 +20,7 @@ Pre-Hellenic personal names in -u documented in Linear B (Jiménez Delgado 2024)
 
 | Name | Proposal or Greek comparison | Layer | Sites | Greek certainty |
 |---|---|---|---|---|
-| [[wiki/linear-b-names/aegean/names/a_qi_ru\|a-qi-ru]] | Knossian Pre-Hellenic -u/-o doublet with a-qi-ro (KN Ce 50, Da 1123) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | No Greek etymology |
+| [[wiki/linear-b-names/semitic/names/a_qi_ru\|a-qi-ru]] | ʾAkiru, without a Greek ending | [[wiki/linear-b-names/semitic/_index\|Semitic]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/aegean/names/i_du\|i-du]] | Pre-Greek/Minoan feminine -u stem anthroponym (KN Ap 639.7) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/aegean/names/ke_pu\|ke-pu]] | Knossian Pre-Hellenic feminine -u personal name (KN Ap(1) 639B.13, DAMOS 582, Hand 103) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | Footnote only |
 | [[wiki/linear-b-names/unanalyzed/names/k/ki_mu_ku\|ki-mu-ku]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |
@@ -28,7 +28,7 @@ Pre-Hellenic personal names in -u documented in Linear B (Jiménez Delgado 2024)
 | [[wiki/linear-b-names/anatolian/names/o_tu\|o-tu]] | Otys (Ὅτυς, Paphlagonian king name in Xen. HG 4.1.3) | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | PY | Hedged Greek |
 | [[wiki/linear-b-names/anatolian/names/pi_ja_mu_nu\|pi-ja-mu-nu]] | Luwian piya- ('give') compound | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | KN | Footnote only |
 | [[wiki/linear-b-names/aegean/names/ru_nu\|ru-nu]] | Knossian Pre-Hellenic feminine -u personal name (KN Ln 1568.4b, DAMOS 1395, Hand 103) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | No Greek etymology |
-| [[wiki/linear-b-names/unanalyzed/names/t/ta_su\|ta-su]] | Θάρσυς | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | Hedged Greek |
-| [[wiki/linear-b-names/unanalyzed/names/u/u_su\|u-su]] |  | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] | KN | No Greek etymology |
+| [[wiki/linear-b-names/mycenaean-greek/names/ta_su\|ta-su]] | Tharsus | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | KN | Hedged Greek |
+| [[wiki/linear-b-names/semitic/names/u_su\|u-su]] | ʾUšu | [[wiki/linear-b-names/semitic/_index\|Semitic]] | KN | No Greek etymology |
 | [[wiki/linear-b-names/aegean/names/wi_ja_na_tu\|wi-ja-na-tu]] | Knossian Pre-Hellenic feminine -tu personal name (KN Ap 769.2, DAMOS 702, left-broken \]wi-ja-na-tu; cf. Linear A -NA-TU) | [[wiki/linear-b-names/aegean/_index\|Aegean]] | KN | No Greek etymology |
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pi-*82
@@ -42,7 +42,7 @@ Base toponym of the allative pi-\*82-de (DMic II:131; Judson 2020; Killen 2024).
 
 ## Rival readings
 
-- Rival: Greek \*Piswā / Φειά (speculative/rejected; DMic II:131)
+- Rival: Greek \*Piswā ('probably', Killen 2024, 1011)
 
 ## Attestations (DAMOS)
 

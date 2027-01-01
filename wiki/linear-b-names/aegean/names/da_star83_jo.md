@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # da-*83-jo
@@ -39,6 +39,12 @@ updated: 2026-12-28T03:50:10Z
 ## Note
 
 Directly parallels the Knossian toponym da-\*83-ja. With \*83 undeciphered, Greek 'δέσμοι' is spurious (DMic I:162; Judson 2020:170).
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Ugaritic | dby | speculative | KTU 4.64 IV 10. DULAT 262 | di Mino | A man's name, bn dby, its etymology uncertain in DULAT. With \*83 = be all three consonants agree. Its vowels are unknown. |
 
 ## Attestations (DAMOS)
 

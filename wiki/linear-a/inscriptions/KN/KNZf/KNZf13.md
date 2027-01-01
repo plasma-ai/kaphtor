@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/KN/KNZf/KNZf13
 title: "KNZf13"
-desc: "Metal object, Knossos, LMIA. Translation: complete (SPECULATIVE)."
+desc: "Metal object, Knossos, MMIIIB. Translation: complete (SPECULATIVE)."
 tags: ["linear-a", "inscription", "translation-complete", "metal-object"]
 kind: "inscription"
 id: "KNZf13"
 site: "Knossos"
 support: "Metal object"
-period: "LMIA"
+period: "MMIIIB"
 translation: "complete"
 words: ["A-JA-KU", "A-RE-NE", "PA-JA-TA", "PI-KE", "RI-SE", "SI-DI-*301", "TE-RI-MU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T00:14:59Z
 ---
 
 # KNZf13
@@ -29,8 +29,9 @@ updated: 2026-12-13T14:34:21Z
 | Site | Knossos |
 | Findspot |  |
 | Support | Metal object |
-| Period | LMIA |
-| Scribe |  |
+| Period | MMIIIB |
+| Scribe | [[wiki/linear-a/by_scribe\|KN Scribe A]] |
+| Scribe source | Godart and Sacconi 2025, 51 |
 | Edition | GORILA 4 |
 | Series | KNZf |
 | SigLA | [KN Zf 13](https://sigla.phis.me/document/KN%20Zf%2013/) |

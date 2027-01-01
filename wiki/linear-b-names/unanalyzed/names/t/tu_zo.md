@@ -10,8 +10,8 @@ confidence_tier: "UNANALYZED"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
-created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:51Z
+created: 2027-01-01T04:52:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # tu-zo
@@ -39,6 +39,8 @@ Personal name (No Greek etymology) · `𐀶𐀿`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Greek | \*Thyaiō | speculative | Georgiev, via DMic II 382 | Georgiev via DMic | Lejeune has the name as probably pre-Hellenic (Mém. II 124 n. 146). |
+| Hurrian (with a query), Mari | Tuzana, Tuzaya | speculative | Sasson 1974, 370 | di Mino | Women's names, spelled tu-za-na, tu-za-a and tu-za-ya. |
 | Linear B, Knossos | je-zo | control | KN Ap 639B.1, C 7698, DAMOS 582, 2583. DMic II 382, Supl. 370. KN De 5989.B, DAMOS 2100. Killen 2024, 1044. Jiménez Delgado, Ariadne suppl. 5, 444–445 | di Mino | tu-zo X MUL 1 among women, tu-zo BOS ZE 1\[ classified in DMic II as a personal name. Final -zo can cover different Greek inflections. Compare the herder je-zo. |
 | Linear B, Knossos | ko-pi | control | KN Ap 639B.1, C 7698, DAMOS 582, 2583. DMic II 382, Supl. 370. KN Ap 639B.1, DAMOS 582. Killen 2024, 978 | di Mino | ko-pi X MUL 1 follows tu-zo X MUL 1. The formula fixes the gender here. |
 

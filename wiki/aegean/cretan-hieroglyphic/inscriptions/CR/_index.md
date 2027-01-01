@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/CR
 desc: "Cretan Hieroglyphic inscriptions from Crete (unprovenanced or uncertain provenance)."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-28T22:03:11Z
+updated: 2026-12-31T13:53:29Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/inscriptions/CR
@@ -67,7 +67,7 @@ updated: 2026-12-28T22:03:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_242|CHIC_242]]: Cretan Hieroglyphic inscription CHIC_242 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_243|CHIC_243]]: Cretan Hieroglyphic inscription CHIC_243 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_243|CHIC_243]]: Cretan Hieroglyphic inscription CHIC_243 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_244|CHIC_244]]: Cretan Hieroglyphic inscription CHIC_244 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified.
 
@@ -77,7 +77,7 @@ updated: 2026-12-28T22:03:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_254|CHIC_254]]: Cretan Hieroglyphic inscription CHIC_254 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_255|CHIC_255]]: Cretan Hieroglyphic inscription CHIC_255 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_255|CHIC_255]]: Cretan Hieroglyphic inscription CHIC_255 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_256|CHIC_256]]: Cretan Hieroglyphic inscription CHIC_256 (Prisme à 3 faces (S)), Crete (exact provenance unrecorded), date unspecified.
 
@@ -91,7 +91,7 @@ updated: 2026-12-28T22:03:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_261|CHIC_261]]: Cretan Hieroglyphic inscription CHIC_261 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_262|CHIC_262]]: Cretan Hieroglyphic inscription CHIC_262 (Prisme à 3 faces (S)), Crete (provenance uncertain), MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_262|CHIC_262]]: Cretan Hieroglyphic inscription CHIC_262 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_263|CHIC_263]]: Cretan Hieroglyphic inscription CHIC_263 (Prisme à 3 faces (S)), Crete (provenance uncertain), date unspecified.
 
@@ -131,6 +131,6 @@ updated: 2026-12-28T22:03:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CHIC_304|CHIC_304]]: Cretan Hieroglyphic inscription CHIC_304 (Prisme à 4 faces (S)), Crete (provenance uncertain), date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CR_S_1_1_007|CR_S_1_1_007]]: Cretan Hieroglyphic inscription CR_S_1_1_007 (Fragmentary Petschaft in chlorite (BM GR/R 1947.0926.13), datable on stylistic grounds to MM II. Both Anastasiadou an…), Crete (provenance unknown), date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/CR/CR_S_1_1_007|CR_S_1_1_007]]: Cretan Hieroglyphic inscription CR_S_1_1_007 (Fragmentary Petschaft in chlorite (?), BM GR/R 1947.0926.13, datable on stylistic grounds to MM II. Both Anastasiadou…), Crete (provenance unknown), date unspecified.
 
 ***

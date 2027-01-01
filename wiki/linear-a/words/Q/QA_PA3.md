@@ -12,7 +12,7 @@ confidence_score: 0.65
 reading: "qab"
 attestations: ["HT31"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:31Z
 ---
 
 # QA-PA₃
@@ -48,7 +48,9 @@ HT 31: written on the \*402-VS cup, quantity 10, one of Gordon's four vessel wor
 | Language | Comparison |
 |---|---|
 | Hebrew | qab (קַב) 'kab, measure of capacity', rōbaʿ haq-qab 'a quarter of a qab' (2 Kgs 6:25; HALOT 1060) |
-| Aramaic | EgArm. qb; JArm., Syr. qabbā (HALOT 1060) |
+| Egyptian Aramaic | qb (HALOT 1060) |
+| Judaic Aramaic | qabbā (HALOT 1060) |
+| Syriac | qabbā (HALOT 1060) |
 | Arabic | qabb (HALOT 1060) |
 
 ### Source

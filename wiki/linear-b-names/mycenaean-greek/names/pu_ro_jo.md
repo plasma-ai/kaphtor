@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pu_ro_jo
 title: "pu-ro-jo"
-desc: "Linear B place name at Pylos. Mycenaean Greek; Unhedged Greek."
+desc: "Linear B place name at Pylos: Puloio, genitive of pu-ro. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "place-name"]
 kind: "lb_name"
 form: "pu-ro-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pu-ro-jo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Unhedged Greek) · `𐀢𐀫𐀍`.
+**Puloio, genitive of pu-ro** · 'Of Pylos' · `𐀢𐀫𐀍`
 
 | Field | Value |
 |---|---|
@@ -32,7 +32,12 @@ Place name (Unhedged Greek) · `𐀢𐀫𐀍`.
 | Standing | Probable |
 | Greek certainty | Unhedged Greek |
 | Consonantal skeleton | `p-r-y` |
+| Root or stratum | The place name Πύλος, cf. Greek πύλη 'gate' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+On one tablet of personnel at Pylos (PY An 129).
 
 ## Attestations (DAMOS)
 
@@ -53,5 +58,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. pu-ro-jo; Vol. II, p. 173 |
 | Killen 2024 | Glossary, p. 1017 |
+| Literature | DMic II 173; Killen 2024, 1017 |
 
 <!-- END kaphtor:record -->

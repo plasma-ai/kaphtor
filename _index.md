@@ -28,6 +28,7 @@ updated: 2026-12-08T01:17:50Z
 Code lives in `tools/` and `tests/`, and the two agent skills in `skills/`; each carries a
 `README.md`. Code is Apache-2.0 (`LICENSE`); data and writing are CC BY 4.0 (`LICENSE-CC-BY-4.0`); third-party
 material keeps its own terms, recorded in each datasheet and set out in `NOTICE`: the Linear A corpus builds on
-SigLA's CC BY-NC-SA 4.0 data, and `data/share-alike/` is CC BY-SA 4.0. Cite as in `CITATION.cff`.
+SigLA's CC BY-NC-SA 4.0 data, and each set in `data/share-alike/` states its own share-alike licence. Cite as in
+`CITATION.cff`.
 `.github/` holds the issue and pull-request templates and the gate workflow; `.gitignore` keeps caches, a user's own
 downloads and the indexes built from restricted sources out of the tree.

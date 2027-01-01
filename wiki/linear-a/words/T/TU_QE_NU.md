@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.45
 reading: "Tuqnu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:22Z
 ---
 
 # TU-QE-NU
@@ -48,7 +48,8 @@ HT 25a .3, after A-RI-NI-TA 1, at the end of the line with no numeral; .4 ZU-JU-
 | Language | Comparison |
 |---|---|
 | Ugaritic | tqn PN, syll. táq-qa-na (DULAT 862) |
-| Old Syrian | ta-qa-an (Alalakh, AT 149); il-taq-nu (Ugarit) (GlOS 2, 294) |
+| Alalakh | ta-qa-an (AT 149; GlOS 2, 294) |
+| Ugarit | il-taq-nu (GlOS 2, 294) |
 | Akkadian | tuqnu 'safety, security'; PN Tuqunu-ēreš (CAD T 480) |
 | Emar | the names tuqani, tuqnu (Watson 2003, 247) |
 

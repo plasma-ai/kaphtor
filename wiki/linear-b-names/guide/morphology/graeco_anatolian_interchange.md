@@ -5,7 +5,7 @@ desc: "Names attesting bidirectional Mycenaean Greek and Anatolian contact (Merl
 tags: ["linear-b-names", "morphology"]
 kind: "lb_guide"
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:02:17Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # Graeco-Anatolian interchange
@@ -24,9 +24,9 @@ Names attesting bidirectional Mycenaean Greek and Anatolian contact (Merlin & Ob
 | [[wiki/linear-b-names/mycenaean-greek/names/a_re_ka_sa_da_ra\|a-re-ka-sa-da-ra]] | Aleksandrā (Ἀλεξάνδρα 'who wards off / protects men', attested with -qe on MY V 659.2) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |  | Hedged Greek |
 | [[wiki/linear-b-names/anatolian/names/a_si_wi_ja\|a-si-wi-ja]] | Aswiā (Lady of Assuwa / Asia) | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | PY | Hedged Greek |
 | [[wiki/linear-b-names/anatolian/names/a_si_wi_jo\|a-si-wi-jo]] | Aswios (Homeric Ἄσιος, 'man of Assuwa / Asia') | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | MY, PY, KN | Hedged Greek |
-| [[wiki/linear-b-names/mycenaean-greek/names/a_te_mi_to\|a-te-mi-to]] | Artemitos (gen. of Artemis, Ἄρτεμις; dat. variant a-ti-mi-te on PY Un 219) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY | Hedged Greek |
+| [[wiki/linear-b-names/semitic/names/a_te_mi_to\|a-te-mi-to]] | Artemis, in the Greek genitive Artemitos: Minoan A-RE-TU-MI, ʾarṣ̂-ummī 'Earth is my mother' | [[wiki/linear-b-names/semitic/_index\|Semitic]] | PY | Hedged Greek |
 | [[wiki/linear-b-names/mycenaean-greek/names/a_te_re_wi_ja\|a-te-re-wi-ja]] | Atrēwiā (Pylos district derived from Greek Ἀτρεύς &lt; \*n̥-tres-u-; cf. Greek → Anatolian Hittite Attarissiyas) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY | Hedged Greek |
-| [[wiki/linear-b-names/mycenaean-greek/names/a_ti_mi_te\|a-ti-mi-te]] | Artimitei (dative of Artemis, PY Un 219.5; e/i vocalism variant of a-te-mi-to) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY | Unhedged Greek |
+| [[wiki/linear-b-names/semitic/names/a_ti_mi_te\|a-ti-mi-te]] | Artemis, in the Greek dative Artimitei: Minoan A-RE-TU-MI, ʾarṣ̂-ummī 'Earth is my mother' | [[wiki/linear-b-names/semitic/_index\|Semitic]] | PY | Unhedged Greek |
 | [[wiki/linear-b-names/mycenaean-greek/names/e_te_wo_ke_re_we_i_jo\|e-te-wo-ke-re-we-i-jo]] | Etewoklewehios ('son of Eteokles', PY An 654.8-9, Aq 64.15; cf. Greek → Anatolian Hittite Tawagalawas) | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] | PY | Unhedged Greek |
 | [[wiki/linear-b-names/anatolian/names/i_mi_ri_jo\|i-mi-ri-jo]] | Imrios / Imbrios (~ Graeco-Lycian Ἰμβρας ~ Luwian Imrassa- 'belonging to the plain') | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | KN | Unhedged Greek |
 | [[wiki/linear-b-names/anatolian/names/mi_ra_ti_ja\|mi-ra-ti-ja]] | Milātiai (women of Miletus / Millawanda) | [[wiki/linear-b-names/anatolian/_index\|Anatolian]] | PY | Hedged Greek |

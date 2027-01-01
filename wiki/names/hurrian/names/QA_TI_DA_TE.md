@@ -8,7 +8,7 @@ form: "QA-TI-DA-TE"
 reading: "Kati-tati"
 attestations: ["HT12"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # QA-TI-DA-TE
@@ -27,6 +27,7 @@ updated: 2026-12-13T14:34:21Z
 | Reading | Kati-tati |
 | Meaning | Kati-tati (Hurrian personal name) |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/kad-to-say\|kad- 'to say']] + [[wiki/names/hurrian/roots/tad-to-love\|tad- 'to love']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

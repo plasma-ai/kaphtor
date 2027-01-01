@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ra_pa_do
 title: "ra-pa-do"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Λαμπαδίων, Λαμπαδών). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Lampadōn, cf. Λαμπαδίων. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ra-pa-do"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ra-pa-do
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Λαμπαδίων, Λαμπαδών) · `𐀨𐀞𐀈`.
+**Lampadōn, cf. Λαμπαδίων** · Man's name · `𐀨𐀞𐀈`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,25 @@ Male personal name (Unhedged Greek: Λαμπαδίων, Λαμπαδών) · `�
 | Gender | Male |
 | Linear B script | `𐀨𐀞𐀈` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Λαμπαδίων, Λαμπαδών |
 | Consonantal skeleton | `r-p-d` |
+| Root or stratum | Greek λαμπάς 'torch' |
+
+## Note
+
+A landholder at Pylos (PY Ea 481). Ventris and Chadwick query the reading, and Killen has it without a query.
+
+## Rival readings
+
+- Rival: the Eblaite man's name la-ba-du
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Eblaite | la-ba-du | speculative | ARET 15 48 r. 8:10, MEE 10 21 v. 5:2, EbDA personal name 6385 | di Mino | Rival: every sign matched and no letter supplied; Lampadōn needs an unwritten m. The sense of the Ebla name is unknown. |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +82,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #718, p. 362, certain |
 | Ventris & Chadwick 1956 | p. 424, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 220; Killen 2024, 1023; Nakassis 2013, 362 |
 
 <!-- END kaphtor:record -->

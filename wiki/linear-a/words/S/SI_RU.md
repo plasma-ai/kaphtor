@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "šīru"
 attestations: ["HT55a", "HT90"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T15:11:18Z
 ---
 
 # SI-RU
@@ -57,10 +57,11 @@ Two attestations.
 |---|---|
 | Ugaritic | šr (II) 'singer', pl. šrm (DULAT 828–829) |
 | Hebrew | šār 'singer', the G participle of šîr (HALOT 1480) |
+| Emar | LÚ.MEŠ šàr-ru 'singers' (GlOS 2, 268) |
 
 ### Source
 
-di Mino; GORILA I; DULAT; HALOT; Huffmon 1965; Gelb 1980
+di Mino; GORILA I; DULAT; HALOT; GlOS 2; Huffmon 1965; Gelb 1980
 
 ## Attestations
 

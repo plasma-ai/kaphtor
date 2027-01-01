@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ṯūpiṭa"
 attestations: ["PORZf2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:33Z
 ---
 
 # TU-PI-TA
@@ -48,9 +48,9 @@ PO Zf 2 (Poros Herakleiou): a gold ring from a tomb, Middle Minoan III, with one
 | Language | Comparison |
 |---|---|
 | Ugaritic | ṯpṭ 'judge, ruler'; epithet of Yamm (DULAT 913) |
-| Old Syrian | Mari šāpiṭum 'judge, ruler' (GlOS 2, 327) |
 | Hebrew | šōpēṭ 'judge' (שׁוֹפֵט, with ṯ→š shift) |
 | Arabic | ḍābiṭ 'one who holds, regulates' |
+| Mari | šāpiṭum 'judge, ruler' (GlOS 2, 327) |
 
 ### Source
 

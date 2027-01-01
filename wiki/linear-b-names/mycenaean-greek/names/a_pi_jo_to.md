@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_pi_jo_to
 title: "a-pi-jo-to"
-desc: "Linear B personal name at Pylos. Mycenaean Greek; Unhedged Greek."
+desc: "Linear B personal name at Pylos: Amphiontos, genitive of Amphiōn. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-pi-jo-to"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-pi-jo-to
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Personal name (Unhedged Greek) · `𐀀𐀠𐀍𐀵`.
+**Amphiontos, genitive of Amphiōn** · Man's name, 'of Amphiōn' · `𐀀𐀠𐀍𐀵`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Personal name (Unhedged Greek) · `𐀀𐀠𐀍𐀵`.
 | Gender | Unspecified |
 | Linear B script | `𐀀𐀠𐀍𐀵` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Consonantal skeleton | `p-y-t` |
+| Root or stratum | Greek ἀμφί |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+The head of a council of elders at Pylos (PY An 261). The stem is in -nt-, where Homer has Ἀμφίονος. Ventris and Chadwick query it.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -66,5 +71,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 931 |
 | Nakassis 2013 | #75, p. 207, certain |
 | Ventris & Chadwick 1956 | p. 416, Appendix II: Index of Personal Names |
+| Literature | DMic I 82; Killen 2024, 931; Ventris and Chadwick 1956, 416 |
 
 <!-- END kaphtor:record -->

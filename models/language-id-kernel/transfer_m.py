@@ -499,14 +499,7 @@ def evaluate_transfer_pair(
     return out
 
 
-def run_m3_transfer(
-    *,
-    beta: float = 6.0,
-    n_dom_draws: int = 25000,
-    seed: int = 20261221,
-    include_linear_a: bool = True,
-) -> dict:
-    """Run the complete prospectively specified M3 transfer battery (LB calibration + LA tiers + LODO)."""
+def _transfer_inputs(beta):
     tables, signs = cr.load_tables(), lid.sign_keys()
     sign_table = ca.load_signs()
     all_keys = sorted({k for k in sign_table.values() if isinstance(k, tuple) and len(k) == 2})
@@ -542,6 +535,174 @@ def run_m3_transfer(
     no_frac_strict_26 = _parse(no_frac_strict_26_raw)
     full_36 = _parse(full_36_raw)
 
+    return sign_table, syn_h, logp_1, logp_2, lb_18, ultra_29, no_frac_strict_26, full_36
+
+
+def _prediction_panel(anchors, items, source, synsets, sign_table, logp, *, seed, draws):
+    """Per-item posterior predictive gain for every target on the same grids and labelings."""
+    if not items or any(len(ks) != 1 for ks, _, _ in items):
+        raise ValueError("This comparison requires single-sign targets")
+    keys = [ks[0] for ks, _, _ in items]
+    domains = [d for _, d, _ in items]
+    domain_names = sorted(set(domains))
+    if len(set(zip(keys, domains))) != len(items) or len(domain_names) < 2:
+        raise ValueError("Expected distinct predictions across multiple domains")
+    if any(not synsets[c].get(source) for _, c in anchors):
+        raise ValueError(f"Incomplete training coverage for {source}")
+    ll, cache = _anchor_perm_ll_matrix(anchors, synsets, source, sign_table)
+    q = _marginal_q_matrix(_posterior_from_ll(ll))
+    langs = fp.LANGS_5
+    # Dimensions: item, domain, target family, possible mapped consonant. Fixed signs
+    # cancel against the uniform mapping but still enter the absolute predictive score.
+    probs = np.array([[[[math.exp(logp[d][lang][(j if c in C8_SET else c, v)]) for j in COMMON8]
+                        for lang in langs] for d in domain_names] for c, v in keys])
+    pos = np.arange(len(items))
+    ids = [domain_names.index(d) for d in domains]
+    src = [C8_IDX.get(c, 0) for c, _ in keys]
+    observed = probs[pos, ids]
+    prior = observed.mean(axis=2)
+    predictions = np.einsum("ij,ilj->il", q[src], observed)
+    parts = np.log(predictions / prior)
+    absolute = np.log(59 * predictions)
+
+    def score_maps(maps):
+        p = np.einsum("bij,ilj->bil", maps[:, src, :], observed)
+        return np.log(p / prior).sum(axis=1)
+
+    # A left composition permutes the output columns, a right one the input rows.
+    # Taking inverses on the left visits the same complete group.
+    left = score_maps(q.T[ALL_PERMS].transpose(0, 2, 1))
+    right = score_maps(q[ALL_PERMS])
+    if not all(np.allclose(x[0], parts.sum(axis=0), atol=1e-10, rtol=0) for x in (left, right)):
+        raise ArithmeticError("Identity composition changed the observed scores")
+
+    by_domain = np.log(np.einsum("ij,idlj->idl", q[src], probs) / probs.mean(axis=3))
+    domain_scores = np.empty((draws, len(langs)))
+    rng = random.Random(seed)
+    valid = 0
+    shuffled = ids.copy()
+    for _ in range(draws * 25):
+        rng.shuffle(shuffled)
+        if len(set(zip(keys, shuffled))) != len(keys):
+            continue
+        domain_scores[valid] = by_domain[pos, shuffled].sum(axis=0)
+        valid += 1
+        if valid == draws:
+            break
+    if not draws or valid != draws:
+        raise ValueError("Incomplete conditional domain sample")
+
+    labels = [c for _, c in anchors]
+    support = math.factorial(len(labels)) // math.prod(math.factorial(n) for n in collections.Counter(labels).values())
+    exact = support <= 2000
+    if exact:
+        assignments = sorted(set(itertools.permutations(labels)))
+    else:
+        rng = random.Random(seed)
+        assignments = []
+        for _ in range(2000):
+            sh = labels.copy()
+            rng.shuffle(sh)
+            assignments.append(sh)
+    train_maps = []
+    for assignment in assignments:
+        perm_ll = sum(cache[i, c] for i, c in enumerate(assignment))
+        train_maps.append(_marginal_q_matrix(_posterior_from_ll(perm_ll)))
+    train = score_maps(np.array(train_maps))
+    nulls = {"left": (left, True), "right": (right, True), "domain": (domain_scores, False), "train": (train, exact)}
+
+    def evaluate(target):
+        f = langs.index(target)
+
+        def summarize(mask):
+            gains = parts[mask].sum(axis=0)
+            best = max((i for i in range(len(langs)) if i != f), key=gains.__getitem__)
+            return {"n": int(mask.sum()), "gain": dict(zip(langs, gains.tolist())),
+                    "absolute_gain": dict(zip(langs, absolute[mask].sum(axis=0).tolist())),
+                    "best_rival": langs[best], "margin": float(gains[f] - gains[best])}
+
+        out = summarize(np.ones(len(items), dtype=bool))
+        out.update(source=source, target=target, nulls={}, train_support=support)
+        for name, (scores, exhaustive) in nulls.items():
+            if not np.isfinite(scores).all():
+                raise ArithmeticError(f"Invalid {name} scores")
+            ordered = np.sort(scores, axis=1)
+            k = int(np.sum(ordered[:, -1] - ordered[:, -2] >= out["margin"] - 1e-12))
+            n = len(scores)
+            offset = 0 if exhaustive else 1
+            out["nulls"][name] = {"exact": exhaustive, "performed": True, "exceedances": k,
+                                  "trials": n, "seed": None if exhaustive else seed, "p": (k + offset) / (n + offset)}
+        out["p"] = max(row["p"] for row in out["nulls"].values())
+        out["nominal"] = (out["margin"] > 0 and out["gain"][target] > 0
+                          and out["absolute_gain"][target] > 0 and out["p"] < 0.05)
+        out["drop"] = {dom: summarize(np.array(domains) != dom) for dom in domain_names}
+        out["keeps_lead"] = all(row["margin"] > 0 for row in out["drop"].values())
+        if anchors == aj.LA_VESSEL_CLEAN_7:
+            base = {(tuple(fp.parse_item_keys(ks, sign_table)), d) for ks, d, _ in fp.TIER_0_BASE_10}
+            fresh = np.array([(ks, d) not in base for ks, d, _ in items])
+            if int(fresh.sum()) != 19:
+                raise ValueError("The disjoint additions changed")
+            out["additions_only"] = summarize(fresh)
+        return out
+
+    return evaluate
+
+
+def prediction_report(*, calibration_only=False):
+    """Retrospective comparison. Preserve the original M ledger and the suite correction."""
+    import multiple_testing as mt
+
+    if not calibration_only and not SIGNATURE.is_file():
+        raise ValueError("Missing signature for Linear A")
+    st, syn, lp, _, lb, ultra, _, _ = _transfer_inputs(6.0)
+
+    def panel(anchors, items, source):
+        return _prediction_panel(anchors, items, source, syn, st, lp, seed=20261221, draws=25000)
+
+    greek = panel(aj.LB_VESSEL_EXT9, lb, "greek")
+    controls = {"greek_to_greek": greek("greek"), "greek_to_semitic": greek("semitic"),
+                "ba_sem_to_semitic": panel(aj.LB_VESSEL_EXT9, lb, "ba_sem_admin")("semitic")}
+    calibrated = (controls["greek_to_greek"]["nominal"] and not controls["greek_to_semitic"]["nominal"]
+                  and not controls["ba_sem_to_semitic"]["nominal"])
+    inputs = [Path(__file__), Path(aj.__file__), Path(fp.__file__), HERE / "anchors_d.py",
+              HERE / "multiple_testing.py", HERE / "render/c_align.py", HERE / "render/c_render.py",
+              HERE / "render/series.json", HERE / "render/series-a5-proposed.json",
+              HERE / "render/signs-a5-proposed.json", fp.SYNSETS_PATH, aj.LSJ_GLOSSES, aj.BA_SEMITIC_LEX]
+    out = {"mode": "retrospective", "promotion_allowed": False, "beta": 6.0, "targets": fp.LANGS_5,
+           "control": controls, "calibrated": calibrated}
+    if not calibration_only:
+        # The Linear A data were already exposed. Keep failed controls visible and
+        # never allow an uncalibrated result to qualify even as a diagnostic pass.
+        inputs.extend([SIGNATURE, aj.CONTACT_DIR / "akkadian_lexicon.jsonl", mt.ABCD_LEDGER,
+                       mt.J_HARDENED_LEDGER, mt.KL_LEDGER, mt.M_LEDGER])
+        a = panel(aj.LA_VESSEL_CLEAN_7, ultra, "akkadian")("semitic")
+        out["linear_a"] = {"akkadian": a, "ba_sem_admin": panel(aj.LA_VESSEL_CLEAN_7, ultra, "ba_sem_admin")("semitic")}
+        family = mt.across_tests()
+        if list(family) != list("ABCDEFHIJKM"):
+            raise ValueError("Suite membership changed")
+        ps = [a["p"] if key == "M" else value[0] for key, value in family.items()]
+        j = list(family).index("M")
+        m = len(ps)
+        strict = all(20 * m * (t["exceedances"] + int(not t["exact"])) < t["trials"] + int(not t["exact"])
+                     for t in a["nulls"].values())
+        out["suite_sensitivity"] = {"members": list(family), "m": m, "registered": False, "historical_p": family["M"][0],
+                                    "bh": mt.q_values(ps)[j], "by": mt.q_values(ps, dependent=True)[j],
+                                    "below_bonferroni_05": strict,
+                                    "robust": calibrated and a["nominal"] and a["keeps_lead"] and strict}
+    out["input_sha256"] = {str(p.relative_to(REPO_ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
+                           for p in inputs}
+    return out
+
+
+def run_m3_transfer(
+    *,
+    beta: float = 6.0,
+    n_dom_draws: int = 25000,
+    seed: int = 20261221,
+    include_linear_a: bool = True,
+) -> dict:
+    """Run the complete prospectively specified M3 transfer battery (LB calibration + LA tiers + LODO)."""
+    sign_table, syn_h, logp_1, logp_2, lb_18, ultra_29, no_frac_strict_26, full_36 = _transfer_inputs(beta)
     anchor_cache: dict[tuple[tuple[tuple[str, str], ...], str], tuple[np.ndarray, dict[tuple[int, str], np.ndarray]]] = {}
     lb_cal = {
         "greek_to_greek": evaluate_transfer_pair(
@@ -857,12 +1018,22 @@ def main() -> int:
     ap.add_argument("--beta", type=float, default=6.0)
     ap.add_argument("--n-dom-draws", type=int, default=25000)
     ap.add_argument("--seed", type=int, default=20261221)
+    ap.add_argument("--margins", action="store_true", help="Print posterior predictive margins within M")
+    ap.add_argument("--calibration-only", action="store_true", help="With --margins, score only Linear B")
     ap.add_argument("--qap", action="store_true", help="Run dictionary-free residualized exact 40,320 QAP companion")
     ap.add_argument("--all", action="store_true", help="Run both M3 transfer and QAP companion")
     ap.add_argument("--write-ledger", type=Path, default=None, help="Write deterministic JSON ledger to path")
     ap.add_argument("--check", type=Path, default=None, help="Verify bit-for-bit parity against a pinned JSON ledger")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
+    if args.calibration_only and not args.margins:
+        ap.error("--calibration-only requires --margins")
+    if args.margins:
+        if (args.qap or args.all or args.check or args.write_ledger
+                or (args.beta, args.seed, args.n_dom_draws) != (6.0, 20261221, 25000)):
+            ap.error("--margins uses fixed settings and writes only to stdout")
+        print(json.dumps(prediction_report(calibration_only=args.calibration_only), indent=2, allow_nan=False))
+        return 0
 
     t0 = time.time()
     include_la = SIGNATURE.exists()

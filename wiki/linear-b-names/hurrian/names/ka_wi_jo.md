@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["TH", "PY"]
 created: 2026-12-26T04:17:13Z
-updated: 2026-12-26T04:17:13Z
+updated: 2026-12-30T23:27:01Z
 ---
 
 # ka-wi-jo
@@ -51,7 +51,7 @@ A man given barley at Thebes. At Pylos, An 192, the word is probably an ethnic o
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Hurrian, Šubat-Enlil | ka-wi-ia | speculative | Monti 2017, 346 | di Mino | Kawiya, kav=i=ya, with a query in Monti. With Greek -os it gives every sign. |
-| Linear A | KA-U-DE-TA, KA-U-ZU-NI | speculative | HT 13, HT 26b | di Mino | Two names with the same first part, read as Hurrian Kaw-tatta and Kawṯuni. |
+| Linear A | KA-U-ZU-NI | speculative | HT 26b | di Mino | A name with the same first part, read as Hurrian Kawṯuni. |
 
 ## Attestations (DAMOS)
 

@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ke_i_jo
 title: "ke-i-jo"
-desc: "Linear B place name at Pylos, Thebes (Unhedged Greek: Κηλιοί, Κηλιος). Mycenaean Greek."
+desc: "Linear B place name at Pylos, Thebes: Kēhion, the place of ke-e. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "place-name", "ethnonym"]
 kind: "lb_name"
 form: "ke-i-jo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ke-i-jo
@@ -22,17 +22,22 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Unhedged Greek: Κηλιοί, Κηλιος, κρήνη) · `𐀐𐀂𐀍`.
+**Kēhion, the place of ke-e** · Place name, '(the town) of ke-e' · `𐀐𐀂𐀍`
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/linear-b-names/guide/kinds/places\|Place name]], [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
 | Linear B script | `𐀐𐀂𐀍` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Κηλιοί, Κηλιος, κρήνη |
 | Consonantal skeleton | `k-y` |
+| Root or stratum | Pylian place name ke-e + Greek -ios |
+
+## Note
+
+On PY Na 577 the neuter of the ethnic stands as a place name.
 
 ## Attestations (DAMOS)
 
@@ -53,5 +58,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. ke-i-jo; Vol. I, p. 336 |
 | Killen 2024 | Glossary, p. 971 |
+| Literature | DMic I 336; Killen 2024, 971 |
 
 <!-- END kaphtor:record -->

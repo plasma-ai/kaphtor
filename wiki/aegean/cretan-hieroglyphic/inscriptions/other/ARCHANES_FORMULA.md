@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/ARCHANES_FORMULA
 title: "ARCHANES_FORMULA—Archanes Formula Seals"
-desc: "Cretan Hieroglyphic inscription ARCHANES_FORMULA (8 Prepalatial/Protopalatial seals + 1 Knossos clay sealing (9 CHIC carriers; + post-CHIC KN S (4/4) 01, CMS II,1 392)), Archanes/Phourni (4 CHIC + CMS II,1 392), Crete provenance unrecorded (3), Knossos (1 sealing + Bougada Metochi seal), Moni Odigitria (1), EM III–MM IIA (c. 2100–1800 BCE)."
+desc: "Cretan Hieroglyphic inscription ARCHANES_FORMULA (8 Prepalatial/Protopalatial seals + 1 Knossos clay sealing (9 CHIC carriers; + post-CHIC KN S (4/4) 01, CMS II,1 392)), Archanes/Phourni (3 CHIC + CMS II,1 392), Phourne (?) in Mirabello (1), Knossos (CHIC_203, the sealing CHIC_179 and the Bougada Metochi seal), Gouves (1), Moni Odigitria (1), Crete, provenance unrecorded (1), EM III–MM IA (c. 2000–1900 BCE)."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "ARCHANES_FORMULA"
-site: "Archanes/Phourni (4 CHIC + CMS II,1 392), Crete provenance unrecorded (3), Knossos (1 sealing + Bougada Metochi seal), Moni Odigitria (1)"
-period: "EM III–MM IIA (c. 2100–1800 BCE)"
+site: "Archanes/Phourni (3 CHIC + CMS II,1 392), Phourne (?) in Mirabello (1), Knossos (CHIC_203, the sealing CHIC_179 and the Bougada Metochi seal), Gouves (1), Moni Odigitria (1), Crete, provenance unrecorded (1)"
+period: "EM III–MM IA (c. 2000–1900 BCE)"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-29T14:25:42Z
+updated: 2026-12-31T13:53:29Z
 ---
 
 # ARCHANES_FORMULA—Archanes Formula Seals
@@ -30,8 +30,8 @@ updated: 2026-12-29T14:25:42Z
 | Object type | 8 Prepalatial/Protopalatial seals + 1 Knossos clay sealing (9 CHIC carriers; + post-CHIC KN S (4/4) 01, CMS II,1 392) |
 | Category / layer | other |
 | Material | bone, ivory, soft stone, glass paste/steatite, clay sealing |
-| Site | Archanes/Phourni (4 CHIC + CMS II,1 392), Crete provenance unrecorded (3), Knossos (1 sealing + Bougada Metochi seal), Moni Odigitria (1) |
-| Date | EM III–MM IIA (c. 2100–1800 BCE) |
+| Site | Archanes/Phourni (3 CHIC + CMS II,1 392), Phourne (?) in Mirabello (1), Knossos (CHIC_203, the sealing CHIC_179 and the Bougada Metochi seal), Gouves (1), Moni Odigitria (1), Crete, provenance unrecorded (1) |
+| Date | EM III–MM IA (c. 2000–1900 BCE) |
 | Transcription confidence | HIGH |
 | Review status | SOURCE_BACKED |
 

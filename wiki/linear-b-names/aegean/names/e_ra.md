@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN", "PY", "MY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:36Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # e-ra
@@ -38,7 +38,11 @@ updated: 2026-12-17T17:41:36Z
 
 ## Note
 
-Encodes two distinct Pre-Greek names under one spelling: Wilson Group I Cretan toponym e-ra and theonym Ἥρα (classified as probably Pre-Greek by Beekes 2014:162; DMic I:234–235; Killen 2024:956).
+Encodes two distinct Pre-Greek names under one spelling: Wilson Group I Cretan toponym e-ra and theonym Ἥρα (classified as probably Pre-Greek by Beekes 2014:162; DMic I:234–235; Killen 2024:956). Bernal himself notes that the ē of Hēra is not the vowel his sources would give.
+
+## Rival readings
+
+- Rival for the goddess: Egyptian Ḥr, Horus, with influence from Semitic √ḥ-r-r 'noble, free' (Bernal 1991, 108, 111)
 
 ## Compared forms
 

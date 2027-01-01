@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pi-ri-da-ke
@@ -38,7 +38,6 @@ Male personal name (No Greek etymology).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Mycenae | \]̣pi-ri-da-ke | control | MY Oe 128.b, DAMOS 5602. TITHEMY 67; Olivier, Kadmos 8, 1969, 53; MT IV 20; DMic II 123 s.v. \]pi-ri-da-ke; Killen 2024, 1009 | Melena and Olivier (TITHEMY 67); Aura Jorro; Killen 2024 | Beneath \]̣ au-te-ra LANA 1 on MY Oe 128.a, TITHEMY 67, DMic II 123, and DAMOS 5602 print an open left break \]̣pi-ri-da-ke LANA 2, superseding the intact reading pi-ri-da-ke in Olivier (1969, 53) and MT IV 20. Because initial signs are lost at the break, any etymology assuming word-initial pi- remains unverified. |
-| Linear B, Mycenae / Greek | pi-ko-da-ke (\*Πικοδάκει / \*Philkordāx) | rejected | MY Oe 128.b, DAMOS 5602. Landau, Namen 104, 200–201; Mühlestein, Atti Roma 660; DMic II 123 n. 1 | Landau and Mühlestein apud DMic II; superseded by TITHEMY 67 | Rival: Earlier Greek reconstructions \*Πικοδάκει (Landau Namen 104, 200–201) and \*Philkordāx (Mühlestein Atti Roma 660) depended on the obsolete reading pi-ko-da-ke. Epigraphic correction of the second sign to -ri- (Olivier 1969, 53; TITHEMY 67) voids both proposals, leaving -da-ke as an opaque consonant-stem dative (-ei). |
 
 ## Attestations (DAMOS)
 

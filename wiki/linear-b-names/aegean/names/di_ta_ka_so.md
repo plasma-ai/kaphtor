@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/aegean/names/di_ta_ka_so
 title: "di-ta-ka-so"
-desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -ka-so. Aegean, Candidate."
+desc: "Linear B male personal name at Knossos: Knossos man's name in -so, no Semitic source found. Aegean, Candidate."
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "di-ta-ka-so"
@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # di-ta-ka-so
@@ -22,7 +22,7 @@ updated: 2026-12-17T21:48:24Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Knossian Pre-Greek -ka-so (-σσος) shepherd name (beside wi-da-ka-so, qa-da-so, pa-ja-so)** · Knossos shepherd/contributor (KN Dl(1b) 916.B, Ga(2) 427.1) · `𐀇𐀲𐀏𐀰`
+**Knossos man's name in -so, no Semitic source found (cf. wi-da-ka-so)** · Knossos shepherd/contributor (KN Dl(1b) 916.B, Ga(2) 427.1) · `𐀇𐀲𐀏𐀰`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,7 @@ updated: 2026-12-17T21:48:24Z
 | Greek certainty | Footnote only |
 | Greek candidates | Δίπνος |
 | Consonantal skeleton | `d-t-k-s` |
-| Root or stratum | Pre-Greek / Minoan -σσος personal-name cluster |
+| Root or stratum | di-ta-ka- + -so, unexplained |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Note

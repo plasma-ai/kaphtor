@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/KN/KNZa/KNZa18
 title: "KNZa18"
-desc: "Stone libation table fragment, Knossos. Translation: incomplete."
+desc: "Stone libation table fragment, Knossos, LMIA?. Translation: incomplete."
 tags: ["linear-a", "inscription", "translation-incomplete", "stone-libation-table-fragment"]
 kind: "inscription"
 id: "KNZa18"
 site: "Knossos"
 support: "Stone libation table fragment"
-period: ""
+period: "LMIA?"
 translation: "incomplete"
 words: []
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # KNZa18
@@ -29,7 +29,7 @@ updated: 2026-10-24T16:17:50Z
 | Site | Knossos |
 | Findspot | Knossos |
 | Support | Stone libation table fragment |
-| Period |  |
+| Period | LMIA? |
 | Scribe |  |
 | Edition | GORILA 4 |
 | Series | KNZa |

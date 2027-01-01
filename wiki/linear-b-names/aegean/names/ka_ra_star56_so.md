@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/aegean/names/ka_ra_star56_so
 title: "ka-ra-*56-so"
-desc: "Linear B male personal name at Pylos: Pylian personal name with Linear A AB56 pairing with ka-ra-pa-so. Aegean, Candidate."
+desc: "Linear B male personal name at Pylos: Pylos man's name in -so, no Semitic source found. Aegean, Candidate."
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ka-ra-*56-so"
@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # ka-ra-*56-so
@@ -22,7 +22,7 @@ updated: 2026-12-28T03:50:10Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Pylian personal name with Linear A AB56 pairing with ka-ra-pa-so (PY En 659.19, Eo 269 lat. sup.; cf. KN ki-ra-\*56-so)** · Pylos landholder personal name (PY En 659.19, Eo 269 lat. sup.)
+**Pylos man's name in -so, no Semitic source found (cf. ka-ra-pa-so, ki-ra-\*56-so)** · Pylos landholder personal name (PY En 659.19, Eo 269 lat. sup.)
 
 | Field | Value |
 |---|---|
@@ -32,7 +32,7 @@ updated: 2026-12-28T03:50:10Z
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-r-*56-s` |
-| Root or stratum | Pre-Greek / Aegean stem ka-ra-\*56-so |
+| Root or stratum | ka-ra-\*56- + -so, unexplained |
 | Undeciphered signs | \*56 ([[wiki/linear-b-names/guide/undeciphered_signs\|all undeciphered-sign names]]) |
 
 ## Note

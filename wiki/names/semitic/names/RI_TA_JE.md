@@ -8,7 +8,7 @@ form: "RI-TA-JE"
 reading: "Lītāy"
 attestations: ["KH6"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:30Z
 ---
 
 # RI-TA-JE
@@ -47,7 +47,7 @@ KH 6 .4 RI-TA-JE CYP+D\[, a cyperus recipient (GORILA III 27). Lītāy, Akkadian
 | Language | Comparison |
 |---|---|
 | Akkadian | lītu 'victory, victorious might, power', in personal names: ᵈŠul-gi-li-ti, ᵈŠamaš-li-tum, Bēl-li-tim-Marduk (CAD L 222–223) |
-| Amorite | liʔy 'power': li-i-um, li-ú-um, li-i-ᵈda-gan; laʔiy 'powerful', with -aya at Ugarit: la-i-ia, la-i-ia-ya (GlOS 2, 6); rival RAŠIJ-JA, RA-ŠI-A, √r-š-j 'acquire' (Gelb 1980, no. 5264) |
+| Amorite | liʔy 'power': li-i-um, li-ú-um, li-i-ᵈda-gan; laʔiy 'powerful', with -aya at Ugarit: la-i-ia, la-i-ia-ya (GlOS 2, 6) |
 | Ugaritic | lả 'power, strength, vigour' (DULAT 482) |
 
 ## Attestations

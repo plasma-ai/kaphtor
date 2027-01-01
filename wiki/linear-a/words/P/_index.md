@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/P
 desc: "Words whose first sign begins with P."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-29T14:25:49Z
+updated: 2027-01-02T15:11:17Z
 ---
 
 # wiki/linear-a/words/P
@@ -37,7 +37,7 @@ updated: 2026-12-29T14:25:49Z
 
 [[wiki/linear-a/words/P/PA_DA_NI|PA_DA_NI]]: Unread (unread): no role; 1 occurrence(s).
 
-[[wiki/linear-a/words/P/PA_DE|PA_DE]]: Padī: personal name 'redeemer' (p-d-y); recipient of wine. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/P/PA_DE|PA_DE]]: Padī: personal name 'redeemer' (p-d-y); recipient of wine. Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/P/PA_I_KI_broken_end|PA_I_KI_broken_end]]: Unread (role only): personal name; 1 occurrence(s).
 

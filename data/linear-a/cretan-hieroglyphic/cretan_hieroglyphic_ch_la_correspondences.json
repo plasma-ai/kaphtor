@@ -321,7 +321,7 @@
         "a",
         "e"
       ],
-      "notes": "Source-backed graphic chain (Ferrara, Montecchi & Valério 2022, Appendices 1–2). The CH corpus speaks against me: 11 of the 13 Linear A cases behind it are the (J)A-SA-SA-RA-ME formula, and me fits only 2 of 6 distinct CH sign pairs. Brice (1989, 6 Fig. 2) bridges CH 020 to L 56 = AB 39 (pi), not to AB 13 (me = L 84); see CH_020_AB39.",
+      "notes": "Source-backed graphic chain (Ferrara, Montecchi & Valério 2022, Appendices 1–2). The CH corpus speaks against me: 11 of the 13 Linear A cases behind it are the (J)A-SA-SA-RA-ME formula, and me fits only 2 of 6 distinct CH sign pairs. For pi, AB 39, see CH_020_AB39.",
       "del_freo_2023_la_tier": "DF-T2"
     },
     {
@@ -333,13 +333,11 @@
       "linear_a_name": "pi",
       "linear_b_sign": "B 39",
       "linear_b_value": "pi",
-      "basis": "palaeographic CH->Mt. Iouktas->Linear A intermediate bridge + corpus distribution",
-      "confidence": "MEDIUM",
-      "source": "Brice 1989, 6 Fig. 2; Karetsou, Godart & Olivier 1985, Kadmos 24, 120 (IO Za 2d.1); di Mino (corpus evaluation)",
-      "graphic_development_type": [
-        "intermediate_libation_table"
-      ],
-      "notes": "Primary-plate verification (corpus evaluation,: Brice (1989, 6 Fig. 2) bridges CH 020 (Evans SM I No. 86e bee, misprinted 'P 85') via Mt. Iouktas IO Za 2d.1 (I-PI-NA-MA; KGO 1985, 120 explicitly titled AB 39 = L 56) to Linear A AB 39 (pi). Matches PD 34 BEE = pi, Egyptian bj.t acrophony, and 4/6 distinct CH 020 edges in LA; held at SPECULATIVE under small-corpus guard (n=10, 5 Firm edges).",
+      "basis": "corpus distribution",
+      "confidence": "LOW",
+      "source": "di Mino (corpus evaluation); Brice 1989, 6 and Fig. 2; Evans 1909, 212",
+      "graphic_development_type": [],
+      "notes": "pi rests on the corpus, where it fits 4 of 6 distinct CH sign pairs of 020, and on Egyptian bj.t 'bee'; no graphic chain supports it. Brice joins what he calls 'the \"bee\" sign' to L 56, AB 39 pi, but his P 85 is Evans's spider, no. 85, drawn from above, and not the bee, no. 86.",
       "del_freo_2023_la_tier": "DF-T1"
     },
     {
@@ -734,7 +732,7 @@
       "graphic_development_type": [
         "a"
       ],
-      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support. Del Freo (2023, 68 n. 17) notes AB 74 is logogram-only in Linear A; Weingarten (2025, 311–325) traces CH 045 ('saw') → LA AB 74 → LB *235 (wool-plucking comb, after Melena 1987). corpus evaluation: LA AB 74 is 47/47 standalone logographic (0 polysyllabic), whereas CH 045 is 6/6 embedded polysyllabic and CHIC_023 *159bis is HORD (barley), not TELA.",
+      "notes": "Source-backed graphic chain; downstream phonetic use requires Linear A corpus-internal support. Del Freo (2023, 68 n. 17) notes AB 74 is logogram-only in Linear A; Weingarten (2025, 311–325) traces CH 045 ('saw') → LA AB 74 → LB *235 (wool-plucking comb, after Melena 1987). corpus evaluation: LA AB 74 is 47/47 standalone logographic (0 polysyllabic), whereas CH 045 is 6/6 embedded polysyllabic and CHIC_023 *159bis is the crocus flower, not TELA.",
       "del_freo_2023_la_tier": "DF-T3"
     },
     {

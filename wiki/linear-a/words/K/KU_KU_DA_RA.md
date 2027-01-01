@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Kukkadal"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:16Z
 ---
 
 # KU-KU-DA-RA
@@ -33,6 +33,7 @@ updated: 2026-10-24T16:17:50Z
 |---|---|
 | Reading | Kukkadal |
 | Meaning | Kukkadal (Hurrian personal name), kukk- + adal 'strong' |
+| Root | kukk- + adal 'strong' (Hurrian) |
 | Language layer | Hurrian |
 | Tags | compound, hapax, personal_name |
 | Semantic field | personal_name |

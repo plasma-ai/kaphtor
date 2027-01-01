@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "rōʿē"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:36:47Z
 ---
 
 # RO-E
@@ -49,10 +49,11 @@ PH 24, an MM II label, RO-E the only group, whole and undotted (GORILA I 310–3
 |---|---|
 | Hebrew | rōʿeh 'shepherd' |
 | Ugaritic | rʿy 'shepherd', in ration lists: rʿym tlt ddm 'shepherds: three cauldronsful (of flour)' (DULAT 716) |
+| Eblaite | rí-ì rēʿī 'shepherd', PN (Pagan 1998, row 4015) |
 
 ### Source
 
-di Mino; DULAT
+di Mino; DULAT; Pagan 1998
 
 ## Attestations
 

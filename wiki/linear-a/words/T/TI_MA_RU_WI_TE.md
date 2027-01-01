@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Tīmar-l(e)wīt"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:33Z
 ---
 
 # TI-MA-RU-WI-TE
@@ -51,12 +51,11 @@ Weak points: the r of Tīmar is unwritten before l, the assimilation rl &gt; ll 
 
 | Language | Comparison |
 |---|---|
-| Proto-Semitic | \*tam(V)r- 'palm tree' (semitic_roots no. 737) |
 | Hebrew | PN Tamar תָּמָר (Gen 38:6); timmōrā תִּמֹרָה 'palm-shaped ornament' (HALOT 1757), carved with cherubim in Solomon's temple (1 Kgs 6:29, 32, 35); lēwî 'Levi; Levite', plural ləwiyyim (HALOT 523–524); bat lēwî, a woman of Levi (Exod 2:1) |
 | Amorite | TAMAR-U, TA-MA-RU (Gelb 1980 no. 6027) |
 | Mari | qí-iš-ti-ᵈta-ma-ru Qišti-Tamaru, with the DN Tamaru (GlOS 2, 298) |
 | Ugaritic | ủšy šbnt, a name with a feminine gentilic (KTU 4.147:12; DULAT 794) |
-| Minaean | lwʾt, a woman's title: lwʾtn S¹lmy (M 333, RES 3357); lwʾtn Mwʾl and her property (M 358, RES 3697), Dedan (DASI) |
+| Minaic | lwʾt, a woman's title: lwʾtn S¹lmy (M 333, RES 3357); lwʾtn Mwʾl and her property (M 358, RES 3697), Dedan (DASI) |
 
 ### Source
 

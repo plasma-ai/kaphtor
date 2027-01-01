@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/PE/PE/PE6
 title: "PE6"
-desc: "Tablet, Petras. Translation: complete (SPECULATIVE)."
+desc: "Tablet, Petras, MMIII. Translation: complete (SPECULATIVE)."
 tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "PE6"
 site: "Petras"
 support: "Tablet"
-period: ""
+period: "MMIII"
 translation: "complete"
 words: ["TA-NA-MA-JE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # PE6
@@ -29,7 +29,7 @@ updated: 2026-10-24T16:17:50Z
 | Site | Petras |
 | Findspot |  |
 | Support | Tablet |
-| Period |  |
+| Period | MMIII |
 | Scribe |  |
 | Edition | post_gorila_publication |
 | Series | PE |

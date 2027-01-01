@@ -9,7 +9,7 @@ site: "Moni Odigitria"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-29T14:25:42Z
+updated: 2026-12-31T04:02:06Z
 ---
 
 # CHIC_313—Cube #313
@@ -29,7 +29,7 @@ updated: 2026-12-29T14:25:42Z
 | Common name | Cube #313 |
 | Object type | Cube (S) |
 | Category / layer | sceaux |
-| Material | Ivoire |
+| Material | Os |
 | Site | Moni Odigitria |
 | Site code | MONI OD. |
 | Museum | HM 2850 |

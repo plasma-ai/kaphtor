@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "ḏātu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-01T23:25:08Z
 ---
 
 # DA-TU
@@ -41,7 +41,7 @@ updated: 2026-12-08T14:15:03Z
 
 ### Note
 
-HT 123+124a .6 DA-TU OLIV 15, \*308 4¼, KI-RO ¾, the fourth holder after KI-TA-I gittī, PU-\*131A and SA-RU šarru (GORILA I 211); TU (AB69) in the SigLA crop, which labels it KI. DA ḏā as in DA-NA-SI Ḏā-Naśiʾ, TU the nominative -tu: ḏātu stands alone with its quantities, as DU ḏū does (ZA 10b, ZA 31), the woman of a house as the Sabaic PNf ḏt + clan name. Side b of the tablet lists DU-MA-I-NA ḏū-maʿīna. Rival: daṯʾu 'spring pasture', a field name; dīšu, esikti dīšim nisik 'we have assigned the spring grass (for pasture)' (ARM 6 23:8; CAD D 163–164). Weak points: ḏāt is elsewhere bound to a following noun; ZA-TI zāt writes the demonstrative with Z at Knossos. One attestation. Cf. DU-MA-I-NA.
+HT 123+124a .6 DA-TU OLIV 15, \*308 4¼, KI-RO ¾, the fourth holder after KI-TA-I gittī, PU-\*131A and SA-RU šarru (GORILA I 211); TU (AB69) in the SigLA crop, which labels it KI. DA ḏā as in DA-NA-SI Ḏā-Naśiʾ, TU the nominative -tu: ḏātu stands alone with its quantities, as DU ḏū does (ZA 10b, ZA 31), the woman of a house as the Sabaic PNf ḏt + clan name. Side b of the tablet lists DU-MA-I-NA ḏū-maʿīna. Rival: daṯʾu 'spring pasture', a field name; dīšu, esikti dīšim nisik 'we have assigned the spring grass (for pasture)' (ARM 6 23:8; CAD D 163–164). Elsewhere ḏāt is bound to a following noun, as Ebla ša-du ðātu (GlOS 1, 158), whose first consonant Catagnoti takes as more probably ṯ (2012, 84–86). ZA-TI zāt writes the demonstrative with Z at Knossos; the Ebla scribes spelled the name ḏū-ʾIl with du, šu, tu and zu (Pagan 1998, rows 1609, 4373, 4530, 5248). One attestation. Cf. DU-MA-I-NA.
 
 ### Cognates
 
@@ -53,7 +53,7 @@ HT 123+124a .6 DA-TU OLIV 15, \*308 4¼, KI-RO ¾, the fourth holder after KI-TA
 
 ### Source
 
-di Mino; DULAT; Lane; Sabaweb; CAD D
+di Mino; DULAT; Lane; Sabaweb; CAD D; GlOS 1; Catagnoti 2012; Pagan 1998
 
 ## Attestations
 

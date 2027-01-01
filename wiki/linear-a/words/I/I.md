@@ -41,7 +41,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-I stands between a recipient and the commodity: HT 93a A-SE · I GRA+PA 26¾ and QA-QA-RU · I GRA+PA 5, HT 43 MA-SI-DU · PA-\*342-I · I · GRA+PA 5, HT 120 DA-U-\*49 · I GRA+PA 20, HT 115a \*47-NU-RA-JA · I · GRA+BOSm. HT 93a's next entry sets the man sign in the recipient's place, VIR+\[?\]-I 6, as HT 11a has VIR+\[?\]-I 3, GORILA's 100/102-28 (V 272). GORILA numbers I with GRA+PA as one complex sign, A 517, on HT 43, HT 93a and HT 120 (V xxiv, 148). It stands before OLIV 1\[ on ZA 11b and takes its own quantity on HT 115b, KU-RU-MA · I ½. ḥipru 'ration', ḥ unwritten: Akk. ipru heads ration lists before a name, ŠE.BA PN, and is specified for goods other than barley (CAD I/J 166–67); Ug. ḥpr is the ration of the temple, the servants and the king's men (DULAT 362). Weak points: no I-PI-RI is spelled out, and I enters no KU-RO. Rival: the first sign of a recipient's title, I-KI-RA 'farmer'; on HT 93a the recipient is already titled, A-SE. Alone on 25 Haghia Triada nodules (HT Wa 1150–1174) and on HT Zf 165; A · I on KAN Za 1.
+I stands between a recipient and the commodity: HT 93a A-SE · I GRA+PA 26¾ and QA-QA-RU · I GRA+PA 5, HT 43 MA-SI-DU · PA-\*342-I · I · GRA+PA 5, HT 120 DA-U-\*49 · I GRA+PA 20, HT 115a \*47-NU-RA-JA · I · GRA+BOSm. HT 93a's next entry sets the man sign in the recipient's place, VIR+\[?\]-I 6, as HT 11a has VIR+\[?\]-I 3, GORILA's 100/102-28 (V 272). GORILA numbers I with GRA+PA as one complex sign, A 517, on HT 43, HT 93a and HT 120 (V xxiv, 148). It stands before OLIV 1\[ on ZA 11b and takes its own quantity on HT 115b, KU-RU-MA · I ½. ḥipru 'ration', ḥ unwritten: Akk. ipru heads ration lists before a name, ŠE.BA PN, and is specified for goods other than barley (CAD I/J 166–67); Ug. ḥpr is the ration of the temple, the servants and the king's men (DULAT 362); Ebla a-bar /ḥapār/ 'ration (of food)', its ḥ also unwritten (Catagnoti 2012, 199). Weak points: no I-PI-RI is spelled out, and I enters no KU-RO. Rival: the first sign of a recipient's title, I-KI-RA 'farmer'; on HT 93a the recipient is already titled, A-SE. Alone on 25 Haghia Triada nodules (HT Wa 1150–1174) and on HT Zf 165; A · I on KAN Za 1.
 
 ### Cognates
 
@@ -55,7 +55,7 @@ I stands between a recipient and the commodity: HT 93a A-SE · I GRA+PA 26¾ and
 
 ### Source
 
-di Mino; CAD I/J; DULAT
+di Mino; CAD I/J; DULAT; Catagnoti 2012
 
 ## Attestations
 

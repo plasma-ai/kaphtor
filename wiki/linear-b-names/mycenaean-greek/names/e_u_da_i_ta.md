@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_u_da_i_ta
 title: "e-u-da-i-ta"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Εὐδαίτας, αδάτως). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Eudaitās. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-u-da-i-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-u-da-i-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Εὐδαίτας, αδάτως, δαίμων, δαίτη) · `𐀁𐀄𐀅𐀂𐀲`.
+**Eudaitās** · Man's name · `𐀁𐀄𐀅𐀂𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Εὐδαίτας, αδάτως, δαίμω�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Εὐδαίτας, αδάτως, δαίμων, δαίτη, εἴδωρ, ἔως |
 | Consonantal skeleton | `d-t` |
+| Root or stratum | Greek εὖ 'well' + δαίς 'feast' |
 | Morphology | [[wiki/linear-b-names/guide/morphology/greek_poetic_compound\|Greek poetic compounds]] |
+
+## Note
+
+A shepherd at Knossos (KN Dl 47). DMic has the reading as generally accepted. Killen gives no reading.
 
 ## Attestations (DAMOS)
 
@@ -54,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. e-u-da-i-ta; Vol. I, p. 260 |
 | Killen 2024 | Glossary, p. 960 |
+| Literature | DMic I 260; Killen 2024, 960 |
 
 <!-- END kaphtor:record -->

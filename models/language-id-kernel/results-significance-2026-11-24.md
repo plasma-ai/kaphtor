@@ -13,6 +13,8 @@ updated: 2026-12-13T05:48:54Z
 
 ***
 
+> The figures here are those of the first run. The current ones are in the pages of [Test K](kernels/k-fractions.md) and [Test L](kernels/l-homomorph.md) and in [Multiple Testing & Shared Data](multiple-testing.md).
+
 **Snapshot:** `kaphtor v1.3.2` (`2026-11-24`), evaluated strictly under agreed Linear B syllabogram values (`--strict-lb-only`), zero LLMs, zero project-lexicon inputs, and fixed PRNG seed (`20261124`). Every figure below is verified verbatim against [`runs/kernels-kl-2026-11-24.json`](runs/kernels-kl-2026-11-24.json) and supplements the ten-test baseline in [`results-significance-2026-11-23.md`](results-significance-2026-11-23.md).
 
 ---

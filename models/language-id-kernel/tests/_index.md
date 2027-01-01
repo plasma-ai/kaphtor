@@ -1,14 +1,17 @@
 ---
 name: models/language-id-kernel/tests
 title: tests
-desc: Unit tests (69 total across 15 files) for Tests B–M, the unified kaphtor_kernel.py CLI, and exploratory Test D′, Tests F′/F″, and Luwian steelman sensitivity runners.
+desc: "Unit and regression tests for Tests B–M, the kaphtor_kernel.py command line, the multiple-testing correction and the sensitivity studies."
+tags: [linear-a, probabilistic-model, tests]
 created: 2026-11-22T00:00:00Z
-updated: 2026-12-21T12:20:00Z
+updated: 2027-01-02T04:39:21Z
 ---
 
 # tests
 
 [[models/language-id-kernel/_index|..]]
+
+[[models/language-id-kernel/tests/test_accounting_k.py|test_accounting_k.py]]: ...
 
 [[models/language-id-kernel/tests/test_acrophony_f.py|test_acrophony_f.py]]: ...
 
@@ -28,9 +31,15 @@ updated: 2026-12-21T12:20:00Z
 
 [[models/language-id-kernel/tests/test_liturgy_c.py|test_liturgy_c.py]]: ...
 
+[[models/language-id-kernel/tests/test_margin_j.py|test_margin_j.py]]: ...
+
 [[models/language-id-kernel/tests/test_morphology_i.py|test_morphology_i.py]]: ...
 
+[[models/language-id-kernel/tests/test_multiple_testing.py|test_multiple_testing.py]]: ...
+
 [[models/language-id-kernel/tests/test_onomastics_h.py|test_onomastics_h.py]]: ...
+
+[[models/language-id-kernel/tests/test_prediction_i.py|test_prediction_i.py]]: ...
 
 [[models/language-id-kernel/tests/test_sensitivity_d_prime.py|test_sensitivity_d_prime.py]]: ...
 
@@ -40,6 +49,10 @@ updated: 2026-12-21T12:20:00Z
 
 [[models/language-id-kernel/tests/test_transfer_m.py|test_transfer_m.py]]: ...
 
+[[models/language-id-kernel/tests/test_verbs_e.py|test_verbs_e.py]]: ...
+
+[[models/language-id-kernel/tests/test_wine_attestation_f.py|test_wine_attestation_f.py]]: ...
+
 ***
 
-69 unit tests across 15 files covering Tests B–M, `kaphtor_kernel.py`, and exploratory sensitivity runners (`test_sensitivity_d_prime.py`, `test_sensitivity_f_prime.py`, `test_sensitivity_luwian_steelman.py`); paired with 8 shipped-input guards in `tests/test_kernel_shipped_inputs.py` (77 total).
+Tests covering Tests B–M, including [Test E’s calibration and hidden endings](test_verbs_e.py), [Test J’s direct comparison](test_margin_j.py), [Test K’s arithmetic and calibration](test_accounting_k.py), `kaphtor_kernel.py`, `multiple_testing.py`, and exploratory sensitivity runners (`test_sensitivity_d_prime.py`, `test_sensitivity_f_prime.py`, `test_sensitivity_luwian_steelman.py`). Eight shipped-input guards live in `tests/test_kernel_shipped_inputs.py`.

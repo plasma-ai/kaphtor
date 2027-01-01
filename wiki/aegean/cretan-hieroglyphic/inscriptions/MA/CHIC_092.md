@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_092
 title: "CHIC_092—Two-faced lame #092"
-desc: "Cretan Hieroglyphic inscription CHIC_092 (Lame à 2 faces (Hf)), Malia (Quartier Mu), MM II."
+desc: "Cretan Hieroglyphic inscription CHIC_092 (Lame à 2 faces (Hf)), Malia (Quartier Mu), MM II ?."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_092"
 site: "Malia (Quartier Mu)"
-period: "MM II"
+period: "MM II ?"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-30T15:35:39Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_092—Two-faced lame #092
@@ -32,7 +32,7 @@ updated: 2026-12-30T15:35:39Z
 | Material | clay |
 | Site | Malia (Quartier Mu) |
 | Site code | MA/M |
-| Date | MM II |
+| Date | MM II ? |
 | Museum | HM 1677 |
 | Edition / page ref | Mu I, 4. |
 | Transcription confidence | HIGH |

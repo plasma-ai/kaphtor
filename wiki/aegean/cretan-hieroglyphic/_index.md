@@ -1,8 +1,8 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic
-desc: "The Cretan Hieroglyphic reference layer: 129 sign pages numbered as in CHIC p. 17, with exact G-series PUA mappings, 397 CHIC and post-CHIC inscriptions, 306 lexicon entries, 284 tiered translations, and cross-linked indexes."
+desc: "The Cretan Hieroglyphic reference layer: 129 sign pages numbered as in CHIC p. 17, with exact G-series PUA mappings, 397 CHIC and post-CHIC inscriptions, 309 lexicon entries, 284 tiered translations, and cross-linked indexes."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-30T15:33:05Z
+updated: 2026-12-31T18:10:22Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic
@@ -15,9 +15,9 @@ updated: 2026-12-30T15:33:05Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/_index|inscriptions/]]: All 397 Cretan Hieroglyphic inscriptions (CHIC and post-CHIC finds), filed by site code with sign sequences linked back to every sign page.
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon/_index|lexicon/]]: All 306 tiered Cretan Hieroglyphic lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), each cross-linked to component CH sign pages, CHIC/post-CHIC inscriptions, primary ANE sources, symmetric rivals, and verified Linear A parallels.
+[[wiki/aegean/cretan-hieroglyphic/lexicon/_index|lexicon/]]: All 309 tiered Cretan Hieroglyphic lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), each cross-linked to component CH sign pages, CHIC/post-CHIC inscriptions, primary ANE sources, symmetric rivals, and verified Linear A parallels.
 
-[[wiki/aegean/cretan-hieroglyphic/lexicon_index|lexicon_index]]: All 306 tiered Cretan Hieroglyphic word-level lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), linked to sign, inscription, and Linear A pages.
+[[wiki/aegean/cretan-hieroglyphic/lexicon_index|lexicon_index]]: All 309 tiered Cretan Hieroglyphic word-level lexicon entries (Tier 3 PROBABLE to Tier 0 UNASSIGNED controls), linked to sign, inscription, and Linear A pages.
 
 [[wiki/aegean/cretan-hieroglyphic/sign_index|sign_index]]: All 129 Cretan Hieroglyphic signs numbered as in CHIC p. 17, each with its picture described, exact G-series PUA codepoints, corpus frequencies, and Linear A correspondences.
 

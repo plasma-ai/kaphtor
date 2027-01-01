@@ -8,7 +8,7 @@ form: "SI-KI-RA"
 reading: "Śikira"
 attestations: ["HT8a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # SI-KI-RA
@@ -47,7 +47,7 @@ HT 8a, a recipient of KI-oil ¼ between QA-\*310-I and KI-RE-TA-NA, in the list 
 | Language | Comparison |
 |---|---|
 | Ugaritic | /š-k-r/ (I) 'to hire out' (DULAT 804) |
-| Hebrew | śākîr 'hired labourer' (HALOT 1327); śākār 'wages, reward' (HALOT 1331); šēkār 'intoxicating drink, beer' (HALOT 1501), the rival |
+| Hebrew | śākîr 'hired labourer' (HALOT 1327); śākār 'wages, reward' (HALOT 1331) |
 | Amorite | Sa-ki-rum, Mari (Huffmon 1965, 54), under škr 'hire, reward, favor' (Huffmon 1965, 245) |
 
 ## Attestations

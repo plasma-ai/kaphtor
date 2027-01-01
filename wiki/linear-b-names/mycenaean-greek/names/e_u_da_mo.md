@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_u_da_mo
 title: "e-u-da-mo"
-desc: "Linear B male personal name at Knossos, Thebes (Unhedged Greek: Εὔδαμος, Εὐδαίμων). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos, Thebes: Eudāmos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-u-da-mo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-u-da-mo
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Εὔδαμος, Εὐδαίμων, Εὐδαμος, δαίμων) · `𐀁𐀄𐀅𐀗`.
+**Eudāmos (Εὔδαμος)** · Man's name · `𐀁𐀄𐀅𐀗`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,16 @@ Male personal name (Unhedged Greek: Εὔδαμος, Εὐδαίμων, Εὐδ�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Εὔδαμος, Εὐδαίμων, Εὐδαμος, δαίμων, δῆμος, ἔως, Ἐὐδαίμων |
 | Consonantal skeleton | `d-m` |
+| Root or stratum | Greek εὖ 'well' + δᾶμος 'people' |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Note
+
+A man at Knossos (KN Bk 799, V 57), and on a stirrup jar from Thebes (TH Z 853).
+
+## Rival readings
+
+- Rival: Greek Eudaimōn, less likely (Ventris and Chadwick)
 
 ## Attestations (DAMOS)
 
@@ -57,5 +66,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. e-u-da-mo; p. 118; modification |
 | Killen 2024 | Glossary, p. 960 |
 | Ventris & Chadwick 1956 | p. 418, Appendix II: Index of Personal Names |
+| Literature | DMic I 260; Killen 2024, 960; Ventris and Chadwick 1956, 418 |
 
 <!-- END kaphtor:record -->

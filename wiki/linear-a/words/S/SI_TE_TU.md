@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-a/words/S/SI_TE_TU
 title: "SI-TE-TU"
-desc: "šetātu: woven (cloth), a textile entry. Lexicon, SPECULATIVE (tier 1)."
+desc: "siti(l)tu: pendant, an ornament worn with dress. Lexicon, SPECULATIVE (tier 1)."
 tags: ["linear-a", "word", "tier-1", "commodity", "hapax", "noun", "textile"]
 kind: "word"
 form: "SI-TE-TU"
@@ -10,9 +10,9 @@ attestations: ["ZA20"]
 tier: 1
 confidence: "SPECULATIVE"
 confidence_score: 0.3
-reading: "šetātu"
+reading: "siti(l)tu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:36:48Z
 ---
 
 # SI-TE-TU
@@ -31,29 +31,26 @@ updated: 2026-10-24T16:17:50Z
 
 | Field | Value |
 |---|---|
-| Reading | šetātu |
-| Meaning | woven (cloth), a textile entry |
-| Root | š-t-y |
-| Proto-Semitic | \*šVtVy- (#1408) |
+| Reading | siti(l)tu |
+| Meaning | pendant, an ornament worn with dress |
+| Root | s-d-l |
 | Language layer | Semitic |
 | Tags | commodity, hapax, noun, textile |
 | Semantic field | textile |
 
 ### Note
 
-ZA 20 .2 SI-TE-TU 1, after \]DU-RE-ZA-SE\[, \]MI\[ and \]4, and before SI-TU 6, in a list ending KU-RA 130 (GORILA III 193). šetātu, Ugaritic štt adj. f. 'spun, woven', written TÚG še-ta-ti at Ras Shamra (DULAT 839), beside SI-TU šītu 'garment' on the next line; Watson sets Akk. šuttūtu 'woven stuff, textile' beside štt (Watson 2018b, 368). Rival: šittātu 'remainder' (CAD Š/3 136). One witness.
+ZA 20 .2 SI-TE-TU 1, after \]DU-RE-ZA-SE\[, \]MI\[ and \]4, and before SI-TU 6, in a list ending KU-RA 130 (GORILA III 193). It matches sign for sign si-ti-tum, si-ti-dum 'pendant' of the Ebla texts (GlOS 2, 235), issued with garments, a belt and a dagger (ARET 1, 1 v. 5:10; 1, 3 v. 4:12), as SI-TE-TU stands here before SI-TU šītu 'garment'. The l of the root is unwritten in both. Rival: šetātu 'woven', Ug. štt, RS Akk. TÚG še-ta-ti (DULAT 839). One witness.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Ugaritic | štt adj. f. 'spun, woven'; šʿrt štt 'spun wool' (KTU 4.337:9); RS Akk. TÚG še-ta-ti (DULAT 839; Watson 2018b, 368) |
-| Akkadian | šatû adj. 'woven (cloth)' (CAD Š/2 207), šatû B 'to weave, to spin' (CAD Š/2 217); šittātu 'remainder', pl. of šittu A (CAD Š/3 136), rival |
-| Hebrew | šətî (שְׁתִי) 'warp of woven cloth' (Lev 13:48; HALOT 1669) |
+| Eblaite | si-ti-tum, si-ti-dum 'pendant', pl. si-ti-a-tum (GlOS 2, 235); 1 íb-lá 1 si-ti-dum 1 gír-kun 'one belt, one pendant, one dagger' (ARET 1, 1 v. 5:10) |
 
 ### Source
 
-di Mino; DULAT; CAD Š; Watson 2018b; HALOT
+di Mino; GlOS 2; ARET 1; DULAT
 
 ## Attestations
 
@@ -65,6 +62,6 @@ di Mino; DULAT; CAD Š; Watson 2018b; HALOT
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA20\|ZA20]] | šetātu | woven (cloth), 1; rival šittātu 'remainder' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA20\|ZA20]] | siti(l)tu | pendant, 1 | SPECULATIVE |
 
 <!-- END kaphtor:record -->

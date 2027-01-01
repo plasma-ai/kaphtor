@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # ki-ma-ta
@@ -46,7 +46,7 @@ Forms a Knossian -ta/-to pair with \]ki-ma-to on Hand 105's non-Greek-rich As(3)
 |---|---|---|---|---|---|
 | Linear B, Knossos | \]ki-ma-to | candidate | KN As(3) 1520.A.4, DAMOS 1356; KN V(3) 7620.2, DAMOS 2536. DMic I 359; DMic Supl. 2020, 173; Killen 2024, 975; Jiménez Delgado 2024, 444 | Jiménez Delgado 2024, 444 | Hand 115 enters masculine \]ki-ma-to (probable complete word, Docs.² 554; Killen 2024, 975) on KN V(3) 7620.2 beside Hand 105's ki-ma-ta on KN As(3) 1520.A.4 (updated from As 1520.4 in DMic Supl. 2020, 173). Jiménez Delgado (2024, 444) pairs ki-ma-ta : \]ki-ma-to directly with ne-o-ta : ne-o-to as Knossian Pre-Greek -ta/-to doublets. |
 | Linear A | KI-MA+RU-\[ | held | KN As(3) 1520.A.4, DAMOS 1356; HT 24a.1, GORILA I 43; cf. PY Aa(1) 63, Ad 668, DAMOS 4168, 4280 | di Mino (corpus evaluation) | Haghia Triada wool heading HT 24a.1 preserves broken KI-MA+RU-\[ after KU-PA₃-RI-JA. That break and ligatured +RU prevent verifying a shared stem with Knossian ki-ma-ta, while Pylian women's designation ki-ma-ra (PY Aa(1) 63, Ad 668) differs at its final syllable. |
-| Middle Assyrian archive | ⸢qa⸣-i-ma-tu | weak | KN As 1520A.4. DMic I 359, Supl. 173. BATSH 4, 10 obv. 8, ORACC P282644. Cf. \]ki-ma-to, KN V 7620.2 | di Mino | The text has a woman's name. The uncertain qa followed by i differs from Knossian ki, and tu differs from ta. The local -ta/-to pair accounts for more of the spelling. |
+| Amorite, at Mari | Kimatum, ki-ma-tum | weak | Ziegler, FM 4, 275. Gelb 1980, no. 4071 | di Mino | The signs ki-ma-t- agree. It is a woman's name, borne by a wife of Zimri-Lim, and ki-ma-ta stands in a list of men. |
 
 ## Attestations (DAMOS)
 

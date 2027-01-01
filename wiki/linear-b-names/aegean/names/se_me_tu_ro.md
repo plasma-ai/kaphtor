@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # se-me-tu-ro
@@ -51,7 +51,6 @@ Hand 117 shepherd on KN Dc 1364.B; Aura Jorro (DMic II:286) rejects Greek \*Με
 |---|---|---|---|---|---|
 | Linear B, Knossos | pi-ja-se-me | control | KN Dc 1364.B, DAMOS 1251; KN As(2) 1516.19, DAMOS 1352. DMic II 286 n. 1. Killen 2024, 1030 | Ilievski 1972, 268 via DMic II 286 n. 1 | Ilievski (Acta Myc. II 268) classifies se-me-tu-ro as non-Greek and sets it beside Knossian pi-ja-se-me, where -se-me stands in final position. Killen (2024, 1030) assigns no Greek reading to the Hand 117 shepherd at e-ra. |
 | Lycian / Anatolian | sm̃ma / Πονεσελμος | speculative | KN Dc 1364.B, DAMOS 1251. DMic II 286 n. 1 | Scherer 1965, 59 and Billigmeier 1970, 178, 181 via DMic II 286 n. 1 | Billigmeier (1970, 178, 181) isolates a non-Greek prefix se-me- and compares Lycian sm̃ma, whereas Scherer (1965, 59) adduces Πονεσελμος from Lycia and Mitanni Silme. Both proposals address only the opening element and leave -tu-ro unexplained. |
-| Greek | \*Μείδυλος | rejected | KN Dc 1364.B, DAMOS 1251. DMic II 286 n. 1 | Georgiev, Lexique s.v. via DMic II 286 n. 1 | Georgiev derives se-me-tu-ro from \*sm- as \*Μείδυλος, an equation that fails to account for the preserved initial s- before m- and the vowel sequence se-me-tu-. |
 
 ## Attestations (DAMOS)
 

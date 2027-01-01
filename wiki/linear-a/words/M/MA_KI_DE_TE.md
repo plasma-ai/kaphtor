@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Majdat"
 attestations: ["ZA10b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # MA-KI-DE-TE
@@ -58,7 +58,13 @@ di Mino
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | incomplete |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Majdat | personal name, 'glory' (feminine) | SPECULATIVE |
 
 ## Onomasticon
 

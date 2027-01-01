@@ -22,9 +22,11 @@ Attribution: di Mino
 from __future__ import annotations
 
 import argparse
+import collections
 import datetime
 import json
 import math
+import os
 import random
 import sys
 import time
@@ -33,17 +35,18 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 PC = HERE
 sys.path.insert(0, str(HERE / "render"))
+sys.path.insert(0, str(HERE.parents[1]))
+import anchors_d as ad
+import c_align as a
+import c_render as r
+import kober_b as kb
+import lid
+import liturgy_c as lc
+import pilot
+import pilot_fix1 as pf1
 
-import anchors_d as ad  # noqa: E402
-import c_align as a     # noqa: E402
-import c_render as r    # noqa: E402
-import kober_b as kb    # noqa: E402
-import lid              # noqa: E402
-import liturgy_c as lc  # noqa: E402
-import pilot            # noqa: E402
-import pilot_fix1 as pf1  # noqa: E402
+from tools.views.counts import doc_id as object_id
 
-import os
 SIGNATURE = HERE / "SIGNATURE.txt"
 CORPUS_PATH = Path(
     os.environ.get("KAPHTOR_CORPUS_JSON", str(HERE.parents[1] / "data/linear-a/corpus.json"))
@@ -52,6 +55,7 @@ CORE_FILES = [
     HERE / "kaphtor_kernel.py",
     HERE / "lid.py",
     HERE / "kober_b.py",
+    HERE.parents[1] / "tools/views/counts.py",
     HERE / "liturgy_c.py",
     HERE / "anchors_d.py",
     HERE / "kernel-specs.md",
@@ -70,15 +74,16 @@ def percentile(values: list[float], q: float) -> float:
     if len(s) == 1:
         return s[0]
     pos = q * (len(s) - 1)
-    lo = int(math.floor(pos))
-    hi = int(math.ceil(pos))
+    lo = math.floor(pos)
+    hi = math.ceil(pos)
     if lo == hi:
         return s[lo]
     return s[lo] + (pos - lo) * (s[hi] - s[lo])
 
 
 def stouffer_z(z_values: list[float]) -> float:
-    """Unweighted Stouffer meta-Z across orthogonal calibrated kernels."""
+    """Unweighted Stouffer sum of the channels' Z. Descriptive: the sum is a normal deviate only for independent tests,
+    and A and B score the same 505 word types with the same training corpora."""
     if not z_values:
         return 0.0
     return sum(z_values) / math.sqrt(len(z_values))
@@ -126,20 +131,25 @@ def cmd_manifest() -> int:
     return 0
 
 
+def linear_b_gate_passes(cal_d: dict) -> bool:
+    """Test D's gate, one rule for `calibrate` and `run`: Greek wins Linear B, clear of every rival in LL and Z."""
+    rivals = [cal_d["languages"][lang] for lang in ("semitic", "anatolian", "hurrian")]
+    greek = cal_d["languages"]["greek"]
+    return (
+        cal_d["winner"] == "greek"
+        and greek["p_perm"] <= 0.001
+        and greek["ll"] - max(x["ll"] for x in rivals) >= 5.0
+        and greek["z_perm"] - max(x["z_perm"] for x in rivals) >= 2.0
+    )
+
+
 def cmd_calibrate(n_perm_d: int = 10000) -> int:
     tables = r.load_tables()
     sign_table = a.load_signs()
     signs = {k for k in sign_table.values() if isinstance(k, tuple)}
 
     cal_d = ad.run_battery(ad.LINEAR_B_ANCHORS, tables, sign_table, signs, n_perm=n_perm_d)
-    runner_ll = max(cal_d["languages"][l]["ll"] for l in ("semitic", "anatolian", "hurrian"))
-    runner_z = max(cal_d["languages"][l]["z_perm"] for l in ("semitic", "anatolian", "hurrian"))
-    d_pass = (
-        cal_d["winner"] == "greek"
-        and cal_d["languages"]["greek"]["p_perm"] <= 0.001
-        and (cal_d["languages"]["greek"]["ll"] - runner_ll) >= 5.0
-        and (cal_d["languages"]["greek"]["z_perm"] - runner_z) >= 2.0
-    )
+    d_pass = linear_b_gate_passes(cal_d)
     print(f"Kernel D (Linear B anchors, B={n_perm_d}): PASS={d_pass} | Greek Z={cal_d['languages']['greek']['z_perm']:+.2f}, p={cal_d['languages']['greek']['p_perm']:.5f}")
     print("Kernels A, B, C dev-split calibration records are archived under runs/pilot-*.json.")
     print(f"Signature present ({SIGNATURE.name}): {SIGNATURE.is_file()}")
@@ -181,7 +191,58 @@ def _perm_margin_z(
     }
 
 
-def cmd_run(n_perm_d: int = 10000, n_perm_ab: int = 200, n_perm_c: int = 1000, draws: int = 5) -> int:
+def kober_sample(docs, cap_seed=None):
+    """Distinct type pairs witnessed across source units, once per pair."""
+    sources = collections.defaultdict(set)
+    for doc, words in docs:
+        for word in words:
+            sources[word].add(doc)
+    types = sorted(sources)
+    if cap_seed is not None and len(types) > 2500:
+        types = random.Random(cap_seed).sample(types, 2500)
+    pairs = kb.extract_pairs(types, sources=sources)
+    degree = collections.Counter(w for x, y, _ in pairs for w in (x, y))
+    return [t for _, _, t in pairs], {
+        "types": len(types), "linked_types": len(degree), "pairs": len(pairs),
+        "max_degree": max(degree.values(), default=0),
+    }
+
+
+def run_kober(arms, train_docs, la_docs, alphabet, draws):
+    """Score the original pair-weighted statistic with legal, exhaustive relabeling."""
+    pools, training = {}, {}
+    for arm in arms:
+        for conv in (("lb",) if arm == "greek" else r.CONVENTIONS):
+            pool = pools[arm, conv] = {}
+            for m in lid.ARMS[arm]:
+                if m == "lsj":  # lemma list without witnesses
+                    continue
+                pool[m], training[f"{m}/{conv}"] = kober_sample(train_docs[m, conv], f"kober_cap:{m}:{conv}")
+    smallest = min(sum(map(len, pool.values())) for pool in pools.values())
+    total = smallest // 100 * 100 or smallest
+    if not total or not draws:
+        raise ValueError("Empty Kober training arm or no draws")
+    models = {
+        key: [kb.KoberModel(kb.draw_transitions(pool, total, pilot.SEED + j), alphabet) for j in range(draws)]
+        for key, pool in pools.items()
+    }
+
+    # Greek is an independent descriptive check on the development split only.
+    lb, _ = lid.linear_b_docs(set(alphabet))
+    control, dev = kober_sample(lid.select(lb, "dev"))
+    if control:
+        dev["bits"] = {
+            arm: round(min(kb.bits_per_transition(ms, control) for (a_, _), ms in models.items() if a_ == arm), 4)
+            for arm in arms
+        }
+        dev["winner"] = min(dev["bits"], key=dev["bits"].get)
+    trs, sample = kober_sample((object_id(key), words) for key, words in la_docs)
+    result = kb.exact_grid(trs, models, "semitic", alphabet)
+    result.update(sample=sample, training=training, pairs_per_draw=total, draws=draws, linear_b_dev=dev)
+    return result
+
+
+def cmd_run(n_perm_d: int = 10000, n_perm_ab: int = 200, n_perm_c: int = 1000, draws: int = 5, json_only: bool = False) -> int:
     if not SIGNATURE.is_file():
         print(f"REFUSED: {SIGNATURE} is missing. Sign the pre-registration before unsealing Linear A.", file=sys.stderr)
         return 2
@@ -194,8 +255,7 @@ def cmd_run(n_perm_d: int = 10000, n_perm_ab: int = 200, n_perm_c: int = 1000, d
 
     # Gate check: Kernel D Linear B calibration must pass
     cal_d = ad.run_battery(ad.LINEAR_B_ANCHORS, tables, sign_table, signs, n_perm=n_perm_d)
-    runner_ll = max(cal_d["languages"][l]["ll"] for l in ("semitic", "anatolian", "hurrian"))
-    if cal_d["winner"] != "greek" or cal_d["languages"]["greek"]["p_perm"] > 0.001 or (cal_d["languages"]["greek"]["ll"] - runner_ll) < 5.0:
+    if not linear_b_gate_passes(cal_d):
         print("REFUSED: Kernel D calibration gate failed.", file=sys.stderr)
         return 3
 
@@ -205,16 +265,19 @@ def cmd_run(n_perm_d: int = 10000, n_perm_ab: int = 200, n_perm_c: int = 1000, d
 
     # Train Kernel A (pooled_signs) & Kernel B (KoberModel) on train splits
     train: dict = {}
+    train_docs = {}
     for language in pilot.TEST_LANGUAGES:
         if language == "diodorus":
             continue
         seg = lid.segment_docs(language)
         for conv in r.CONVENTIONS:
             docs, _ = lid.written_docs(seg, language, conv, tables, signs)
-            train[language, conv] = pilot.flat(lid.select(docs, "train"))
+            train_docs[language, conv] = lid.select(docs, "train")
+            train[language, conv] = pilot.flat(train_docs[language, conv])
     lsj, _ = lid.lsj_words(signs)
     dio_docs, _ = lid.diodorus_docs(signs)
-    train["diodorus", "lb"] = pilot.flat(lid.select(dio_docs, "train"))
+    train_docs["diodorus", "lb"] = lid.select(dio_docs, "train")
+    train["diodorus", "lb"] = pilot.flat(train_docs["diodorus", "lb"])
 
     def members(arm: str, conv: str) -> dict:
         if arm == "greek":
@@ -243,43 +306,8 @@ def cmd_run(n_perm_d: int = 10000, n_perm_ab: int = 200, n_perm_c: int = 1000, d
             for arm in arms
         }
 
-    # Train Kernel B
-    member_tr = {}
-    for arm in arms:
-        for conv in (("lb",) if arm == "greek" else r.CONVENTIONS):
-            for m, ws in members(arm, conv).items():
-                if (m, conv) in member_tr:
-                    continue
-                uniq = sorted(set(ws))
-                if len(uniq) > 2500:
-                    uniq = random.Random(f"kober_cap:{m}:{conv}").sample(uniq, 2500)
-                member_tr[m, conv] = kb.extract_transitions(uniq)
-    held_tr = {
-        arm: min(
-            sum(len(member_tr[m, ("lb" if arm == "greek" else conv)]) for m in members(arm, ("lb" if arm == "greek" else conv)))
-            for conv in r.CONVENTIONS
-        )
-        for arm in arms
-    }
-    total_tr = (min(held_tr.values()) // 100) * 100
-    models_b = {}
-    for arm in arms:
-        for conv in (("lb",) if arm == "greek" else r.CONVENTIONS):
-            trs_map = {m: member_tr[m, conv] for m in members(arm, conv)}
-            models_b[arm, conv] = [
-                kb.KoberModel(kb.draw_transitions(trs_map, total_tr, pilot.SEED + j), alphabet)
-                for j in range(draws)
-            ]
-
-    def score_b(words):
-        trs = kb.extract_transitions(words)
-        return {
-            arm: min(kb.bits_per_transition(ms, trs) for (a_, _), ms in models_b.items() if a_ == arm)
-            for arm in arms
-        }
-
     res_a = _perm_margin_z(la_words, score_a, "semitic", n_perm=n_perm_ab, seed=pilot.SEED)
-    res_b = _perm_margin_z(la_words, score_b, "semitic", n_perm=n_perm_ab, seed=pilot.SEED + 1)
+    res_b = run_kober(arms, train_docs, la_docs, alphabet, draws)
     res_d = ad.run_battery(ad.LINEAR_A_ANCHORS_STRICT, tables, sign_table, signs, n_perm=n_perm_d, seed=pilot.SEED)
 
     # Supporting Channel C: IO Za 2 strict (size-locked inflected semi-Markov DP)
@@ -304,7 +332,7 @@ def cmd_run(n_perm_d: int = 10000, n_perm_ab: int = 200, n_perm_c: int = 1000, d
         print("ABORTED: manifest hash changed during run.", file=sys.stderr)
         return 4
 
-    stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    stamp = datetime.datetime.now(datetime.UTC).strftime("%Y%m%dT%H%M%SZ")
     out_path = HERE / "runs" / f"kaphtor-kernel-linear-a-{stamp}.json"
     record = {
         "timestamp_utc": stamp,
@@ -315,12 +343,16 @@ def cmd_run(n_perm_d: int = 10000, n_perm_ab: int = 200, n_perm_c: int = 1000, d
         "supporting_channel": {"C_liturgy_ioza2": res_c},
         "joint_stouffer_z_semitic_ABD": z_joint,
     }
+    if json_only:
+        del record["timestamp_utc"], record["seconds"]
+        print(json.dumps(record, ensure_ascii=False, indent=2))
+        return 0
     out_path.write_text(json.dumps(record, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Wrote {out_path} in {record['seconds']}s")
     print(f"  Kernel A (Word-Shape)   : winner={res_a['winner']}, M(Sem)={res_a['margin']:+.4f}, Z_perm={res_a['z_perm']:+.2f}, p={res_a['p_perm']:.5f}")
     print(f"  Kernel B (Kober Trios)  : winner={res_b['winner']}, M(Sem)={res_b['margin']:+.4f}, Z_perm={res_b['z_perm']:+.2f}, p={res_b['p_perm']:.5f}")
     print(f"  Kernel D (Anchors)      : winner={res_d['winner']}, LL(Sem)={res_d['languages']['semitic']['ll']:.3f}, Z_perm={res_d['languages']['semitic']['z_perm']:+.2f}, p={res_d['languages']['semitic']['p_perm']:.5f}")
-    print(f"  Joint Stouffer Z (A+B+D): {z_joint:+.3f}")
+    print(f"  Joint Stouffer Z (A+B+D): {z_joint:+.3f} (descriptive; A and B share words and corpora)")
     print(
         f"  Kernel C (Exploratory)  : IO Za 2 winner={res_c['winner']}, SemM={res_c['sem_margin_bits']:+.2f}b, "
         f"pSemM={res_c['p_sem_margin']:.5f}, pMaxM={res_c['p_max_margin']:.5f}, pL1WO={res_c['p_l1wo_margin']:.5f}"
@@ -336,7 +368,7 @@ def cmd_ablate(run_json: Path) -> int:
         "B": ch["B_kober_trios"]["z_perm"],
         "D": ch["D_anchors"]["languages"]["semitic"]["z_perm"],
     }
-    print("=== Leave-One-Channel-Out Stouffer Z (Semitic) ===")
+    print("=== Leave-One-Channel-Out Stouffer Z (Semitic; descriptive, the channels are not independent) ===")
     print(f"  All (A+B+D) : {stouffer_z([zs['A'], zs['B'], zs['D']]):+.3f}")
     for drop in ("A", "B", "D"):
         kept = [v for k, v in zs.items() if k != drop]
@@ -353,7 +385,8 @@ def main() -> int:
     p_run = sub.add_parser("run")
     p_run.add_argument("--strict-lb-only", action="store_true", default=True)
     p_run.add_argument("--n-perm-d", type=int, default=10000)
-    p_run.add_argument("--n-perm-ab", type=int, default=200)
+    p_run.add_argument("--n-perm-ab", type=int, default=200, help="Monte Carlo draws for A only. B is exhaustive.")
+    p_run.add_argument("--json", action="store_true", help="Print a deterministic record without writing a file.")
     p_run.add_argument("--n-perm-c", type=int, default=1000)
     p_run.add_argument("--draws", type=int, default=5)
     p_abl = sub.add_parser("ablate")
@@ -365,7 +398,7 @@ def main() -> int:
     if args.cmd == "calibrate":
         return cmd_calibrate(n_perm_d=args.n_perm)
     if args.cmd == "run":
-        return cmd_run(n_perm_d=args.n_perm_d, n_perm_ab=args.n_perm_ab, n_perm_c=args.n_perm_c, draws=args.draws)
+        return cmd_run(n_perm_d=args.n_perm_d, n_perm_ab=args.n_perm_ab, n_perm_c=args.n_perm_c, draws=args.draws, json_only=args.json)
     if args.cmd == "ablate":
         return cmd_ablate(args.run_json)
     return 1

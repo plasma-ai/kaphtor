@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # su-ri-mo
@@ -41,10 +41,15 @@ updated: 2026-12-17T21:48:24Z
 
 Major Wilson Group III central-Cretan toponym in the Pre-Greek -mo series alongside qa-mo (DMic II:306; Killen 2024:1033; Firth 2016:389; Jiménez Delgado 2024:445).
 
+## Rival readings
+
+- Rival: the Anatolian town name Šurimma, with Greek -os
+
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Hittite texts | Šurimma | speculative | Bo 86/299 i 57. LAMAN no. 3828 | di Mino | A town. Every sign agrees, with Greek -os for the last vowel. The language of the name is open, and the Cretan place is identified with Sylamos. |
 | Linear B, Knossos | su-ri-mi-jo | candidate | KN Dn 1089, Am(2) 821.1, L(4) 515, Pp 494, DAMOS 996, 754, 471, 457. KN Ga(2) 418.B, E 749.4, Og 833.1, DAMOS 386, 684, 766. DMic II 305–306, Supl. 342. Melena, Minos 15 (1976), 149. Wilson, Minos 16 (1977), 106, 125. Killen 2024, 1033. Firth 2016, 389 Table 11 | Aura Jorro; Killen 2024; Firth 2016 | Ethnic adjective of su-ri-mo, which Wilson groups with qa-mo, qa-ra, ru-ki-to, ti-ri-to, tu-ri-so, and u-ta-no in his Group III of central Crete. Melena (1976, 149) and Wilson (1977, 106, 125) identify the site with modern Sylamos (Σύλαμος) on the slopes of Mount Juktas. |
 | Linear B, Knossos | qa-mo | candidate | KN Dn 1089, DAMOS 996. KN Ga(2) 417.B, Dl(1a) 932.B, Dl(1a) 935.B, Mc 4454.B, DAMOS 385, 861, 864, 1528. DMic II 306 n. 1. Jiménez Delgado 2024, Ariadne suppl. 5, 445 | Jiménez Delgado 2024 | Co-member of the Knossian Pre-Greek -mo toponym series alongside u-qa-mo, da-ta-ra-mo, ka-mo, and ma-so-mo, all lacking Indo-European etymologies. Petruševski and Doria (DMic II 306 n. 1) also adduce the Cretan place name Σύρινθος for the root. |
 

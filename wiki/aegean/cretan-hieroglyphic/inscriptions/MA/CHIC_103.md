@@ -9,7 +9,7 @@ site: "Malia (Palace)"
 period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-31T17:24:05Z
 ---
 
 # CHIC_103—Archive document #103
@@ -55,15 +55,16 @@ updated: 2026-12-07T22:45:49Z
 |---|---|
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | a: \]070-055-057-056\[ &gt;&lt; \| b: \]\*163\[ |
-| Words | \]NA\*-MA\*-DA\*-DU\[ |
-| Gloss | \]measuring vessel\[ (na\*-ma\*-da\*-du, namaddu) ‖ \]\*163\[ |
-| Notes | One side of the medallion is lost. The four signs of face a follow one another with no break between them, and the text is broken before 070 and after 056, so the word may be longer at either end. CHIC prints 056, and \*163 on face b, in italics, as doubtful. The direction of reading is open; the other way the signs give du-da\*-ma\*-na\*. |
+| Words | \]NA\*-MA\*-DA\*-DU\[, \]\*163\[ |
+| Gloss | \]measuring vessel\[ (na\*-ma\*-da\*-du, namaddu) ‖ \]linen cloth\[ (\*163, šsr) |
+| Notes | One side of the medallion is lost. The four signs of face a follow one another with no break between them, and the text is broken before 070 and after 056, so the word may be longer at either end. CHIC prints 056, and \*163 on face b, in italics, as doubtful. The direction of reading is open; the other way the signs give du-da\*-ma\*-na\*. On face b the cloth stands alone, with no numeral left. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_MA_DA_DU\|&#93;NA\*-MA\*-DA\*-DU&#91;]] | `070-055-057-056` | Tier 1 (SPECULATIVE) | measuring vessel |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/163\|\*163]] | `\*163` | Tier 1 (SPECULATIVE) | linen cloth |
 
 ## Source
 

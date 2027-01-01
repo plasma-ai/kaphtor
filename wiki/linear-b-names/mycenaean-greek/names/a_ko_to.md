@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_ko_to
 title: "a-ko-to"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Ἄκτωρ, ἀγω). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Aktōr. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-ko-to"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ko-to
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἄκτωρ, ἀγω) · `𐀀𐀒𐀵`.
+**Aktōr (Ἄκτωρ)** · Man's name, 'leader' · `𐀀𐀒𐀵`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Ἄκτωρ, ἀγω) · `𐀀𐀒𐀵`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἄκτωρ, ἀγω |
 | Consonantal skeleton | `k-t` |
+| Root or stratum | Greek ἄγω 'lead' |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Note
+
+On the Knossos tablets of chariots and corslets (KN Sc 239, 250). DMic has the reading as unanimous. The name is in Iliad 2.513.
 
 ## Attestations (DAMOS)
 
@@ -56,5 +61,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. a-ko-to; Vol. I, p. 51 |
 | Killen 2024 | Glossary, p. 926 |
 | Ventris & Chadwick 1956 | p. 415, Appendix II: Index of Personal Names |
+| Literature | DMic I 51; Killen 2024, 926 |
 
 <!-- END kaphtor:record -->

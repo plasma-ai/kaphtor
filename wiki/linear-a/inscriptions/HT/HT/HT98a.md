@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["DI-RE-DI-NA", "KA-RI-*310-I", "RO-KE", "TA-NA-TI", "TE-*301"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T23:54:53Z
 ---
 
 # HT98a
@@ -66,7 +66,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, incomplete (status: incomplete).
 
-> \[…\] \]-DE 1\[…\]; \]TU 1; Tanāti ¾; ʾAddir-dīnā ½; Tēnā ('Fig') ¾; the trader (RO-KE) ½; Qarīnī ¼.
+> \[…\] \]-DE 1\[…\]; \]TU 1; Tanāti ¾; ʾAddir-dīnā ½; Tēnā ('Fig') ¾; the perfumer (RO-KE) ½; Qarīnī ¼.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/T/TA_NA_TI\|TA-NA-TI]] | Tanāti | recipient of ¾; Tanit variant (theonym or personal name) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/D/DI_RE_DI_NA\|DI-RE-DI-NA]] | ʾaddīr-dīnā | recipient of ½; 'mighty is the verdict'; rival a simplex name | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/T/TE_star301\|TE-\*301]] | Tēnā | 'Fig', personal name; recipient of ¾ | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/R/RO_KE\|RO-KE]] | rōkēl | the trader, recipient of ½; rival rōqēaḥ 'perfumer' | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/R/RO_KE\|RO-KE]] | rōqēaḥ | the perfumer, recipient of ½; rival rōkēl 'trader' | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/K/KA_RI_star310_I\|KA-RI-\*310-I]] | Qarīnī | recipient of ¼; personal name, 'Companion' | SPECULATIVE | SPECULATIVE (lexicon) |
 
 ### Notes

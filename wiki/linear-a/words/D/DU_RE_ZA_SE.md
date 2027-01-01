@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.45
 reading: "turēṯa-se"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # DU-RE-ZA-SE
@@ -60,14 +60,14 @@ di Mino; DULAT; HALOT; Rabin 1963
 | Document | Site | Support | Translation |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA10a\|ZA10a]] | Zakros | Tablet | incomplete |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | incomplete |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | complete |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA20\|ZA20]] | Zakros | Tablet | incomplete |
 
 ## In translations
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10a\|ZA10a]] | — | unread; ends in -SE, as on ZA 10b and ZA 20 |  |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10a\|ZA10a]] | turēṯa-se | for the must, new wine | CANDIDATE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | turēṯa-se | for the must, new wine | CANDIDATE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA20\|ZA20]] |  | heading word (unread) |  |
 

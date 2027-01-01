@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_te_wa_jo
 title: "e-te-wa-jo"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ετεραῖος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Etewaios, from Etewās. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-te-wa-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-te-wa-jo
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ετεραῖος) · `𐀁𐀳𐀷𐀍`.
+**Etewaios, from Etewās (Ἐτέας)** · Man's name · `𐀁𐀳𐀷𐀍`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Ετεραῖος) · `𐀁𐀳𐀷𐀍`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ετεραῖος |
 | Consonantal skeleton | `t-w-y` |
+| Root or stratum | Greek ἐτεός 'true' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+A herder and a wheel owner at Pylos (PY Cn 600, Sa 1267). The base is e-te-wa.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. e-te-wa-jo; Vol. I, p. 256 |
 | Killen 2024 | Glossary, p. 959 |
 | Nakassis 2013 | #252, p. 258, certain |
+| Literature | DMic I 256; Killen 2024, 959; Nakassis 2013, 258 |
 
 <!-- END kaphtor:record -->

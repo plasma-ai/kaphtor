@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["A-RU-RA", "A-SU-JA", "KA-RO-NA", "KU-RO"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T01:19:53Z
 ---
 
 # HT11a
@@ -31,6 +31,8 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 24]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989 (reported in Montecchi 2019, 67 n. 271) |
+| Scribe disputed by | Montecchi 2019, 67–68 (not certain enough) |
 | Edition | GORILA 1 |
 | Series | HT |
 | SigLA | [HT 11a](https://sigla.phis.me/document/HT%2011a/) |

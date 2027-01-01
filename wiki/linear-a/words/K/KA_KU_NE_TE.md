@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Kakku-ʿAnēt"
 attestations: ["ZA10b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:28Z
 ---
 
 # KA-KU-NE-TE
@@ -41,7 +41,7 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-ZA 10b KA-KU-NE-TE ½, in a must (\*131B) list of recipients, after the Egyptian PA-JA-RE Payare 1. KA-KU kakku 'weapon', also the god Kakka (Gelb 1980, 22), as in Amorite Kakka-liʾdi (no. 3907), ᶠKakka-lidi (ARM 26/1, 597) and Iddin-Kakka (Podany 2002, 11); -NE-TE ʿAnat (2771), as Šum-Anati and Abdi-Anati at Ugarit (Kinlaw 1967, 111, 7). Anat is the warrior: 'ʿAnat the divine, she the victorious, a woman acting as a warrior' (P. Chester Beatty VII vs. 1, 5–8; Gardiner 1935, I, 62); the king is mhr.j ꜥnṯj 'warrior of Anat' (ORAEC 113, 564, 922). Face a has TA-NA-TE and A-TA-NA-TE: the lost ʿa- and the e of -NE-TE are unexplained. Rival: Egyptian Neith (n.t), as sꜣ-n.t, wsr-n.t (Ilin-Tomich 2025, s.v.). See I-NA-TA-I.
+ZA 10b KA-KU-NE-TE ½, in a must (\*131B) list of recipients, after the Egyptian PA-JA-RE Payare 1. KA-KU kakku 'weapon', also the god Kakka (Gelb 1980, 22), as in Amorite Kakka-liʾdi (no. 3907), ᶠKakka-lidi (ARM 26/1, 597) and Iddin-Kakka (Podany 2002, 11); -NE-TE ʿAnat (2771), as Šum-Anati and Abdi-Anati at Ugarit (Kinlaw 1967, 111, 7). Anat is the warrior: 'ʿAnat the divine, she the victorious, a woman acting as a warrior' (P. Chester Beatty VII vs. 1, 5–8; Gardiner 1935, I, 62); the king is mhr.j ꜥnṯj 'warrior of Anat' (ORAEC 113, 564, 922). Face a has TA-NA-TE and A-TA-NA-TE: the lost ʿa- and the e of -NE-TE are unexplained. Rival: Egyptian Neith (n.t), as sꜣ-n.t, wsr-n.t (Ilin-Tomich 2025, s.v.; PNM v6). See I-NA-TA-I.
 
 ### Cognates
 
@@ -51,7 +51,7 @@ ZA 10b KA-KU-NE-TE ½, in a must (\*131B) list of recipients, after the Egyptian
 | Amorite | kakkum, fem. kakka 'weapon'; Kakka, DN (Gelb 1980); names KAKK-U KA-AK-KU, KAKK-AH KA-AK-KÁ (nos. 3913, 3904); ʿAnat names, see DA-RU-NE-TE |
 | Akkadian (Ugarit) | Šum-Anati, Abdi-Anati (Kinlaw 1967, 111, 7) |
 | Ugaritic | ʿnt 'Anat' (DULAT 167) |
-| Egyptian | mhr.j ꜥnṯj 'warrior of Anat', of the king (ORAEC 113, 564, 922); n.t 'Neith' in sꜣ-n.t, wsr-n.t (PNM v6) |
+| Egyptian | mhr.j ꜥnṯj 'warrior of Anat', of the king (ORAEC 113, 564, 922) |
 
 ### Source
 
@@ -61,7 +61,7 @@ di Mino; Gelb 1980; ARM 26/1; Podany 2002; Kinlaw 1967; Gardiner 1935; ORAEC; Il
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | incomplete |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | complete |
 
 ## In translations
 

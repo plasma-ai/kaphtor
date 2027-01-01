@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Ar-tae"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:12Z
 ---
 
 # A-RE-DA-I
@@ -33,6 +33,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Reading | Ar-tae |
 | Meaning | Ar-tae (personal name; Hurrian ar- 'give') |
+| Root | ar- 'to give' (Hurrian) |
 | Language layer | Hurrian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |

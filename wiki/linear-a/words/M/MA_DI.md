@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/M/MA_DI
 title: "MA-DI"
-desc: "Maʾdi: place name: a unit of men and livestock in the HT rosters. Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "toponym"]
+desc: "Maʾdi: place name: a unit of men and livestock in the HT rosters. Lexicon, CANDIDATE (tier 2)."
+tags: ["linear-a", "word", "tier-2", "toponym"]
 kind: "word"
 form: "MA-DI"
 datasets: ["lexicon", "onomasticon"]
 attestations: ["HT118", "HT3", "HT69", "HT85b", "HT97a", "PH(?)31a"]
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.3
+tier: 2
+confidence: "CANDIDATE"
+confidence_score: 0.4
 reading: "Maʾdi"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:11:15Z
 ---
 
 # MA-DI
@@ -27,7 +27,7 @@ updated: 2026-10-24T16:17:50Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.30
+**CANDIDATE**, tier 2 of 4, score 0.40
 
 | Field | Value |
 |---|---|
@@ -49,11 +49,11 @@ HT 97a .4 MA-DI 5 in the KA-RU list of men by place, after PA-I-TO 6 and NA-TI 4
 |---|---|
 | Amorite | MAʾD-IJA, MA-DI-IA, PN (Gelb 1980, no. 4453; cf. nos. 4454–55) |
 | Linear B | ma-di (KN As 603.2, Db 1168); ma-di-qo (KN Bk 806, Db 1460, Dl 930); \]ma-di-jo\[ (KH Z 3); ma-di-je (TH Av 101, Fq 214, 254, 258, 263) |
-| Hurrian | Madi PN, madi 'wisdom' (de Martino 2011, 68), rival |
+| Eblaite | ma-da a ma-da-ma 'more and more' (GlOS 2, 28) |
 
 ### Source
 
-di Mino; Gelb 1980; de Martino 2011; Peruzzi 1958
+di Mino; Gelb 1980; GlOS 2; de Martino 2011; Peruzzi 1958
 
 ## Attestations
 
@@ -70,19 +70,19 @@ di Mino; Gelb 1980; de Martino 2011; Peruzzi 1958
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT3\|HT3]] | Maʾdi | place name, 2 | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT69\|HT69]] | Maʾdi | place name: a unit of men and livestock in the HT rosters | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT85b\|HT85b]] | Maʾdi | place name: the man of Maʾdi, 1 | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT97a\|HT97a]] | Maʾdi | place name, 5; rival the Hurrian personal name Madi | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT118\|HT118]] | Maʾdi | place name, 15; rival the Hurrian personal name Madi | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/PH/PH/PH_q_31a\|PH(?)31a]] | Maʾdi | place name: a unit of men and livestock in the HT rosters | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT3\|HT3]] | Maʾdi | place name, 2 | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT69\|HT69]] | Maʾdi | place name: a unit of men and livestock in the HT rosters | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT85b\|HT85b]] | Maʾdi | place name: the man of Maʾdi, 1 | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT97a\|HT97a]] | Maʾdi | place name, 5; rival the Hurrian personal name Madi | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT118\|HT118]] | Maʾdi | place name, 15; rival the Hurrian personal name Madi | CANDIDATE |
+| [[wiki/linear-a/inscriptions/PH/PH/PH_q_31a\|PH(?)31a]] | Maʾdi | place name: a unit of men and livestock in the HT rosters | CANDIDATE |
 
 ## Onomasticon
 
 | Field | Value |
 |---|---|
-| Type | toponym (SPECULATIVE) |
-| Affiliation | semitic (SPECULATIVE) |
+| Type | toponym (CANDIDATE) |
+| Affiliation | semitic (CANDIDATE) |
 | Evidence | lexicon_reading |
 | Entry | manual |
 | Occurrences | 6 in 6 documents |

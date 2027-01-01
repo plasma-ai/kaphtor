@@ -8,7 +8,7 @@ form: "I-RU-JA"
 reading: "ʾIlūya"
 attestations: ["HT7a"]
 created: 2026-11-12T22:33:33Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # I-RU-JA
@@ -54,7 +54,6 @@ Rival: Nuzi Iruja, I-ru-ia, var. E-ru-ú-ia, I-ru-ú-ia, the 'Hypocoristic for I
 | Punic | ḤTLT, ʾḤTʾLT, a woman's name, 'Sister of the Goddess' by Benz's rule for names in ʾḤT, or 'The Goddess is (my?) Sister' (Benz 1972, 126, 231) |
 | Greek | \*ʾilūt-iya 'my Divinity', proposed for Eileithyia: Linear B e-re-u-ti-ja (KN Gg 705), Cretan Ἐλεύθυια, Delian Ἰλύθυιον (Beekes 2010, 383), Ἐλουθία at Inatos (Galanaki and Papadaki 2011, 12) |
 | Hebrew | אֵלִי ʾēlî 'my God' (Ps 22:2); אֵלִיָּה ʾĒliyyāh, אֵלִיָּהוּ ʾĒliyyāhû 'my God is Yah', Elijah (HALOT 55) |
-| Nuzi | rival: Iruja (I-ru-ia, E-ru-ú-ia, I-ru-ú-ia), hypocoristic of Irup-tešup (Gelb, Purves, and MacRae 1943, s.v. IRUJA; 220) |
 
 ## Attestations
 

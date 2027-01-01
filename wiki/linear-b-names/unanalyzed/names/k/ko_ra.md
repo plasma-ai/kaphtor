@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # ko-ra
@@ -38,6 +38,7 @@ Female personal name (No Greek etymology) · `𐀒𐀨`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Ebla texts | gul-la / gu₂-la | weak | ARET 7 1 v. III 7; ARET 8 523 v. III 1, EbDA | di Mino | A personal name in twelve texts, with o for u. The bearers' sex is not established, and ko-ra is probably a woman. |
 | Linear B, Mycenae | ke-ko-jo / o-pe-ra-no-ro | control | MY Ui 651.2, .3, .5, DAMOS 5620. DMic I 380; DMic Supl. 2020, 184–185 (citing Varias García, Documentos 334); Killen 2024, 978 | Aura Jorro and Varias García | On MY Ui 651, ko-ra stands directly above masculine genitives ke-ko-jo and o-pe-ra-no-ro, supporting Varias García's and Aura Jorro's classification as a feminine personal name in the genitive (-ās). Because the right side of line 2 is broken away, only the two-sign stem survives. |
 | Greek proposal | \*/Kholā/ | speculative | MY Ui 651.2, DAMOS 5620. DMic Supl. 2020, 185 n. 1 citing Chadwick, MT III 63 ('/Kholā/?'), MGL s.v. ('??'), Docs.² 555 ('?') | Chadwick apud DMic Supl. 2020 | Chadwick tentatively suggests /Kholā/, while subsequent indices mark the form with double or single query signs. A two-syllable CV-CV spelling accommodates numerous unverified Greek and non-Greek vocalizations (\*Kōlā, \*Khorā, \*Kholā) without independent disambiguation. |
 | Linear B, Knossos, Pylos, and Mycenae | ko-wa (\*korwā, κόρη) | control | MY Ui 651.2, DAMOS 5620. DMic I 389–390 | di Mino | Mycenaean scribes preserve post-consonantal digamma in ko-wa (/korwā/ 'girl, daughter'), eliminating any direct equation of ko-ra with Classical Greek κόρη / Κόρα. |

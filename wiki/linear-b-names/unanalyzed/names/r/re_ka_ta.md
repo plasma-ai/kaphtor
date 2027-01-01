@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/r/re_ka_ta
 title: "re-ka-ta"
-desc: "Linear B male personal name at Knossos. Unanalyzed; No Greek etymology."
+desc: "Linear B male personal name at Knossos: The Linear A name RI-KA-TA, Likata, with Greek -s. Unanalyzed, Speculative."
 tags: ["linear-b-names", "unanalyzed", "personal-name"]
 kind: "lb_name"
 form: "re-ka-ta"
 language_affiliation: "unknown"
-confidence_tier: "UNANALYZED"
+confidence_tier: "SPECULATIVE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2026-12-31T17:46:14Z
 ---
 
 # re-ka-ta
@@ -22,16 +22,20 @@ updated: 2026-12-28T03:50:10Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (No Greek etymology).
+**The Linear A name RI-KA-TA, Likata, with Greek -s** · Man's name, from the place Lyktos
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
 | Gender | Male |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
-| Standing | Unanalyzed |
+| Standing | Speculative |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `r-k-t` |
+
+## Note
+
+A man on a Knossos list (KN Bk 806). Egyptian ri-ka-ta on the Kom el-Hetan base is the same Cretan place, for Davis Lyktos. The scribe wrote e for i. The town itself is ru-ki-to in Linear B, so the man's name would keep an older form.
 
 ## Compared forms
 
@@ -61,5 +65,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. re-ka-ta; p. 310; modification |
 | Killen 2024 | Glossary, p. 1025 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 237; Davis 2026b, 81 |
 
 <!-- END kaphtor:record -->

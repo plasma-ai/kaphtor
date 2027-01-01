@@ -10,7 +10,7 @@ sign_number: "A301"
 status: "proposed"
 value: "na"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-11T18:10:16Z
+updated: 2027-01-02T15:22:30Z
 ---
 
 # *301
@@ -42,11 +42,10 @@ Evidence: \*301 fills the NA slot of A-TA-I-\*301-WA-JA at five peak sanctuaries
 - A-NA-TI-\*301-WA-JA (IOZa8)—ʿAnatī nawaya 'my Anat, my abode', \*301 in the NA of √n-w-y
 - A-TA-I-\*301-DE-KA (ZAZb3)—Zakros variant
 - \*301 consistently occupies the NA position in the libation formula word across all site-specific variants
-- PK Za 8 \]-NU · PA₃-E beside PK Za 11 A-TA-I-\*301-WA-E sets NU where \*301 stands: Davis suggests the syllable of \*301 might begin with n (2026b, 129)
 
 ### Note
 
-Allograph of NA (AB06). Second sign writing /na/. 288 corpus occurrences (240 standalone across 4 sites: 233 HT, 5 KH, 1 KN, 1 ZA; 229 on HT nodules). 29 written forms, broken ones included. Identified from peak sanctuary libation formula evidence: \*301 always fills the NA slot in A-TA-I-\*301-WA-JA and its variants. Two signs for one syllable are known from Maya, a deciphered logosyllabic script, which has 'signs with the same reading (homophones)' and in which 'different signs of equal phonetic value might be used variably throughout a text' (Kettunen and Helmke 2020, 8, 17). Grube (1994, 8–9) traces how they arose. A logogram lends its syllable once a weak final consonant is dropped, so that the female head NAʾ 'woman' becomes a second syllabic na, as deer chih gives chi and torch tah gives ta. \*301 does the same, the logogram nawā 'dwelling' lending na. Cretan Hieroglyphic CH 046 is its likely forerunner (Docs², 33, fig. 6, apud Davis 2026b, 342 n. 824; Younger; Salgarella 2020, 341).
+Allograph of NA (AB06). Second sign writing /na/. Davis (2026b, 129) aligns \]-NU · PA₃-E on PK Za 8 with A-TA-I-\*301-WA-E on PK Za 11 and suggests the syllable of \*301 'might begin with \[n\]'; the alignment restores PK Za 8's lost opening and is unconfirmed, since \]-NU can also end a form in -U-TI-NU (IO Za 6, IO Za 2). 288 corpus occurrences (240 standalone across 4 sites: 233 HT, 5 KH, 1 KN, 1 ZA; 229 on HT nodules). 29 written forms, broken ones included. Identified from peak sanctuary libation formula evidence: \*301 always fills the NA slot in A-TA-I-\*301-WA-JA and its variants. Two signs for one syllable are known from Maya, a deciphered logosyllabic script, which has 'signs with the same reading (homophones)' and in which 'different signs of equal phonetic value might be used variably throughout a text' (Kettunen and Helmke 2020, 8, 17). Grube (1994, 8–9) traces how they arose. A logogram lends its syllable once a weak final consonant is dropped, so that the female head NAʾ 'woman' becomes a second syllabic na, as deer chih gives chi and torch tah gives ta. \*301 does the same, the logogram nawā 'dwelling' lending na. Cretan Hieroglyphic CH 046 is its likely forerunner (Docs², 33, fig. 6, apud Davis 2026b, 342 n. 824; Younger; Salgarella 2020, 341).
 
 ## Also in logograms
 

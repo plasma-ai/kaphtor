@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_ri_ke_re_we
 title: "e-ri-ke-re-we"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: κλέος, ρος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Eriklewēs. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-ri-ke-re-we"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-ri-ke-re-we
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: κλέος, ρος, ἐρι, Ἐρικλέ) · `𐀁𐀪𐀐𐀩𐀸`.
+**Eriklewēs (Ἐρικλῆς)** · Man's name · `𐀁𐀪𐀐𐀩𐀸`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: κλέος, ρος, ἐρι, Ἐρικλέ) 
 | Greek certainty | Unhedged Greek |
 | Greek candidates | κλέος, ρος, ἐρι, Ἐρικλέ |
 | Consonantal skeleton | `r-k-r-w` |
+| Root or stratum | Greek ἐρι- 'very' + κλέος 'fame' |
 | Morphology | [[wiki/linear-b-names/guide/morphology/greek_poetic_compound\|Greek poetic compounds]] |
+
+## Note
+
+A man at Knossos (KN Uf 981). DMic has the reading as unanimous.
 
 ## Attestations (DAMOS)
 
@@ -56,5 +61,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. e-ri-ke-re-we; Vol. I, p. 245 |
 | Killen 2024 | Glossary, p. 957 |
 | Ventris & Chadwick 1956 | p. 418, Appendix II: Index of Personal Names |
+| Literature | DMic I 245; Killen 2024, 957; Ventris and Chadwick 1956, 418 |
 
 <!-- END kaphtor:record -->

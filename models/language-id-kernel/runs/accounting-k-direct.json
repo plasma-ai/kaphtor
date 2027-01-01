@@ -1,0 +1,50 @@
+{
+  "test": "K",
+  "scope": "Retrospective. Meanings supplied. The pair has only two assignments.",
+  "beta": 6,
+  "cap": 40,
+  "grid": [
+    "D",
+    "K",
+    "M",
+    "N",
+    "P",
+    "R",
+    "S",
+    "T"
+  ],
+  "control": {
+    "pairs": [
+      [
+        "TO-SO",
+        "TOTAL"
+      ],
+      [
+        "O-PE-RO",
+        "DEFICIT"
+      ]
+    ],
+    "focus": "greek",
+    "rival": "sumerian",
+    "scores": {
+      "semitic": -21.02404181880436,
+      "greek": -19.295080177845257,
+      "sumerian": -19.439201318856355
+    },
+    "margin_nats": 0.14412114101109808,
+    "grid": {
+      "extreme": 21456,
+      "total": 40320,
+      "p": 0.5321428571428571
+    },
+    "meaning": {
+      "extreme": 2,
+      "total": 2,
+      "p": 1.0
+    },
+    "swapped_nats": 0.9525435742152304
+  },
+  "calibrated": false,
+  "target_performed": false,
+  "reason": "Linear B did not pass the direct grid comparison"
+}

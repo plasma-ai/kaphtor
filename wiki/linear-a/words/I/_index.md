@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/I
 desc: "Words whose first sign begins with I."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T12:57:43Z
+updated: 2027-01-02T15:36:43Z
 ---
 
 # wiki/linear-a/words/I
@@ -43,7 +43,7 @@ updated: 2026-12-02T12:57:43Z
 
 [[wiki/linear-a/words/I/I_JA_TE|I_JA_TE]]: ʾiyyate: island (genitive after SI-MA 'name of'; -i written with an E-series sign). Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/I/I_KA|I_KA]]: ʾikkār: farmer, plowman (recipient). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/I/I_KA|I_KA]]: ʾikkār: farmer, plowman (recipient). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/I/I_KI|I_KI]]: Unread (role only): personal name; 1 occurrence(s).
 

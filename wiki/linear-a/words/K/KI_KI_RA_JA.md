@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "kikkarāya"
 attestations: ["HT85b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:28Z
 ---
 
 # KI-KI-RA-JA
@@ -47,7 +47,7 @@ HT 85b: KI-KI-RA-JA · heads the face over eleven entries of one unit each (KI-R
 
 | Language | Comparison |
 |---|---|
-| Hebrew | kikkār (כִּכָּר) 'round district' (Gen 13:12; Neh 12:28); ʾanšê hakkikkār 'the men of the Kikkar' (Neh 3:22); also 'round loaf' (1 Sam 2:36) |
+| Hebrew | kikkār (כִּכָּר) 'round district' (Gen 13:12; Neh 12:28); ʾanšê hakkikkār 'the men of the Kikkar' (Neh 3:22) |
 | Ugaritic | kkr /kakkaru/ 'talent' (DULAT 430) |
 
 ### Source

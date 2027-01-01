@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # pa-i-to
@@ -49,7 +49,6 @@ Exact multi-sign Linear A counterpart PA-I-TO (HT 97a, HT 120); unanimous identi
 | Greek | Φαιστός | candidate | Il. 2.648. KN Da 1156, Dn 1094.1, DAMOS 1062, 1001. DMic II 68. Beekes 2010 p. 1547; 2014 pp. 39, 164. Killen 2024 p. 1001 | Ventris and Chadwick; consensus via DMic | Unanimous identification with the Mesara town of Phaistos, whose -ιστ- suffix Beekes (2014, 164) classifies as Pre-Greek. Initial p- matches Greek ph-, and preconsonantal s goes unwritten in Linear B. |
 | Egyptian | byšt | candidate | Kom el-Hetan Statue Base En (PWN V), Aegean list, front face oval 2, reign of Amenhotep III. Cline and Stannish 2011 pp. 7–9 fig. 2. Davis 2026b pp. 80, 105 | Edel and Görg via Cline and Stannish; Davis | Recarved on the front face over an earlier byšy; Edel and Görg also reconstruct a lost second occurrence at oval 14 on the left side. Davis (2026b, 105) cites Egyptian b- beside Greek ph- as evidence for allophonic voicing of the Minoan labial stop. |
 | Mycenaean Greek | pa-i-ti-ja / pa-i-ti-jo | control | KN Ak(3) 828.1, Ap(1) 639.4, Le 641.2, Od(1) 681.a, DAMOS 761, 582, 584, 618. DMic II 67–68, Supl. 2020. Killen 2024 p. 1001 | Aura Jorro and Killen | Ethnic adjectives Phaistios and Phaistiai confirm a productive stem pa-i-t- for Phaistos at Knossos. On Ap(1) 639.4 pa-i-ti-ja also appears as a woman’s name derived from the ethnic. |
-| Greek | \*Φάϝιστος | rejected | DMic II 68 n. 2, citing Georgiev, Cambridge Coll. p. 115 | Georgiev apud DMic | Rival: Greek superlative from \*φάϝος ‘light’. Rejected because Mycenaean preserves intervocalic digamma, so scribes would have written \*pa-wi-to. |
 
 ## Linear A counterpart
 

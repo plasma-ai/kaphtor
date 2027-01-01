@@ -15,22 +15,22 @@
     "compound": "a logogram or sign joined to others by a hyphen"
   },
   "stats": {
-    "listed": 86,
+    "listed": 85,
     "by_status": {
-      "component_read": 28,
+      "component_read": 27,
       "unread": 55,
       "value_on_file": 3
     },
     "by_kind": {
-      "compound": 18,
+      "compound": 17,
       "ligature": 17,
       "logogram": 1,
       "sign": 30,
       "syllabogram": 19,
       "vessel": 1
     },
-    "occurrences": 127,
-    "hapax": 60,
+    "occurrences": 126,
+    "hapax": 59,
     "cross_site": 9
   },
   "excluded": {
@@ -1510,28 +1510,6 @@
       ],
       "cross_site": false,
       "note": ""
-    },
-    {
-      "sign": "VIN-SU",
-      "kind": "compound",
-      "status": "component_read",
-      "components": [
-        "VIN",
-        "SU"
-      ],
-      "read_components": [
-        "VIN",
-        "SU"
-      ],
-      "frequency": 1,
-      "attestations": [
-        "ZA5a"
-      ],
-      "sites": [
-        "Zakros"
-      ],
-      "cross_site": false,
-      "note": "ZA 5a .1: GORILA wine ligature A 593 (VIN+SU; SigLA ZA 5a_3 Logogram), parallel to SA-VIN (A 522) and ME-VIN (A 507) on ZA 15a. SU here is an opaque wine-subtype qualifier (NOT livestock 'pig'); hold without lexical gloss for SU."
     },
     {
       "sign": "VIR+[?]-*329",

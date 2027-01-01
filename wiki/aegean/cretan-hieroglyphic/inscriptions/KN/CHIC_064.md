@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_064
 title: "CHIC_064—Four-sided bar #064"
-desc: "Cretan Hieroglyphic inscription CHIC_064 (Barre à 4 faces (Hh)), Knossos, [MM III]."
+desc: "Cretan Hieroglyphic inscription CHIC_064 (Barre à 4 faces (Hh)), Knossos, [MM II]."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_064"
 site: "Knossos"
-period: "[MM III]"
+period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_064—Four-sided bar #064
@@ -32,7 +32,7 @@ updated: 2026-12-07T22:45:49Z
 | Material | clay |
 | Site | Knossos |
 | Site code | KN |
-| Date | \[MM III\] |
+| Date | \[MM II\] |
 | Museum | HM — |
 | Edition / page ref | ELB 58, fr. a. |
 | Transcription confidence | HIGH |

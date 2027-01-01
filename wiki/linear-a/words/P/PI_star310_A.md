@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ZA 11a, after KU-PA · GRA+PA 1, heading OLIV 2. With \*310 at the proposed value IN, PI-IN-A writes pīnā 'face, front', the pin- of I-PI-NA-MA ʾippina=ma 'in the presence of': Heb. pānîm 'face' (HALOT 938), Ug. pnm 'face' (DULAT 664).
+ZA 11a, after KU-PA · GRA+PA 1, heading OLIV 2. With \*310 at the proposed value IN, PI-IN-A writes pīnā 'face, front', the pin- of I-PI-NA-MA ʾippina=ma 'in the presence of': Heb. pānîm 'face' (HALOT 938), Ug. pnm 'face' (DULAT 664), Ebla ba-nu-ù /panwū/ 'face' (Catagnoti 2012, 17).
 
 ### Cognates
 
@@ -53,7 +53,7 @@ ZA 11a, after KU-PA · GRA+PA 1, heading OLIV 2. With \*310 at the proposed valu
 
 ### Source
 
-di Mino; HALOT; DULAT
+di Mino; HALOT; DULAT; Catagnoti 2012
 
 ## Attestations
 

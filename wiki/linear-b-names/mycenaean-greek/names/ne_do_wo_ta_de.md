@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-17T17:41:39Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ne-do-wo-ta-de
@@ -37,12 +37,11 @@ updated: 2026-12-17T21:48:24Z
 
 ## Note
 
-Aligns directly with locative ne-do-wo-te (PY Cn 4.6). Unanimous handbook reading \*Nedwonta-de (DMic I 468; Docs.² 562; Killen 2024, 992).
+The locative is ne-do-wo-te (PY Cn 4). DMic and Killen have the reading.
 
 ## Rival readings
 
 - Rival: unanalyzed Pre-Greek/Aegean hydronym stem Ned- adapted with Greek -went- suffix and -de allative
-- Rival: plural tribal name \*Nedwontādes (Was, Anatolica 3, 1969, 70; refuted by Hiller, Geographie 38 n. 34 via DMic I 468 n. 2)
 
 ## Compared forms
 

@@ -10,7 +10,7 @@ sign_number: "AB37"
 status: "conventional"
 value: "ti"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T15:45:56Z
+updated: 2027-01-02T15:36:42Z
 ---
 
 # TI
@@ -89,7 +89,7 @@ updated: 2026-12-08T15:45:56Z
 | [[wiki/linear-a/words/R/RA_star164_TI\|RA-\*164-TI]] | rāšōt | SPECULATIVE |
 | [[wiki/linear-a/words/R/RA_TI_SE\|RA-TI-SE]] | Ratis | SPECULATIVE |
 | [[wiki/linear-a/words/R/RI_QE_TI\|RI-QE-TI]] | riqitt- | SPECULATIVE |
-| [[wiki/linear-a/words/S/SA_MA_TI\|SA-MA-TI]] | Ṣamidi | SPECULATIVE |
+| [[wiki/linear-a/words/S/SA_MA_TI\|SA-MA-TI]] | Sāmti | SPECULATIVE |
 | [[wiki/linear-a/words/T/TA_NA_I_star301_U_TI_NU\|TA-NA-I-\*301-U-TI-NU]] | tan-ʿinā-u-tī-n(u) | PROBABLE |
 | [[wiki/linear-a/words/T/TA_NA_RA_TE_U_TI_NU\|TA-NA-RA-TE-U-TI-NU]] | tan-raṣē-u-tī-n(u) | PROBABLE |
 | [[wiki/linear-a/words/T/TA_NA_TI\|TA-NA-TI]] | Tanāti | CANDIDATE |

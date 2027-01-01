@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ma_re_wo
 title: "ma-re-wo"
-desc: "Linear B male personal name at Pylos: Greek genitive singular -ēwos of personal name ma-re-u. Mycenaean Greek, Probable."
+desc: "Linear B male personal name at Pylos: Greek genitive singular -ēwos of personal name ma-re-u. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ma-re-wo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-17T17:41:39Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # ma-re-wo
@@ -30,7 +30,7 @@ updated: 2026-12-28T03:50:10Z
 | Gender | Male |
 | Linear B script | `𐀔𐀩𐀺` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `m-r-w` |
 | Root or stratum | Greek \*Μᾶλεύς / \*Μαλλεύς (gen. -ēwos) |
@@ -38,7 +38,7 @@ updated: 2026-12-28T03:50:10Z
 
 ## Note
 
-Genitive singular of ma-re-u; DMic Supl. 2020 has 'V. en ma-ṛẹ-u' at this entry, and DMic I:425 prints \*Μᾶλεύς.
+The genitive of ma-re-u. DMic Supl. enters it under that name.
 
 ## Compared forms
 

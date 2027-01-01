@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/KN/KNZg/KNZg55
 title: "KNZg55"
-desc: "Stone object, Knossos, LMI. Translation: complete (SPECULATIVE)."
+desc: "Stone object, Knossos, MMII–III. A biconvex discoid seal in black chlorite, dated by its shape (Civitillo 2024b, 516).. Translation: complete (SPECULATIVE)."
 tags: ["linear-a", "inscription", "translation-complete", "stone-object"]
 kind: "inscription"
 id: "KNZg55"
 site: "Knossos"
 support: "Stone object"
-period: "LMI"
+period: "MMII–III. A biconvex discoid seal in black chlorite, dated by its shape (Civitillo 2024b, 516)."
 translation: "complete"
 words: ["JA-SA-JA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-31T04:02:06Z
 ---
 
 # KNZg55
@@ -29,7 +29,7 @@ updated: 2026-10-24T16:17:50Z
 | Site | Knossos |
 | Findspot |  |
 | Support | Stone object |
-| Period | LMI |
+| Period | MMII–III. A biconvex discoid seal in black chlorite, dated by its shape (Civitillo 2024b, 516). |
 | Scribe |  |
 | Edition | unattributed |
 | Series | KNZg |

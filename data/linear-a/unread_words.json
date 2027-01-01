@@ -7,14 +7,14 @@
     "edge_overlap": "a lexicon word sits at one edge; often a chance 2-sign overlap"
   },
   "stats": {
-    "corpus_words": 719,
-    "read": 566,
+    "corpus_words": 721,
+    "read": 568,
     "excluded_tokens": {
-      "single-sign": 1368,
+      "single-sign": 1375,
       "damaged": 1158,
       "numeral/punct": 1544,
-      "logogram": 340,
-      "ligature/logogram": 428
+      "logogram": 336,
+      "ligature/logogram": 425
     },
     "unread_listed": 350,
     "by_status": {

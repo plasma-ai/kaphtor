@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pe_ri_ra_wo
 title: "pe-ri-ra-wo"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Περίλαος, Περιλάρος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Perilāwos, Περίλαος. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pe-ri-ra-wo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pe-ri-ra-wo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Περίλαος, Περιλάρος, Περιλάος) · `𐀟𐀪𐀨𐀺`.
+**Perilāwos, Περίλαος** · Man's name · `𐀟𐀪𐀨𐀺`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Περίλαος, Περιλάρος, Περ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Περίλαος, Περιλάρος, Περιλάος |
 | Consonantal skeleton | `p-r-r-w` |
+| Root or stratum | Greek περί 'beyond' + λαός 'host' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+An officer of the coast guard at Pylos (PY An 654).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #620, p. 340, certain |
 | Ventris & Chadwick 1956 | p. 423, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 111; Killen 2024, 1008; Nakassis 2013, 340 |
 
 <!-- END kaphtor:record -->

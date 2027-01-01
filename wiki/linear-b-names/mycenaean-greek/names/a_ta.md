@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_ta
 title: "a-ta"
-desc: "Linear B male personal name (Unhedged Greek: Ανάκις, Αντάκις). Mycenaean Greek."
+desc: "Linear B male personal name: Anthās. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-ta"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ta
@@ -22,17 +22,26 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ανάκις, Αντάκις, Αντών).
+**Anthās** · Man's name
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
 | Gender | Male |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ανάκις, Αντάκις, Αντών |
 | Consonantal skeleton | `t` |
+| Root or stratum | Greek ἄνθος 'flower' |
+
+## Note
+
+A man at Pylos (PY An 39), and the second of a pair at Knossos (KN As 602). Nakassis has the reading with 'perhaps'. Two signs fit many names.
+
+## Rival readings
+
+- Rival: Atta, a man's name in Hurrian and Hittite texts
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -61,5 +70,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 936 |
 | Nakassis 2013 | #97, p. 214, certain |
 | Ventris & Chadwick 1956 | p. 416, Appendix II: Index of Personal Names |
+| Literature | DMic I 111; Nakassis 2013, 214; Ventris and Chadwick 1956, 416 |
 
 <!-- END kaphtor:record -->

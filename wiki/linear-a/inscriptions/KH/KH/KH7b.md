@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*304", "*304+PA", "CYP", "CYP+K", "PA-NA-TU", "SI", "U-TA-I-SE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-01T23:54:53Z
 ---
 
 # KH7b
@@ -31,6 +31,7 @@ updated: 2026-12-08T00:04:16Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|KH Scribe 2]] |
+| Scribe source | GORILA V, 105 |
 | Edition | GORILA 3 |
 | Series | KH |
 | SigLA | [KH 7b](https://sigla.phis.me/document/KH%207b/) |
@@ -64,7 +65,7 @@ Unicode (Linear A block):
 
 **SPECULATIVE**, incomplete (status: incomplete).
 
-> ʿUtay: cyperus ½\[…\]; \[…\] the daughters: cyperus ½; \*304+PA 1; SI 14; a tenth of the cyperus measure (CYP+K) 2.
+> ʿUtay: cyperus ½\[…\]; \[…\] the daughters: cyperus ½; \*304+PA 1; tribute (SI) 14; a tenth of the cyperus measure (CYP+K) 2.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -73,7 +74,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/P/PA_NA_TU\|PA-NA-TU]] | banātu | the daughters; cyperus ½ | CANDIDATE | CANDIDATE (lexicon) |
 | CYP+D |  | cyperus, with the fraction sign D, ½ | PROBABLE |  |
 | [[wiki/linear-a/words/star/star304_plus_PA\|\*304+PA]] |  | logogram, 1 |  | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/S/SI\|SI]] |  | logogram SI, 14 |  | PROBABLE (lexicon) |
+| [[wiki/linear-a/words/S/SI\|SI]] | šay | tribute: 14 | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/C/CYP_plus_K\|CYP+K]] |  | a tenth of the cyperus measure (CYP with K), 2 | SPECULATIVE | SPECULATIVE (lexicon) |
 
 ### Notes

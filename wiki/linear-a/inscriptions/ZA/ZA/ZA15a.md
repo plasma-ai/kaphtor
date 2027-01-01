@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*47-KU-NA", "*364-KE-MA-SE", "I-TI-NI-SA", "JA-SA-MU", "JI-NU-MA-RE", "ME-VIN", "MI-ZA-SE", "QE-SI-ZU-E", "SA", "SA-MI-DA-E", "SA-VIN", "SI-PI-KI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-01T00:14:59Z
 ---
 
 # ZA15a
@@ -31,6 +31,8 @@ updated: 2026-12-08T00:04:16Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|ZA Scribe 5]] |
+| Scribe source | GORILA V, 113 |
+| Scribe disputed by | Godart and Sacconi 2025, 51–52 (hand ZA P 1) |
 | Edition | GORILA 3 |
 | Series | ZA |
 | SigLA | [ZA 15a](https://sigla.phis.me/document/ZA%2015a/) |

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/au_ke_wa
 title: "au-ke-wa"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Αὐγείας, Αὐγέας). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Augewās, cf. Αὐγείας. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "au-ke-wa"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # au-ke-wa
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Αὐγείας, Αὐγέας, Αναγέβας, Αὐγέιανθεός) · `𐁂𐀐𐀷`.
+**Augewās, cf. Αὐγείας** · Man's name · `𐁂𐀐𐀷`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Αὐγείας, Αὐγέας, Αναγέβ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Αὐγείας, Αὐγέας, Αναγέβας, Αὐγέιανθεός, Αὐγέων, Αὐγήγας |
 | Consonantal skeleton | `w-k-w` |
+| Root or stratum | The name Αὐγείας, Iliad 11.701 |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+The man made da-mo-ko-ro at Pylos (PY Ta 711), also on PY An 192 and Jo 438. DMic has the reading as generally accepted.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 941 |
 | Nakassis 2013 | #145, p. 226, certain |
 | Ventris & Chadwick 1956 | p. 427, Appendix II: Index of Personal Names |
+| Literature | DMic I 144; Killen 2024, 941 |
 
 <!-- END kaphtor:record -->

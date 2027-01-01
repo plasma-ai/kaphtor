@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "mesek"
 attestations: ["ZA15a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:29Z
 ---
 
 # ME-VIN
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ZA 15a .3 ME VIN, two separate signs after I-TI-NI-SA 10, no numeral: it heads the second section of the wine list, as SA VIN heads the first (GORILA III 182–183). ME as the onset of Ugaritic msk 'mixture, mixed wine' (DULAT 575; KTU 1.19 IV 61, // yn), Hebrew mesek (HALOT 605; Ps 75:9). VIN takes single-sign qualifiers elsewhere (VIN+RA, VIN+KA, VIN+TE, VIN+WA). Rival: mrṯ 'must' (DULAT 571–572). One witness.
+ZA 15a .3 ME VIN, two separate signs after I-TI-NI-SA 10, no numeral: it heads the second section of the wine list, as SA VIN heads the first (GORILA III 182–183). ME as the onset of Ugaritic msk 'mixture, mixed wine' (DULAT 575; KTU 1.19 IV 61, // yn), Hebrew mesek (HALOT 605; Ps 75:9). VIN takes single-sign qualifiers elsewhere (VIN+RA, VIN+KA, VIN+TE, VIN+WA). Its pair at Zakros is VIN-SU subʾ 'wine for drinking' on ZA 5a: the sōbeʾ of Isa 1:22 is cut with water. Rival: mrṯ 'must' (DULAT 571–572). One witness.
 
 ### Cognates
 

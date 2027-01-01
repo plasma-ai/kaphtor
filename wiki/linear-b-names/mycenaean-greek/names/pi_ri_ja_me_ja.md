@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pi_ri_ja_me_ja
 title: "pi-ri-ja-me-ja"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Πρίαμος, Πρια). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Priameiās. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pi-ri-ja-me-ja"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pi-ri-ja-me-ja
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Πρίαμος, Πρια, μείας) · `𐀠𐀪𐀊𐀕𐀊`.
+**Priameiās** · Man's name · `𐀠𐀪𐀊𐀕𐀊`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Πρίαμος, Πρια, μείας) · `�
 | Gender | Male |
 | Linear B script | `𐀠𐀪𐀊𐀕𐀊` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Πρίαμος, Πρια, μείας |
 | Consonantal skeleton | `p-r-y-m-y` |
+| Root or stratum | The name Πρίαμος + Greek -eiās |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+A man at Pylos (PY An 39). Priam is the king of Troy, and the origin of his name is open. Killen queries the reading.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1009 |
 | Nakassis 2013 | #634, p. 342, certain |
 | Ventris & Chadwick 1956 | p. 423, Appendix II: Index of Personal Names |
+| Literature | DMic II 123; Killen 2024, 1009; Nakassis 2013, 342 |
 
 <!-- END kaphtor:record -->

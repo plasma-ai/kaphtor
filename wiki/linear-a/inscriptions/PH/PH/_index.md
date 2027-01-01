@@ -2,7 +2,7 @@
 name: wiki/linear-a/inscriptions/PH/PH
 desc: "Inscriptions from Phaistos, series PH."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:29:41Z
+updated: 2027-01-02T15:22:27Z
 ---
 
 # wiki/linear-a/inscriptions/PH/PH
@@ -79,7 +79,7 @@ updated: 2026-12-07T02:29:41Z
 
 [[wiki/linear-a/inscriptions/PH/PH/PH3b|PH3b]]: Tablet, Phaistos, MMIIIB. Translation: none.
 
-[[wiki/linear-a/inscriptions/PH/PH/PH54|PH54]]: Tablet, Phaistos. Translation: none.
+[[wiki/linear-a/inscriptions/PH/PH/PH54|PH54]]: Tablet, Phaistos, MMIIIA. Militello 2014, 159: sup. mut., .1 AB 28-31-53-44[ (I-SA-RI-KE, 'di lettura chiara'), .2 ] vestigia [, inf. mut. Broken on three sides, part of the left margin kept (4.4 × 6.5 × 0.9 cm; inv. F 8150); at least three lines once. Militello proposes ZA (AB 17) and TI (AB 37) for the two signs of .2, each before unit strokes (160–161); Del Freo, in his n. 11, takes the sign under SA for the top of AB 37, less likely AB 17. The I of .1 has four uprights and a side bar, a hand 'molto diversa' from PH 6 (160).. Translation: none.
 
 [[wiki/linear-a/inscriptions/PH/PH/PH6|PH6]]: Tablet, Phaistos, MMIIB. Translation: complete (CANDIDATE).
 

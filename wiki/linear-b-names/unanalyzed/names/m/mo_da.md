@@ -8,10 +8,10 @@ form: "mo-da"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # mo-da
@@ -35,6 +35,13 @@ Male personal name (Footnote only) · `𐀗𐀅`.
 | Greek candidates | Μόδων, Μόλιβος, Μόνδων |
 | Consonantal skeleton | `m-d` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Akkadian | mūdû | weak | Astour 1965, 342 | Astour | 'Knowing', a title at Ugarit. Both vowels differ, since mūdû should give mu-du. |
+| Greek | \*Μο(ί)δας | weak | DMic I 456 | Landau | It fits if mo-i-da at Mycenae is the same name, which DMic gives with 'perhaps'. |
 
 ## Pylos prosopography (Nakassis 2013)
 

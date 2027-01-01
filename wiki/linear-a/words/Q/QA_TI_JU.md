@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Qātilu"
 attestations: ["ZA14"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:31Z
 ---
 
 # QA-TI-JU
@@ -41,14 +41,14 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ZA 14: QA-TI-JU 8, a name among recipients (ME-KI-DI 1, PU-NI-KA-\*363 3, KU-PI 1, TU-MI-TI-ZA-SE 45). JU writes lu: qa-ti-lu, the qātil participle of \*ḳtl 'kill', a name in Safaitic qtl and Arabic Qātila (Harding 1971, 476). Linear B qa-ti-ja (KN As 1519.4) and qa-di-ja (KN C 911.6), men at Knossos (DMic II), which Davis pairs with QA-TI-JU as one name heard with t and d (2026b, 104–5). Rival: Hurrian Katiya 'He/She said' (Mari ka-ti-ia; Monti 2017, 255), with JU for yu, on the stem of QA-TI-DA-TE Kati-tati. One witness.
+ZA 14: QA-TI-JU 8, a name among recipients (ME-KI-DI 1, PU-NI-KA-\*363 3, KU-PI 1, TU-MI-TI-ZA-SE 45). JU writes lu: qa-ti-lu, the qātil participle of \*ḳtl 'kill', a name in Safaitic qtl and Arabic Qātila (Harding 1971, 476). Linear B qa-ti-ja (KN As 1519.4) and qa-di-ja (KN C 911.6), men at Knossos (DMic II), which Davis pairs with QA-TI-JU as one name heard with t and d (2026b, 104–5). Rival: Hurrian Katiya, kad=i=ya 'He/She said' (Mari ka-ti-ia; Monti 2017, 255), beside Nuzi Kataja, Qa-ta-a-a (NPN 224), with JU for yu, on the stem of QA-TI-DA-TE Kati-tati. One witness.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Safaitic | qtl PN; Arabic Qātila, Qattāl (Harding 1971, 476) |
-| Hurrian | Katiya, ka-ti-ia, kad=i=ya 'He/She said', Mari (Monti 2017, 255); Nuzi Kataja, Qa-ta-a-a (NPN 224) |
+| Safaitic | qtl PN (Harding 1971, 476) |
+| Arabic | Qātila, Qattāl, personal names (Harding 1971, 476) |
 
 ### Source
 

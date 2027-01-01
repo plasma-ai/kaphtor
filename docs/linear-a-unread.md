@@ -5,7 +5,7 @@ desc: "Forensic breakdown of the remaining intact Linear A corpus (113 canonical
 tags: [docs, linear-a, unread, statistics, methodology]
 authors: "di Mino"
 created: 2026-12-05T23:45:00Z
-updated: 2026-12-08T00:05:00Z
+updated: 2027-01-02T15:22:41Z
 ---
 
 # The Unread Linear A Corpus: Stratification, Bottlenecks, Falsification Gates & Empirical Ceiling
@@ -29,9 +29,9 @@ Across the `1,719` records in `corpus.json` (`1,603` documents):
 | Single-sign mark on `Nodule` | `586` | `61.6%` | `HTWa1022` (`I+*301`), `HTWa1031` (`DA`), `HTWa1032` (`RO`) |
 | Damaged fragments only (`0` intact non-numeral tokens) | `158` | `16.6%` | `APZa<3>`, `ARKH1a`, `HT112a` |
 | Single-sign mark on `Roundel` | `55` | `5.8%` | `GOWc1b` (`*23M 5`), `HTWc3019`, `KHWc2001` (`O`) |
-| Empty or pure lacuna (`𐝫` only) | `46` | `4.8%` | `HT142`, `HT154jb`, `HT154m` |
+| Empty or pure lacuna (`𐝫` only) | `47` | `4.9%` | `ARMZg1`, `HT142`, `HT154jb` |
 | Single intact sign/rule + damaged fragment | `40` | `4.2%` | `ARKH1b`, `ARKH4a`, `GO2v` |
-| Single intact sign on `Tablet`/`Vessel`/`Stone`/`Metal` | `36` | `3.8%` | `ARMZg1` (`*301+*311`), `CRZf5`, `HT154b` |
+| Single intact sign on `Tablet`/`Vessel`/`Stone`/`Metal` | `35` | `3.7%` | `CRZf5` (`JA`), `HT154b`, `KH95` (`SE`) |
 | Pure numerals / fractions only | `27` | `2.8%` | `HT136b` (`24`), `HT154g` (`6 ¹⁄₂`) |
 | Single-sign mark on `Sealing` | `3` | `0.3%` | `HTWb2001` (`RO`), `HTWb2002`, `ZAWb37` (`SI`) |
 

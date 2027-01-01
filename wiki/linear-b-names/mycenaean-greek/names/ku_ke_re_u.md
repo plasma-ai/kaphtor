@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ku_ke_re_u
 title: "ku-ke-re-u"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Κυκλεύς, Κάκλος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Kukleus. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ku-ke-re-u"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ku-ke-re-u
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Κυκλεύς, Κάκλος, Κοχαρός, Κρασμός) · `𐀓𐀐𐀩𐀄`.
+**Kukleus (Κυκλεύς)** · Man's name · `𐀓𐀐𐀩𐀄`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Κυκλεύς, Κάκλος, Κοχαρός
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Κυκλεύς, Κάκλος, Κοχαρός, Κρασμός, κάκλος |
 | Consonantal skeleton | `k-k-r` |
+| Root or stratum | Greek κύκλος 'wheel, circle' + -eus |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 845). DMic has the reading as unanimous.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 982 |
 | Nakassis 2013 | #444, p. 300, certain |
 | Ventris & Chadwick 1956 | p. 420, Appendix II: Index of Personal Names |
+| Literature | DMic I 400; Killen 2024, 982; Nakassis 2013, 300 |
 
 <!-- END kaphtor:record -->

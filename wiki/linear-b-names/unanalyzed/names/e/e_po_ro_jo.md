@@ -8,10 +8,10 @@ form: "e-po-ro-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: true
+substantive: false
 sites: ["KN", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-31T18:10:22Z
 ---
 
 # e-po-ro-jo
@@ -33,12 +33,6 @@ Male personal name (No Greek etymology) · `𐀁𐀡𐀫𐀍`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `p-r-y` |
-
-## Compared forms
-
-| Language | Form | Status | Source | Attribution | Note |
-|---|---|---|---|---|---|
-| Greek | \*Ἔμπορος | rejected | DMic I 229 n. 2, citing Ruijgh, Études p. 297 n. 33. Refuted by TH Uq 434.5, DAMOS 5914, DMic Supl. 2020 p. 107 and Killen 2024 p. 954 | Ruijgh via DMic, refuted by Aravantinos, Godart and Sacconi | Earlier scholars took KN Ch 897 e-po-ro-jo as a thematic genitive in -oio from \*Emporos or Peruzzi's \*Ephoros (Minos 14, 1975, 166). Dative pa-ro e-po-ro-jo on TH Uq 434.5 rules out that genitive analysis; Aravantinos, Godart and Sacconi (Colloquium Romanum 25) and Killen (2024, 954) establish a nominative and dative stem in -oios/-oiōi. |
 
 ## Attestations (DAMOS)
 

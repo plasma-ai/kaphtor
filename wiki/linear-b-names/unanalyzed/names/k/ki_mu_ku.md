@@ -10,8 +10,8 @@ confidence_tier: "UNANALYZED"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
-created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:44Z
+created: 2027-01-01T04:52:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ki-mu-ku
@@ -40,6 +40,7 @@ Male personal name (No Greek etymology) · `𐀑𐀘𐀓`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Hurrian, Mari and Nuzi | Kimma, Ki-mi-ia | speculative | Monti 2017, 257. NPN 85 | di Mino | Two names on the base Kim-. Hurrian names in -ukku are Alukku and Nazzukku at Mari, Wunnuku and Wurruku at Nuzi (Monti 2017, 223, 274, 370; NPN 174). No text has Kim-ukku itself. |
 | Linear B, Knossos | ki-mu-ko | control | KN Db 1327. DMic I 360. Killen 2024, 975. KN De 1085.b. DMic I 359, Supl. 173. Jiménez Delgado 2024, 443 | Jiménez Delgado | Jiménez Delgado treats -o beside -u as Greek thematic adaptation. The flock records locate ki-mu-ku at su-ki-ri-ta and ki-mu-ko at pa-i-to. |
 | Terqa, Hurrian proposal | Ka-am-mu-ku | speculative | KN Db 1327. DMic I 360. Killen 2024, 975. Rouault, Terqa Final Reports 1, text 6:43 and §4.1 s.v. Kammuku. Monti 2017, 324 s.v. Kammukku | di Mino | Kammuku is a son of Qīš-Annu. Linear B could leave both geminates unmarked. The initial ka beside ki remains unexplained. |
 

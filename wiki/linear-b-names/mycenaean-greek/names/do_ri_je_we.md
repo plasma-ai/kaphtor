@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/do_ri_je_we
 title: "do-ri-je-we"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Δωριεύς, Δωριέος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Dōriēwei, dative of Dōrieus. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "do-ri-je-we"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # do-ri-je-we
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Δωριεύς, Δωριέος, Δώριον, λιεύς) · `𐀈𐀪𐀋𐀸`.
+**Dōriēwei, dative of Dōrieus (Δωριεύς)** · Man's name, 'the Dorian' · `𐀈𐀪𐀋𐀸`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Δωριεύς, Δωριέος, Δώριον
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Δωριεύς, Δωριέος, Δώριον, λιεύς |
 | Consonantal skeleton | `d-r-y-w` |
+| Root or stratum | An ethnic, cf. the place name Δώριον |
+
+## Note
+
+A man at Pylos (PY Fn 867, or Fn 837 in DMic Supl.). DMic has the reading as unanimous.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -65,5 +70,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. do-ri-je-we; p. 89; modification |
 | Killen 2024 | Glossary, p. 948 |
 | Nakassis 2013 | #181, p. 235, certain |
+| Literature | DMic I 190; Killen 2024, 948; Nakassis 2013, 235 |
 
 <!-- END kaphtor:record -->

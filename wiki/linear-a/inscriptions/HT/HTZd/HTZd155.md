@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["A-JU", "MA-TI-TI", "NA-MA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T00:14:59Z
 ---
 
 # HTZd155
@@ -31,6 +31,7 @@ updated: 2026-10-24T16:17:50Z
 | Support | Graffito |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Zd Scribe 112]] |
+| Scribe source | GORILA V, 87 |
 | Edition | GORILA 4 |
 | Series | HTZd |
 | SigLA | [HT Zd 155](https://sigla.phis.me/document/HT%20Zd%20155/) |

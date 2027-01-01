@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/PE/PE/PE2
 title: "PE2"
-desc: "Tablet, Petras. Translation: complete (SPECULATIVE)."
+desc: "Tablet, Petras, LMIB. Translation: complete (SPECULATIVE)."
 tags: ["linear-a", "inscription", "translation-complete", "tablet"]
 kind: "inscription"
 id: "PE2"
 site: "Petras"
 support: "Tablet"
-period: ""
+period: "LMIB"
 translation: "complete"
 words: ["A-*325-ZA", "A-RI-PA", "QA-QA-DA", "TAMIR", "TO-MI-RE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # PE2
@@ -29,7 +29,7 @@ updated: 2026-12-07T02:51:06Z
 | Site | Petras |
 | Findspot |  |
 | Support | Tablet |
-| Period |  |
+| Period | LMIB |
 | Scribe |  |
 | Edition | unattributed |
 | Series | PE |

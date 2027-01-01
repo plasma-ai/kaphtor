@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*306-TU", "*324-DI-RA", "DI-NA-U", "KA-*305", "KU-RO", "PA-DE", "QE-PU", "TA-I"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:10:59Z
 ---
 
 # HT9b
@@ -81,7 +81,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/P/PA3\|PA₃]] |  | transaction sign, divider-bounded |  | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/W/WA_JA_PI\|WA-JA-PI]] |  | unread |  | unread |
 | [[wiki/linear-a/words/K/KA_star305\|KA-\*305]] | ka-ḏā | thus, likewise (ditto heading) | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/P/PA_DE\|PA-DE]] | Padī | personal name (cf. Padi of Ekron) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/P/PA_DE\|PA-DE]] | Padī | personal name (cf. Padi of Ekron) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/A/A_SI\|A-SI]] |  | personal name (unread) |  | unread |
 | [[wiki/linear-a/words/star/star306_TU\|\*306-TU]] | ʿAttu | personal name (cf. Hebrew ʿAttay; \*306 = ʿa) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star324_DI_RA\|\*324-DI-RA]] | ṯadira | waitress, serving-girl (title; √ṯ-d-r) | SPECULATIVE | SPECULATIVE (lexicon) |

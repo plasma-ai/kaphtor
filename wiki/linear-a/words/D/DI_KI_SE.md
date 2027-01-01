@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "Dikise"
 attestations: ["HT87", "HT117b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:13Z
 ---
 
 # DI-KI-SE
@@ -33,6 +33,7 @@ updated: 2026-10-24T16:17:50Z
 |---|---|
 | Reading | Dikise |
 | Meaning | Dikise, personal name, Hurrian tagiše 'beauty' |
+| Root | tagi 'beautiful' (Hurrian) |
 | Language layer | Hurrian |
 | Tags | personal_name |
 | Semantic field | personal_name |

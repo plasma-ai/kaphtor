@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "ʾugār"
 attestations: ["PE1"]
 created: 2026-10-31T14:13:39Z
-updated: 2026-10-31T14:13:39Z
+updated: 2027-01-02T15:36:49Z
 ---
 
 # U-KA-RE
@@ -41,18 +41,19 @@ updated: 2026-10-31T14:13:39Z
 
 ### Note
 
-PE 1 .1–2 U-KA-RE A-SE-SI-NA, two groups, the heading over KU-PA-RI kuparī VIR 5̣0\[ and E-KA\[ VIR 72, each with grain at ½ unit a head (Younger, Linear A Texts, after Tsipopoulou & Hallager 1996, 25–30). u-gā-r, the construct before A-SE-SI-NA ḥašīšin 'of hay', RE's vowel dead, as Mari ina ú-ga-ar ekallim 'from the meadow of the palace' (ARMT 23 244:10; CAD U/W 31). Men of the ugāru draw provisions in Akkadian: kurummat 27 ṣābī ša ú-ga-re-e īpušū 'provisions for 27 men who worked the meadowlands' (BE 14 56a:26; CAD U/W 30). Watson connects Ugarit's own name with ugaru 'field' (Watson 2001, 112). Rivals: ʾikkār 'ploughman', Hebrew ʾikkār (2 Chr 26:10, pl. ʾikkārîm), U for ʾi a vowel mismatch; the PN Ugār (DULAT 27). One witness. See A-KA-RU, A-SE-SI-NA.
+PE 1 .1–2 U-KA-RE A-SE-SI-NA, two groups, the heading over KU-PA-RI kuparī VIR 5̣0\[ and E-KA\[ VIR 72, each with grain at ½ unit a head (Younger, Linear A Texts, after Tsipopoulou & Hallager 1996, 25–30). u-gā-r, the construct before A-SE-SI-NA ḥašīšin 'of hay', RE's vowel dead, as Mari ina ú-ga-ar ekallim 'from the meadow of the palace' (ARMT 23 244:10; CAD U/W 31). Men of the ugāru draw provisions in Akkadian: kurummat 27 ṣābī ša ú-ga-re-e īpušū 'provisions for 27 men who worked the meadowlands' (BE 14 56a:26; CAD U/W 30). Watson connects Ugarit's own name with ugaru 'field' (Watson 2001, 112). Rivals: ʾikkār 'ploughman', Hebrew ʾikkār (2 Chr 26:10, pl. ʾikkārîm), U for ʾi a vowel mismatch; the Ugaritic PN ủgr, syll. ú-ga-a\[r (Ug 5 51:8; DULAT 27). One witness. See A-KA-RU, A-SE-SI-NA.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Akkadian | ugāru 'grassland, meadow, arable land', a Sumerian loanword: construct ina ú-ga-ar ekallim 'from the meadow of the palace' (ARMT 23 244:10); kurummat 27 ṣābī ša ú-ga-re-e īpušū 'provisions for 27 men who worked the meadowlands' (BE 14 56a:26); DUMU.MEŠ ú-ga-ri-im 'the participants in the u.' (BIN 7 7:12) (CAD U/W 29–31) |
-| Ugaritic | ủgr (I) 'field, soil', sg. suff. ủgrm (1.12 I 25); PN ủgr, syll. ú-ga-a\[r (Ug 5 51:8), the rival (DULAT 27) |
+| Ugaritic | ủgr (I) 'field, soil', sg. suff. ủgrm (1.12 I 25; DULAT 27) |
+| Eblaite | ù-ga-ra ʾugāra 'the water-meadow', PN (Pagan 1998, row 4558) |
 
 ### Source
 
-di Mino; CAD U/W; DULAT; Watson 2001; Hallager 1996
+di Mino; CAD U/W; DULAT; Watson 2001; Hallager 1996; Pagan 1998
 
 ## Attestations
 

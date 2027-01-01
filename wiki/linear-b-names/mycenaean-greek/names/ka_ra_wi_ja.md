@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["TH"]
 created: 2026-12-25T21:45:24Z
-updated: 2026-12-25T21:45:24Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # ka-ra-wi-ja
@@ -47,7 +47,7 @@ MY Fu 711 has the variant ka-ra-u-ja. Killen takes the word as a title, Duhoux a
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Anatolian context | Kalawiya | candidate | KUB 52.46:2. Hittite Personal Names 0.1 no. 1013. LAMAN no. 1679 | di Mino | With l for the liquid every sign agrees. |
+| Anatolian context | Kalawiya | speculative | KUB 52.46:2. Hittite Personal Names 0.1 no. 1013. LAMAN no. 1679 | di Mino | The first sign is damaged on the tablet, x-la-wi₅-ia, and Ka- is restored in the name lists. The other signs agree, with l for the liquid. |
 
 ## Attestations (DAMOS)
 

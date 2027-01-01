@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_ra_te_i_jo
 title: "e-ra-te-i-jo"
-desc: "Linear B place name at Pylos (Unhedged Greek: Ελατέ, νιος). Mycenaean Greek."
-tags: ["linear-b-names", "mycenaean-greek", "place-name", "ethnonym"]
+desc: "Linear B ethnonym at Pylos: Elatehios. Mycenaean Greek, Candidate."
+tags: ["linear-b-names", "mycenaean-greek", "ethnonym"]
 kind: "lb_name"
 form: "e-ra-te-i-jo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-ra-te-i-jo
@@ -22,17 +22,22 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Unhedged Greek: Ελατέ, νιος, Ἔλατθιος) · `𐀁𐀨𐀳𐀂𐀍`.
+**Elatehios (\*Ἐλατέhιος)** · Ethnic, 'of e-ra-te-i' · `𐀁𐀨𐀳𐀂𐀍`
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/places\|Place name]], [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
+| Kind | [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
 | Linear B script | `𐀁𐀨𐀳𐀂𐀍` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ελατέ, νιος, Ἔλατθιος |
 | Consonantal skeleton | `r-t-y` |
+| Root or stratum | The place name e-ra-te-i |
+
+## Note
+
+On PY On 300, beside the word for a governor. DMic queries the form, and Killen has it without a query.
 
 ## Attestations (DAMOS)
 
@@ -54,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. e-ra-te-i-jo; Vol. I, p. 236 |
 | Killen 2024 | Glossary, p. 956 |
 | Ventris & Chadwick 1956 | p. 148, 10. List of Places Named at Knossos and Pylos—Pylos |
+| Literature | DMic I 236; Killen 2024, 956 |
 
 <!-- END kaphtor:record -->

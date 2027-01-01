@@ -8,7 +8,7 @@ form: "*364-KE-MA-SE"
 reading: "Šakma-se"
 attestations: ["ZA15a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # *364-KE-MA-SE
@@ -36,7 +36,7 @@ updated: 2026-12-08T14:15:02Z
 
 ## Note
 
-ZA 15a .7 \*364-KE-MA-SE 5, the last entry of the wine issue headed \*47-KU-NA, after SA-MI-DA-E 4 (GORILA III 183). Intact, no dots. SigLA reads the first sign A364, the Zakros form of \*324. At \*324's value ṮA, ṯa-ke-ma writes ṯkm, PS \*ṯVkm-; Shechem is Skmimi of the Execration Texts (Brussels E6; Streit 2017, 63). -SE as on RU-MA-TA-SE beside bare RU-MA-TA, and on MI-ZA-SE on the same face: town and gentilic, as Šǝkem and šikmî. Rivals: the Amorite name Šakim (ŠA-KI-MU-UM; Gelb 1980, no. 5804); at the rival value SO, so-ke-ma gives the same root.
+ZA 15a .7 \*364-KE-MA-SE 5, the last entry of the wine issue headed \*47-KU-NA, after SA-MI-DA-E 4 (GORILA III 183). Intact, no dots. SigLA reads the first sign A364, the Zakros form of \*324. At \*324's value ṮA, ṯa-ke-ma writes ṯkm, PS \*ṯVkm-; Shechem is Skmimi of the Execration Texts (Brussels E6; Streit 2017, 63). -SE as on RU-MA-TA-SE beside bare RU-MA-TA, and on MI-ZA-SE on the same face: town and gentilic, as Šǝkem and šikmî. Rivals: the Amorite name Šakim (ŠA-KI-MU-UM; Gelb 1980, no. 5804), beside the god Šākim (Gelb 1980, 33); at the rival value SO, so-ke-ma gives the same root.
 
 ## As a name
 
@@ -49,7 +49,6 @@ ZA 15a .7 \*364-KE-MA-SE 5, the last entry of a wine issue (GORILA III 183). \*3
 | Hebrew | šǝkem 'shoulder, mountain ridge'; Šǝkem Shechem, gentilic haš-šikmî (Num 26:31) |
 | Ugaritic | ṯkm 'shoulder' &gt; 'top' (DULAT 890) |
 | Amarna | KUR ša-ak-mi 'the land of Šakmu', Shechem (EA 289) |
-| Amorite | ŠKM: Šākim, DN (Gelb 1980, 33); ŠAKIM-UM, ŠA-KI-MU-UM (no. 5804) |
 | Egyptian | skmimi, Shechem, Execration Texts, Brussels E6 (Streit 2017, 64–65) |
 
 ## Attestations

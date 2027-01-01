@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/po_to_ri_jo
 title: "po-to-ri-jo"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Πτολίων, πτόλις). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Ptoliōn. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "po-to-ri-jo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # po-to-ri-jo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Πτολίων, πτόλις, πόλις) · `𐀡𐀵𐀪𐀍`.
+**Ptoliōn** · Man's name · `𐀡𐀵𐀪𐀍`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: Πτολίων, πτόλις, πόλις) ·
 | Gender | Male |
 | Linear B script | `𐀡𐀵𐀪𐀍` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Πτολίων, πτόλις, πόλις |
 | Consonantal skeleton | `p-t-r-y` |
+| Root or stratum | Greek πτόλις 'city' + -iōn |
+
+## Note
+
+One of a list of men at Knossos (KN As 1517). Killen queries the reading.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. po-to-ri-jo; Vol. II, p. 164 |
 | Killen 2024 | Glossary, p. 1016 |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 164; Killen 2024, 1016 |
 
 <!-- END kaphtor:record -->

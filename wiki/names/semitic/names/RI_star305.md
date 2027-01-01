@@ -8,7 +8,7 @@ form: "RI-*305"
 reading: "Ridā"
 attestations: ["HT146"]
 created: 2026-12-08T15:45:54Z
-updated: 2026-12-08T16:53:31Z
+updated: 2027-01-02T04:37:30Z
 ---
 
 # RI-*305
@@ -45,7 +45,8 @@ HT 146 .3 RI-\*305 30, whole and undotted, in a list of 30s that ends with RI-KA
 
 | Language | Comparison |
 |---|---|
-| Sabaic, Qatabanic | RDʾ, personal name, 'to aid, support' (Harding 1971, 275) |
+| Sabaic | RDʾ, personal name, 'to aid, support' (Harding 1971, 275) |
+| Qatabanic | RDʾ, personal name (Harding 1971, 275) |
 | Arabic | ridʾ 'a helper, an aider' (Lane 1065) |
 
 ## Attestations

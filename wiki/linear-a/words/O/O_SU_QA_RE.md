@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾō Sōkar"
 attestations: ["TLZa1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:18Z
 ---
 
 # O-SU-QA-RE
@@ -33,7 +33,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Reading | ʾō Sōkar |
 | Meaning | O Sokar (Egyptian Skr 𓊃𓎡𓂋𓅆) |
-| Root | s-k-r |
+| Root | zkr 'Sokar' (Egyptian) |
 | Language layer | Middle Egyptian |
 | Tags | hapax, libation_formula, ritual, theonym |
 | Semantic field | divine |

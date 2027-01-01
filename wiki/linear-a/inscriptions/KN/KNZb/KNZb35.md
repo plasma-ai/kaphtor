@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/KN/KNZb/KNZb35
 title: "KNZb35"
-desc: "Clay vessel, Knossos. Translation: none."
+desc: "Clay vessel, Knossos, MMIII. Translation: none."
 tags: ["linear-a", "inscription", "translation-none", "clay-vessel"]
 kind: "inscription"
 id: "KNZb35"
 site: "Knossos"
 support: "Clay vessel"
-period: ""
+period: "MMIII"
 translation: "none"
 words: ["NI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # KNZb35
@@ -29,7 +29,7 @@ updated: 2026-10-24T16:17:50Z
 | Site | Knossos |
 | Findspot |  |
 | Support | Clay vessel |
-| Period |  |
+| Period | MMIII |
 | Scribe |  |
 | Edition | GORILA 4 |
 | Series | KNZb |

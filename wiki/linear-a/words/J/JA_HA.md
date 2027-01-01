@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "Iaḥ"
 attestations: ["HT28a", "HT28b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-30T20:00:32Z
+updated: 2027-01-02T04:37:15Z
 ---
 
 # JA-HA
@@ -33,7 +33,7 @@ updated: 2026-12-30T20:00:32Z
 |---|---|
 | Reading | Iaḥ |
 | Meaning | Iah, the Egyptian moon god, receiving goods beside Baʿal on HT28b |
-| Root | jꜥḥ |
+| Root | jꜥḥ 'moon' (Egyptian) |
 | Language layer | Middle Egyptian |
 | Tags | ritual, theonym |
 | Semantic field | divine |

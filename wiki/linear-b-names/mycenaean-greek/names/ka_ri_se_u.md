@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ka_ri_se_u
 title: "ka-ri-se-u"
-desc: "Linear B male personal name at Knossos, Pylos (Unhedged Greek: Χαριακός, γάρις). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos, Pylos: Khariseus. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ka-ri-se-u"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ka-ri-se-u
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Χαριακός, γάρις, γαριζώ, γαριζώμαι) · `𐀏𐀪𐀮𐀄`.
+**Khariseus** · Man's name · `𐀏𐀪𐀮𐀄`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Χαριακός, γάρις, γαριζώ, 
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Χαριακός, γάρις, γαριζώ, γαριζώμαι |
 | Consonantal skeleton | `k-r-s` |
+| Root or stratum | Greek χάρις 'grace, favour' + -eus |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+Men at Knossos (KN As 1516), Pylos (PY Jn 431) and Mycenae (MY Au 102). Compare ka-ri-si-jo.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. ka-ri-se-u; Vol. I, p. 325 |
 | Killen 2024 | Glossary, p. 969 |
 | Nakassis 2013 | #348, p. 279, certain |
+| Literature | DMic I 325; Killen 2024, 969; Nakassis 2013, 279 |
 
 <!-- END kaphtor:record -->

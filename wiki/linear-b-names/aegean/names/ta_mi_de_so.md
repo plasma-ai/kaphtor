@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/aegean/names/ta_mi_de_so
 title: "ta-mi-de-so"
-desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -so shepherd name. Aegean, Candidate."
+desc: "Linear B male personal name at Knossos: Knossos man's name in -so, no Bronze Age Semitic source found. Aegean, Candidate."
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ta-mi-de-so"
@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # ta-mi-de-so
@@ -22,7 +22,7 @@ updated: 2026-12-17T21:48:24Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Knossian Pre-Greek -so shepherd name (parallel ta-de-so, ta-di-\*22-so, ta-\*22-de-so)** · Knossos shepherd's personal name (KN Dl(1a) 944.B) · `𐀲𐀖𐀆𐀰`
+**Knossos man's name in -so, no Bronze Age Semitic source found (cf. ta-de-so, ta-di-\*22-so, ta-\*22-de-so)** · Knossos shepherd's personal name (KN Dl(1a) 944.B) · `𐀲𐀖𐀆𐀰`
 
 | Field | Value |
 |---|---|
@@ -33,7 +33,7 @@ updated: 2026-12-17T21:48:24Z
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `t-m-d-s` |
-| Root or stratum | Pre-Greek / Minoan -so shepherd series at Knossos |
+| Root or stratum | ta-mi-de- + -so, unexplained |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 
 ## Note

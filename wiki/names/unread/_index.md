@@ -3,7 +3,7 @@ name: wiki/names/unread
 title: "Unread"
 desc: "Names the tablets mark as names, with no reading yet."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T13:51:11Z
+updated: 2027-01-02T15:42:33Z
 ---
 
 # Unread

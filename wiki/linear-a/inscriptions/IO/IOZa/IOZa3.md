@@ -11,7 +11,7 @@ period: ""
 translation: "complete"
 words: ["A-TA-I-*301-WA-JA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-05T23:03:04Z
+updated: 2027-01-01T00:14:59Z
 ---
 
 # IOZa3
@@ -30,7 +30,9 @@ updated: 2026-12-05T23:03:04Z
 | Findspot |  |
 | Support | Stone vessel |
 | Period |  |
-| Scribe |  |
+| Scribe | [[wiki/linear-a/by_scribe\|IO Scribe A]] (?) |
+| Scribe source | Godart and Sacconi 2025, 50 |
+| Scribe disputed by | Karetsou, Godart and Olivier 1985, 125–126 |
 | Edition | GORILA 5 |
 | Series | IOZa |
 | Images | © École Française d'Athènes |

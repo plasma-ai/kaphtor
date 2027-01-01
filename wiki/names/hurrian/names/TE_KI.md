@@ -1,14 +1,14 @@
 ---
 name: wiki/names/hurrian/names/TE_KI
 title: "TE-KI"
-desc: "Tegi: Tegi 'Beautiful' (personal name; Hurrian tagi/tegi 'beautiful'). Hurrian, SPECULATIVE."
+desc: "Tegi: Tegi 'Beautiful' (personal name; Hurrian tagi/tegi 'beautiful'). Hurrian, CANDIDATE."
 tags: ["names", "personal-name", "hurrian"]
 kind: "name"
 form: "TE-KI"
 reading: "Tegi"
 attestations: ["HT13", "HT122a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:11:22Z
 ---
 
 # TE-KI
@@ -27,9 +27,9 @@ updated: 2026-12-13T14:34:21Z
 | Reading | Tegi |
 | Meaning | Tegi 'Beautiful' (personal name; Hurrian tagi/tegi 'beautiful') |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
-| Reading's standing | SPECULATIVE |
-| Standing as a personal name | SPECULATIVE |
-| Standing of the layer | SPECULATIVE (lexicon_reading) |
+| Reading's standing | CANDIDATE |
+| Standing as a personal name | CANDIDATE |
+| Standing of the layer | CANDIDATE (lexicon_reading) |
 | Source | di Mino; Laroche 1980; Monti 2017; Hess 1993; Peruzzi 1957 |
 
 ## Note

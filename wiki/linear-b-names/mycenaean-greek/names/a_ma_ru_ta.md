@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_ma_ru_ta
 title: "a-ma-ru-ta"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ἀμαρυγχεύς, Ἀμαρύνθιος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Amarunthāi, dative of Amarunthās. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-ma-ru-ta"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ma-ru-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἀμαρυγχεύς, Ἀμαρύνθιος, θας, θος) · `𐀀𐀔𐀬𐀲`.
+**Amarunthāi, dative of Amarunthās** · Man's name · `𐀀𐀔𐀬𐀲`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: Ἀμαρυγχεύς, Ἀμαρύνθιος
 | Gender | Male |
 | Linear B script | `𐀀𐀔𐀬𐀲` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἀμαρυγχεύς, Ἀμαρύνθιος, θας, θος, ρυγενός, Ἀμάρυν, Ἀμάρυνθος, Ἀμαρ |
 | Consonantal skeleton | `m-r-t` |
+| Root or stratum | Greek, from the place name Ἀμάρυνθος |
+
+## Note
+
+A landholder at Pylos (PY Eo 224). Killen queries the reading. The genitive is a-ma-ru-ta-o. Only the ending is Greek, for the place name is older.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 927 |
 | Nakassis 2013 | #44, p. 201, certain |
 | Ventris & Chadwick 1956 | p. 415, Appendix II: Index of Personal Names |
+| Literature | DMic I 54; Killen 2024, 927; Nakassis 2013, 201 |
 
 <!-- END kaphtor:record -->

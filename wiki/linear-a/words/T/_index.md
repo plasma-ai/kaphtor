@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/T
 desc: "Words whose first sign begins with T."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-25T19:12:12Z
+updated: 2027-01-02T15:36:48Z
 ---
 
 # wiki/linear-a/words/T
@@ -51,7 +51,7 @@ updated: 2026-12-25T19:12:12Z
 
 [[wiki/linear-a/words/T/TA_NE|TA_NE]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/T/TA_NI_KA|TA_NI_KA]]: Taʿnaku: Taanach (place name). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/T/TA_NI_KA|TA_NI_KA]]: Daniga: personal name, as Ebla da-ni-ga. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/T/TA_NU_MU_TI|TA_NU_MU_TI]]: ta-nʿum-u-tī: may you (f.) be gracious, favourable. Lexicon, CANDIDATE (tier 2).
 
@@ -81,7 +81,7 @@ updated: 2026-12-25T19:12:12Z
 
 [[wiki/linear-a/words/T/TELA_plus_KU|TELA_plus_KU]]: (logogram): a kind of cloth: the cloth sign with KU. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/T/TELA_plus_SE|TELA_plus_SE]]: šēš: linen cloth (TELA with SE). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/T/TELA_plus_SE|TELA_plus_SE]]: šsr: linen cloth (TELA with SE; Egyptian loanword). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/T/TELA_plus_TE|TELA_plus_TE]]: (logogram): a cloth contribution: the cloth sign with TE, short for terûmā 'contribution'. Lexicon, SPECULATIVE (tier 1).
 
@@ -97,7 +97,7 @@ updated: 2026-12-25T19:12:12Z
 
 [[wiki/linear-a/words/T/TE_KE|TE_KE]]: Tegi: Tegi (personal name; spelling of TE-KI). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/T/TE_KI|TE_KI]]: Tegi: Tegi 'Beautiful' (personal name; Hurrian tagi/tegi 'beautiful'). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/T/TE_KI|TE_KI]]: Tegi: Tegi 'Beautiful' (personal name; Hurrian tagi/tegi 'beautiful'). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/T/TE_MU_SA_SE|TE_MU_SA_SE]]: Unread (unread): no role; 1 occurrence(s).
 
@@ -113,7 +113,7 @@ updated: 2026-12-25T19:12:12Z
 
 [[wiki/linear-a/words/T/TE_THEZg5|TE_THEZg5]]: tepa: a heavy woollen cloth, written by its first sign (Linear B te-pa). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/T/TE_TU|TE_TU]]: Tetu: personal name; Ugaritic tt, syllabic te-et-te, tu-tu. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/T/TE_TU|TE_TU]]: Tetu: personal name; Ugaritic tt, syllabic te-et-te, tu-tu. Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/T/TE_ZU|TE_ZU]]: Unread (role only): personal name; 1 occurrence(s).
 

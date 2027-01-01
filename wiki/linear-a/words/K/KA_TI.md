@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Qāti"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T04:30:28Z
 ---
 
 # KA-TI
@@ -41,15 +41,13 @@ updated: 2026-12-08T14:15:03Z
 
 ### Note
 
-HT 63 .1 KA-TI 1, both signs whole and undotted, under the personnel logogram \*305, after TE 1 and before the name SU-PU₂ (GORILA I 118–119). The name Qāti 'Hand', as Ebla ga-ti (Pagan 1998, row 1975); KA writes qa. Rivals: Gattī, gat 'press' with the nisbe -ī, the Ugaritic gt being both the press and the estate around it; Qəhātî 'Kohathite' (Num 3:27), the medial h unwritten; Kittî 'Kittian' (Gen 10:4 Kittîm), against the a of KA. One witness. See QE-TI.
+HT 63 .1 KA-TI 1, both signs whole and undotted, under the personnel logogram \*305, after TE 1 and before the name SU-PU₂ (GORILA I 118–119). The name Qāti 'Hand', as Ebla ga-ti (Pagan 1998, row 1975); KA writes qa. Rivals: Gattī, Hebrew gat 'winepress' with the nisbe -ī, as hag-Gittî 'the Gittite' (2 Sam 6:10; 15:18), the Ugaritic gt /gittu/ being both the press and the estate around it (DULAT 307); Qəhātî 'Kohathite' (Num 3:27), the medial h unwritten; Kittî 'Kittian' (Gen 10:4 Kittîm), against the a of KA. One witness. See QE-TI.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Eblaite | ga-ti /qāti/ 'hand', personal name (Pagan 1998, row 1975), in 6 texts (EbDA; ARET 1 15 v. 6, 2) |
-| Ugaritic (rival) | gt /gittu/ 'wine or olive press; farmstead, estate' (DULAT 307) |
-| Hebrew (rival) | gat 'winepress'; gentilic hag-Gittî 'the Gittite' (2 Sam 6:10; 15:18 hag-Gittîm) |
 
 ### Source
 

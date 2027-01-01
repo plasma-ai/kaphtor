@@ -8,7 +8,7 @@ form: "PA-SE"
 reading: "Pašše"
 attestations: ["HT18", "HT27b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # PA-SE
@@ -27,6 +27,7 @@ updated: 2026-12-08T14:15:02Z
 | Reading | Pašše |
 | Meaning | Pašše (personal name; Hurrian pašš- 'send') |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/pashsh-to-send\|pašš- 'to send']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

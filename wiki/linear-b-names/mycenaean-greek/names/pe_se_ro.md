@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pe_se_ro
 title: "pe-se-ro"
-desc: "Linear B male personal name at Mycenae (Unhedged Greek: Ψελλός). Mycenaean Greek."
+desc: "Linear B male personal name at Mycenae: Psellos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pe-se-ro"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pe-se-ro
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ψελλός) · `𐀟𐀮𐀫`.
+**Psellos** · Man's name · `𐀟𐀮𐀫`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: Ψελλός) · `𐀟𐀮𐀫`.
 | Gender | Male |
 | Linear B script | `𐀟𐀮𐀫` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ψελλός |
 | Consonantal skeleton | `p-s-r` |
+| Root or stratum | Greek ψελλός 'who lisps' |
+
+## Note
+
+A man with spices at Mycenae (MY Ge 602, Ge 605); the genitive pe-se-ro-jo is at Knossos (KN Ai 63). Killen queries the match, as the Greek name is late.
 
 ## Attestations (DAMOS)
 
@@ -56,5 +61,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1008 |
 | Ventris & Chadwick 1956 | p. 423, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 114; Killen 2024, 1008 |
 
 <!-- END kaphtor:record -->

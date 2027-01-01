@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "barr"
 attestations: ["HT25a", "HT85b", "ZA10a", "ZA12a", "ZA12b", "ZA16", "ZA21a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # PA
@@ -79,7 +79,7 @@ di Mino
 | [[wiki/linear-a/inscriptions/HT/HT/HT25a\|HT25a]] |  | single sign with 1 |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT45a\|HT45a]] | barr | wheat, threshed grain (barr-) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT85b\|HT85b]] |  | roster category logogram (unread) |  |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10a\|ZA10a]] | — | Logogram/abbreviation (unresolved) |  |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10a\|ZA10a]] | barr | wheat, threshed grain | CANDIDATE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA12a\|ZA12a]] | barr | wheat, threshed grain (barr-) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA12b\|ZA12b]] | barr | wheat, threshed grain (barr-) | CANDIDATE |
 

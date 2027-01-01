@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/o_ko_me_ne_u
 title: "o-ko-me-ne-u"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ὀρχομενός, Ερχομενός). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Orkhomeneus. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "o-ko-me-ne-u"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # o-ko-me-ne-u
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ὀρχομενός, Ερχομενός, Ορχομενεύς, Ορχομενός) · `𐀃𐀒𐀕𐀚𐀄`.
+**Orkhomeneus** · Man's name, 'man of Orkhomenos' · `𐀃𐀒𐀕𐀚𐀄`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Ὀρχομενός, Ερχομενός, Ο�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ὀρχομενός, Ερχομενός, Ορχομενεύς, Ορχομενός, Ορχόμενος, όρχος |
 | Consonantal skeleton | `k-m-n` |
+| Root or stratum | Place name Ὀρχομενός + Greek -eus |
+
+## Note
+
+A landholder at Pylos (PY Ea 780). DMic has the reading as unanimous.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -66,5 +71,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 995 |
 | Nakassis 2013 | #553, p. 324, certain |
 | Ventris & Chadwick 1956 | p. 422, Appendix II: Index of Personal Names |
+| Literature | DMic II 22; Killen 2024, 995; Nakassis 2013, 324 |
 
 <!-- END kaphtor:record -->

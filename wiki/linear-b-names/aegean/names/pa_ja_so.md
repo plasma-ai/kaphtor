@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/aegean/names/pa_ja_so
 title: "pa-ja-so"
-desc: "Linear B male personal name at Knossos: Knossian Pre-Greek -σσος shepherd name sharing pa-ja- with…. Aegean, Candidate."
+desc: "Linear B male personal name at Knossos: Knossos man's name in -so, no Semitic source found. Aegean, Candidate."
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "pa-ja-so"
@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # pa-ja-so
@@ -22,7 +22,7 @@ updated: 2026-12-28T03:50:10Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Knossian Pre-Greek -σσος shepherd name sharing pa-ja- with pa-ja-ro and Linear A PA-JA / PA-JA-RE** · Knossos shepherd's personal name at ra-ja (KN Dc 1203, Dv 8290.B, Hand 117) · `𐀞𐀊𐀰`
+**Knossos man's name in -so, no Semitic source found (cf. pa-ja, pa-ja-ro, and Linear A PA-JA, PA-JA-RE)** · Knossos shepherd's personal name at ra-ja (KN Dc 1203, Dv 8290.B, Hand 117) · `𐀞𐀊𐀰`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,7 @@ updated: 2026-12-28T03:50:10Z
 | Greek certainty | Footnote only |
 | Greek candidates | Φαισο, φαιός |
 | Consonantal skeleton | `p-y-s` |
-| Root or stratum | Pre-Greek / Minoan pa-ja- + -σσος |
+| Root or stratum | pa-ja- + -so, unexplained |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 

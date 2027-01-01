@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pi_ri_ta
 title: "pi-ri-ta"
-desc: "Linear B female personal name at Pylos (Unhedged Greek: Φιλίστα, Φιλίνια). Mycenaean Greek."
+desc: "Linear B female personal name at Pylos: Philistā, Φιλίστα. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pi-ri-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pi-ri-ta
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Female personal name (Unhedged Greek: Φιλίστα, Φιλίνια, φίλος) · `𐀠𐀪𐀲`.
+**Philistā, Φιλίστα** · Woman's name · `𐀠𐀪𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Female personal name (Unhedged Greek: Φιλίστα, Φιλίνια, φίλος
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Φιλίστα, Φιλίνια, φίλος |
 | Consonantal skeleton | `p-r-t` |
+| Root or stratum | Greek φίλιστος 'dearest' |
+
+## Note
+
+A woman named with the man de-ki-si-wo at Pylos (PY Vn 34).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -65,5 +70,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1010 |
 | Nakassis 2013 | #635, p. 343, certain |
 | Ventris & Chadwick 1956 | p. 423, Appendix II: Index of Personal Names |
+| Literature | DMic II 125; DMic Supl. 275; Killen 2024, 1010; Nakassis 2013, 343 |
 
 <!-- END kaphtor:record -->

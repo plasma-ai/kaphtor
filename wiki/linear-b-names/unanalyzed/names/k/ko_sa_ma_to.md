@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/k/ko_sa_ma_to
 title: "ko-sa-ma-to"
-desc: "Linear B male personal name at Knossos, Pylos. Unanalyzed; Footnote only."
+desc: "Linear B male personal name at Knossos, Pylos: Kusamatos, the Alalakh man's name Kušammati with Greek -os. Unanalyzed, Speculative."
 tags: ["linear-b-names", "unanalyzed", "personal-name"]
 kind: "lb_name"
 form: "ko-sa-ma-to"
 language_affiliation: "unknown"
-confidence_tier: "UNANALYZED"
+confidence_tier: "SPECULATIVE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-31T16:37:06Z
 ---
 
 # ko-sa-ma-to
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Footnote only) · `𐀒𐀭𐀔𐀵`.
+**Kusamatos, the Alalakh man's name Kušammati with Greek -os** · `𐀒𐀭𐀔𐀵`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,18 @@ Male personal name (Footnote only) · `𐀒𐀭𐀔𐀵`.
 | Gender | Male |
 | Linear B script | `𐀒𐀭𐀔𐀵` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
-| Standing | Unanalyzed |
+| Standing | Speculative |
 | Greek certainty | Footnote only |
 | Greek candidates | Κοσμάτωρ, Κοσμητής, Κόρμαντος, κοσμάτωρ, κοσμητός |
 | Consonantal skeleton | `k-s-m-t` |
+
+## Note
+
+A servant of the god who holds land at Pylos (PY Ep 212), and a man at Knossos (KN Ga 685). Kušammati gives every sign, with o for u and Greek -os for -i. The language of the Alalakh name is open.
+
+## Rival readings
+
+- Rival: Greek \*Kosmātōr, 'one who sets in order' (Georgiev)
 
 ## Compared forms
 
@@ -74,5 +82,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 980 |
 | Nakassis 2013 | #434, p. 298, certain |
 | Ventris & Chadwick 1956 | p. 420, Appendix II: Index of Personal Names |
+| Literature | DMic I 388; Killen 2024, 980; Niedorf 2008, 490 |
 
 <!-- END kaphtor:record -->

@@ -4,7 +4,7 @@ title: Data
 desc: The datasets, each with a datasheet or manifest naming its licence, grouped by licence and subject.
 tags: [data]
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-20T08:20:00Z
+updated: 2027-01-02T05:19:14Z
 ---
 
 # Data
@@ -15,7 +15,7 @@ updated: 2026-12-20T08:20:00Z
 
 [[data/contact/_index|contact/]]: The open Semitic contact lexica that the root index links to the Proto-Semitic roots: Hebrew, Aramaic, Amarna Canaanite, Syriac and Akkadian, each with a datasheet.
 
-[[data/linear-a/_index|linear-a/]]: The Linear A corpus, SigLA's database, sign values, sign maps and registry, lexicon, affixes, translations, onomasticon and unread words, the rival-language root keys, the Cretan Hieroglyphic reference layer, the Phaistos Disc corpus and sign map, the Eteocretan inscriptions, and the Paradigm B and Protocol C records, each with a datasheet.
+[[data/linear-a/_index|linear-a/]]: The Linear A corpus, SigLA's database, sign values, sign maps and registry, lexicon, affixes, translations, onomasticon and unread words, the rival-language root keys, the Cretan Hieroglyphic reference layer, the Phaistos Disc corpus and sign map, and the Eteocretan inscriptions, each with a datasheet.
 
 [[data/pre-greek/_index|pre-greek/]]: The Pre-Greek lexicon, its features and Wiktionary glosses, and its match-key index, with a datasheet.
 

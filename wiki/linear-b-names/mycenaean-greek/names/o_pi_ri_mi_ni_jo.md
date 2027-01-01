@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/o_pi_ri_mi_ni_jo
 title: "o-pi-ri-mi-ni-jo"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Ἐπιλίμνιος, ὀσπύλα). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Opilimnios. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "o-pi-ri-mi-ni-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # o-pi-ri-mi-ni-jo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἐπιλίμνιος, ὀσπύλα, Ἐπιλήνιος) · `𐀃𐀠𐀪𐀖𐀛𐀍`.
+**Opilimnios** · Man's name, 'by the lake' · `𐀃𐀠𐀪𐀖𐀛𐀍`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Ἐπιλίμνιος, ὀσπύλα, Ἐπ�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἐπιλίμνιος, ὀσπύλα, Ἐπιλήνιος |
 | Consonantal skeleton | `p-r-m-n-y` |
+| Root or stratum | Greek ὀπί 'by' + λίμνη 'lake' + -ios |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Note
+
+A man with a corslet and horses at Knossos (KN Sc 230). Ἐπιλίμνιος is a title of Poseidon.
 
 ## Attestations (DAMOS)
 
@@ -57,5 +62,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 998 |
 | Ventris & Chadwick 1956 | p. 422, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 42; Killen 2024, 998 |
 
 <!-- END kaphtor:record -->

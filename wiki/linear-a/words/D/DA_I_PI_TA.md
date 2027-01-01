@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/D/DA_I_PI_TA
 title: "DA-I-PI-TA"
-desc: "Ṭayyibat: Good (f.) (personal name). Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "personal_name"]
+desc: "Ṭayyibat: Good (f.) (personal name). Lexicon, CANDIDATE (tier 2)."
+tags: ["linear-a", "word", "tier-2", "personal_name"]
 kind: "word"
 form: "DA-I-PI-TA"
 datasets: ["lexicon", "onomasticon"]
 attestations: ["ZA10a", "ZA8"]
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.3
+tier: 2
+confidence: "CANDIDATE"
+confidence_score: 0.4
 reading: "Ṭayyibat"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:11:13Z
 ---
 
 # DA-I-PI-TA
@@ -27,7 +27,7 @@ updated: 2026-10-24T16:17:50Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.30
+**CANDIDATE**, tier 2 of 4, score 0.40
 
 | Field | Value |
 |---|---|
@@ -66,15 +66,15 @@ di Mino; Gelb 1980; GlOS 2; DMic I; Uchitel 2016a
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA8\|ZA8]] | Ṭayyibat | personal name, 'Good (f.)', 2½ | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10a\|ZA10a]] | Ṭayyibat | PN 'Good (f.)': Amorite DA-BA-TUM Ṭaybatum, a woman (Gelb 1980, no. 1409); LB da-i-pi-ta (KN Bk 799). Rival: DA-I + PI-TA | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA8\|ZA8]] | Ṭayyibat | personal name, 'Good (f.)', 2½ | CANDIDATE |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10a\|ZA10a]] | Ṭayyibat | PN 'Good (f.)': Amorite DA-BA-TUM Ṭaybatum, a woman (Gelb 1980, no. 1409); LB da-i-pi-ta (KN Bk 799). Rival: DA-I + PI-TA | CANDIDATE |
 
 ## Onomasticon
 
 | Field | Value |
 |---|---|
-| Type | personal name (SPECULATIVE) |
-| Affiliation | semitic (SPECULATIVE) |
+| Type | personal name (CANDIDATE) |
+| Affiliation | semitic (CANDIDATE) |
 | Evidence | lexicon_reading |
 | Entry | manual |
 | Occurrences | 2 in 2 documents |

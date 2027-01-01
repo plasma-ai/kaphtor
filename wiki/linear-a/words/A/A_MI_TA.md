@@ -12,7 +12,7 @@ confidence_score: 0.6
 reading: "ʾamita"
 attestations: ["ZA10b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # A-MI-TA
@@ -60,7 +60,13 @@ di Mino; Gordon 1966b; Huehnergard 2012; Gelb 1980
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | incomplete |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | complete |
+
+## In translations
+
+| Document | Reading there | Gloss there | Confidence |
+|---|---|---|---|
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | ʾamita | handmaid (of the goddess) | PROBABLE |
 
 ## Onomasticon
 

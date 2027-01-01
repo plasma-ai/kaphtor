@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a2-ne-u-te
@@ -39,17 +39,12 @@ updated: 2026-12-17T21:48:24Z
 
 DMic I:128 prints a₂-ne-u-te with a Pre-Hellenic classification (Judson 2022:143 n. 54).
 
-## Rival readings
-
-- Rival: Greek \*Aineuthen / Ἄρνη (rejected; DMic I:64, 128)
-
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek context | a-ne-u-te | candidate | PY Cn 599.2, DAMOS 4396; PY Cn 40.7, .13, DAMOS 4374. DMic I 64, 128. Killen 2024, 931, 939. Ruijgh, Études 54 n. 40; Judson, CCJ 68 (2022), 143–144 and n. 54 | Docs. 147; Ruijgh; Aura Jorro (DMic I 64, 128); Judson 2022, 143–144 | Orthographic doublet of the same Hither Province toponym near pi-\*82 and ma-ro, written by Hand 21 as a-ne-u-te on PY Cn 40.7, .13 and as a₂-ne-u-te on edition line .2 of PY Cn 599. Aura Jorro (DMic I 64, 128) and Ruijgh (Études, 54 n. 40) classify this -eus locative (\*-thei &gt; -the, Lejeune, Mém. I 163 n. 17) as probably Pre-Greek, while Judson (2022, 143–144) treats a/a₂ alternation by Hand 21 as orthographic variation for /ha-/. |
 | Mycenaean Greek context | a₂-pa-tu-wo-te | control | PY Cn 599.2–.5, .7, DAMOS 4396. DMic I 128 n. 5. Ilievski, ŽAnt. 9 (1959), 122 n. 40; Judson, CCJ 68 (2022), 143 n. 54 | Ilievski, refuted by Judson 2022, 143 n. 54 | Adjacent Hither Province toponym on PY Cn 599.3–.5, .7. Ilievski attributed initial a₂- in a₂-ne-u-te to scribal assimilation from a₂-pa-tu-wo-te on the same tablet, which Judson (2022, 143 n. 54) rules out because a₂-ne-u-te precedes a₂-pa-tu-wo-te on line .2. |
-| Greek proposal | \*Aineuthen / Ἄρνη | rejected | PY Cn 599.2, DAMOS 4396; PY Cn 40.7, .13, DAMOS 4374. DMic I 64 nn. 3–4, 128 n. 3, citing Palmer, BICS 2 (1955), 37; Pugliese Carratelli, SCO 7 (1957), 42–43; Capovilla, Praehomerica 271 | Palmer, Pugliese Carratelli, and Capovilla, rejected by DMic I 64 | Palmer analyzed ablative \*Aineuthen (from \*Aineus) and Pugliese Carratelli and Capovilla compared Boeotian-Thessalian Ἄρνη. Aura Jorro (DMic I 64 n. 4) dismisses Ἄρνη as implausible, and aspirated initial a₂- (/ha-/) excludes both diphthongal Ai- and unaspirated Ar-. |
 
 ## Attestations (DAMOS)
 

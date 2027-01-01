@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/S
 desc: "Words whose first sign begins with S."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:36:48Z
 ---
 
 # wiki/linear-a/words/S
@@ -23,7 +23,7 @@ updated: 2026-12-13T14:34:21Z
 
 [[wiki/linear-a/words/S/SA_MA_RO|SA_MA_RO]]: Samarō: Samarō, personal name, 'guard'. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/S/SA_MA_TI|SA_MA_TI]]: Ṣamidi: personal name, 'Harnessed'; cf. Amorite Ṣamidum. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/S/SA_MA_TI|SA_MA_TI]]: Sāmti: personal name, 'Red'. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/S/SA_MI_DA_E|SA_MI_DA_E]]: samidē: groats, semolina, processed grain. Lexicon, CANDIDATE (tier 2).
 
@@ -73,7 +73,7 @@ updated: 2026-12-13T14:34:21Z
 
 [[wiki/linear-a/words/S/SE_I_broken_both|SE_I_broken_both]]: Unread (unread): no role; 1 occurrence(s).
 
-[[wiki/linear-a/words/S/SE_KU_TU|SE_KU_TU]]: Šakūtu: personal name, 'Calm, at rest'. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/S/SE_KU_TU|SE_KU_TU]]: Ẓil-Gudu: personal name, 'the Kid is protection'. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/S/SE_SA_PA3|SE_SA_PA3]]: Zizapa: Zizapa (Hurrian personal name), ziz- 'chest'. Lexicon, SPECULATIVE (tier 1).
 
@@ -93,7 +93,7 @@ updated: 2026-12-13T14:34:21Z
 
 [[wiki/linear-a/words/S/SI_CYP|SI_CYP]]: šay: tribute cyperus (SI with CYP). Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/S/SI_DA_RE|SI_DA_RE]]: Siddāri: personal name, 'Arranger'. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/S/SI_DA_RE|SI_DA_RE]]: Siddāri: personal name, 'Arranger'. Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/S/SI_DA_RO|SI_DA_RO]]: siddāru: siddāru 'Arranger' (personal name; spelling of SI-DA-RE). Lexicon, SPECULATIVE (tier 1).
 
@@ -143,7 +143,7 @@ updated: 2026-12-13T14:34:21Z
 
 [[wiki/linear-a/words/S/SI_TE|SI_TE]]: Ṣīt: the East, lit. 'the going-out (of the sun)', a name for eastern Crete. Lexicon, CANDIDATE (tier 2).
 
-[[wiki/linear-a/words/S/SI_TE_TU|SI_TE_TU]]: šetātu: woven (cloth), a textile entry. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/S/SI_TE_TU|SI_TE_TU]]: siti(l)tu: pendant, an ornament worn with dress. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/S/SI_TU|SI_TU]]: šītu: garment, textile. Lexicon, CANDIDATE (tier 2).
 

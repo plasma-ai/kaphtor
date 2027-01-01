@@ -8,7 +8,7 @@ form: "KU-MA-JU"
 reading: "Qumalu"
 attestations: ["HT20"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # KU-MA-JU
@@ -46,8 +46,12 @@ Qumalu: \*ḳaml- 'louse' (semitic_roots no. 2229), Gurage ḳumal; Safaitic per
 
 | Language | Comparison |
 |---|---|
-| Safaitic | QML, personal name, 'Ar. qaml, louse', four witnesses; Thamudic QMLT, Qatabanic QMLM (Harding 1971, 488) |
-| Aramaic | Old Aramaic ḳml 'louse' (DNWSI 1013) |
+| Safaitic | QML, personal name, 'Ar. qaml, louse', four witnesses (Harding 1971, 488) |
+| Geʿez | ḳʷǝmāl 'louse' (Leslau 1987, 432) |
+| Gurage | Selti and Wolane ḳumal 'louse' (Leslau 1987, 432) |
+| Thamudic | QMLT (Harding 1971, 488) |
+| Qatabanic | QMLM (Harding 1971, 488) |
+| Old Aramaic | ḳml 'louse' (DNWSI 1013) |
 
 ## Attestations
 

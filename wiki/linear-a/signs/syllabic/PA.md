@@ -10,7 +10,7 @@ sign_number: "AB03"
 status: "conventional"
 value: "pa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:36:42Z
 ---
 
 # PA
@@ -69,9 +69,9 @@ updated: 2026-12-13T14:34:21Z
 | [[wiki/linear-a/words/K/KU_PA\|KU-PA]] | quppa | CANDIDATE |
 | [[wiki/linear-a/words/K/KU_PA_JA\|KU-PA-JA]] | Kubbaya | SPECULATIVE |
 | [[wiki/linear-a/words/K/KU_PA_RI\|KU-PA-RI]] | kuparī | SPECULATIVE |
-| [[wiki/linear-a/words/K/KU_PA_ZU\|KU-PA-ZU]] | Kapizzi | SPECULATIVE |
+| [[wiki/linear-a/words/K/KU_PA_ZU\|KU-PA-ZU]] | Kubazu | SPECULATIVE |
 | [[wiki/linear-a/words/P/PA\|PA]] | barr | CANDIDATE |
-| [[wiki/linear-a/words/P/PA_DE\|PA-DE]] | Padī | SPECULATIVE |
+| [[wiki/linear-a/words/P/PA_DE\|PA-DE]] | Padī | CANDIDATE |
 | [[wiki/linear-a/words/P/PA_I_TO\|PA-I-TO]] | Paito | CONFIRMED |
 | [[wiki/linear-a/words/P/PA_JA\|PA-JA]] | Pay | SPECULATIVE |
 | [[wiki/linear-a/words/P/PA_JA_RE\|PA-JA-RE]] | Payare | PROBABLE |

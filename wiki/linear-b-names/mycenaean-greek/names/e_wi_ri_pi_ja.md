@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_wi_ri_pi_ja
 title: "e-wi-ri-pi-ja"
-desc: "Linear B ethnonym at Pylos. Mycenaean Greek; Unhedged Greek."
+desc: "Linear B ethnonym at Pylos: Ewrīpiai, women of e-wi-ri-po. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "ethnonym"]
 kind: "lb_name"
 form: "e-wi-ri-pi-ja"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-wi-ri-pi-ja
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Ethnonym (Unhedged Greek) · `𐀁𐀹𐀪𐀠𐀊`.
+**Ewrīpiai, women of e-wi-ri-po** · Women of Ewripos · `𐀁𐀹𐀪𐀠𐀊`
 
 | Field | Value |
 |---|---|
@@ -32,6 +32,11 @@ Ethnonym (Unhedged Greek) · `𐀁𐀹𐀪𐀠𐀊`.
 | Standing | Probable |
 | Greek certainty | Unhedged Greek |
 | Consonantal skeleton | `w-r-p-y` |
+| Root or stratum | Greek εὔριπος 'strait' + ethnic suffix -ia |
+
+## Note
+
+A group of women at Pylos (PY Aa 60).
 
 ## Attestations (DAMOS)
 
@@ -51,5 +56,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Work | Citation |
 |---|---|
 | Killen 2024 | Glossary, p. 961 |
+| Literature | Killen 2024, 961 |
 
 <!-- END kaphtor:record -->

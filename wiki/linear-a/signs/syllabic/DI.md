@@ -10,7 +10,7 @@ sign_number: "AB07"
 status: "conventional"
 value: "di"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T16:03:58Z
+updated: 2027-01-02T15:11:11Z
 ---
 
 # DI
@@ -71,7 +71,7 @@ updated: 2026-12-08T16:03:58Z
 | [[wiki/linear-a/words/J/JE_DI\|JE-DI]] | yedī | CANDIDATE |
 | [[wiki/linear-a/words/K/KA_DI\|KA-DI]] | kadd | PROBABLE |
 | [[wiki/linear-a/words/K/KI_DI_NI\|KI-DI-NI]] | Kidinni | SPECULATIVE |
-| [[wiki/linear-a/words/M/MA_DI\|MA-DI]] | Maʾdi | SPECULATIVE |
+| [[wiki/linear-a/words/M/MA_DI\|MA-DI]] | Maʾdi | CANDIDATE |
 | [[wiki/linear-a/words/M/ME_KI_DI\|ME-KI-DI]] | Majd | SPECULATIVE |
 | [[wiki/linear-a/words/O/O_RA2_DI_NE\|O-RA₂-DI-NE]] | ʾŌl-dīn | SPECULATIVE |
 | [[wiki/linear-a/words/O/OLE_plus_DI\|OLE+DI]] | dišpu | CANDIDATE |

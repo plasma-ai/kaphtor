@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/DA_RI_DA
 title: "DA-RI-DA"
-desc: "Dardaʿ: personal name, 'thistle' (Hebrew Dardaʿ). Semitic, SPECULATIVE."
+desc: "Dārīta: personal name (f.), 'Lasting'. Semitic, CANDIDATE."
 tags: ["names", "personal-name", "semitic"]
 kind: "name"
 form: "DA-RI-DA"
-reading: "Dardaʿ"
+reading: "Dārīta"
 attestations: ["HT10a", "HT85a", "HT93a", "HT122a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T15:11:22Z
 ---
 
 # DA-RI-DA
@@ -19,35 +19,34 @@ updated: 2026-11-11T23:39:03Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Dardaʿ** · personal name, 'thistle' (Hebrew Dardaʿ)
+**Dārīta** · personal name (f.), 'Lasting'
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/names/guide/kinds/people\|Personal name]] |
-| Reading | Dardaʿ |
-| Meaning | personal name, 'thistle' (Hebrew Dardaʿ) |
+| Reading | Dārīta |
+| Meaning | personal name (f.), 'Lasting' |
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
-| Root | [[wiki/names/semitic/roots/d-r-d-ayin\|d-r-d-ʿ]] |
-| Proto-Semitic | \*dardar- (#3196) |
-| Reading's standing | SPECULATIVE |
-| Standing as a personal name | SPECULATIVE |
-| Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; HALOT; Montecchi 2010; Kogan 2011 |
+| Root | [[wiki/names/semitic/roots/d-w-r\|d-w-r]] |
+| Proto-Semitic | \*dawr- (#40) |
+| Reading's standing | CANDIDATE |
+| Standing as a personal name | CANDIDATE |
+| Standing of the layer | CANDIDATE (lexicon_reading) |
+| Source | di Mino; GlOS 1; Pagan 1998; HALOT; Montecchi 2010 |
 
 ## Note
 
-An entry with a numeral on four Haghia Triada tablets: HT 10a DA-RI-DA 8 before ME-ZA 3, in the KU-NI-SU list (GORILA I 21); HT 85a DA-RI-DA 12, first under A-DU · \*307+\*307 · VIR+\[·\] (GORILA I 131); HT 122a DA-RI-DA 1, last before KU-RO 31 (GORILA I 207); HT 93a DA-RI-DA \*406VS 2 (GORILA I 147). Hebrew Dardaʿ (1 Kgs 5:11), with ʿ unwritten, from dardar 'thistle' by dissimilation (HALOT 230). Linear B may write the name as \*ra-ri-do, whose possessive ra-ri-di-jo stands on KN C 911.8 (DMic II), the first d heard as l and written r, one of the potential pairs Davis lists (2026b, 112, 118 and n. 450). Rival: a place or work unit, since 12 on HT 85a stands against 1 on HT 122a. HT 85a and HT 122 are one hand's pair from one room, listing the same units (Montecchi 2010, 22).
+An entry with a numeral on four Haghia Triada tablets: HT 10a DA-RI-DA 8 before ME-ZA 3, in the KU-NI-SU list (GORILA I 21); HT 85a DA-RI-DA 12, first under A-DU · \*307+\*307 · VIR+\[·\] (GORILA I 131); HT 122a DA-RI-DA 1, last before KU-RO 31 (GORILA I 207); HT 93a DA-RI-DA \*406VS 2 (GORILA I 147). Sign for sign the Eblaite name da₅-rí-da dārīta 'continuing, lasting' (GlOS 1, 153; Pagan 1998, row 1507), the feminine of dāriy, with the root of DA-RU-\*329. Linear B may write the name as \*ra-ri-do, whose possessive ra-ri-di-jo stands on KN C 911.8 (DMic II), the first d heard as l and written r, one of the potential pairs Davis lists (2026b, 112, 118 and n. 450). Rivals: Hebrew Dardaʿ (1 Kgs 5:11), from dardar 'thistle' by dissimilation (HALOT 230); a place or work unit, since 12 on HT 85a stands against 1 on HT 122a. HT 85a and HT 122 are one hand's pair from one room, listing the same units (Montecchi 2010, 22).
 
 ## As a name
 
-An entry with a numeral on HT 10a, 85a, 93a and 122a. Dardaʿ, as Hebrew Dardaʿ, ʿ unwritten. Rival: a place or work unit, since 12 on HT 85a stands against 1 on HT 122a.
+An entry with a numeral on HT 10a, 85a, 93a and 122a. Dārīta, the Eblaite name da₅-rí-da dārīta 'lasting' (GlOS 1, 153). Rivals: Hebrew Dardaʿ (1 Kgs 5:11); a place or work unit, since 12 on HT 85a stands against 1 on HT 122a.
 
 ## Cognates
 
 | Language | Comparison |
 |---|---|
-| Hebrew | Dardaʿ, a wise man, wəkalkōl wədardaʿ bənê māḥôl 'and Calcol and Darda, sons of Mahol' (1 Kgs 5:11; HALOT 230) |
-| Akkadian | daddaru 'thistle' (Kogan 2011, 201) |
+| Eblaite | da₅-rí-da dārīta 'continuing, lasting', PN, fem. (GlOS 1, 153; Pagan 1998, row 1507) |
 
 ## Attestations
 

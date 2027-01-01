@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "Kirēta / Kret"
 attestations: ["HT129", "HT85b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:28Z
 ---
 
 # KI-RE-TA₂
@@ -49,7 +49,8 @@ HT 85b and HT 129 (GORILA): Kret, the eponym of Crete, as in the Ugaritic Epic o
 |---|---|
 | Ugaritic | krt Kirta, king of bt ḫbr and hero of KTU 1.14–1.16; krt ṯʿ 'Kirta the Hero' (KTU 1.15 II 8; DULAT 453) |
 | Hebrew | kārat (כָּרַת) 'to cut', wəhikrattî ʾet-kərētîm 'and I will cut off the Kerethites' (Ezek 25:16); negeb hakkərētî 'the Negeb of the Kerethite' (1 Sam 30:14) |
-| Akkadian | karātu 'to cut off' (CAD K 215); Ki-ir-ta, a king of Mitanni and a man of Alalakh (Niedorf 2008, 489) |
+| Akkadian | karātu 'to cut off' (CAD K 215) |
+| Alalakh | Ki-ir-ta, a king of Mitanni and a man of Alalakh (Niedorf 2008, 489) |
 | Linear B | ke-re-te-u Krētheus, a man's name (PY Ea 59; Ventris and Chadwick 1956, 420), set beside krt by DULAT 453 |
 
 ### Source

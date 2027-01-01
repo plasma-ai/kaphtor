@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_ke_i_ja_ta
 title: "e-ke-i-ja-ta"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: ἐγγεῖα, ἐγχεῖα). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Enkhehiātās. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-ke-i-ja-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-ke-i-ja-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: ἐγγεῖα, ἐγχεῖα, ἐγχος, Ἐγγείατᾶς) · `𐀁𐀐𐀂𐀊𐀲`.
+**Enkhehiātās** · Man's name · `𐀁𐀐𐀂𐀊𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: ἐγγεῖα, ἐγχεῖα, ἐγχος,
 | Greek certainty | Unhedged Greek |
 | Greek candidates | ἐγγεῖα, ἐγχεῖα, ἐγχος, Ἐγγείατᾶς, Ἐγχεδιάτας, Ἐχεδιάς, Ἐχεῖα |
 | Consonantal skeleton | `k-y-t` |
+| Root or stratum | Greek ἔγχος 'spear' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 750). DMic prefers this to a name in Ekhe-.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. e-ke-i-ja-ta; Vol. I, p. 208 |
 | Killen 2024 | Glossary, p. 951 |
 | Nakassis 2013 | #198, p. 242, certain |
+| Literature | DMic I 208; Killen 2024, 951; Nakassis 2013, 242 |
 
 <!-- END kaphtor:record -->

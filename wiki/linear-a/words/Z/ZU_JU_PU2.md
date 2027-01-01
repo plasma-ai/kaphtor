@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.45
 reading: "ṯulpu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:37Z
 ---
 
 # ZU-JU-PU₂
@@ -49,7 +49,6 @@ HT 25a .3–4 TU-QE-NU / ZU-JU-PU₂ 1, the layout of .4–5 DU-RU-WI / I-KI-RA 
 |---|---|
 | Ugaritic | ṯlb 'flute', b knr w b ṯlb 'with the lyre and the flute' (KTU 1.108:4; DULAT 892) |
 | Akkadian | šulpu 'stalk, a flute or other reed instrument'; ša šulpi 'a reed-instrument player' (CAD Š/3 256–57) |
-| Hurrian | tlby, syll. tu-ul-bi-ia, PN (DULAT 856), rival |
 
 ### Source
 

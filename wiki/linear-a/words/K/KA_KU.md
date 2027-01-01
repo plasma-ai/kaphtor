@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "Kakku"
 attestations: ["HT62+73"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:11:14Z
 ---
 
 # KA-KU
@@ -41,7 +41,7 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-HT 62 .2 (GORILA I 117): \]\[·\]-NA GRA 15¼ KA-KU 7\[, a recipient after a grain entry; the 7 is Pugliese Carratelli's reading, four strokes now. Matches Amorite KAKK-U, ka-ak-ku (Gelb 1980, no. 3913), with the geminate unwritten. The same element stands first in KA-KU-NE-TE (ZA 10b). Rival: kakkum 'weapon' as a commodity, which does not fit the recipient slot. One attestation.
+HT 62 .2 (GORILA I 117): \]\[·\]-NA GRA 15¼ KA-KU 7\[, a recipient after a grain entry; the 7 is Pugliese Carratelli's reading, four strokes now. Matches Amorite KAKK-U, ka-ak-ku (Gelb 1980, no. 3913), with the geminate unwritten. A Sargonic man has the name, Gak-ku-um son of É-a-da-me-iq, under kakkum 'weapon' (Gelb 1957, 142). The same element stands first in KA-KU-NE-TE (ZA 10b). Rival: kakkum 'weapon' as a commodity, which does not fit the recipient slot. One attestation.
 
 ### Cognates
 
@@ -49,10 +49,11 @@ HT 62 .2 (GORILA I 117): \]\[·\]-NA GRA 15¼ KA-KU 7\[, a recipient after a gra
 |---|---|
 | Amorite | KAKK-U, written ka-ak-ku, a woman's name (Gelb 1980, no. 3913); KAKK-A+ compounds (nos. 3905–3912); kakkum, fem. kakka 'weapon', and the god Kakka (Gelb 1980, glossary) |
 | Akkadian | kakku 'weapon (a specific, individually used weapon)' (CAD K 50) |
+| Eblaite | ga-gu₂, PN (ARET 12, 937; EbDA) |
 
 ### Source
 
-di Mino
+di Mino; Gelb 1980; Gelb 1957; EbDA
 
 ## Attestations
 
@@ -81,6 +82,6 @@ di Mino
 
 ### Note
 
-Amorite KAKK-U ka-ak-ku (Gelb AS 21 no. 3913).
+Amorite KAKK-U ka-ak-ku (Gelb AS 21 no. 3913); Sargonic Gak-ku-um, a man's name (Gelb 1957, 142).
 
 <!-- END kaphtor:record -->

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-31T18:10:22Z
 ---
 
 # me-a-de
@@ -39,8 +39,6 @@ Male personal name (No Greek etymology) · `𐀕𐀀𐀆`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B | me-ra-de | held | KN E 842.1b, \]ra te-o-i / me-a-de. DMic I and Supl. s.v. me-a-de\[. KN Fh 5505. Melena 1974, EM 42, 316 | Melena and DMic | Melena suggests an error for me-ra-de. A directional -de would favor a destination. In DMic, Aura Jorro also allows a male donor to the gods. The Supplement removes the right bracket. |
-| Middle Assyrian archive | ma-a-di | weak | KN E 842.1b, \]ra te-o-i / me-a-de. DMic I and Supl. s.v. me-a-de\[. BATSH 18, 33 obv. 4 and 76 obv. 5 (ORACC P531148, P531191) | di Mino | The index gives Maʾde under Maʾdu. The actual spellings start ma- and end -di. The Knossian word need not be a personal name. |
-| Ugarit, syllabic personal name | ma-da-ʾe-e | weak | KN E 842.1b, \]ra te-o-i / me-a-de. DMic I and Supl. s.v. me-a-de\[. RS 20.239 obv. 1 (ORACC P503905), um-ma {m}ma-da-ʾe-e | di Mino | The sender’s name Madaʾe has the dental before the hiatus. In the Knossian signs it comes after. |
 
 ## Attestations (DAMOS)
 

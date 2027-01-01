@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ru_ko_u_ro
 title: "ru-ko-u-ro"
-desc: "Linear B personal name at Pylos (Unhedged Greek: Λυκοῦρος). Mycenaean Greek."
+desc: "Linear B personal name at Pylos: Lukowros, a spelling of ru-ko-wo-ro. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ru-ko-u-ro"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ru-ko-u-ro
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Personal name (Unhedged Greek: Λυκοῦρος) · `𐀬𐀒𐀄𐀫`.
+**Lukowros, a spelling of ru-ko-wo-ro** · Man's name · `𐀬𐀒𐀄𐀫`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Personal name (Unhedged Greek: Λυκοῦρος) · `𐀬𐀒𐀄𐀫`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Λυκοῦρος |
 | Consonantal skeleton | `r-k-r` |
+| Root or stratum | Greek λύκος 'wolf' + -woros |
+
+## Note
+
+A landholder at Pylos (PY Es 644, Es 729). Killen takes u as a sign that the name was said Lukowros.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -66,5 +71,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1028 |
 | Nakassis 2013 | #765, p. 370, certain |
 | Ventris & Chadwick 1956 | p. 97, IV.1 Names ending in -o (compounds) |
+| Literature | DMic II 269; Killen 2024, 1028; Nakassis 2013, 370 |
 
 <!-- END kaphtor:record -->

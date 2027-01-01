@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Samarō"
 attestations: ["HT88"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:33Z
 ---
 
 # SA-MA-RO
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 88, one of six one-unit entries in the KI-RO roster. √š-m-r 'guard', the Amorite name element samar (Huffmon 1965, 251). Rival: Egyptian smr 'courtier'. One witness.
+HT 88, one of six one-unit entries in the KI-RO roster. √š-m-r 'guard', the Amorite name element samar (Huffmon 1965, 251). Ebla has the personal name Ša-ma-ru₁₂ (Archi and Spada 2018, 242). Rival: Egyptian smr 'courtier' (ORAEC). One witness.
 
 ### Cognates
 
@@ -49,11 +49,10 @@ HT 88, one of six one-unit entries in the KI-RO roster. √š-m-r 'guard', the A
 |---|---|
 | Hebrew | šmr 'to guard' (HALOT 1581) |
 | Amorite | samar, a name element 'guard, watch' (Huffmon 1965, 251); bare ŚAMAR-A, SA-MA-RA (Gelb 1980, no. 5437); ʾAbī-Śamar (no. 134) |
-| Egyptian | smr 'courtier' (ORAEC) |
 
 ### Source
 
-di Mino; Huffmon 1965; Gelb 1980
+di Mino; Huffmon 1965; Gelb 1980; Archi and Spada 2018
 
 ## Attestations
 
@@ -81,6 +80,6 @@ di Mino; Huffmon 1965; Gelb 1980
 
 ### Note
 
-HT88 KI-RO roster. √š-m-r 'guard', the Amorite name element samar (Huffmon 1965, 251). Rival: Egyptian smr 'courtier'.
+HT88 KI-RO roster. √š-m-r 'guard', the Amorite name element samar (Huffmon 1965, 251); Ebla name Ša-ma-ru₁₂ (Archi and Spada 2018, 242). Rival: Egyptian smr 'courtier'.
 
 <!-- END kaphtor:record -->

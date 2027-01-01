@@ -8,7 +8,7 @@ form: "SA-RU"
 reading: "šarru"
 attestations: ["HT94b", "HT123+124a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-30T14:49:44Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # SA-RU
@@ -32,24 +32,22 @@ updated: 2026-11-30T14:49:44Z
 | Reading's standing | CANDIDATE |
 | Standing as a title | CANDIDATE |
 | Standing of the layer | CANDIDATE (lexicon_reading) |
-| Source | di Mino; Davies 1991 |
+| Source | di Mino; Davies 1991; Gelb 1957 |
 
 ## Note
 
-HT 123+124a SA-RU OLIV 16, \*308 4, one of four parallel accounts beside KI-TA-I, PU-VIN and DA-TU; HT 94b SA-RU 1, one of five entries totalled KU-RO 5, beside four personal names. šarru 'king', Akk. šarru (CAD Š/2 76), Heb. śar 'official, prince' (HALOT 1350): a title. SA-RO writes the same title on four tablets of the Villa magazine. Rival: Ug. srn 'prince' (DULAT 759) and Heb. sərānîm, the governors of the five Philistine cities (HALOT 770). See SA-RA₂ and SA-RU.
+HT 123+124a SA-RU OLIV 16, \*308 4, one of four parallel accounts beside KI-TA-I, PU-VIN and DA-TU; HT 94b SA-RU 1, one of five entries totalled KU-RO 5, beside four personal names. šarru 'king', Akk. šarru (CAD Š/2 76), Heb. śar 'official, prince' (HALOT 1350): a title. SA-RO writes the same title on four tablets of the Villa magazine. Ur III names have the same two-sign spelling, Ša-ru-ba-ni beside Ša-ru-um-ba-ni, one r for two and no -m (Gelb 1957, 288). Rival: Ug. srn 'prince' (DULAT 759), Heb. sərānîm, the governors of the five Philistine cities (HALOT 770; KB 727), and Arab. sarw- 'chief, prince', beside sarīr- 'royal dignity' (BK I 1076). See SA-RA₂ and SA-RU.
 
 ## As a name
 
-Reading from the lexicon (di Mino).
+šarru 'king', one r for two and no -m, as Ur III Ša-ru-ba-ni beside Ša-ru-um-ba-ni (Gelb 1957, 288).
 
 ## Cognates
 
 | Language | Comparison |
 |---|---|
 | Akkadian | šarru 'king' |
-| Ugaritic | srn 'prince' (DULAT 759) |
-| Hebrew | sǝrānīm 'city-princes' (KB 727); śar 'prince, chief' belongs with Akkadian šarru; śr hṣbʾ 'the commander of the army', an official (Lachish 3:14; AHI 1.003) |
-| Arabic | sarw- 'chief, prince'; sarīr- 'royal dignity' (BK I 1076) |
+| Hebrew | śar 'prince, chief' (HALOT 1350); śr hṣbʾ 'the commander of the army', an official (Lachish 3:14; AHI 1.003) |
 
 ## Attestations
 

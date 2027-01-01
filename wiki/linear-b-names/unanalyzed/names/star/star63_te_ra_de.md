@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # *63-te-ra-de
@@ -39,7 +39,6 @@ Place name (Footnote only).
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek | /Skʰistēra-de/ | speculative | TH Gp 109.1, DAMOS 5368; TH Gp 119.2–3, DAMOS 5373; TH Gp 127.2, DAMOS 5376; TH Gp 167.1, DAMOS 5391; TH Gp 168.1, DAMOS 5392; TH Gp 176.b, DAMOS 5395; TH Gp 178.2, DAMOS 5396; TH Gp 196.1, DAMOS 5404; TH Gp 231.1, DAMOS 5412. DMic Supl. 2020, 419; Killen 2024, 1056; Melena 2013, 82; Melena 2014, Companion 3, 72; Jiménez Delgado, Sintaxis 181; Judson 2020, 162–165 | Melena; Jiménez Delgado | Allative place name in -de on Thebes Gp wine tablets (sanctuary destination per Aravantinos, Godart, and Sacconi, TFC I 277, and Killen 2006, 87–88; simple place name per Duhoux 2008, 238). Under \*63 = zi/ji (interpreted as /ski/), Melena reads /Skʰistēra-de/ 'to the Fork/Divider' (cf. Σχιστήραδε?). Judson (2020, 163–165) notes the lack of spelling alternations for \*63 and points out that \*63-u-ro favors an -a/-e/-o vowel over -i. |
-| Greek | \*κλαστήρ / \*κλᾱτήρ | rejected | TH Gp 109.1, DAMOS 5368. Plath, Kadmos 42 (2003), 10–12; DMic Supl. 2020, 419; Judson 2020, 164 and n. 657 | Plath via DMic Supl. and Judson | Rival: Plath proposed \*63 = kra to derive \*63-te-ra-de from \*κλαστήρ or \*κλᾱτήρ. Both Aura Jorro (DMic Supl. 2020, 419) and Judson (2020, 164 n. 657) reject \*63 = kra as unsupported by Linear B's syllabary structure and resting on an unproven Pylos/Thebes pairing. |
 | Linear B | di-wi-ja-me-ro | control | TH Gp 109.1, DAMOS 5368. Ruipérez and Melena 1996, 85; Melena 2013, 82; Judson 2020, 162–163 | Melena; Judson | Co-occurs directly after \*63-te-ra-de in hand 306 (\*63-te-ra-de , di-wi-ja-me-ro , qe-te-jo). Because the same scribe wrote dwi- as di-wi- in the immediately following word, the retracted \*63 = dwi hypothesis is ruled out. |
 
 ## Attestations (DAMOS)

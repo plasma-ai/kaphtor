@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/mo_ro_qo_ro
 title: "mo-ro-qo-ro"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Μόλοβρος, μολοβρός). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Mologʷros. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "mo-ro-qo-ro"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # mo-ro-qo-ro
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Μόλοβρος, μολοβρός, Μολόκολος, Μορο) · `𐀗𐀫𐀦𐀫`.
+**Mologʷros** · Man's name · `𐀗𐀫𐀦𐀫`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Μόλοβρος, μολοβρός, Μολό
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Μόλοβρος, μολοβρός, Μολόκολος, Μορο, Μοροκλής, Μοροκοχόλος, Μόλογος, Πυροπολής |
 | Consonantal skeleton | `m-r-q-r` |
+| Root or stratum | Greek μολοβρός 'glutton', a word of abuse in Odyssey 17.219 |
 | Morphology | [[wiki/linear-b-names/guide/morphology/greek_poetic_compound\|Greek poetic compounds]] |
+
+## Note
+
+A shepherd at Pylos, in the dative (PY Ea 439, Ea 800). Μόλοβρος is a later Greek name.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 991 |
 | Nakassis 2013 | #509, p. 315, certain |
 | Ventris & Chadwick 1956 | p. 421, Appendix II: Index of Personal Names |
+| Literature | DMic I 459; Killen 2024, 991; Nakassis 2013, 315 |
 
 <!-- END kaphtor:record -->

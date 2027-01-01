@@ -32,6 +32,7 @@ LAYERS = {
     "anatolian": ("anatolian", "Anatolian"),
     "indo_european": ("indo-european", "Indo-European"),
     "sumerian": ("sumerian", "Sumerian"),
+    "language_unknown": ("language-unknown", "Language unknown"),
     "unknown": ("unread", "Unread"),
 }
 # onomasticon type -> (page name, singular, plural, the title of its list)
@@ -53,6 +54,7 @@ LAYER_NOTE = {
     "anatolian": "Names read through an Anatolian name or word.",
     "indo_european": "Names read through an Indo-European form.",
     "sumerian": "Names read through a Sumerian word or name.",
+    "language_unknown": "Names with a reading whose language is not known.",
     "unknown": "Names the tablets mark as names, with no reading yet.",
 }
 # letters of a root's label that have no ASCII base letter, as a page name spells them
@@ -98,12 +100,12 @@ in each note by siglum and page."""
 
 
 def aff(n: dict) -> str:
-    """A name's layer, as a key of LAYERS: the record's `affiliation`, whatever its case; ValueError for one the
-    section has no folder for."""
+    """A name's layer, as a key of LAYERS: the record's `affiliation`, whatever its case, with an `unknown` name that
+    has a reading kept apart from the unread ones; ValueError for one the section has no folder for."""
     key = str(n.get("affiliation") or "unknown").lower().replace("-", "_").replace(" ", "_")
     if key not in LAYERS:
         raise ValueError(f"{n['token']}: no names folder for the affiliation {n.get('affiliation')!r}")
-    return key
+    return "language_unknown" if key == "unknown" and n.get("reading") else key
 
 
 def _count(n: int, one: str, many: str | None = None) -> str:

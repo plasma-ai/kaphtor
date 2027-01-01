@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "ʿūlū"
 attestations: ["ZA7a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:34Z
 ---
 
 # U-JU
@@ -50,7 +50,7 @@ ZA 7a, a tablet: U-JU 5 · A-RA-TU 4 · A-RE-TU-MI\[, a counted list. Heb. ʿōl
 | Hebrew | ʿōlâ (עוֹלָה) 'burnt offering' (Lev 1) |
 | Akkadian | elû 'to go up' |
 | Ugaritic | ʿly 'to go up' |
-| Phoenician | Neo-Punic ʿlt 'whole burnt offering' (KAI 159.7/8; Krahmalkov 374) |
+| Neo-Punic | ʿlt 'whole burnt offering' (KAI 159.7/8; Krahmalkov 374) |
 
 ### Source
 

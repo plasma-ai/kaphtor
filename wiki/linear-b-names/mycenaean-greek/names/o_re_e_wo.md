@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/o_re_e_wo
 title: "o-re-e-wo"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: ήρων, ὀρεός). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Orehēwos, genitive of Oreheus. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name", "place-name"]
 kind: "lb_name"
 form: "o-re-e-wo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # o-re-e-wo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: ήρων, ὀρεός, ὄρος, Ὀρεήας) · `𐀃𐀩𐀁𐀺`.
+**Orehēwos, genitive of Oreheus** · Man's name, in the place name 'boundary of Oreheus' · `𐀃𐀩𐀁𐀺`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: ήρων, ὀρεός, ὄρος, Ὀρεή�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | ήρων, ὀρεός, ὄρος, Ὀρεήας, Ὀρεήος, Ὀρεήων, Ὑρεός, ῥόρρος |
 | Consonantal skeleton | `r-w` |
+| Root or stratum | Greek ὄρος 'mountain' + -eus |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+Always before wo-wo 'boundary', as a place with sheep at Pylos (PY Cn 600).
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. o-re-e-wo; Vol. II, p. 47 |
 | Killen 2024 | Glossary, p. 998 |
+| Literature | DMic II 47; Killen 2024, 998 |
 
 <!-- END kaphtor:record -->

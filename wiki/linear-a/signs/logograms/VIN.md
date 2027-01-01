@@ -10,7 +10,7 @@ sign_number: null
 status: "proposed"
 value: null
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T04:30:22Z
 ---
 
 # VIN
@@ -38,5 +38,6 @@ Evidence: the meaning is given; no \*wayn- record (Ugaritic yn), and Hittite wiy
 | [[wiki/linear-a/words/V/VIN_plus_SA\|VIN+SA]] | šakār | SPECULATIVE |
 | [[wiki/linear-a/words/V/VIN_plus_TE\|VIN+TE]] | terûmā | CANDIDATE |
 | [[wiki/linear-a/words/V/VIN_plus_WA\|VIN+WA]] | wayn | SPECULATIVE |
+| [[wiki/linear-a/words/V/VIN_SU\|VIN-SU]] | subʾ | SPECULATIVE |
 
 <!-- END kaphtor:record -->

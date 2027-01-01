@@ -8,7 +8,7 @@ form: "MI-DA-RA"
 reading: "Mitra"
 attestations: ["PKZb25"]
 created: 2026-12-08T13:51:11Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:29Z
 ---
 
 # MI-DA-RA
@@ -27,6 +27,7 @@ updated: 2026-12-13T14:34:21Z
 | Reading | Mitra |
 | Meaning | Mitra (personal name, Mitanni Indo-Aryan type) |
 | Language layer | [[wiki/names/indo-european/_index\|Indo-European]] |
+| Root | [[wiki/names/indo-european/roots/mitra-friend\|mitra- 'friend']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

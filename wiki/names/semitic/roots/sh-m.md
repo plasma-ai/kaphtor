@@ -6,7 +6,7 @@ tags: ["names", "root", "semitic"]
 kind: "name_root"
 id: "semitic:š-m"
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:44Z
 ---
 
 # š-m
@@ -29,7 +29,7 @@ updated: 2026-11-11T23:39:03Z
 | Name | Reading | Meaning | Documents |
 |---|---|---|---|
 | [[wiki/names/semitic/names/JA_DA_SU\|JA-DA-SU]] | Yadaʿ-Šum | personal name, 'Šum knew' | 1 |
-| [[wiki/names/semitic/names/JA_SU_MA_TU\|JA-SU-MA-TU]] | yā Šumāt | O Šumāt! (vocative yā + divine name, plural of \*šum- 'name') | 1 |
+| [[wiki/names/semitic/names/JA_SU_MA_TU\|JA-SU-MA-TU]] | yā Šumātu | O Šumātu! (vocative yā + divine name, plural of \*šum- 'name') | 1 |
 | [[wiki/names/semitic/names/SI_MA\|SI-MA]] | Šima | šima 'name of' (common noun in construct); also the personal name Šima, Shem, 'Name, Renown' | 1 |
 
 <!-- END kaphtor:record -->

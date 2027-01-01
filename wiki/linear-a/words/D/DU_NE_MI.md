@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "ḏū-naʿmi"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-01T23:25:08Z
 ---
 
 # DU-NE-MI
@@ -41,7 +41,7 @@ updated: 2026-12-08T14:15:03Z
 
 ### Note
 
-HT 127a .2 DU-NE-MI 1̣\[, all three signs whole and undotted at the head of the line, after .1 vest.\[, where GORILA's tabular copy sets \] before the word; one man, beside \*304+PA-DA-\*47-KU 1 (GORILA I 219). DU ḏū 'he of', as in DU-ZU-WA and DU-MA-I-NA; NE-MI naʿmi, the genitive after ḏū, the ʿ unwritten and its a coloured e, as Amorite NA-AḪ-MI, NA-AḪ-ME-ᵈDA-GAN and NA-MI-ᵈDA-GAN (Gelb 1980, nos. 4893, 4892, 4999). Sabaic has ḏ-Nʿmn 'he of Nʿmn' as a by-name (Ja 331; CIH 117). Weak point: no Bronze Age ḏū name on nʿm. One attestation. Cf. TA-NA-MA-JE.
+HT 127a .2 DU-NE-MI 1̣\[, all three signs whole and undotted at the head of the line, after .1 vest.\[, where GORILA's tabular copy sets \] before the word; one man, beside \*304+PA-DA-\*47-KU 1 (GORILA I 219). DU ḏū 'he of', as in DU-ZU-WA and DU-MA-I-NA; NE-MI naʿmi, the genitive after ḏū, the ʿ unwritten and its a coloured e, as Amorite NA-AḪ-MI, NA-AḪ-ME-ᵈDA-GAN and NA-MI-ᵈDA-GAN (Gelb 1980, nos. 4893, 4892, 4999). Sabaic has ḏ-Nʿmn 'he of Nʿmn' as a by-name (Ja 331; CIH 117). The Ebla texts have both parts in names: du-DINGIR ḏū-ʾIl 'belonging to ʾIl', and Naʿim as a god in gi-da-na-im 'Naʿim is good' (Pagan 1998, rows 1609, 2029). No certain Bronze Age name joins them; Pagan reads Šu-na-im as 'he is pleasant' (1998, row 4396). One attestation. Cf. TA-NA-MA-JE.
 
 ### Cognates
 
@@ -53,7 +53,7 @@ HT 127a .2 DU-NE-MI 1̣\[, all three signs whole and undotted at the head of the
 
 ### Source
 
-di Mino; Gelb 1980
+di Mino; Gelb 1980; Pagan 1998
 
 ## Attestations
 

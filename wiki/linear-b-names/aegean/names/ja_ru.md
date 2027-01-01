@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # ja-ru
@@ -41,6 +41,7 @@ Pre-Hellenic Knossian -u stem (Lejeune; Melena; Jiménez Delgado 2024:201) match
 
 ## Rival readings
 
+- Rival: Amorite Yaʾarum
 - Rival: Greek \*Ἴαρυς / \*Ἴαλος (DMic I:297 n. 1)
 
 ## Compared forms
@@ -51,7 +52,8 @@ Pre-Hellenic Knossian -u stem (Lejeune; Melena; Jiménez Delgado 2024:201) match
 | Pre-Greek / Linear B | e-ru / i-ru / ko-ru / na-ru / pa-ru / ro-ru (-u stems) | candidate | KN C(2) 911.4, DAMOS 842. DMic I 297 n. 1 citing Lejeune (Mém. I 198, 208 n. 11; II 73–74). Melena, Untransliterated Syllabograms §5.3; Jiménez Delgado 2024, Pasiphae 18, pp. 201–212 | Lejeune apud DMic; Melena; Jiménez Delgado 2024 | Lejeune deems ja-ru (a do-e-ro herding 230 female goats on KN C(2) 911.4) probably Pre-Hellenic, Melena groups it with six other disyllabic Mycenaean -ru names (e-ru, i-ru, ko-ru, na-ru, pa-ru, ro-ru), and Jiménez Delgado (2024, 201) shows that Linear B -u-stem anthroponyms cluster at Knossos as a Minoan stock. On C(2) 911, Hand 111 lists ja-ru beside clearly Pre-Greek personal names such as ma-mi-di-zo and a-\*56-da-ro. |
 | Linear A | \]JA-RU-MA-NE\[ / A-MI-JA-RU | control | KN C(2) 911.4, DAMOS 842. PH 7a.3, GORILA I 294–295; ZA Zg 35 (Kopaka 1989) | di Mino (corpus evaluation) | Phaistos tablet PH 7a.3 preserves \]JA-RU-MA-NE\[ and Zakros bone label ZA Zg 35 has A-MI-JA-RU (also read \]ME-MI-JA-RU), attesting the two-sign string JA-RU inside longer Minoan names. On a two-sign Linear B form, embedded JA-RU sequences cannot establish a shared stem with standalone ja-ru. |
 | Greek | \*Ἴαρυς / \*Ἴαλος | weak | KN C(2) 911.4, DAMOS 842. DMic I 297 n. 1 citing Georgiev (Lexique, s.v.) and Landau (Namen 60, 219, 269) | Georgiev and Landau apud DMic | Rival: Georgiev restores \*Ἴαρυς (comparing Attic Ἴερυς) and Landau queries \*Ἴαλος from a geographical name. Mycenaean scribes spell ἱερός with initial i- (i-je-ro), leaving initial ja- unexplained for either Greek proposal. |
-| Egyptian | jrw | control | KN C(2) 911.4, DAMOS 842. PNM v6 s.v. jrw (attestations 67109337, 67114962) | di Mino (corpus evaluation) | Unvocalized Egyptian feminine jrw agrees with disyllabic ja-ru only in two consonants. Two-syllable CV names often coincide by chance across unrelated scripts. |
+| Egyptian | jrw | control | KN C(2) 911.4, DAMOS 842. PNM v6 s.v. jrw (attestations 67133977, 67164048) | di Mino (corpus evaluation) | A name of men and women. The consonants agree, and the vowels are not known. |
+| Amorite | Yaʾarum, IA-A-RUM | speculative | Gelb 1980, no. 2795. VAS VII 183 I 7, II 12 | di Mino | Both signs agree once the final m is dropped and the two a vowels are taken as one. Two signs are too few to settle the language. |
 
 ## Attestations (DAMOS)
 

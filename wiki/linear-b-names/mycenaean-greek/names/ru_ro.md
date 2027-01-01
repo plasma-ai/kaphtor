@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ru_ro
 title: "ru-ro"
-desc: "Linear B male personal name at Pylos, Knossos (Unhedged Greek: Λύρος, Λύρα). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos, Knossos: Luros, Λύρος. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ru-ro"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ru-ro
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Λύρος, Λύρα, λύρα) · `𐀬𐀫`.
+**Luros, Λύρος** · Man's name · `𐀬𐀫`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: Λύρος, Λύρα, λύρα) · `𐀬𐀫
 | Gender | Male |
 | Linear B script | `𐀬𐀫` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Λύρος, Λύρα, λύρα |
 | Consonantal skeleton | `r-r` |
+| Root or stratum | Greek λύρα 'lyre' |
+
+## Note
+
+Men at Knossos (KN V 832) and a high official of Pylos (PY Aq 64, Jo 438). Killen queries the reading.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -66,5 +71,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1028 |
 | Nakassis 2013 | #767, p. 371, certain |
 | Ventris & Chadwick 1956 | p. 425, Appendix II: Index of Personal Names |
+| Literature | DMic II 270; Killen 2024, 1028; Nakassis 2013, 371 |
 
 <!-- END kaphtor:record -->

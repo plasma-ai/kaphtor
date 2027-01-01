@@ -2,7 +2,7 @@
 name: wiki/linear-a/inscriptions/KN/KN
 desc: "Inscriptions from Knossos, series KN."
 created: 2026-10-24T16:17:50Z
-updated: 2026-11-23T01:41:13Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # wiki/linear-a/inscriptions/KN/KN
@@ -19,7 +19,7 @@ updated: 2026-11-23T01:41:13Z
 
 [[wiki/linear-a/inscriptions/KN/KN/KN22b|KN22b]]: Lames (short thin tablet), Knossos. Translation: none.
 
-[[wiki/linear-a/inscriptions/KN/KN/KN22c|KN22c]]: Lames (short thin tablet), Knossos. Translation: none.
+[[wiki/linear-a/inscriptions/KN/KN/KN22c|KN22c]]: Lames (short thin tablet), Knossos, LMIA. Translation: none.
 
 [[wiki/linear-a/inscriptions/KN/KN/KN28a|KN28a]]: Tablet, Knossos, LMIA. GORILA I 263: sup. mut., .1 vestigia, .2 a goat sign and 1[, the numeral dotted, .3 *310 9 [, .4 GRA+[·] 5[, the sign and the numeral dotted, inf. mut.; '.1 et .3 Traces à droite'. The tabular copy sets ] before the sign of each line and the line transcription none.. Translation: none.
 

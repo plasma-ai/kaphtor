@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "maṣīdu"
 attestations: ["HT43"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:29Z
 ---
 
 # MA-SI-DU
@@ -47,7 +47,7 @@ HT 43 .1 MA-SI-DU ·, all three signs whole, heading the tablet before PA-\*342-
 
 | Language | Comparison |
 |---|---|
-| Ugaritic | mṣd (I) '(feast/banquet of) game' (DULAT 578); rival the place name mṣd 'Fortress' (Watson 2001, 118) |
+| Ugaritic | mṣd (I) '(feast/banquet of) game' (DULAT 578) |
 | Hebrew | ṣêdâ, ṣayid 'provisions' (HALOT 1021); √ṣ-w-d 'to hunt' (HALOT 1010) |
 | Akkadian | ṣidītu 'viaticum, travel provisions, provisions' (CAD Ṣ 172) |
 

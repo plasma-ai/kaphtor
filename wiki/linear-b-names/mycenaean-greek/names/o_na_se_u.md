@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/o_na_se_u
 title: "o-na-se-u"
-desc: "Linear B male personal name at Pylos, Knossos (Unhedged Greek: Ὄνασι, ὀνίνημι). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos, Knossos: Onāseus. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "o-na-se-u"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # o-na-se-u
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ὄνασι, ὀνίνημι, Ὀναοῦ, Ὀναοῦς) · `𐀃𐀙𐀮𐀄`.
+**Onāseus** · Man's name · `𐀃𐀙𐀮𐀄`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Ὄνασι, ὀνίνημι, Ὀναοῦ, 
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ὄνασι, ὀνίνημι, Ὀναοῦ, Ὀναοῦς |
 | Consonantal skeleton | `n-s` |
+| Root or stratum | Greek ὀνίνημι 'help', stem onās- + -eus |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]], [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+Men at Knossos (KN Vs 1523) and Pylos (PY An 1281, Jn 658). Killen compares Cypriot names in Ὀνασι-.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -70,5 +75,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 995 |
 | Nakassis 2013 | #556, p. 324, certain |
 | Ventris & Chadwick 1956 | p. 422, Appendix II: Index of Personal Names |
+| Literature | DMic II 25; Killen 2024, 995; Nakassis 2013, 324 |
 
 <!-- END kaphtor:record -->

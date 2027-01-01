@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ka-ra-*82
@@ -42,7 +42,6 @@ Male personal name (Footnote only).
 |---|---|---|---|---|---|
 | Linear B, Pylos | ka-ra-wa-ni-ta | weak | PY Jn 431.2, DAMOS 4686. DMic I 325 n. 1. Killen 2024, 969. Nakassis 2013, 277 no. 338. PY Cn 45.12, DAMOS 4375. Doria, Acta Myc. II 47–48. Judson 2020, 143–144 | Doria via DMic | Doria restores ka-ra-wa₂\[-ni-ta on Jn 431.2, assuming \*82 = wa₂. Breakage immediately after \*82 leaves the word length open, and distributional evidence rules out wa₂ (Judson 2020, 143–144). |
 | Linear B, Mycenae | a-na-\*82 | control | PY Jn 431.2, DAMOS 4686. DMic I 325. MY Fo 101.2, DAMOS 5570. Melena 2000, §16. Judson 2020, 143–144 | Melena, with Judson's reservations | Melena (2000, §16) groups ka-ra-\*82\[ with a-na-\*82 and pe-re-\*82 as formations in -\*82. Judson (2020, 143–144) finds -a vocalism probable for \*82 while leaving its consonant unproved, and the right break on Jn 431.2 leaves sign-final position unconfirmed. |
-| Linear B transliteration proposals | ka-ra-ku₂\[ / ka-ra-jo₂\[ | rejected | PY Jn 431.2, DAMOS 4686. DMic I 325 n. 1. Landau, Namen 66, 206. Doria, Minos 4 (1956), 114. Judson 2020, 143 | Landau and Doria via DMic | Both readings rely on obsolete values \*82 = ku₂ and \*82 = jo₂. Feminine inflection in pe-re-\*82 and allative pi-\*82-de rule out an u- or o-vowel for \*82 (Judson 2020, 143). |
 
 ## Attestations (DAMOS)
 

@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ku_ka_ro
 title: "ku-ka-ro"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Κύκαλα, Κάκαλα). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: *Kukalos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ku-ka-ro"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # ku-ka-ro
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Κύκαλα, Κάκαλα, Κάκαλος) · `𐀓𐀏𐀫`.
+**\*Kukalos** · Man's name · `𐀓𐀏𐀫`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,27 @@ Male personal name (Unhedged Greek: Κύκαλα, Κάκαλα, Κάκαλος) 
 | Gender | Male |
 | Linear B script | `𐀓𐀏𐀫` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Κύκαλα, Κάκαλα, Κάκαλος |
 | Consonantal skeleton | `k-k-r` |
+| Root or stratum | Greek \*Κύκαλος |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
+
+## Note
+
+At Knossos the name occurs on KN Da 1238, Ra 1548 and Vs 653. Killen has the Greek name with a query.
+
+## Rival readings
+
+- Rival: the Anatolian name in Hittite Kukkulli.
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hittite texts | Kukkulli, Kukuli | weak | BoHa 19, 168. HKM 111 rev. 23 | di Mino | Has u in the second syllable, against a at Knossos. |
+| Akkadian, Kassite period | Kurgarrû | speculative | Clay 1912, 101. CAD K 557 | di Mino | Rival: a man's name, from the word for a cult performer. Every sign agrees, with r unwritten before g. |
 
 ## Attestations (DAMOS)
 
@@ -57,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. ku-ka-ro; p. 194; modification |
 | Killen 2024 | Glossary, p. 982 |
 | Ventris & Chadwick 1956 | p. 420, Appendix II: Index of Personal Names |
+| Literature | DMic I 400; Killen 2024, 982 |
 
 <!-- END kaphtor:record -->

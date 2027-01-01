@@ -8,7 +8,7 @@ form: "SI-RU"
 reading: "šīru"
 attestations: ["HT55a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T15:11:22Z
 ---
 
 # SI-RU
@@ -32,7 +32,7 @@ updated: 2026-12-08T00:04:16Z
 | Reading's standing | SPECULATIVE |
 | Standing as a title | CANDIDATE |
 | Standing of the layer | CANDIDATE (lexicon_reading) |
-| Source | di Mino; GORILA I; DULAT; HALOT; Huffmon 1965; Gelb 1980 |
+| Source | di Mino; GORILA I; DULAT; HALOT; GlOS 2; Huffmon 1965; Gelb 1980 |
 
 ## Note
 
@@ -56,6 +56,7 @@ Two attestations.
 |---|---|
 | Ugaritic | šr (II) 'singer', pl. šrm (DULAT 828–829) |
 | Hebrew | šār 'singer', the G participle of šîr (HALOT 1480) |
+| Emar | LÚ.MEŠ šàr-ru 'singers' (GlOS 2, 268) |
 
 ## Attestations
 

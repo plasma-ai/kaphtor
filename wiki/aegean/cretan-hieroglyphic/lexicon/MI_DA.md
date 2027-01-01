@@ -12,7 +12,7 @@ reading: "middat-"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-09T20:12:21Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # MI*-DA* (040-057)
@@ -54,6 +54,6 @@ updated: 2026-12-09T20:12:21Z
 
 ## Notes
 
-Face b of the four-sided clay bar CHIC_118 from the Malia Palace (HM 1388; CHIC 1996, 170–171): mi\*-da\* heads \*177 1Γ and \*173 2Δ. Face a opens with du-na\* and lists \*159 HORD and \*153 GRA; c has \*155 FIC and \*156 VIN, d \*161 and \*162. Compare mi\*-te\*-te\* on the Knossos nodule CHIC_124.
+Face b of the four-sided clay bar CHIC_118 from the Malia Palace (HM 1388; CHIC 1996, 170–171): mi\*-da\* heads \*177 1Γ and \*173 2Δ. Face a opens with du-na\* and lists \*159 and \*153 GRA; c has \*155 FIC and \*156 VIN, d \*161 and \*162. Compare mi\*-te\*-te\* on the Knossos nodule CHIC_124.
 
 <!-- END kaphtor:record -->

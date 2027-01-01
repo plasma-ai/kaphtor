@@ -2,13 +2,13 @@
 name: wiki/linear-a/words/T/TI_DA_TA
 title: "TI-DA-TA"
 desc: "tidatta: gift, giving (heading of what was given). Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "administrative", "hapax", "numeral_or_measure"]
+tags: ["linear-a", "word", "tier-1", "administrative", "hapax", "heading"]
 kind: "word"
 form: "TI-DA-TA"
 datasets: ["lexicon"]
 tier: 1
 confidence: "SPECULATIVE"
-confidence_score: 0.5
+confidence_score: 0.3
 reading: "tidatta"
 attestations: ["HT123+124b"]
 created: 2026-10-24T16:17:50Z
@@ -27,7 +27,7 @@ updated: 2026-10-24T16:17:50Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.50
+**SPECULATIVE**, tier 1 of 4, score 0.30
 
 | Field | Value |
 |---|---|
@@ -36,7 +36,7 @@ updated: 2026-10-24T16:17:50Z
 | Root | n-d-n |
 | Proto-Semitic | \*ytn ~ \*ntn (#2608) |
 | Language layer | Semitic |
-| Tags | administrative, hapax, numeral_or_measure |
+| Tags | administrative, hapax, heading |
 | Semantic field | administrative |
 
 ### Note

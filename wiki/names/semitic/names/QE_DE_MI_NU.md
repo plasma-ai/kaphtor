@@ -32,15 +32,15 @@ updated: 2026-12-13T14:34:21Z
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino |
+| Source | di Mino; Catagnoti 2012 |
 
 ## Note
 
-MA 1a and 1b, the faces of one bar from the Malia palace: I-DU-WI · \*47 · QE-DE-MI-NU and A-MA · \*47 · QE-DE-MI-NU (GORILA I 268–269). QE-DE-MI-NU writes Qēdmīnu, √q-d-m 'front, east, early' with the ē of Heb. qēdmâ 'eastward' and the Ishmaelite Qēdmāh (Gen 25:15; HALOT 1070), and -īnu, beside KA-DU-MA-NE Qadmān (HT 29) with -ān, the type of Amorite Qadmānum (see KA-DU-MA-NE). Astour sets Kadmos, Kadmōn and Kadmaiōn beside W-S qdm and the Ugaritic name Qdmn (Hellenosemitica 152); Heb. qadmōnî designates the Kadmonites (Gen 15:19). Rival: a non-Semitic name, or a title after \*47. One bar.
+MA 1a and 1b, the faces of one bar from the Malia palace: I-DU-WI · \*47 · QE-DE-MI-NU and A-MA · \*47 · QE-DE-MI-NU (GORILA I 268–269). QE-DE-MI-NU writes Qēdmīnu, √q-d-m 'front, east, early' with the ē of Heb. qēdmâ 'eastward' and the Ishmaelite Qēdmāh (Gen 25:15; HALOT 1070) and the front vowel of Ebla gi-ti-ma-a /qidmay/ 'in front' (Catagnoti 2012, 221), and -īnu, beside KA-DU-MA-NE Qadmān (HT 29) with -ān, the type of Amorite Qadmānum (see KA-DU-MA-NE). Astour sets Kadmos, Kadmōn and Kadmaiōn beside W-S qdm and the Ugaritic name Qdmn (Hellenosemitica 152); Heb. qadmōnî designates the Kadmonites (Gen 15:19). Rival: a non-Semitic name, or a title after \*47. One bar.
 
 ## As a name
 
-Malia bar MA 1a/1b, after \*47 on both faces; cf. KA-DU-MA-NE (HT 29). Ug. personal name Qdmn (Astour 1965, 152); Heb. qadmōnî (Gen 15:19).
+Malia bar MA 1a/1b, after \*47 on both faces; cf. KA-DU-MA-NE (HT 29). Ebla gi-ti-ma-a /qidmay/ 'in front' (Catagnoti 2012, 221); Ug. personal name Qdmn (Astour 1965, 152); Heb. qadmōnî (Gen 15:19).
 
 ## Cognates
 

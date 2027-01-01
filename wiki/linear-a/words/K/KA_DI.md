@@ -12,7 +12,7 @@ confidence_score: 0.65
 reading: "kadd"
 attestations: ["ZA15b", "ZA4a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # KA-DI
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-ZA 15b: KA-DI · VIN 3, then KU-RO VIN 78. ZA 4a: KA-DI 3, the last entry of the list, after E-\*82 50. Ug. kd 'jar; liquid measure' (DULAT 424), Heb. kad (Gen 24:14), Akk. kandu, a wine container, a West Semitic word (CAD K 148). KA-DI writes kadd-, the geminate unmarked. Rival on ZA 4a: a personal name among the list's entries. Two attestations, both Zakros.
+ZA 15b: KA-DI · VIN 3, then KU-RO VIN 78. ZA 4a: KA-DI 3, the last entry of the list, after E-\*82 50. Ug. kd 'jar; liquid measure' (DULAT 424), Heb. kad (Gen 24:14), Akk. kandu, a wine container, a West Semitic word (CAD K 148). KA-DI writes kadd-, the geminate unmarked. One Ugaritic wine account has both kd 'jar' and kd yn 'jar of wine' (KTU 4.279), the KA-DI of ZA 4a and the KA-DI · VIN of ZA 15b. Rival on ZA 4a: a personal name among the list's entries. Two attestations, both Zakros.
 
 ### Cognates
 

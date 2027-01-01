@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["DA-RE", "DU-JA", "I-RU-JA", "QE-TI", "TA-NA-TI", "TE-TU", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-29T14:25:40Z
+updated: 2027-01-02T15:10:59Z
 ---
 
 # HT7a
@@ -31,6 +31,8 @@ updated: 2026-12-29T14:25:40Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 11]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 83: 11 HT |
+| Scribe agreed by | Montecchi 2019, 68; Raison and Pope 1971, in Packard 1974, 65 |
 | Scribe in GORILA V | 11 HT |
 | Edition | GORILA 1 |
 | Series | HT |
@@ -73,7 +75,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/D/DU_JA\|DU-JA]] | Ḏūya | personal name, 'He of (a god)', 4 | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/T/TA_NA_TI\|TA-NA-TI]] | Tanāti | Tanit variant (theonym or personal name), 1 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/D/DA_RE\|DA-RE]] | dār | estate, household,1 | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/T/TE_TU\|TE-TU]] | Tetu | personal name, 1; Ugaritic tt | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/T/TE_TU\|TE-TU]] | Tetu | personal name, 1; Ugaritic tt | CANDIDATE | CANDIDATE (lexicon) |
 
 ### Notes
 

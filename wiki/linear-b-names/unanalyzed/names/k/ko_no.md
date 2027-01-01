@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/k/ko_no
 title: "ko-no"
-desc: "Linear B place name at Knossos, Mycenae and 2 more (Hedged Greek: Σχοίνον, κοινόν). Unanalyzed."
-tags: ["linear-b-names", "unanalyzed", "place-name"]
+desc: "Linear B male personal name at Knossos, Mycenae and 2 more (Hedged Greek: Σχοίνον, κοινόν). Unanalyzed."
+tags: ["linear-b-names", "unanalyzed", "personal-name", "place-name"]
 kind: "lb_name"
 form: "ko-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["KN", "MY", "PY", "MA"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:44Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # ko-no
@@ -22,11 +22,12 @@ updated: 2026-12-17T17:41:44Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Hedged Greek: Σχοίνον, κοινόν, κοτήριον, σχοίνος) · `𐀒𐀜`.
+Male personal name (Hedged Greek: Σχοίνον, κοινόν, κοτήριον, σχοίνος) · `𐀒𐀜`.
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/places\|Place name]] |
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]], [[wiki/linear-b-names/guide/kinds/places\|Place name]] |
+| Gender | Male |
 | Linear B script | `𐀒𐀜` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
 | Standing | Unanalyzed |
@@ -34,6 +35,12 @@ Place name (Hedged Greek: Σχοίνον, κοινόν, κοτήριον, σχο
 | Greek candidates | Σχοίνον, κοινόν, κοτήριον, σχοίνος, χάλκιον, χαλκοῦν, χόλιον, χόννος |
 | Consonantal skeleton | `k-n` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]], [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek | σχοῖνος | control | DMic I 376. Killen 2024 s.v. ko-no¹ | DMic and Killen | On KN Ga 953 and the MY Ge tablets ko-no is an aromatic plant, 'rush', and no name. It is part of a place name on PY Eq 213, and on the jar MA Z 2 probably a man's name (DMic Supl. 183). |
 
 ## Attestations (DAMOS)
 

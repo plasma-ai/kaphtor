@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ru_ko
 title: "ru-ko"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Λύγκος, Λύκος). Mycenaean Greek."
-tags: ["linear-b-names", "mycenaean-greek", "personal-name", "place-name"]
+desc: "Linear B male personal name at Pylos: Lukos or Lukōn. Mycenaean Greek, Candidate."
+tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ru-ko"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ru-ko
@@ -22,18 +22,23 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Λύγκος, Λύκος, Λύκων, λύκος) · `𐀬𐀒`.
+**Lukos or Lukōn** · Man's name, 'Wolf' · `𐀬𐀒`
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]], [[wiki/linear-b-names/guide/kinds/places\|Place name]] |
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
 | Gender | Male |
 | Linear B script | `𐀬𐀒` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Λύγκος, Λύκος, Λύκων, λύκος |
 | Consonantal skeleton | `r-k` |
+| Root or stratum | Greek λύκος 'wolf' |
+
+## Note
+
+A man with beds at Pylos (PY Pn 30). Lykon is in Iliad 16.335. Ventris and Chadwick query the second form, and Killen gives no reading.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -65,5 +70,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1028 |
 | Nakassis 2013 | #763, p. 370, certain |
 | Ventris & Chadwick 1956 | p. 425, Appendix II: Index of Personal Names |
+| Literature | DMic II 268; Killen 2024, 1028; Nakassis 2013, 370; Ventris and Chadwick 1956, 425 |
 
 <!-- END kaphtor:record -->

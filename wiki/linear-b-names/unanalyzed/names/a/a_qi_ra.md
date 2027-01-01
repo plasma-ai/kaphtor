@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/a/a_qi_ra
 title: "a-qi-ra"
-desc: "Linear B personal name at Knossos: ʾAkira? Compare Amorite A-KI-RA. Unanalyzed, Speculative."
+desc: "Linear B personal name at Knossos. Unanalyzed; No Greek etymology."
 tags: ["linear-b-names", "unanalyzed", "personal-name"]
 kind: "lb_name"
 form: "a-qi-ra"
 language_affiliation: "unknown"
-confidence_tier: "SPECULATIVE"
+confidence_tier: "UNANALYZED"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # a-qi-ra
@@ -22,7 +22,7 @@ updated: 2026-12-28T03:50:10Z
 
 <!-- BEGIN kaphtor:record -->
 
-**ʾAkira? Compare Amorite A-KI-RA** · Personal name, right edge broken · `𐀀𐀥𐀨`
+Personal name (No Greek etymology) · `𐀀𐀥𐀨`.
 
 | Field | Value |
 |---|---|
@@ -30,20 +30,10 @@ updated: 2026-12-28T03:50:10Z
 | Gender | Unspecified |
 | Linear B script | `𐀀𐀥𐀨` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
-| Standing | Speculative |
+| Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `q-r` |
-| Root or stratum | ʾAkir- |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
-
-## Note
-
-Di Mino proposes that Mycenaean speakers approximated a Semitic stop with their labiovelar series. Gelb reads k, for which Greek also had ki. Both texts break after ra.
-
-## Rival readings
-
-- Rival: Mari Akira, agir(i)=a (Monti 2017, 220)
-- Rival: A longer name beginning a-qi-ra-
 
 ## Compared forms
 
@@ -76,6 +66,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. a-qi-ra\[; p. 54; modification |
 | Killen 2024 | Glossary, p. 932 |
 | linearb.xyz | Chadwick & Ventris 1973 |
-| Literature | KN Ce 166.1, Xd &lt;300&gt;. DMic Supl. 54; Gelb 1980, AS 21, 558 nos. 338–340; Ventris and Chadwick 1956, 45 §7; Monti 2017, 220 |
+| Literature | DMic I, p. 92 (s.v. a-qi-ra\[); DMic Supl. 2020, p. 54 (s.v. a-qi-ra\[); Killen 2024, p. 932 (s.v. a-qi-ra\[) |
 
 <!-- END kaphtor:record -->

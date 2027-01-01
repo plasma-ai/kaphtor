@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "mitta"
 attestations: ["HT128a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2027-01-02T04:37:17Z
 ---
 
 # MI-TA
@@ -33,6 +33,7 @@ updated: 2026-12-07T02:51:06Z
 |---|---|
 | Reading | mitta |
 | Meaning | personal name (Mitanni Indo-Aryan type) |
+| Root | mitra- 'friend', the god Mitra (Indo-Aryan) |
 | Language layer | Indo-European |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |
@@ -46,7 +47,6 @@ Personal name on HT 128a, MI-TA GRA+PA ½. The closest name is Nuzi Mittar-atti,
 | Language | Comparison |
 |---|---|
 | Nuzi | Mittar-atti (Mi-it-ta-ra-at-ti), name element mittar- (Gelb, Purves, and MacRae 1943, s.v. MITTAR-ATTI) |
-| Amarna | Ša-mitta, filed with Indo-Aryan su- (Gelb, Purves, and MacRae 1943, element list, s.v. šu) |
 
 ### Source
 

@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_178
 title: "CHIC_178—Sealing #178"
-desc: "Cretan Hieroglyphic inscription CHIC_178 (Scellé (I)), Knossos, MM II."
+desc: "Cretan Hieroglyphic inscription CHIC_178 (Scellé (I)), Knossos, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "kn"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_178"
 site: "Knossos"
-period: "MM II"
+period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_178—Sealing #178
@@ -32,7 +32,6 @@ updated: 2026-12-07T22:45:49Z
 | Material | clay |
 | Site | Knossos |
 | Site code | KN |
-| Date | MM II |
 | Museum | HM 363 |
 | CMS reference | CMS II, 8, 57 |
 | Edition / page ref | SM I, P. 15. |

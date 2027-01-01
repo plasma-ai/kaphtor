@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_pe_ke_u
 title: "e-pe-ke-u"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ἐπειγεύς, Εκτιγιός). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Epeigeus. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-pe-ke-u"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-pe-ke-u
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἐπειγεύς, Εκτιγιός, ἐκίχω) · `𐀁𐀟𐀐𐀄`.
+**Epeigeus (Ἐπειγεύς)** · Man's name · `𐀁𐀟𐀐𐀄`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Ἐπειγεύς, Εκτιγιός, ἐκί
 | Gender | Male |
 | Linear B script | `𐀁𐀟𐀐𐀄` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἐπειγεύς, Εκτιγιός, ἐκίχω |
 | Consonantal skeleton | `p-k` |
+| Root or stratum | Greek ἐπείγω 'press hard' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 431). The name is in Iliad 16.571, and Killen queries the reading.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. e-pe-ke-u; Vol. I, p. 222 |
 | Killen 2024 | Glossary, p. 953 |
 | Nakassis 2013 | #219, p. 248, certain |
+| Literature | DMic I 222; Killen 2024, 953; Nakassis 2013, 248 |
 
 <!-- END kaphtor:record -->

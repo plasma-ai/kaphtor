@@ -8,7 +8,7 @@ form: "A-RE-DA-I"
 reading: "Ar-tae"
 attestations: ["HT29"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # A-RE-DA-I
@@ -27,6 +27,7 @@ updated: 2026-12-13T14:34:21Z
 | Reading | Ar-tae |
 | Meaning | Ar-tae (personal name; Hurrian ar- 'give') |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/ar-to-give\|ar- 'to give']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

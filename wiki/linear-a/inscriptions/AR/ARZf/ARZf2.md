@@ -11,7 +11,7 @@ period: ""
 translation: "complete"
 words: ["I-DA-MA-TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T00:14:59Z
 ---
 
 # ARZf2
@@ -31,6 +31,7 @@ updated: 2026-10-24T16:17:50Z
 | Support | Metal object |
 | Period |  |
 | Scribe | [[wiki/linear-a/by_scribe\|AR Scribe 2]] |
+| Scribe source | GORILA V, 83 |
 | Edition | GORILA 4 |
 | Series | ARZf |
 | Images | © École Française d'Athènes |

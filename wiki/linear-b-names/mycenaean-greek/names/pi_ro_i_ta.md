@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pi_ro_i_ta
 title: "pi-ro-i-ta"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Φιλοίτης, Φιλοίτιος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Philoitās, cf. Φιλοίτιος. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pi-ro-i-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pi-ro-i-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Φιλοίτης, Φιλοίτιος, Φιλ, οίτας) · `𐀠𐀫𐀂𐀲`.
+**Philoitās, cf. Φιλοίτιος** · Man's name · `𐀠𐀫𐀂𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Φιλοίτης, Φιλοίτιος, Φιλ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Φιλοίτης, Φιλοίτιος, Φιλ, οίτας |
 | Consonantal skeleton | `p-r-t` |
+| Root or stratum | Greek φίλος 'dear' + οἶτος 'fate' |
+
+## Note
+
+One of a list of men at Knossos (KN Vs 1523). DMic has the reading as unanimous.
 
 ## Attestations (DAMOS)
 
@@ -56,5 +61,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. pi-ro-i-ta; p. 275; modification |
 | Killen 2024 | Glossary, p. 1010 |
 | Ventris & Chadwick 1956 | p. 423, Appendix II: Index of Personal Names |
+| Literature | DMic II 126; DMic Supl. 275; Killen 2024, 1010 |
 
 <!-- END kaphtor:record -->

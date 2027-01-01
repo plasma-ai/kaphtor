@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "bitra"
 attestations: ["HT96a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:30Z
 ---
 
 # PI-TA-RA
@@ -49,9 +49,6 @@ HT 96a .4 PI-TA-RA · 1, whole, between \*323-\*317 1 and \*323-\*344 1 in a gra
 |---|---|
 | Emar | bi-it-ru 'cutting, sluice; section, half' (Pentiuc 2001, 39); bitr 'portion', pl. bi-ta-ri (GlOS 1, 130) |
 | Hebrew | beter 'piece' (HALOT 167) |
-| Ugaritic | rival bdl(m), syllabic LÚ.MEŠ DAM.GÀR : bi-da-lu-ma 'merchants' (GlOS 1, 110); rival bṭr 'tailor' (Watson 2018b, 379), 'emancipated, free' (DULAT 249) |
-| Eblaite | rival ba-da-lum baddāl 'merchant' (GlOS 1, 110) |
-| Amorite | rival PAṬIR-UM Paṭirum 'released' (Gelb 1980, no. 1151); BATUL-UM Batūlum 'bachelor' (no. 1153) |
 
 ### Source
 

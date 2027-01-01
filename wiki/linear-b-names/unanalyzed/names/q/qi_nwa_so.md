@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # qi-nwa-so
@@ -40,6 +40,7 @@ Male personal name (No Greek etymology) · `𐀥𐁅𐀰`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Hittite texts | Kinuwašša | speculative | KBo 47.241 obv. 11, KBo 54.117 iii 40 | di Mino | A god's name, compared also with ke-nu-wa-so. The vowels, n, w and s agree. The first sign is qi, where a plain k calls for ki. |
 | Linear B, Knossos | qa-nwa-so | candidate | KN Dc 1515.B, DAMOS 1351. DMic II 205. KN Dl 943.B, DAMOS 871. DMic II 184 | di Mino | The place name after a-ko-i-da has qa. Before da-wo the herder’s name has qi. The two signs -nwa-so agree. |
 | Linear B, Knossos | qa-nu-wa-so | control | KN Dc 1515.B, DAMOS 1351. DMic II 205. KN As 1516.17, DAMOS 1352. DMic II 184 s.vv. qa-nu-wa-so, qa-nwa-so | di Mino | A man in the personnel list. Compare nu-wa beside nwa. The initial vowel still differs. |
 | Linear B, Knossos | ke-nu-wa-so | control | KN Dc 1515.B, DAMOS 1351. DMic II 205. KN Uf 839.b, DAMOS 772. DMic I 343 | di Mino | Expanding nwa to nu-wa would still require qi beside ke. The category of ke-nu-wa-so is uncertain. |

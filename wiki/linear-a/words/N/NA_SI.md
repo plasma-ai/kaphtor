@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "naśīʾ"
 attestations: ["APZa2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:36:44Z
 ---
 
 # NA-SI
@@ -51,10 +51,11 @@ AP Za 2 line 1 begins at a broken edge with \]NA-SI, a divider after SI. naśī�
 | Hebrew | nāśīʾ (נָשִׂיא) 'prince, chief, tribal leader' (HALOT 727–28); Num 1:16, Ezek 44:3; Deir Alla nsʾ 'leader' (ibid.) |
 | Akkadian | našû 'to lift, carry, raise' (CAD N1 91) |
 | Arabic | nasīʾ 'deferred one, chief' (Lane 2798) |
+| Eblaite | na-si-i 'one who raises; chief, leader' (GlOS 2, 106) |
 
 ### Source
 
-di Mino
+di Mino; DULAT; HALOT; GlOS 2
 
 ## Attestations
 

@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/unanalyzed/names/t/te_wa_jo
 title: "te-wa-jo"
-desc: "Linear B male personal name at Knossos, Pylos. Unanalyzed; Footnote only."
+desc: "Linear B male personal name at Knossos, Pylos: Tewaios, the Ugarit name te-wa-a with Greek -ios. Unanalyzed, Speculative."
 tags: ["linear-b-names", "unanalyzed", "personal-name"]
 kind: "lb_name"
 form: "te-wa-jo"
 language_affiliation: "unknown"
-confidence_tier: "UNANALYZED"
+confidence_tier: "SPECULATIVE"
 greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-31T16:42:21Z
 ---
 
 # te-wa-jo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Footnote only) · `𐀳𐀷𐀍`.
+**Tewaios, the Ugarit name te-wa-a with Greek -ios** · Man's name · `𐀳𐀷𐀍`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,19 @@ Male personal name (Footnote only) · `𐀳𐀷𐀍`.
 | Gender | Male |
 | Linear B script | `𐀳𐀷𐀍` |
 | Language layer | [[wiki/linear-b-names/unanalyzed/_index\|Unanalyzed]] |
-| Standing | Unanalyzed |
+| Standing | Speculative |
 | Greek certainty | Footnote only |
 | Greek candidates | Διρο, Διροιος, Θεα, Θεαίος |
 | Consonantal skeleton | `t-w-y` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Note
+
+A name at Knossos (KN Ce 156, Dl 7503) and at Pylos, where the man receives barley (PY Fn 324). Tewa is a householder at Ugarit, in a name of unknown language.
+
+## Rival readings
+
+- Rival: Greek Theaios (Georgiev), which Landau disputes
 
 ## Compared forms
 
@@ -76,5 +84,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1038 |
 | Nakassis 2013 | #836, p. 386, certain |
 | Ventris & Chadwick 1956 | p. 426, Appendix II: Index of Personal Names |
+| Literature | DMic II 344; Killen 2024, 1038 |
 
 <!-- END kaphtor:record -->

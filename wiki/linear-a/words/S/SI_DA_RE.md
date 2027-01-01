@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/S/SI_DA_RE
 title: "SI-DA-RE"
-desc: "Siddāri: personal name, 'Arranger'. Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "personal_name"]
+desc: "Siddāri: personal name, 'Arranger'. Lexicon, CANDIDATE (tier 2)."
+tags: ["linear-a", "word", "tier-2", "personal_name"]
 kind: "word"
 form: "SI-DA-RE"
 datasets: ["lexicon", "onomasticon"]
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.3
+tier: 2
+confidence: "CANDIDATE"
+confidence_score: 0.4
 reading: "Siddāri"
 attestations: ["HT17", "HT122a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:11:18Z
 ---
 
 # SI-DA-RE
@@ -27,7 +27,7 @@ updated: 2026-10-24T16:17:50Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.30
+**CANDIDATE**, tier 2 of 4, score 0.40
 
 | Field | Value |
 |---|---|
@@ -41,18 +41,20 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 17: SI-DA-RE 5 after SA-RO 10 under RA-\*164-TI · TE · VIN 38. HT 122a: SI-DA-RE 1 in a roster of men, KU-RO 31. √s-d-r 'to set in order' (Akk. sadāru, Heb. sēder); SI-DA-RO (GO 2r) and JA-SI-DA-RA\[ (PH 7a) are on the same signs. RE writes the -i of names in -I, as Amorite KAKKAR-I (Gelb 1980, no. 3957); SI-DA-RO has -u. Linear B si-ta-ro, a man at Knossos (KN De 1138.B, Dg 1316.B, X 7774; DMic II), which Davis pairs with SI-DA-RE (2026b, 119). Rival: √s-t-r 'to hide', Heb. Sitrī (Exod 6:22). Two attestations. See \*324-DI-RA.
+HT 17: SI-DA-RE 5 after SA-RO 10 under RA-\*164-TI · TE · VIN 38. HT 122a: SI-DA-RE 1 in a roster of men, KU-RO 31. √s-d-r 'to set in order' (Akk. sadāru, Heb. sēder); SI-DA-RO (GO 2r) and JA-SI-DA-RA\[ (PH 7a) are on the same signs. RE writes the -i of names in -I, as Amorite KAKKAR-I (Gelb 1980, no. 3957); SI-DA-RO has -u. Linear B si-ta-ro, a man at Knossos (KN De 1138.B, Dg 1316.B, X 7774; DMic II), which Davis pairs with SI-DA-RE (2026b, 119). Rival: √s-t-r 'to hide', Heb. Sitrī (Exod 6:22; HALOT 772). Two attestations. See \*324-DI-RA.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Akkadian | sadāru 'to array, to set in a row' (CAD S 11) |
-| Hebrew | sēder 'order' (HALOT 744); rival Sitrī (Exod 6:22; HALOT 772) |
+| Hebrew | sēder 'order' (HALOT 744) |
+| Ugaritic | sdrn PN, etym. unc., KTU 4.374:8, 4.378:5 (DULAT 752) |
+| Pre-Islamic Arabian | sdr, sdrn, PN (Harding 1971, 314) |
 
 ### Source
 
-di Mino; DMic II; Davis 2026b
+di Mino; DULAT; Harding 1971; DMic II; Davis 2026b
 
 ## Attestations
 
@@ -65,15 +67,15 @@ di Mino; DMic II; Davis 2026b
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT17\|HT17]] | Siddāri | personal name: 'the arranger/steward' (√s-d-r); recurs on HT122a | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Siddāri | Siddāri, 'Arranger' (personal name) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT17\|HT17]] | Siddāri | personal name: 'the arranger/steward' (√s-d-r); recurs on HT122a | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Siddāri | Siddāri, 'Arranger' (personal name) | CANDIDATE |
 
 ## Onomasticon
 
 | Field | Value |
 |---|---|
-| Type | personal name (SPECULATIVE) |
-| Affiliation | semitic (SPECULATIVE) |
+| Type | personal name (CANDIDATE) |
+| Affiliation | semitic (CANDIDATE) |
 | Evidence | lexicon_reading |
 | Entry | manual |
 | Occurrences | 2 in 2 documents |

@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_ra_ko_qe
 title: "a-ra-ko-qe"
-desc: "Linear B male personal name at Knossos: Greek masculine personal name Arakos. Mycenaean Greek, Probable."
+desc: "Linear B male personal name at Knossos: Greek masculine personal name Arakos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-ra-ko-qe"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-17T17:41:39Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ra-ko-qe
@@ -30,14 +30,14 @@ updated: 2026-12-17T21:48:24Z
 | Gender | Male |
 | Linear B script | `𐀀𐀨𐀒𐀤` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `r-k-q` |
 | Root or stratum | Greek Ἄρακος (from phytonym ἄρακος 'wild chickling', of Pre-Greek origin) + enclitic -qe (-kʷe) |
 
 ## Note
 
-Aura Jorro (DMic Supl. 2020, 54) enters a-ra-ko-qe as a-ra-ko + -qe and updates the KN Vf 1583.1 reading from earlier a-ra-ko\[. Base a-ra-ko (KN As 607.1, C 911.13, Db 1236.B, De 1307.B) is established as Arakos (Ἄρακος; DMic I 94; Docs.² 533; Killen 2024, 933).
+Aura Jorro (DMic Supl. 2020, 54) enters a-ra-ko-qe as a-ra-ko + -qe and updates the KN Vf 1583.1 reading from earlier a-ra-ko\[. The base a-ra-ko (KN As 607, C 911, Db 1236, De 1307) is read Arakos.
 
 ## Rival readings
 
@@ -52,7 +52,6 @@ Aura Jorro (DMic Supl. 2020, 54) enters a-ra-ko-qe as a-ra-ko + -qe and updates 
 | Linear B, Knossos | a-ra-ko | candidate | KN Vf 1583+7747+7887+9782+frr.(5).1; KN As 607.1, C 911.13, Db 1236.B, De 1307.B. DMic I 94. DMic Supl. 2020, 54. Killen 2024, 933 | Aura Jorro (DMic Supl. 2020, 54) | Direct base form coordinated by Mycenaean Greek enclitic -qe (-kʷe, Attic τε 'and') in Hand 125's line '\]po-ti-ro' , ṣị-mi-te-u 1 a-ra-ko-qe 1̣. Aura Jorro (DMic Supl. 2020, 54) revises the earlier broken reading a-ra-ko\[ on KN V 1583.A to a-ra-ko-qe 1. |
 | Greek (from Pre-Greek phytonym) | Ἄρακος / ἄρακος | candidate | DMic I 94 n. 2 (citing Docs. 416, Landau 1958, 27, 233–234, Ruijgh 1967, 221, Chantraine DELG 101, Docs.² 533). Killen 2024, 933. Beekes 2014, 58 | Landau, Ruijgh, and Killen via DMic I 94; Beekes 2014, 58 | Standard Greek personal name reading Arakos (Killen 2024, 933), derived from the Greek pulse name ἄρακος 'wild chickling' (Lathyrus annuus). Beekes (2014, 58) assigns the underlying plant name to the Pre-Greek substrate on the basis of ἄρακος/ἄραχος (κ/χ interchange) and the -ακ- suffix. |
 | Lycian proposal | a-ra-ka | speculative | Billigmeier, Minos 10 (1970), 177, 181 via DMic I 94 n. 1 | Billigmeier via DMic I 94 n. 1 | Rival: Billigmeier compares base a-ra-ko with Lycian a-ra-ka to argue for a non-Greek origin. The proposal leaves Greek Ἄρακος and the productive Greek enclitic -qe unaccounted for and relies on a late Anatolian consonantal resemblance. |
-| Neo-Assyrian Akkadian | Arku | rejected | ORACC atae/stat3 P514268 (StAT 3 049, {m}GID₂.DA-ku) | di Mino | First-millennium Neo-Assyrian personal name from Akkadian arku 'tall, long'. Separated by roughly six centuries from LM IIIA2 Knossos and unrelated to a-ra-ko + enclitic -qe. |
 
 ## Attestations (DAMOS)
 

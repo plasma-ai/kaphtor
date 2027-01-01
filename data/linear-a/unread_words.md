@@ -5,7 +5,7 @@ desc: Every Linear A word of two or more signs with no reading in the lexicon, t
 tags: [data, linear-a, unread]
 license: CC BY 4.0
 created: 2026-10-22T18:30:05Z
-updated: 2026-10-22T18:30:05Z
+updated: 2027-01-02T05:19:12Z
 ---
 
 `unread_words.json` holds `schema_version`, `description`, `statuses` (the closed list of statuses with their
@@ -19,7 +19,7 @@ no entry here. The notes are di Mino's.
 | `word` | the sign group as written in the corpus, signs joined by hyphens; a broken group keeps its brackets (`]A-PA-[`) and a lost sign is `[?]` |
 | `signs` | the number of signs |
 | `status` | `unread` (nothing known), `role_only` (classed by role only, no reading) or `edge_overlap` (a lexicon word sits at one edge) |
-| `role` | the role the word plays in its document, on 199 `role_only` and 13 `edge_overlap` words (`personal_name`, `toponym`, `administrative heading`…) |
+| `role` | the role the word plays in its document, on 187 `role_only` and 12 `edge_overlap` words (`personal_name`, `toponym`, `administrative heading`…) |
 | `translation_label` | the label the translations give the word, where they give one |
 | `edge_overlap` | the lexicon word at the edge (`lexicon_word`) and its tier |
 | `frequency`, `attestations`, `sites`, `cross_site` | occurrences, inscription ids (always a list), site names, and whether it crosses sites |

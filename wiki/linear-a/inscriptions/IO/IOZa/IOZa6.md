@@ -11,7 +11,7 @@ period: "LMIA"
 translation: "complete"
 words: ["I-NA-TA-I", "I-NA-TA-I-ZU-DI-SI-KA", "JA-SA-SA-RA-ME", "SI-KA (IOZa6)", "TA-NA-I-*301-U-TI-NU", "U-TI-NU", "ZU-DI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T00:14:59Z
 ---
 
 # IOZa6
@@ -30,7 +30,9 @@ updated: 2026-12-13T14:34:21Z
 | Findspot |  |
 | Support | Stone vessel |
 | Period | LMIA |
-| Scribe |  |
+| Scribe | [[wiki/linear-a/by_scribe\|IO Scribe A]] (?) |
+| Scribe source | Godart and Sacconi 2025, 50 |
+| Scribe disputed by | Karetsou, Godart and Olivier 1985, 125–126 |
 | Edition | GORILA 5 |
 | Series | IOZa |
 | Images | © École Française d'Athènes |

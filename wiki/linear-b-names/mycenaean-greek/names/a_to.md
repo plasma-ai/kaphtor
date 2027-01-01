@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_to
 title: "a-to"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Ἄνθος, Ανθος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Anthos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-to"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-to
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἄνθος, Ανθος, Αντων, Αρτος) · `𐀀𐀵`.
+**Anthos** · Man's name · `𐀀𐀵`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: Ἄνθος, Ανθος, Αντων, Αρτ�
 | Gender | Male |
 | Linear B script | `𐀀𐀵` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἄνθος, Ανθος, Αντων, Αρτος |
 | Consonantal skeleton | `t` |
+| Root or stratum | Greek ἄνθος 'flower' |
+
+## Note
+
+A man at Knossos (KN As 40). DMic has this as the usual reading, and Killen queries it.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. a-to; Vol. I, p. 120 |
 | Killen 2024 | Glossary, p. 937 |
 | Ventris & Chadwick 1956 | p. 416, Appendix II: Index of Personal Names |
+| Literature | DMic I 120; Killen 2024, 937 |
 
 <!-- END kaphtor:record -->

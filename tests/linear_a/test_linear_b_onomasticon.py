@@ -303,7 +303,7 @@ def lb_data(tmp_path: Path) -> Path:
     (lb_dir / "linear_b_onomasticon.json").write_text(
         json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    (lb_dir / "linear_b_onomasticon_overrides.json").write_text(
+    (lb_dir / "linear_b_name_etymologies.json").write_text(
         json.dumps(overrides, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     (lb_dir / "linear_b_tokens.jsonl").write_text(
@@ -537,6 +537,17 @@ def test_validator_catches_leaks_and_drift():
     bad_obj["entries"].append("a-ka")
     assert _check_map(bad_obj, overrides)["required_entry_keys"] is False
 
+    # 9. A rival opens with its label, which may say where it applies ("Rival, at Pylos:")
+    for rival, labelled in (
+        ("Rival: Greek Kelēs.", True),
+        ("Rival, at Pylos: Greek Kelēs.", True),
+        ("Greek: Kelēs.", False),
+        ("Rivals the Greek name: Kelēs.", False),
+    ):
+        ov = copy.deepcopy(overrides)
+        ov["overrides"]["a-ka"].setdefault("etymology", {})["rivals"] = [rival]
+        assert _check_map(payload, ov)["rivals_labelled"] is labelled, rival
+
 
 @pytest.mark.unit
 def test_manifest_counts_must_match_the_data():
@@ -567,9 +578,11 @@ def test_shipped_cli_and_sql_smoke():
     pytest.importorskip("duckdb")
     done = _run_cmd(LB_QUERY, "onomasticon", "--category", "theonym", "--intact-only", "--stats", "--json")
     assert done.returncode == 0, done.stderr
-    # 68 intact theonyms after reclassifying po-ti-ni-ja-we / po-ti-ni-ja-we-jo-jo -> uncertain_name (-2),
-    # adding DN to pa-ze (+1), and retiring unattested misspelling i-qe-a (for i-qe-ja, -1)
-    assert json.loads(done.stdout)["total"] == 68
+    # 64 intact theonyms after reclassifying po-ti-ni-ja-we / po-ti-ni-ja-we-jo-jo -> uncertain_name (-2),
+    # adding DN to pa-ze (+1), retiring unattested misspelling i-qe-a (for i-qe-ja, -1), and reclassifying
+    # ma-ka (Magā, 'kneading'), te-o (theos, a common noun) and o-pi-e-de-i (a phrase, 'at the seat')
+    # -> uncertain_name (-3) and *56-ru-we -> personal_name (-1)
+    assert json.loads(done.stdout)["total"] == 64
 
     an = _run_cmd(LB_QUERY, "onomasticon-analyze", "e-te-wo-ke-re-we-i-jo", "--json")
     assert an.returncode == 0, an.stderr

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_se_e
 title: "a-se-e"
-desc: "Linear B place name at Pylos (Unhedged Greek: ἄλσος, Ἀλσέει). Mycenaean Greek."
+desc: "Linear B place name at Pylos: Alsehei, dative of alsos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "place-name"]
 kind: "lb_name"
 form: "a-se-e"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-se-e
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Unhedged Greek: ἄλσος, Ἀλσέει, Ἀλσέλει, Ἀλσος) · `𐀀𐀮𐀁`.
+**Alsehei, dative of alsos** · Place name, 'at the Grove' · `𐀀𐀮𐀁`
 
 | Field | Value |
 |---|---|
@@ -33,7 +33,16 @@ Place name (Unhedged Greek: ἄλσος, Ἀλσέει, Ἀλσέλει, Ἀλσ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | ἄλσος, Ἀλσέει, Ἀλσέλει, Ἀλσος, Ἀσέα, Ἀσέει |
 | Consonantal skeleton | `s` |
+| Root or stratum | Greek ἄλσος 'grove' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+On a list of men at Pylos (PY An 18). DMic has the reading as generally accepted.
+
+## Rival readings
+
+- Rival: the place name Ἀσέα
 
 ## Attestations (DAMOS)
 
@@ -54,5 +63,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. a-se-e; Vol. I, p. 108 |
 | Killen 2024 | Glossary, p. 935 |
+| Literature | DMic I 108; Killen 2024, 935 |
 
 <!-- END kaphtor:record -->

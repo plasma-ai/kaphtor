@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "yāṣē"
 attestations: ["SYZa9"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:27Z
 ---
 
 # JA-SE
@@ -51,7 +51,9 @@ SY Za 9, inside JA-PA-RA-JA-SE yapra yāṣē on a Syme stone vessel: yāṣē '
 | Ugaritic | yṣả "go out, appear" (DULAT 969) |
 | Akkadian | (w)aṣû "go out", ṣītu "expenditure, outflow" |
 | Amorite | names with the 3ms imperfect: ʾAWIJ+JA-JṢIʾ (A-WI-IA-ZI), JI-JṢIʾ+ʾAŠAR (I-ṢI-A-ŠAR) (Gelb 1980, nos. 561, 2602) |
-| Old Syrian | Euphratian ia-zi-e, Alalakh ia-ṣí, Ugarit syll. i-ṣa-ʔa (GlOS 2, 361) |
+| Old Syrian | Euphratian ia-zi-e (GlOS 2, 361) |
+| Alalakh | ia-ṣí (GlOS 2, 361) |
+| Ugarit | i-ṣa-ʔa, syllabic (GlOS 2, 361) |
 
 ### Source
 

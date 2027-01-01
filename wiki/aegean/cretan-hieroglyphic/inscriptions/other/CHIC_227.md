@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_227
 title: "CHIC_227—Three-sided prism #227"
-desc: "Cretan Hieroglyphic inscription CHIC_227 (Prisme à 3 faces (S)), Lithines, MM II."
+desc: "Cretan Hieroglyphic inscription CHIC_227 (Prisme à 3 faces (S)), Lithines, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_227"
 site: "Lithines"
-period: "MM II"
+period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-30T15:25:41Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_227—Three-sided prism #227
@@ -32,7 +32,6 @@ updated: 2026-12-30T15:25:41Z
 | Material | Stéatite miel |
 | Site | Lithines |
 | Site code | LITHINES |
-| Date | MM II |
 | Museum | HM 1688 |
 | CMS reference | CMS II, 2, 277 |
 | Edition / page ref | CMS II, 2, 277. |

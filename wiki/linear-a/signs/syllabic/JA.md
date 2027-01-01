@@ -10,7 +10,7 @@ sign_number: "AB57"
 status: "conventional"
 value: "ya"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-29T14:25:52Z
+updated: 2027-01-02T04:30:23Z
 ---
 
 # JA
@@ -94,7 +94,7 @@ updated: 2026-12-29T14:25:52Z
 | [[wiki/linear-a/words/J/JA_SE\|JA-SE]] | yāṣē | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_SI\|JA-SI]] | yašīʿ | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_SI_E\|JA-SI-E]] | yašīʿ-ē | CANDIDATE |
-| [[wiki/linear-a/words/J/JA_SU_MA_TU\|JA-SU-MA-TU]] | yā Šumāt | CANDIDATE |
+| [[wiki/linear-a/words/J/JA_SU_MA_TU\|JA-SU-MA-TU]] | yā Šumātu | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_TA_I_star301_U_JA\|JA-TA-I-\*301-U-JA]] | yatainawaya | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_TI_star321_broken_end\|JA-TI-\*321&#91;]] | yā Tiṯub\[a\] | SPECULATIVE |
 | [[wiki/linear-a/words/J/JA_WA_PI\|JA-WA-PI]] | Yawpiʿ | SPECULATIVE |

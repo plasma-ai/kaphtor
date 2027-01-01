@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "corpus_id": "linear-b-control-layer",
-  "license": "CC BY-NC-SA 4.0 (DAMOS corpus in linear_b_documents.jsonl and DAMOS-derived telemetry in linear_b_tokens.jsonl and linear_b_onomasticon.json); CC BY 4.0 (di Mino schema, tags, and linear_b_onomasticon_overrides.json)",
+  "license": "CC BY-NC-SA 4.0 (DAMOS corpus in linear_b_documents.jsonl and DAMOS-derived telemetry in linear_b_tokens.jsonl and linear_b_onomasticon.json); CC BY 4.0 (di Mino schema, tags, linear_b_name_etymologies.json, and linear_b_sign_values.json)",
   "authors": "di Mino",
   "policy": {
     "merge_into_linear_a": false,
@@ -24,18 +24,19 @@
     "Jiménez Delgado 2024b": "Jiménez Delgado, José Miguel, Pre-Hellenic names in -u documented in Linear B texts, Pasiphae 18, 2024, 201–212",
     "Nikoloudis 2024": "Nikoloudis, Stavroula, Migration in the Mycenaean world: the evidence for immigrants, in Bennet, Karnava & Meißner (eds.), KO-RO-NO-WE-SA (Ariadne Supplement Series 5), Rethymno, 2024, 311–324",
     "Džukeska 2024": "Džukeska, Elena, Linguistic evidence for animal husbandry in the Linear B tablets: occupational terms, titles and personal names, in Bennet, Karnava & Meißner (eds.), KO-RO-NO-WE-SA (Ariadne Supplement Series 5), Rethymno, 2024, 403–416",
-    "García Ramón 2011": "García Ramón, José Luis, Mycenaean Onomastics, Poetic Phraseology and Indo-European Comparison: The Man's Name pu₂-ke-qi-ri, in Yoshida & Vine (eds.), East and West: Papers in Indo-European Studies, Bremen, 2009, 1–26 (cited as García Ramón 2011)"
+    "García Ramón 2011": "García Ramón, José Luis, Mycenaean Onomastics, Poetic Phraseology and Indo-European Comparison: The Man's Name pu₂-ke-qi-ri, in Yoshida & Vine (eds.), East and West: Papers in Indo-European Studies, Bremen, 2009, 1–26 (cited as García Ramón 2011)",
+    "Palace of Nestor IV": "Bennett, Emmett L., Jr.; Melena, José L.; Nakassis, Dimitri; Olivier, Jean-Pierre; Palaima, Thomas G., The Palace of Nestor at Pylos in Western Messenia, Volume IV: The Inscribed Documents, Parts 1–2, Lockwood Press for the University of Cincinnati, 2025 (https://doi.org/10.5913/2025825)"
   },
   "counts": {
-    "total_entries": 3447,
-    "intact_entries": 2566,
-    "active_intact_entries": 2558,
+    "total_entries": 3430,
+    "intact_entries": 2549,
+    "active_intact_entries": 2541,
     "fragmentary_or_editorial": 881,
     "suppressed_in_dmic_supl_2020": 33,
-    "curated_overrides": 1294,
-    "affiliation_overrides": 593,
-    "entries_with_compared_forms": 1194,
-    "total_compared_forms": 3336
+    "curated_overrides": 2426,
+    "affiliation_overrides": 1994,
+    "entries_with_compared_forms": 1392,
+    "total_compared_forms": 3819
   },
   "files": {
     "linear_b_documents.jsonl": {
@@ -43,13 +44,17 @@
       "sha256": "cf3e6c1289e648b3307d21f05e5338442f944d47b227a3f299d29389e389b2b6"
     },
     "linear_b_onomasticon.json": {
-      "bytes": 9565190,
-      "sha256": "56c340ac7903cd64dfec54c56b6808d2bb13985759ae3c00fe4bd00e8edaa8f2"
+      "bytes": 10129511,
+      "sha256": "fe14b63660801efada8ad6b1b72bf6d826576d5828b5d6fba00ff87949464d7e"
     },
-    "linear_b_onomasticon_overrides.json": {
-      "bytes": 2501908,
-      "sha256": "1c54000d66be9d2e01dc573ed226156e5f1f238b9cd50a20bba1f50ed9aca6e5"
+    "linear_b_name_etymologies.json": {
+      "bytes": 3556913,
+      "sha256": "8c9a6a549a5da3806fecf7f543739a1dbc00443ae5ee9c128da21d5ca254e7d0"
+    },
+    "linear_b_sign_values.json": {
+      "bytes": 19157,
+      "sha256": "eef7d8e9cc2dcc2e624d6b496d0f56bfea0c048e5f0c9f8e32a6dbb9d3e02e61"
     }
   },
-  "updated_at": "2026-12-28T03:50:00Z"
+  "updated_at": "2027-01-02T15:41:51Z"
 }

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # ra-ni
@@ -38,6 +38,7 @@ Male personal name (No Greek etymology) · `𐀨𐀛`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Sumerian texts, Zabalam | ra-ni | weak | CUSAS 14, 105 o. I 2; CUSAS 14, 252 o. II 3 (ORACC P325975, P326958) | di Mino | A personal name in two administrative texts of the third millennium. Both signs agree, but the language of the name is open, and southern Mesopotamia is not a source shown for Cretan names. Ebla ra-NI is read ra-ʾu₀ and does not match. |
 | Linear B, Pylos | ra-ni-jo-ne | control | KN B 41.1, X 1801.2, DAMOS 38, 1436. DMic II 219. PY An 207.17, DAMOS 4336. Killen 2024, 1023 | di Mino | ra-ni VIR 1 at Knossos. For ra-ni-jo-ne before ra-pte-re Killen considers a plural ethnic or a place. The longer form does not show the man’s origin. |
 
 ## Attestations (DAMOS)

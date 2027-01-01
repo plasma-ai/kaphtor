@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/po_ti_ni_ja
 title: "po-ti-ni-ja"
-desc: "Linear B divine name at Pylos, Knossos and 2 more (Unhedged Greek: πότνια). Mycenaean Greek."
+desc: "Linear B divine name at Pylos, Knossos and 2 more: Potnia, Πότνια. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "theonym"]
 kind: "lb_name"
 form: "po-ti-ni-ja"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN", "MY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # po-ti-ni-ja
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Divine name (Unhedged Greek: πότνια) · `𐀡𐀴𐀛𐀊`.
+**Potnia, Πότνια** · Goddess's title, 'Lady' · `𐀡𐀴𐀛𐀊`
 
 | Field | Value |
 |---|---|
@@ -33,7 +33,12 @@ Divine name (Unhedged Greek: πότνια) · `𐀡𐀴𐀛𐀊`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | πότνια |
 | Consonantal skeleton | `p-t-n-y` |
+| Root or stratum | Greek πότνια 'mistress' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+At Knossos, Pylos, Mycenae and Thebes (KN Gg 702, PY Tn 316, MY Oi 704, TH Of 36), alone or after another word, as in da-pu₂-ri-to-jo po-ti-ni-ja. DMic has the reading as unanimous.
 
 ## Attestations (DAMOS)
 
@@ -57,5 +62,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1015 |
 | Ventris & Chadwick 1956 | p. 405, Appendix I |
 | linearb.xyz | mistress |
+| Literature | DMic II 160; DMic Supl. 283; Killen 2024, 1015 |
 
 <!-- END kaphtor:record -->

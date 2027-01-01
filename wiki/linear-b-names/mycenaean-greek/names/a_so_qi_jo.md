@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_so_qi_jo
 title: "a-so-qi-jo"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Ἀσωπός, Ασάκιος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Asōkʷios. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-so-qi-jo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-so-qi-jo
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἀσωπός, Ασάκιος, Ασωπός) · `𐀀𐀰𐀥𐀍`.
+**Asōkʷios** · Man's name · `𐀀𐀰𐀥𐀍`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: Ἀσωπός, Ασάκιος, Ασωπός)
 | Gender | Male |
 | Linear B script | `𐀀𐀰𐀥𐀍` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἀσωπός, Ασάκιος, Ασωπός |
 | Consonantal skeleton | `s-q-y` |
+| Root or stratum | The river name Ἀσωπός |
+
+## Note
+
+A man at Knossos (KN Bk 803). Killen queries the reading. The feminine a-so-qi-je-ja is at Pylos.
 
 ## Attestations (DAMOS)
 
@@ -56,5 +61,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. a-so-qi-jo; p. 58; modification |
 | Killen 2024 | Glossary, p. 936 |
 | Ventris & Chadwick 1956 | p. 416, Appendix II: Index of Personal Names |
+| Literature | DMic I 110; Killen 2024, 936 |
 
 <!-- END kaphtor:record -->

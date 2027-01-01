@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_u_na_wo
 title: "e-u-na-wo"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Εὔνηος, Εὐχόραι). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Eunāwos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-u-na-wo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-u-na-wo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Εὔνηος, Εὐχόραι, Εὐχόρος, Εὔνιος) · `𐀁𐀄𐀙𐀺`.
+**Eunāwos (Εὔνηος)** · Man's name · `𐀁𐀄𐀙𐀺`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Εὔνηος, Εὐχόραι, Εὐχόρ�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Εὔνηος, Εὐχόραι, Εὐχόρος, Εὔνιος, εὐς, εὐχόρ, ναῦς |
 | Consonantal skeleton | `n-w` |
+| Root or stratum | Greek εὖ 'well' + ναῦς 'ship' |
+
+## Note
+
+Men at Knossos (KN As 1520, Dv 1206, Np 5725). The name is in Iliad 7.468.
 
 ## Attestations (DAMOS)
 
@@ -56,5 +61,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. e-u-na-wo; p. 118; modification |
 | Killen 2024 | Glossary, p. 960 |
 | Ventris & Chadwick 1956 | p. 418, Appendix II: Index of Personal Names |
+| Literature | DMic I 263; Killen 2024, 960; Ventris and Chadwick 1956, 418 |
 
 <!-- END kaphtor:record -->

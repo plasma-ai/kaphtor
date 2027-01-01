@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*301", "*305-RU", "DA-RE", "DA-RI-DA", "KU-NI-SU", "ME-ZA", "SA-MA", "U-*325-ZA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:10:59Z
 ---
 
 # HT10a
@@ -70,7 +70,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> Emmer: herbs 4 · ground (flour) · the estate 16½; Ḥuduṯ 4; pasture product 6; Ḥuduṯ 14; seed-grain 2½; Dardaʿ 8; corvée gang 3.
+> Emmer: herbs 4 · ground (flour) · the estate 16½; Ḥuduṯ 4; pasture product 6; Ḥuduṯ 14; seed-grain 2½; Dārīta 8; corvée gang 3.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -82,7 +82,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/star/star301\|\*301]] | nawā | pastureland, pastoral product (logogram), 6 | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/U/U_star325_ZA\|U-\*325-ZA]] | Ḥuduṯ | Ḥuduṯ, 'New Moon' (personal name), 14 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star305_RU\|\*305-RU]] | ḏarʿ(u) | seed-grain, 2½ | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/D/DA_RI_DA\|DA-RI-DA]] | Dardaʿ | personal name, 8 | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/D/DA_RI_DA\|DA-RI-DA]] | Dārīta | personal name (f.), 'Lasting', 8 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/M/ME_ZA\|ME-ZA]] | massu | corvée gang, labour gang, 3 | CANDIDATE | CANDIDATE (lexicon) |
 
 ### Notes

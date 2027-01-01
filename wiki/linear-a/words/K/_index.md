@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/K
 desc: "Words whose first sign begins with K."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-30T18:37:34Z
+updated: 2027-01-02T15:36:44Z
 ---
 
 # wiki/linear-a/words/K
@@ -81,7 +81,7 @@ updated: 2026-12-30T18:37:34Z
 
 [[wiki/linear-a/words/K/KA_TI|KA_TI]]: Qāti: personal name Qāti 'Hand'. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/K/KA_U_DE_TA|KA_U_DE_TA]]: Kaw-tatta: Kaw-tatta (Hurrian personal name), kaw- + tatt- 'love'. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/K/KA_U_DE_TA|KA_U_DE_TA]]: Kawdīt: the one of Kauda (Kaudos, now Gavdos). Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/K/KA_U_ZU_NI|KA_U_ZU_NI]]: Kawṯuni: Kawṯuni (Hurrian personal name Kaw-šuni). Lexicon, SPECULATIVE (tier 1).
 
@@ -207,7 +207,7 @@ updated: 2026-12-30T18:37:34Z
 
 [[wiki/linear-a/words/K/KU_PA_RI|KU_PA_RI]]: kuparī: the villages, a group of men drawing grain. Lexicon, SPECULATIVE (tier 1).
 
-[[wiki/linear-a/words/K/KU_PA_ZU|KU_PA_ZU]]: Kapizzi: Kapizzi (Hurrian personal name), 'kapizzi-jewel'. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/K/KU_PA_ZU|KU_PA_ZU]]: Kubazu: personal name, as Ebla gú-ba-zú. Lexicon, SPECULATIVE (tier 1).
 
 [[wiki/linear-a/words/K/KU_PI|KU_PI]]: Unread (role only): personal name; 1 occurrence(s).
 

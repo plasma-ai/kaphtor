@@ -8,7 +8,7 @@ form: "DE-JU-KU"
 reading: "Dalqu"
 attestations: ["HT93a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # DE-JU-KU
@@ -48,7 +48,7 @@ A recipient in the HT 93a grain list, DE-JU-KU 1½. Dalqu 'burning, kindled', as
 |---|---|
 | Amorite | DALQ-UM, DALAQ-UM (Gelb 1980, nos. 1396, 1462), under DLQ 'burn': dalqum, dalaqum (Gelb AS 21, 17) |
 | Hebrew | dlq 'burn, pursue' (HALOT 223) |
-| Aramaic | dlq 'to burn, kindle' (DJPA 151a apud CAL) |
+| Judaic Aramaic | dlq 'to burn, kindle' (DJPA 151a apud CAL) |
 
 ## Attestations
 

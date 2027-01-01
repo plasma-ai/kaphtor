@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_mu_ta_wo
 title: "a-mu-ta-wo"
-desc: "Linear B male personal name at Pylos, Thebes (Unhedged Greek: Ἀμυθάων). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos, Thebes: Amuthāwōn. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-mu-ta-wo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-mu-ta-wo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἀμυθάων) · `𐀀𐀘𐀲𐀺`.
+**Amuthāwōn (Ἀμυθάων)** · Man's name · `𐀀𐀘𐀲𐀺`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Ἀμυθάων) · `𐀀𐀘𐀲𐀺`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἀμυθάων |
 | Consonantal skeleton | `m-t-w` |
+| Root or stratum | The name Ἀμυθάων, Odyssey 11.259 |
+
+## Note
+
+A man on a flax tablet at Pylos (PY Nn 831), and another at Thebes (TH Ug 9). The genitive is a-mu-ta-wo-no.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #54, p. 203, certain |
 | Ventris & Chadwick 1956 | p. 415, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic Supl. 46; Killen 2024, 928; Nakassis 2013, 203 |
 
 <!-- END kaphtor:record -->

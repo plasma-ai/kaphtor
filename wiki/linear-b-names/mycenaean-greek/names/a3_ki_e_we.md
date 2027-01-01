@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a3_ki_e_we
 title: "a3-ki-e-we"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Αἰγιεύς, Αἴγιον). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Aigiēwei, dative of Aigieus. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a3-ki-e-we"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a3-ki-e-we
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Αἰγιεύς, Αἴγιον) · `𐁁𐀑𐀁𐀸`.
+**Aigiēwei, dative of Aigieus (Αἰγιεύς)** · Man's name, 'man of Aigion' · `𐁁𐀑𐀁𐀸`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Αἰγιεύς, Αἴγιον) · `𐁁𐀑
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Αἰγιεύς, Αἴγιον |
 | Consonantal skeleton | `k-w` |
+| Root or stratum | The place name Αἴγιον |
+
+## Note
+
+A man at Pylos (PY Vn 130). Nakassis has the name as probable, with h.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #132, p. 222, certain |
 | Ventris & Chadwick 1956 | p. 414, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | Killen 2024, 939; Nakassis 2013, 222 |
 
 <!-- END kaphtor:record -->

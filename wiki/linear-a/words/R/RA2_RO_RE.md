@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Lallor"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T04:30:32Z
 ---
 
 # RA₂-RO-RE
@@ -48,8 +48,6 @@ ZA 10b .5 RA₂-RO-RE 2, after A-MI-TA 3 and before PA-JA-RE 1 (GORILA III 171),
 | Language | Comparison |
 |---|---|
 | Akkadian | lallaru 'mourner, wailer', PN ᵐLa-al-la-r\[u\], OB Nippur (CAD L 48) |
-| Amorite | Li-la-ru, Li-lu-ri, root LLR (Gelb 1980, nos. 4365, 4367) |
-| Hurrian | lallari-, meaning unknown (Laroche, GLH s.v.) |
 
 ### Source
 
@@ -59,7 +57,7 @@ CAD L 48; Gelb 1980; Laroche GLH; di Mino
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | incomplete |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | complete |
 
 ## In translations
 

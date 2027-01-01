@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/qe_ta_ra_je_u
 title: "qe-ta-ra-je-u"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: τετρα, Πετρόδιων). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Kʷetraieus. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "qe-ta-ra-je-u"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # qe-ta-ra-je-u
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: τετρα, Πετρόδιων, Τετράπολις, Τετραεύς) · `𐀤𐀲𐀨𐀋𐀄`.
+**Kʷetraieus** · Man's name · `𐀤𐀲𐀨𐀋𐀄`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: τετρα, Πετρόδιων, Τετράπ
 | Gender | Male |
 | Linear B script | `𐀤𐀲𐀨𐀋𐀄` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | τετρα, Πετρόδιων, Τετράπολις, Τετραεύς, έτρας, ετράτος, ετραία, ετραεύς |
 | Consonantal skeleton | `q-t-r-y` |
+| Root or stratum | Greek τετρα- 'four', from \*kʷetr-, + -eus |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 845). Killen queries the reading.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1020 |
 | Nakassis 2013 | #699, p. 357, certain |
 | Ventris & Chadwick 1956 | p. 424, Appendix II: Index of Personal Names |
+| Literature | DMic II 200; Killen 2024, 1020; Nakassis 2013, 357 |
 
 <!-- END kaphtor:record -->

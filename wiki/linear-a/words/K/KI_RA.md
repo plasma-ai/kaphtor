@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "kirû"
 attestations: ["HT103", "ZA8"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:28Z
 ---
 
 # KI-RA
@@ -47,7 +47,7 @@ HT 103 KI-RA 5½, after DA-KU-SE-NE 1; ZA 8 opens KI-RA · A-TA-RE · NI 'figs' 
 
 | Language | Comparison |
 |---|---|
-| Akkadian | kirû 'garden, orchard, palm grove' (CAD K 411); qīru 'hot bitumen' (CAD Q 270), the rival |
+| Akkadian | kirû 'garden, orchard, palm grove' (CAD K 411) |
 
 ### Source
 

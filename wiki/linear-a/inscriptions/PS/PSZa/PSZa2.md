@@ -11,7 +11,7 @@ period: "MM III–LM I"
 translation: "complete"
 words: ["JA-SA-SA-RA-ME", "TA-NA-I-*301-U-TI-NU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T01:19:53Z
 ---
 
 # PSZa2
@@ -31,6 +31,8 @@ updated: 2026-12-13T14:34:21Z
 | Support | Stone vessel |
 | Period | MM III–LM I |
 | Scribe | [[wiki/linear-a/by_scribe\|PS Scribe 1]] (fragment a); [[wiki/linear-a/by_scribe\|PS Scribe 2]] (fragments b, c) |
+| Scribe source | GORILA V, 112 |
+| Scribe agreed by | Karetsou, Godart and Olivier 1985, 118 (two engravers, divided by line) |
 | Edition | GORILA 4 |
 | Series | PSZa |
 | SigLA | [PS Za 2](https://sigla.phis.me/document/PS%20Za%202/) |

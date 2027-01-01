@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Šarr-ēlu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:33Z
 ---
 
 # SA-RE-JU
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-HT 20 .4 SA-RE-JU ⅛, after CAPm ⅛ and before TELA, in the list under PA-RO-SU beside KU-MA-JU and QE-KU-RE (GORILA I 36–37). ša-r(ʾ)ē-lu sign for sign: JU writes lu, the nominative of ʾēlu, and RE carries the ē once the ʾ drops at the join. Ugaritic šr 'Prince, Sovereign' is El's title in ỉl šr 'El, the Sovereign' (KTU 1.123:3; DULAT 829). Rival: Hurrian Šar-elli, syll. šar-e-li (DULAT s.v. ṯryl; Laroche GLH 78), whose -li mismatches JU. One witness. See SA-RU, I-RA₂, PI-RU-E-JU and DI-NA-RO.
+HT 20 .4 SA-RE-JU ⅛, after CAPm ⅛ and before TELA, in the list under PA-RO-SU beside KU-MA-JU and QE-KU-RE (GORILA I 36–37). ša-r(ʾ)ē-lu sign for sign: JU writes lu, the nominative of ʾēlu, and RE carries the ē once the ʾ drops at the join. Ugaritic šr 'Prince, Sovereign' is El's title in ỉl šr 'El, the Sovereign' (KTU 1.123:3; DULAT 829). The sentence is a name at Ebla, sar-ma-i₃ šar-ma-ʾil 'ʾIl is truly king' (Pagan 1998, row 4169), and in Old Akkadian, Sar-ru-DINGIR (Gelb 1957, 288). Rival: Hurrian Šar-elli, the queen ṯryl, syll. šar-e-li (DULAT s.v. ṯryl; Laroche GLH 78), whose -li mismatches JU. One witness. See SA-RU, I-RA₂, PI-RU-E-JU and DI-NA-RO.
 
 ### Cognates
 
@@ -50,11 +50,10 @@ HT 20 .4 SA-RE-JU ⅛, after CAPm ⅛ and before TELA, in the list under PA-RO-S
 | Amorite | ŚARR-A+ʾIL, ŠAR-RA-DINGIR, Alalakh IV (Gelb 1980 no. 5846) |
 | Ugaritic | šr (III) 'Prince, Sovereign', divine title: \[š\]lm ỉl šr (KTU 1.123:3; DULAT 829) |
 | Hebrew | Malkîʾēl, the same sentence with mlk (Gen 46:17) |
-| Hurrian | Šar-elli, the queen ṯryl, syll. šar-e-li (DULAT s.v. ṯryl; Laroche GLH 78), rival |
 
 ### Source
 
-di Mino; Gelb 1980; DULAT; Laroche
+di Mino; Gelb 1980; DULAT; Laroche; Pagan 1998; Gelb 1957
 
 ## Attestations
 
@@ -83,6 +82,6 @@ di Mino; Gelb 1980; DULAT; Laroche
 
 ### Note
 
-HT 20 .4 SA-RE-JU ⅛, in the list under PA-RO-SU beside KU-MA-JU and QE-KU-RE (GORILA I 36–37). Šarr-ēlu 'El is king': ŚARR-A+ʾIL, ŠAR-RA-DINGIR, Alalakh IV (Gelb no. 5846). Rival: Hurrian Šar-elli, syll. šar-e-li (DULAT s.v. ṯryl). One witness.
+HT 20 .4 SA-RE-JU ⅛, in the list under PA-RO-SU beside KU-MA-JU and QE-KU-RE (GORILA I 36–37). Šarr-ēlu 'El is king': ŚARR-A+ʾIL, ŠAR-RA-DINGIR, Alalakh IV (Gelb no. 5846); Ebla sar-ma-i₃ 'ʾIl is truly king' (Pagan 1998, row 4169). Rival: Hurrian Šar-elli, syll. šar-e-li (DULAT s.v. ṯryl). One witness.
 
 <!-- END kaphtor:record -->

@@ -8,7 +8,7 @@ form: "A-KI-PI-E-TE"
 reading: "Akipe-te"
 attestations: ["KH10"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # A-KI-PI-E-TE
@@ -27,6 +27,7 @@ updated: 2026-12-13T14:34:21Z
 | Reading | Akipe-te |
 | Meaning | Akipe-te, '(Teššup) brought' (Hurrian personal name, hypocoristic) |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/ag-to-bring\|ag- 'to bring']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

@@ -8,10 +8,10 @@ form: "di-du-me"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:41Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # di-du-me
@@ -34,6 +34,12 @@ Male personal name (Footnote only) · `𐀇𐀉𐀕`.
 | Greek certainty | Footnote only |
 | Greek candidates | δίδο, δίδομεν, δίδοται, δίδουσι, δίδυμης, μος |
 | Consonantal skeleton | `d-d-m` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek | Δίδυμος | speculative | KN L 588. DMic I 173, citing Ruijgh, Études 269 n. 172 | Ruijgh | From δίδυμος 'twin', the name of the man di-du-mo at Mycenae. DMic leaves open whether di-du-me is a name. |
 
 ## Attestations (DAMOS)
 

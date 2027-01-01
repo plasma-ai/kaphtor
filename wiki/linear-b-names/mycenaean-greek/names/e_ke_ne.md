@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_ke_ne
 title: "e-ke-ne"
-desc: "Linear B male personal name at Mycenae (Unhedged Greek: ἔγγενης, Ἐγγενέτωρ). Mycenaean Greek."
+desc: "Linear B male personal name at Mycenae: Engenēs. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-ke-ne"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-ke-ne
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: ἔγγενης, Ἐγγενέτωρ, Εγγειράγων, Εγγειρα) · `𐀁𐀐𐀚`.
+**Engenēs** · Man's name · `𐀁𐀐𐀚`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: ἔγγενης, Ἐγγενέτωρ, Εγγ
 | Gender | Male |
 | Linear B script | `𐀁𐀐𐀚` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | ἔγγενης, Ἐγγενέτωρ, Εγγειράγων, Εγγειρα, Εγγελάς, Εγγελία, Εγγελίς, Εκθαυσινό |
 | Consonantal skeleton | `k-n` |
+| Root or stratum | Greek ἐγγενής 'native' |
+
+## Note
+
+A man on two lists at Mycenae (MY Au 102, Au 653). Killen queries the reading.
 
 ## Attestations (DAMOS)
 
@@ -54,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. e-ke-ne; Vol. I, p. 209 |
 | Killen 2024 | Glossary, p. 951 |
+| Literature | DMic I 209; Killen 2024, 951 |
 
 <!-- END kaphtor:record -->

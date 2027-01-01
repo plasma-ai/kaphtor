@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_ke_ta
 title: "a-ke-ta"
-desc: "Linear B male personal name at Knossos, Pylos (Unhedged Greek: Ἀγήτας, Ἀκέστης). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos, Pylos: Alketās. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-ke-ta"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ke-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἀγήτας, Ἀκέστης, Αγέτας, Αγήτας) · `𐀀𐀐𐀲`.
+**Alketās** · Man's name · `𐀀𐀐𐀲`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,20 @@ Male personal name (Unhedged Greek: Ἀγήτας, Ἀκέστης, Αγέτας
 | Gender | Male |
 | Linear B script | `𐀀𐀐𐀲` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἀγήτας, Ἀκέστης, Αγέτας, Αγήτας, Αγητάς, Ακέστας, Ακέστης, Ακήτας |
 | Consonantal skeleton | `k-t` |
+| Root or stratum | Greek ἀλκή 'strength' |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_collectors\|Knossos collectors]], [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+A man at Knossos (KN B 798) and a shepherd at Pylos (PY Cn 719). DMic prefers Alketās, with 'probably', and Nakassis has all three.
+
+## Rival readings
+
+- Rival: Greek Agētās or Akestās (Killen, both with a query)
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +78,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 925 |
 | Nakassis 2013 | #34, p. 197, certain |
 | Ventris & Chadwick 1956 | p. 415, Appendix II: Index of Personal Names |
+| Literature | DMic I 41; Killen 2024, 925; Nakassis 2013, 197 |
 
 <!-- END kaphtor:record -->

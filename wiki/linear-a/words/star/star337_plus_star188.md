@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "buṭnu"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2027-01-02T15:36:51Z
 ---
 
 # *337+*188
@@ -49,10 +49,11 @@ KH Wc 2056 and 2057, two Khania roundels by one hand: \*188 above a pointed figu
 |---|---|
 | Akkadian | buṭnu 'terebinth' (CAD B 358) |
 | Hebrew | boṭnîm 'pistachio nuts', Gen 43:11 (HALOT 121) |
+| Eblaite | bù-da-ma-tim, buₓ-du-du 'pistachio' (GlOS 1, 131) |
 
 ### Source
 
-di Mino; Uchitel 2016b; Hallager 1995; Schoep 2002; CAD B; HALOT
+di Mino; Uchitel 2016b; Hallager 1995; Schoep 2002; CAD B; HALOT; GlOS 1
 
 ## Attestations
 

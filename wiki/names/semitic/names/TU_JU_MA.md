@@ -8,7 +8,7 @@ form: "TU-JU-MA"
 reading: "Tuʿluma"
 attestations: ["HT117a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # TU-JU-MA
@@ -36,7 +36,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-HT 117a: TU-JU-MA 1 in the roster under MA-KA-RI-TE, 'merchants'. Tuʿluma 'hidden one': Heb. taʿălumâ 'secret, hidden thing' (HALOT 1769), a t-noun of ʿ-l-m 'to be concealed' (HALOT 834), ʿ unwritten, JU writing lu as in ZU-JU-PU₂ and SU-JU-TA; MA writes Amorite-type pausal feminine /-a/ (Streck 2000, 311–315), where KU-RA-MU on the same roster writes -mu. Weak point: TU for ta-. Rival: Hurrian talm- 'great', the Ugarit name Talimmu, ta-li-im-mu, a merchant and a foreigner (Kinlaw 1967, 116; Watson 2016, 347), beside Kukkadal on this tablet, the vowels a–i–u differing. One attestation.
+HT 117a: TU-JU-MA 1 in the roster under MA-KA-RI-TE, 'merchants'. Tuʿluma 'hidden one': Heb. taʿălumâ 'secret, hidden thing' (HALOT 1769), a t-noun of ʿ-l-m 'to be concealed' (HALOT 834), ʿ unwritten, JU writing lu as in ZU-JU-PU₂ and SU-JU-TA; MA writes Amorite-type pausal feminine /-a/ (Streck 2000, 311–315), where KU-RA-MU on the same roster writes -mu. Rival: Hurrian talm- 'great', the Ugarit name Talimmu 'Great, Powerful', tlmủ, ta-li-im-mu, a merchant and a foreigner (Kinlaw 1967, 116; Watson 2016, 347), beside Kukkadal on this tablet, the vowels a–i–u differing. One attestation.
 
 ## As a name
 
@@ -47,8 +47,6 @@ Rival: Hurrian talm- 'great' (Talimmu, a merchant's name at Ugarit).
 | Language | Comparison |
 |---|---|
 | Hebrew | taʿălumâ 'secret, hidden thing' (HALOT 1769); ʿlm 'to be concealed' (HALOT 834) |
-| Ugaritic | rival tlmủ, ta-li-im-mu Talimmu 'Great, Powerful' (Kinlaw 1967, 116; Watson 2016, 347) |
-| Hurrian | rival talm- 'great' (Watson 2016, 347) |
 
 ## Attestations
 

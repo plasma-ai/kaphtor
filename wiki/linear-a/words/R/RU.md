@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "lurmû"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2027-01-02T04:30:32Z
 ---
 
 # RU
@@ -50,7 +50,8 @@ ZA 12, both faces, RU whole each time: a \]PA 64, TI 13, RU 28; b PA 40\[, TI 13
 | Akkadian | lurmû 'pomegranate', with lurimtu, lurindu, lurinnu; counted beside dates and figs, 'thirty fig trees, twenty sweet pomegranate trees' (CAD L 255–256) |
 | Ugaritic | lrmn 'pomegranate' (DULAT 499) |
 | Hebrew | rimmôn 'pomegranate' (HALOT 1241–1242) |
-| Aramaic | Syriac rummānā; Jewish Aramaic rummānā beside rimmônā (HALOT 1241) |
+| Judaic Aramaic | rummānā beside rimmônā (HALOT 1241) |
+| Syriac | rummānā (HALOT 1241) |
 | Arabic | rummān (HALOT 1242) |
 | Linear B | the pomegranate is written in full: ro-a rho(h)ai? 'Granatapfel' (KN Xd 148; Bartoněk 2003, 173), which Killen leaves as 'Context obscure' (2024, 1027) |
 | Cuneiform | (GIŠ.)NU.ÚR.MA stands under nurmû (CAD N/2 345); the heading lurmû has no logogram (CAD L 255) |

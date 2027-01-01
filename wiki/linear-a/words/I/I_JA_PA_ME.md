@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "yabame"
 attestations: ["KH7a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:26Z
 ---
 
 # I-JA-PA-ME
@@ -48,7 +48,7 @@ KH 7a: sections under E-NA-SI 'men', I-JA-PA-ME · TA-TA and SE-\*305 'provision
 | Language | Comparison |
 |---|---|
 | Hebrew | יָבָם (yābām) 'brother-in-law'; יְבָמָה (yᵊbāmāh) 'levirate widow' |
-| Ugaritic | ybm 'brother-in-law' (DULAT 937); ybmt 'widow sister-in-law, nubile widow', Anat's epithet ybmt lỉmm, the rival |
+| Ugaritic | ybm 'brother-in-law' (DULAT 937) |
 | Old Syrian | Tell Rimah ia-ba-mi-ša 'her brother-in-law' (GlOS 2, 341) |
 
 ### Source

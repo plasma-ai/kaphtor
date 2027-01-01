@@ -8,7 +8,7 @@ form: "TI-NU-JA"
 reading: "Ṯinuya"
 attestations: ["HT115b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # TI-NU-JA
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-HT 115b .2 TI-NU-JA · NU-WI · GRA ½, the frame of side a's \*47-NU-RA-JA · I · GRA+BOSm / NU-WI, so a person (GORILA I 191). ṯinu-ya, Ugaritic ṯn 'two, twofold' (DULAT 905) + hypocoristic -ya as in \*306-TU-JA on the same tablet; Ugarit has the personal name ṯny (DULAT 911). TI writes ṯ, as TU does in TU-PI-TA ṯūpiṭa 'judge'. Rival: Dīnuya, √d-y-n 'judge', which needs TI = d, while the judge words here are written DI (DI-NA). One witness.
+HT 115b .2 TI-NU-JA · NU-WI · GRA ½, the frame of side a's \*47-NU-RA-JA · I · GRA+BOSm / NU-WI, so a person (GORILA I 191). ṯinu-ya, Ugaritic ṯn 'two, twofold' (DULAT 905) + hypocoristic -ya as in \*306-TU-JA on the same tablet; Ugarit has the personal name ṯny (DULAT 911). TI writes ṯ, as TU does in TU-PI-TA ṯūpiṭa 'judge'. Rival: Dīnuya, √d-y-n 'judge' (semitic_roots no. S36), which needs TI = d, while the judge words here are written DI (DI-NA). One witness.
 
 ## As a name
 
@@ -47,8 +47,9 @@ HT 115b .2 TI-NU-JA · NU-WI · GRA ½, a person (GORILA I 191). Ṯinuya 'Secon
 | Language | Comparison |
 |---|---|
 | Ugaritic | ṯn 'two' |
-| Ancient North Arabian | Sabaic PN tny, Safaitic tnyt (Harding 1971, 148–49) |
-| Amorite | ŠANIJ-UM, SA-NI-U₂-UM; ŠANIJ-I, SA-NI-I (Gelb 1980 nos. 5495, 5494); Dīnuya, √d-y-n 'judge' (no. S36), rival |
+| Sabaic | tny, a personal name (Harding 1971, 148–49) |
+| Safaitic | tnyt, a personal name (Harding 1971, 148–49) |
+| Amorite | ŠANIJ-UM, SA-NI-U₂-UM; ŠANIJ-I, SA-NI-I (Gelb 1980 nos. 5495, 5494) |
 | Eblaite | s^a-ni, ṯānī 'second (child)', PN (Pagan 1998, row 4337) |
 
 ## Attestations

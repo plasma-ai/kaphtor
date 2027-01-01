@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["DI", "DU-NI-MI", "KA", "KI-KI-RA-JA", "KI-RE-TA₂", "MA-DI", "ME-ZA", "PA", "QA-*310-I", "QE-KA", "RE-DI-SE", "TE-TU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:10:59Z
 ---
 
 # HT85b
@@ -31,6 +31,9 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 9]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 85: 9 HT |
+| Scribe agreed by | Montecchi 2019, 68 |
+| Scribe disputed by | Raison and Pope 1971, in Packard 1974, 66 (hand (viii)) |
 | Scribe in GORILA V | 9 HT |
 | Edition | GORILA 1 |
 | Series | HT |
@@ -89,7 +92,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/M/ME_ZA\|ME-ZA]] | massu | corvée gang, labour gang (personnel term); the word of MA-ZA | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/R/RE_DI_SE\|RE-DI-SE]] | Redis | Egyptian personal name rdj⸗s 'the one she has given'; rival Safaitic RDS | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/W/WA_DU_NI_MI\|WA-DU-NI-MI]] |  | administrative roster label (unread) | SPECULATIVE |  |
-| [[wiki/linear-a/words/M/MA_DI\|MA-DI]] | Maʾdi | place name: the man of Maʾdi, 1 | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/M/MA_DI\|MA-DI]] | Maʾdi | place name: the man of Maʾdi, 1 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/Q/QA_star310_I\|QA-\*310-I]] | qaynī | smith or cultic administrator; occupational title | PROBABLE | PROBABLE (lexicon) |
 
 ### Notes

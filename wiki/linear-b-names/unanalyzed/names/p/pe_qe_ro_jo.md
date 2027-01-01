@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # pe-qe-ro-jo
@@ -49,12 +49,12 @@ Male personal name (Hedged Greek: Πένθιλος, Πεντελή) · `𐀟𐀤
 
 | Field | Value |
 |---|---|
-| Occurrences | 1 (1 DAMOS/PTT3 verified) |
-| Sites | Pylos (1) |
+| Occurrences | 2 (2 DAMOS/PTT3 verified) |
+| Sites | Pylos (2) |
 | Tablet series | Sa |
 | Administrative domains | military equipment |
 | Scribal hands | H26 |
-| Tablets | PY Sa 768.1 |
+| Tablets | PY Sa 768.1, PY Sa 793.1 |
 
 The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, University of Oslo), under CC BY-NC-SA 4.0, for non-commercial use.
 

@@ -1,8 +1,8 @@
 {
   "exclude": {
     "patterns": ["/README.md", "/tools/", "/tests/", "/skills/", "/.github/", "/.claude-plugin/",
-                 "/backups/", "/AGENTS.md", "/CLAUDE.md", "/GEMINI.md", "/CONTRIBUTING.md", "/SECURITY.md", "/LICENSE",
-                 "/LICENSE-CC-BY-4.0", "/NOTICE", "/CITATION.cff", "/pyproject.toml", "/uv.lock",
+                 "/backups/", "/AGENTS.md", "/CLAUDE.md", "/GEMINI.md", "/CONTRIBUTING.md", "/CONTRIBUTORS.md", "/SECURITY.md",
+                 "/LICENSE", "/LICENSE-CC-BY-4.0", "/NOTICE", "/CITATION.cff", "/pyproject.toml", "/uv.lock",
                  "**/__pycache__/",
                  "/data/linear-a/lexicon_morph.*", "/data/linear-a/melitz_sample.json",
                  "/data/linear-a/minoan_rules.*", "/docs/melitz-usage.md"]

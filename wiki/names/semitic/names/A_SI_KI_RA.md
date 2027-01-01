@@ -8,7 +8,7 @@ form: "A-SI-KI-RA"
 reading: "ha-Śikira"
 attestations: ["KH20"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # A-SI-KI-RA
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-KH 20 .1 A-SI-KI-RA · CYP+E ⅓, an entry before cyperus, parallel to \]DU-RE-ZA · CYP+E ½ (GORILA III 51). The article ha- (A, h unwritten, as in A-TU-RI-SI-TI) + SI-KI-RA Śikira 'Hired' (HT 8a), the pair of A-KI-DA-RO beside KI-DA-RO; Hebrew names take the article, haq-Qôṣ (1 Chr 24:10). Rival: haśkira 'he rewarded', an H-stem of the same root, and the Amorite DN ʾAškur (Gelb nos. 947, 950). One witness.
+KH 20 .1 A-SI-KI-RA · CYP+E ⅓, an entry before cyperus, parallel to \]DU-RE-ZA · CYP+E ½ (GORILA III 51). The article ha- (A, h unwritten, as in A-TU-RI-SI-TI) + SI-KI-RA Śikira 'Hired' (HT 8a), the pair of A-KI-DA-RO beside KI-DA-RO; Hebrew names take the article, haq-Qôṣ (1 Chr 24:10). Rival: haśkira 'he rewarded', an H-stem of the same root, and the Amorite DN ʾAškur, AŠ-KU-RA-AN, AŠ-KUR-ᵈIM (Gelb 1980, nos. 947, 950), 'of uncertain origin' (Huffmon 1965, 172). One witness.
 
 ## As a name
 
@@ -48,7 +48,6 @@ KH 20 .1 A-SI-KI-RA · CYP+E ⅓, parallel to \]DU-RE-ZA (GORILA III 51). ha-Śi
 |---|---|
 | Ugaritic | /š-k-r/ I 'to hire' (DULAT 804) |
 | Hebrew | Śākār, PN (1 Chr 11:35); names with the article, haq-Qôṣ (1 Chr 24:10), hal-Lôḥēš (Neh 3:12) |
-| Amorite | ʾAškur, DN, AŠ-KU-RA-AN, AŠ-KUR-ᵈIM (Gelb 1980 nos. 947, 950), 'of uncertain origin' (Huffmon, APNM 172), rival |
 
 ## Attestations
 

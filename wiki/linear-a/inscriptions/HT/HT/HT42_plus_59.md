@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["OLE+KI", "OLE+MI", "OLE+U", "SA-RO", "SI+SE", "TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T23:54:53Z
 ---
 
 # HT42+59
@@ -72,7 +72,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, complete.
 
-> \[…\]-TA · salt-works · offering: genuine oil 8, U-oil\[…\] 7. Royal allocation: genuine oil 8, U-oil 2; 2. KU-\[…\] oil\[…\]. \[break\]. Anointing oil 2. SU-DU \[…\]. \[…\] RE-TU: genuine oil ³⁄₄, U-oil \[quantity lost\].
+> \[…\]-TA · salt-works · offering: genuine oil 8, pressed oil (OLE+U)\[…\] 7. Royal allocation: genuine oil 8, pressed oil 2; 2. KU-\[…\] oil\[…\]. \[break\]. Anointing oil 2. SU-DU \[…\]. \[…\] RE-TU: genuine oil ³⁄₄, pressed oil \[quantity lost\].
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -80,7 +80,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/S/SI_plus_SE\|SI+SE]] | ṣiṣe | the salt-works (recipient of oil); rival Šipšu, the Sun-deity | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/T/TE\|TE]] | terûmā | offering, contribution | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] | šamnu kīnu | genuine oil (standard grade). 8 + 8 + ³⁄₄ units across three sections | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/O/OLE_plus_U\|OLE+U]] | šamnu U | U-grade oil (highest-frequency OLE compound, 22 att.; specific grade TBD). 7 + 2 + \[qty lost\] units | CANDIDATE | CANDIDATE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_U\|OLE+U]] | ʿuṣār | pressed oil (ʿuṣār). 7 + 2 + \[qty lost\] units | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/S/SA_RO\|SA-RO]] | šarr | the king's account (oil) | CANDIDATE | CANDIDATE (lexicon) |
 | KU-\[ |  | start of a broken word. Not readable. |  |  |
 | \]OLE\[ | šamnu | oil, broken on both sides | PROBABLE |  |
@@ -90,9 +90,9 @@ Unicode (Linear A block):
 
 ### Notes
 
-Context: Oil allocation ledger: three oil grades (genuine/kīnu, U-grade, anointing/mišḥā) distributed under headings including the salt-works offering. Joined tablet (HT42 + HT59), Villa Magazine, LM IB.
+Context: Oil allocation ledger: three oil grades (genuine/kīnu, pressed/ʿuṣār, anointing/mišḥā) distributed under headings including the salt-works offering. Joined tablet (HT42 + HT59), Villa Magazine, LM IB.
 
-Joined tablet (HT42 + HT59), 20 signs, 11 unique words. Oil-only allocation ledger—no grain, wine, or figs—suggesting a specialized oil store or ritual oil supply. Three oil grades appear: OLE+KI (genuine/standard), OLE+U (U-grade), OLE+MI (anointing). Structural pattern: heading (\]-TA · SI+SE · TE, the first word broken before TA) → allocations → SA-RO royal-allocation block (coordinate with the salt-works block: same two oil grades) → allocations → KU-\[ \]OLE\[ (a broken word, then oil broken on both sides) → break → OLE+MI section → SU-DU and RE-TU, both unread: SU-DU may run on to a lost line, and a word may be lost before RE-TU.
+Joined tablet (HT42 + HT59), 20 signs, 11 unique words. Oil-only allocation ledger—no grain, wine, or figs—suggesting a specialized oil store or ritual oil supply. Three oil grades appear: OLE+KI (genuine/standard), OLE+U (pressed), OLE+MI (anointing). Structural pattern: heading (\]-TA · SI+SE · TE, the first word broken before TA) → allocations → SA-RO royal-allocation block (coordinate with the salt-works block: same two oil grades) → allocations → KU-\[ \]OLE\[ (a broken word, then oil broken on both sides) → break → OLE+MI section → SU-DU and RE-TU, both unread: SU-DU may run on to a lost line, and a word may be lost before RE-TU.
 
 ## Lexicon words citing this document
 

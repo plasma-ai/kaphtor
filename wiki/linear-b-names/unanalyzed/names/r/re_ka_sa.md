@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-31T18:10:22Z
 ---
 
 # re-ka-sa
@@ -38,7 +38,6 @@ Female personal name (No Greek etymology) · `𐀩𐀏𐀭`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Greek proposal | \*Λευκάσα | rejected | MY Oe 110.1, DAMOS 5586 (Hand 51). Georgiev, Lexique s.v. via DMic II 237 n. 1; Killen 2024, 1025 | Georgiev via DMic II 237 n. 1 | Hand 51 writes dative re-ka-sa , ta-ra-si-ja LANA 14̣\[ above Greek woman's name a-ti-ke-ne-ja (\*Antigeneia) on MY Oe 110. Georgiev (via DMic II 237 n. 1) proposes \*Λευκάσα, which fails Linear B spelling rules because Mycenaean scribes write diphthongal /eu/ explicitly with -u- (as in re-u-ko). |
 | Linear B, Pylos and Knossos | re-ka / re-ka-ta | control | MY Oe 110.1, DAMOS 5586; PY Eb 886.A, Ep 212.1, DAMOS 4521, 4575; KN Bk 806.8, DAMOS 739. DMic II 237; Killen 2024, 1025 | di Mino | Pylian woman's name re-ka (\*Leskhā? in DMic II 237; Killen 2024, 1025) and Knossian man's name re-ka-ta share the initial sequence re-ka-. Extending a base re-ka- with -sa fits Mycenaean feminine naming slots, yet leaves Greek and Aegean origins equally open. |
 | Linear B, Knossos and Thebes | we-ka-sa\[ | control | MY Oe 110.1, DAMOS 5586; KN Ai(3) 1037.1, DAMOS 946; TH Gp 129.1, DAMOS 5377. DMic II 416, Supl. 2020, 389 | di Mino | Knossian slave-woman name we-ka-sa\[ (and Theban we-ka-sa\[) displays the same -ka-sa ending in a feminine onomastic slot while differing in initial consonant. |
 

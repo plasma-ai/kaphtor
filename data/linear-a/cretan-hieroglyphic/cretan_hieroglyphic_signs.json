@@ -10305,8 +10305,8 @@
     {
       "id": "CH_159",
       "ch_number": "*159",
-      "label": "barley / grain stalk logogram (HORD, CHIC *159)",
-      "pictographic_description": "barley / grain stalk logogram (HORD, CHIC *159)",
+      "label": "leafy sprig logogram (CHIC *159)",
+      "pictographic_description": "leafy sprig logogram (CHIC *159), nearest in shape to 025 (te)",
       "douros_pua": "U+F2185",
       "douros_glyph": "󲆅",
       "douros_g_series_variants": [
@@ -10538,13 +10538,13 @@
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
       "source_blocked_fields": [],
-      "notes": "Attested on Knossos #065 b, #066 d and Malia #118 d (paired 1:1 with *162). On #065 b, pre-logogram adjunct 042 *161 Θ (⅛) contrasts with bare *161 300, establishing the unbroken three-script chain CH 042 *161 → Linear A OLE+A (HT 2) → Linear B OLE+A (12×)."
+      "notes": "Attested on Knossos #065 b, #066 d and Malia #118 d (paired 1:1 with *162). PERFUMED OIL, r-q-ḥ, with *162 as a form of it. On #065 b, 042 *161 Θ (⅛) stands beside bare *161 300. An a with oil recurs in Linear A OLE+A, on HT 2 alone, and in Linear B OLE+A, on 12 tablets."
     },
     {
       "id": "CH_162",
       "ch_number": "*162",
       "label": "V-shaped vessel with plant sprig logogram (CHIC *162)",
-      "pictographic_description": "logogram *162",
+      "pictographic_description": "V-shaped vessel with plant sprig, a form of *161 PERFUMED OIL",
       "douros_pua": "U+F2189",
       "douros_glyph": "󲆉",
       "douros_g_series_variants": [
@@ -10647,7 +10647,7 @@
       "llm_visual_comparanda_opinion": [],
       "llm_phaistos_disc_visual_opinion": [],
       "source_blocked_fields": [],
-      "notes": "Broken-edge hapax on Malia medallion #103 b (]*163[) with no surviving numeral. Iconically matches Linear A/B TELA (AB 159) and syllabogram CH 041, though FMV 2021 leaves *163 unmerged and CH 041 = wa is rejected on corpus bigrams."
+      "notes": "Broken-edge hapax on Malia medallion #103 b (]*163[) with no surviving numeral. LINEN CLOTH, Egyptian šsr: a cloth fringed above and below, with a comb-shaped figure inside read as se, as in Linear A TELA+SE. Iconically matches Linear A TELA (AB 54), Linear B TELA (*159) and syllabogram CH 041, though FMV 2021 leaves *163 unmerged and CH 041 = wa is rejected on corpus bigrams."
     },
     {
       "id": "CH_164",

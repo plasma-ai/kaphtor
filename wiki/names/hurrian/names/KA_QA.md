@@ -8,7 +8,7 @@ form: "KA-QA"
 reading: "Kakka"
 attestations: ["PK1"]
 created: 2026-11-16T19:24:13Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # KA-QA
@@ -27,6 +27,7 @@ updated: 2026-12-08T14:15:02Z
 | Reading | Kakka |
 | Meaning | Kakka (Hurrian woman's name) |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/kakk\|kakk-]] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

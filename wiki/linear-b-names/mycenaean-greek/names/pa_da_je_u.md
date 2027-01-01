@@ -1,8 +1,8 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pa_da_je_u
 title: "pa-da-je-u"
-desc: "Linear B personal name at Pylos: pa-de + Greek -eus. Mycenaean Greek, Candidate."
-tags: ["linear-b-names", "mycenaean-greek", "personal-name", "ethnonym"]
+desc: "Linear B uncertain name at Pylos: pa-de + Greek -eus. Mycenaean Greek, Candidate."
+tags: ["linear-b-names", "mycenaean-greek", "uncertain-name"]
 kind: "lb_name"
 form: "pa-da-je-u"
 language_affiliation: "mycenaean_greek"
@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-26T04:17:13Z
-updated: 2026-12-26T04:17:13Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pa-da-je-u
@@ -26,8 +26,7 @@ updated: 2026-12-26T04:17:13Z
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]], [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
-| Gender | Unspecified |
+| Kind | [[wiki/linear-b-names/guide/kinds/uncertain\|Uncertain name]] |
 | Linear B script | `𐀞𐀅𐀋𐀄` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
 | Standing | Candidate |

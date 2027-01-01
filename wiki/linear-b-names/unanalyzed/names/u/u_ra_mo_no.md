@@ -8,10 +8,10 @@ form: "u-ra-mo-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:52Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # u-ra-mo-no
@@ -35,6 +35,13 @@ Male personal name (Hedged Greek: Ύλαμνος) · `𐀄𐀨𐀗𐀜`.
 | Greek candidates | Ύλαμνος |
 | Consonantal skeleton | `r-m-n` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek | Hylamnos | weak | DMic II 389 | Ventris and Chadwick | Given with a question mark. It gives every sign. |
+| Ugaritic | ủrm | weak | Astour 1965, 344. DULAT 99–100 | Astour | A personal name of uncertain etymology, compared with the Alalakh place U-ru-me. Neither has the final n. |
 
 ## Attestations (DAMOS)
 

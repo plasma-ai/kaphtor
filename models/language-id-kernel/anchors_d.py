@@ -15,10 +15,12 @@ Attribution: di Mino
 from __future__ import annotations
 
 import argparse
+import itertools
 import json
 import math
 import random
 import sys
+from functools import lru_cache
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -39,8 +41,10 @@ def glide(word: Word, signs: set) -> Word:
     return tuple(out)
 
 
-# ---- Pre-registered bounded synsets (max 6 core attested Bronze Age / early lexemes per slot per language) ----
-# Every entry is a phoneme-segment tuple for c_render.word, with standard dictionary provenance.
+# ---- Bounded synsets (4 to 7 core attested Bronze Age / early lexemes per slot per language) ----
+# Every entry is a phoneme-segment tuple for c_render.word, with standard dictionary provenance. The signed
+# pre-registration had at most 6; the loans kados and aganni were added to VESSEL_CUP after the signed run, so that
+# each rival has its own form of the Semitic words the vessel anchors match.
 
 SYNSETS: dict[str, dict[str, list[tuple[str, tuple[str, ...], str]]]] = {
     "TOTAL": {
@@ -71,7 +75,7 @@ SYNSETS: dict[str, dict[str, list[tuple[str, tuple[str, ...], str]]]] = {
     },
     "DEFICIT": {
         "semitic": [
-            ("kilu", ("k", "i", "l", "u"), "Aram. klʾ 'withhold', Akk. kalû 'withhold deliveries'"),
+            ("kilu", ("k", "i", "l", "u"), "√k-l-ʾ: Aram. klʾ 'withhold', Akk. kalû 'withhold deliveries', noun kīlu 'captivity'"),
             ("ḫisru", ("ḫ", "i", "s", "r", "u"), "Heb. ḥesrōn, Ug. ḫsr 'lack, deficit'"),
             ("maṭu", ("m", "a", "ṭ", "u"), "Akk. maṭû 'be lacking, deficit'"),
             ("riḫtu", ("r", "i", "ḫ", "t", "u"), "Akk. rīḫtu 'remainder, balance'"),
@@ -99,7 +103,7 @@ SYNSETS: dict[str, dict[str, list[tuple[str, tuple[str, ...], str]]]] = {
         "semitic": [
             ("aganu", ("ʾ", "a", "g", "a", "n", "u"), "Ug. ʾagn, Heb. ʾaggān, Akk. agannu 'bowl'"),
             ("suppu", ("s", "u", "p", "u"), "Ebla zu-bù, Ug. sp, Mari sappu 'bowl'"),
-            ("qabu", ("q", "a", "b", "u"), "Heb. qab, Akk. qû 'measuring cup'"),
+            ("qabu", ("q", "a", "b", "u"), "Heb. qab, Aram. qb 'a measure of capacity'"),
             ("karpatu", ("k", "a", "r", "p", "a", "t", "u"), "Akk. karpatu, Ug. krpn 'pot, cup'"),
             ("kadu", ("k", "a", "d", "u"), "Ug. kd, Heb. kad 'jar'"),
             ("kasu", ("k", "a", "s", "u"), "Ug. ks, Heb. kōs, Akk. kāsu 'cup'"),
@@ -111,6 +115,7 @@ SYNSETS: dict[str, dict[str, list[tuple[str, tuple[str, ...], str]]]] = {
             ("kulix", ("k", "u", "l", "i", "k", "s"), "Gk. κύλιξ 'cup'"),
             ("phiale", ("p", "i", "a", "l", "e"), "Gk. φιάλη 'shallow bowl'"),
             ("amphoreus", ("a", "m", "p", "o", "r", "e", "u", "s"), "Myc. a-pi-po-re-we 'amphora'"),
+            ("kados", ("k", "a", "d", "o", "s"), "Gk. κάδος 'jar for wine', probably from Semitic (Beekes 2010, 614)"),
         ],
         "anatolian": [
             ("huppar", ("ḫ", "u", "p", "a", "r"), "Hitt. ḫuppar- 'bowl, tureen'"),
@@ -119,6 +124,7 @@ SYNSETS: dict[str, dict[str, list[tuple[str, tuple[str, ...], str]]]] = {
             ("palhi", ("p", "a", "l", "ḫ", "i"), "Hitt. palḫi- 'cauldron'"),
             ("kukup", ("k", "u", "k", "u", "p", "i"), "Hitt. kukup- 'jug'"),
             ("zaluwani", ("z", "a", "l", "u", "w", "a", "n", "i"), "Hitt. zaluwani- 'plate/bowl'"),
+            ("aganni", ("a", "g", "a", "n", "i"), "Hitt. aganni- 'bowl', from Akk. agannu (CAD A/1, 142–43)"),
         ],
         "hurrian": [
             ("kazi", ("k", "a", "z", "i"), "Hurr. kazi 'cup'"),
@@ -127,6 +133,7 @@ SYNSETS: dict[str, dict[str, list[tuple[str, tuple[str, ...], str]]]] = {
             ("turi", ("t", "u", "r", "i"), "Hurr. vessel"),
             ("šahri", ("š", "a", "ḫ", "r", "i"), "Hurr. šaḫri 'vessel'"),
             ("amumi", ("a", "m", "u", "m", "i"), "Hurr. vessel"),
+            ("aganni", ("a", "g", "a", "n", "i"), "Hurr. aganni 'bowl' (Laroche 1980, 37; cf. Akk. agannu)"),
         ],
     },
     "GRAIN": {
@@ -247,6 +254,31 @@ def cv_distance(x: Word, y: Word) -> float:
     return dp[m][n] / max(m, n)
 
 
+@lru_cache(maxsize=None)
+def _alphabet() -> tuple[tuple[str, str], ...]:
+    """The distinct agreed Linear B values, in order. Two values have a second sign, which is not counted again."""
+    return tuple(sorted({k for k in a.load_signs().values() if isinstance(k, tuple)}))
+
+
+@lru_cache(maxsize=None)
+def log_total(forms: tuple[Word, ...], n: int, beta: float) -> float:
+    """Log of the sum of exp(-beta * d) over every word of n signs, d being the distance to the nearest of the forms.
+
+    Divided by this sum, exp(-beta * d) is a probability over the words of n signs, so scores of different entries and
+    languages compare as likelihoods. Exact: signs at the same distance from every sign of the forms are counted together.
+    """
+    targets = sorted({y for form in forms for y in form})
+    groups: dict[tuple[float, ...], list] = {}
+    for x in _alphabet():
+        groups.setdefault(tuple(cv_distance((x,), (y,)) for y in targets), []).append(x)
+    total = 0.0
+    for combo in itertools.product(groups.values(), repeat=n):
+        word = tuple(group[0] for group in combo)
+        count = math.prod(len(group) for group in combo)
+        total += count * math.exp(-beta * min(cv_distance(word, form) for form in forms))
+    return math.log(total)
+
+
 def spell_synsets(tables: r.Tables, signs: set) -> dict[str, dict[str, list[tuple[str, list[Word]]]]]:
     """Forward-spell every bounded synset entry under both omission and plene + glide rule."""
     spelled: dict[str, dict[str, list[tuple[str, list[Word]]]]] = {}
@@ -275,21 +307,24 @@ def score_anchors(
     lang: str,
     beta: float = 6.0,
 ) -> tuple[float, list[dict]]:
-    """Bayesian marginal log-likelihood over bounded synsets (log-mean-exp penalizes extra synonyms)."""
+    """Marginal log-likelihood over bounded synsets (log-mean-exp penalizes extra synonyms).
+
+    Each entry's likelihood is exp(-beta * d) over its sum on all words of the anchor's length (`log_total`).
+    """
     total_ll = 0.0
     details = []
     for w, concept in anchor_words:
         entries = spelled[concept][lang]
-        dists = []
+        logs = []
         best_label, best_d = "", 1.0
         for label, forms in entries:
             d = min(cv_distance(w, f) for f in forms)
-            dists.append(d)
+            logs.append(-beta * d - log_total(tuple(forms), len(w), beta))
             if d < best_d:
                 best_d, best_label = d, label
         # Log-mean-exp marginal likelihood
-        max_neg = max(-beta * d for d in dists)
-        lme = max_neg + math.log(sum(math.exp(-beta * d - max_neg) for d in dists) / len(dists))
+        top = max(logs)
+        lme = top + math.log(sum(math.exp(v - top) for v in logs) / len(logs))
         total_ll += lme
         details.append({"concept": concept, "best_match": best_label, "best_dist": round(best_d, 3), "ll": round(lme, 3)})
     return total_ll, details

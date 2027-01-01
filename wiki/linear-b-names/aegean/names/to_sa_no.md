@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # to-sa-no
@@ -37,11 +37,11 @@ updated: 2026-12-17T21:48:24Z
 
 ## Note
 
-Classified as Pre-Hellenic by Lejeune (Mém. II:109 via DMic II:370; Nakassis 2013).
+Classified as Pre-Hellenic by Lejeune (Mém. II:109 via DMic II:368; Nakassis 2013).
 
 ## Rival readings
 
-- Rival: Greek \*Θόρσαινος / \*Τύρσαινος (DMic II:370 n. 1)
+- Rival: Greek \*Θόρσαινος / \*Τύρσαινος (DMic II:368 n. 1)
 
 ## Compared forms
 
@@ -49,6 +49,7 @@ Classified as Pre-Hellenic by Lejeune (Mém. II:109 via DMic II:370; Nakassis 20
 |---|---|---|---|---|---|
 | Mycenaean Greek context | to-sa-no-jo | candidate | PY Fn 79.4, DAMOS 4610; PY Jn 431.25, DAMOS 4686. DMic II 368. Nakassis 2013, 139, 391 no. 859. Killen 2024, glossary s.v. to-sa-no | DMic II 368; Nakassis 2013, 391 no. 859 | PY Jn 431.25 records to-sa-no-jo VIR 5 at a-pe-ke-e, confirming an o-stem genitive alongside dative to-sa-no on PY Fn 79.4. Lindgren (People I, 121) separates the two bearers, while Nakassis (2013, 139, 391 no. 859) rates their prosopographical identity as tenuous. |
 | Greek | \*Θόρσαινος / Τυσᾶνός / \*Τύρσαινος | control | PY Fn 79.4, DAMOS 4610. DMic II 368 n. 1. Georgiev, Suppl. I s.v.; Landau, Namen 140, 182; Lejeune, Mém. II 109. Killen 2024, glossary s.v. to-sa-no | Georgiev; Landau; Lejeune via DMic II 368 n. 1 | Georgiev offers Τυσᾶνός or \*Τύρσαινος, and Landau isolates a suffix -ανος. Lejeune (Mém. II, 109) tests \*Θορσ-αινος yet prefers a Pre-Hellenic personal name; neither Killen nor Nakassis adopts a Greek etymology. |
+| Hurrian, Mari | Tuza-na, tu-za-na | weak | Monti 2017, 309 | di Mino | Rival: the name of two women. The consonants agree, s for z. The Pylian to-sa-no is a man. |
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -82,6 +83,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1042 |
 | Nakassis 2013 | #859, p. 391, certain |
 | linearb.xyz | Chadwick & Ventris 1973 |
-| Literature | DMic II:370; Nakassis 2013; Killen 2024 |
+| Literature | DMic II:368; Nakassis 2013; Killen 2024 |
 
 <!-- END kaphtor:record -->

@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "tamir"
 attestations: ["PE2", "HT126a", "ZA10b", "HT120"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # TAMIR
@@ -41,7 +41,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-\*49 (AB049), PALM/TREE by its pictorial form, four tokens at three sites: TO-\*49-RE (PE 2), DA-U-\*49 (HT 120), U-\*49 whole (ZA 10b, HT 126a). tamir, PS \*tamr- 'date palm': Heb. tāmār (HALOT 1756), with Ug. syllabic \[ta\]-ma-ru (HALOT 1756), Arb. tamr 'dates, the fruit of the palm-tree' (Lane 317). TO-\*49-RE gives t-m-r with \*49 in its proposed value mi, and DA-U-\*49 reads Dawmi. Weak point: \*49 = mi is a proposed value; Linear B writes \*49 beside ordinary MI in tu-\*49-mi. See TO-MI-RE.
+\*49 (AB049), PALM/TREE by its pictorial form, four tokens at three sites: TO-\*49-RE (PE 2), DA-U-\*49 (HT 120), U-\*49 whole (ZA 10b, HT 126a). tamir, PS \*tamr- 'date palm': Heb. tāmār (HALOT 1756), with Ug. syllabic \[ta\]-ma-ru (HALOT 1756), Arb. tamr 'dates, the fruit of the palm-tree' (Lane 317). TO-\*49-RE gives t-m-r with \*49 in its proposed value mi, and DA-U-\*49 reads Dawmi. Linear B ta-\*49-ro, a man at Knossos, gives Tamir at the same value. Linear B has \*49 beside ordinary MI in tu-\*49-mi, as would suit a rounded mʷi. See TO-MI-RE.
 
 ### Cognates
 
@@ -62,7 +62,7 @@ di Mino; HALOT; Lane
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/PE/PE/PE2\|PE2]] | Petras | Tablet | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HT/HT126a\|HT126a]] | Haghia Triada | Tablet | complete; form not in transliteration |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | incomplete; form not in transliteration |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | complete; form not in transliteration |
 | [[wiki/linear-a/inscriptions/HT/HT/HT120\|HT120]] | Haghia Triada | Tablet | complete; form not in transliteration |
 
 <!-- END kaphtor:record -->

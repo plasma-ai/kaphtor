@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_ru_to_ro
 title: "e-ru-to-ro"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Ἐρυθρος, ἐρεύθω). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Eruthros. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-ru-to-ro"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-ru-to-ro
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἐρυθρος, ἐρεύθω, ἐρυθρός, Ἐκώθους) · `𐀁𐀬𐀵𐀫`.
+**Eruthros (Ἔρυθρος)** · Man's name, 'the red' · `𐀁𐀬𐀵𐀫`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Ἐρυθρος, ἐρεύθω, ἐρυθρ�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἐρυθρος, ἐρεύθω, ἐρυθρός, Ἐκώθους, Ἐρυθρός |
 | Consonantal skeleton | `r-t-r` |
+| Root or stratum | Greek ἐρυθρός 'red' |
+
+## Note
+
+A man and a shepherd at Knossos (KN As 1517, Dk 1074).
 
 ## Attestations (DAMOS)
 
@@ -56,5 +61,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. e-ru-to-ro; p. 114; modification |
 | Killen 2024 | Glossary, p. 958 |
 | Ventris & Chadwick 1956 | p. 418, Appendix II: Index of Personal Names |
+| Literature | DMic I 251; Killen 2024, 958; Ventris and Chadwick 1956, 418 |
 
 <!-- END kaphtor:record -->

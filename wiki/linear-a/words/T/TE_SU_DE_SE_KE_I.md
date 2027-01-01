@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "tesʾad šeqī"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:36:48Z
 ---
 
 # TE-SU-DE-SE-KE-I
@@ -50,10 +50,11 @@ KN Zf 31, a silver pin from a Mavro Spelio tomb, last word of the first line, be
 | Ugaritic | /s-ʔ-d/ 'to support, comfort', tsảd; /š-q-y/ G 'to offer drink', qḥn w tšqyn yn, KTU 1.19 IV 53 (DULAT 740, 827) |
 | Hebrew | sʿd 'to sustain', of serving guests bread: wə-saʿădû libbəkem, Gen 18:5; səʿād libbəkā pat-leḥem, Judg 19:5 |
 | Amorite | sʿd 'support, protect' (Huffmon APNM 245) |
+| Eblaite | si-gi šiqī 'give to drink!', PN (Pagan 1998, row 4204; GlOS 2, 245) |
 
 ### Source
 
-di Mino; DULAT; Huehnergard 2012; KTU 1.17
+di Mino; DULAT; Huehnergard 2012; KTU 1.17; Pagan 1998; GlOS 2
 
 ## Attestations
 

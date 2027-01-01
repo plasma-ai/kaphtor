@@ -11,7 +11,7 @@ period: "LMI"
 translation: "incomplete"
 words: ["*131B", "A-DA-RO", "A-DU-NI-TA-NA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:10:58Z
 ---
 
 # ARKH5
@@ -69,7 +69,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/A/A_DU_NI_TA_NA\|A-DU-NI-TA-NA]] | ʾAddu-nittāna | personal name ('given by Addu') | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/A/A_DA_RO\|A-DA-RO]] | ʾAddar | personal name ('Mighty'; Hebrew ʾAddār, 1 Chr 8:3) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/G/GRA\|GRA]] | \[ideogram\] | grain |  | PROBABLE (lexicon) |
-| [[wiki/linear-a/words/star/star131B\|\*131B]] | TIRŌŠU | must | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/star/star131B\|\*131B]] | TIRŌŠU | must | CANDIDATE | CANDIDATE (lexicon) |
 
 ### Notes
 

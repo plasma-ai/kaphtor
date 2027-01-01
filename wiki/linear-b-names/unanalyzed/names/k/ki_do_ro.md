@@ -8,10 +8,10 @@ form: "ki-do-ro"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ki-do-ro
@@ -34,6 +34,13 @@ Male personal name (Footnote only) · `𐀑𐀈𐀫`.
 | Greek certainty | Footnote only |
 | Greek candidates | Σκίδαρος, Χίδαρον |
 | Consonantal skeleton | `k-d-r` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Ebla texts, language open | ḫi-du-ru₁₂ | speculative | ARET 4 12 v. V 15, EbDA; Pagan 1998 | di Mino | A personal name. Every sign fits, with k for ḫ and Greek -os. The Knossos tablet gives no context. |
+| Linear A | KI-DA-RO | weak | Linear A lexicon, Qidaru | di Mino | A man's name, Qidaru, "dark". It has a for o. |
 
 ## Attestations (DAMOS)
 

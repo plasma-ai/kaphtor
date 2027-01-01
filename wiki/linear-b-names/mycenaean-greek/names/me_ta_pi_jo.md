@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/me_ta_pi_jo
 title: "me-ta-pi-jo"
-desc: "Linear B ethnonym at Pylos (Unhedged Greek: τὸς, Μεταπίος). Mycenaean Greek."
+desc: "Linear B ethnonym at Pylos: Metapioi, men of me-ta-pa. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "ethnonym"]
 kind: "lb_name"
 form: "me-ta-pi-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # me-ta-pi-jo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Ethnonym (Unhedged Greek: τὸς, Μεταπίος, Μέτα, Μετάσιος) · `𐀕𐀲𐀠𐀍`.
+**Metapioi, men of me-ta-pa** · Men of Metapa · `𐀕𐀲𐀠𐀍`
 
 | Field | Value |
 |---|---|
@@ -33,7 +33,12 @@ Ethnonym (Unhedged Greek: τὸς, Μεταπίος, Μέτα, Μετάσιος)
 | Greek certainty | Unhedged Greek |
 | Greek candidates | τὸς, Μεταπίος, Μέτα, Μετάσιος, τασίος, τός |
 | Consonantal skeleton | `m-t-p-y` |
+| Root or stratum | Place name Μέταπα + Greek ethnic suffix -ios |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+A group of men on a coast-guard tablet (PY An 654). An inscription of Elis has the same people, τὸς Μεταπίος.
 
 ## Attestations (DAMOS)
 
@@ -54,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. me-ta-pi-jo; Vol. I, p. 444 |
 | Killen 2024 | Glossary, p. 989 |
+| Literature | DMic I 444; Killen 2024, 989 |
 
 <!-- END kaphtor:record -->

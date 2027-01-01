@@ -1,7 +1,7 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA_NA
 title: "DU-NA*-NA* (056-070-070)"
-desc: "Cretan Hieroglyphic word DU-NA*-NA* [056-070-070], Tier 1 SPECULATIVE: vats (plural of du-na*, with the bar's count of 12)."
+desc: "Cretan Hieroglyphic word DU-NA*-NA* [056-070-070], Tier 1 SPECULATIVE: estates (plural of du-na*, with the bar's count of 12)."
 tags: ["aegean", "cretan-hieroglyphic", "lexicon", "speculative"]
 kind: "cretan_hieroglyphic_word"
 form: "DU-NA*-NA*"
@@ -12,7 +12,7 @@ reading: "dunnān- / *du-na-na"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-05T20:16:48Z
-updated: 2026-12-09T20:12:21Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # DU-NA*-NA* (056-070-070)
@@ -31,9 +31,9 @@ updated: 2026-12-09T20:12:21Z
 | CH sequence | `056-070-070` ([[wiki/aegean/cretan-hieroglyphic/signs/CH_056\|CH_056]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]] - [[wiki/aegean/cretan-hieroglyphic/signs/CH_070\|CH_070]]) |
 | Sign-value basis | 056=du CANDIDATE; 070=na SPECULATIVE |
 | Proposed reading | dunnān- / \*du-na-na |
-| Meaning | vats (plural of du-na\*, with the bar's count of 12) |
+| Meaning | estates (plural of du-na\*, with the bar's count of 12) |
 | Root | d-n-n |
-| Proto-Semitic | \*dann- (ID 292) |
+| Proto-Semitic | \*dVn- (ID 1227) |
 | Tier / Confidence | Tier 1 (SPECULATIVE, score 0.3) |
 | Semantic field | administrative |
 | Language layer / family | Semitic / Semitic |
@@ -42,8 +42,7 @@ updated: 2026-12-09T20:12:21Z
 
 | Language | Citation |
 |---|---|
-| Ugaritic | dn (II) 'vessel, vat', plural with suffix dnhm (DULAT 273; KTU 2.38:18) |
-| Akkadian | dannu 'vat' (CAD D 98) |
+| Akkadian | dunnu 'fort, fortified house, area', plural dunnāti (CAD D 184–185) |
 
 ## Attestations
 
@@ -53,6 +52,6 @@ updated: 2026-12-09T20:12:21Z
 
 ## Notes
 
-Alone on face e of the Knossos bar CHIC_061 with 12 (CHIC 1996, 115); faces a–d, broken at the left, keep eight entries of 1, a-du-re 'noble' among them. du-na\* on the Malia bar CHIC_118 is the singular.
+Alone with 12 on face e of the Knossos bar CHIC_061, its intact end (CHIC 1996, 114–115). Faces a–d, broken at the left, keep two entries of 1 each, a-du-re 'noble' and na\*-sa-i\* 'chief' among them; one more lost on each face would make 12 the total. A Middle Assyrian list has estates by their holders, du-nu-ša- and a name (Billa 47). du-na\* on the Malia bar CHIC_118 is the singular.
 
 <!-- END kaphtor:record -->

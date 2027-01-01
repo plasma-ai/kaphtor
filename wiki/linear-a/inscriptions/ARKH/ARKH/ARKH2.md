@@ -11,7 +11,7 @@ period: "LMI"
 translation: "incomplete"
 words: ["*21F-*118", "*131B", "A-SI-DA-TO-I", "A-SU-PU-WA", "KU-RA", "SE-DE", "SI-DA-TE", "ZU-*301"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:10:58Z
 ---
 
 # ARKH2
@@ -31,6 +31,7 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMI |
 | Scribe | [[wiki/linear-a/by_scribe\|ARKH Scribe 1]] |
+| Scribe source | GORILA V, 83 |
 | Edition | GORILA 3 |
 | Series | ARKH |
 | SigLA | [ARKH 2](https://sigla.phis.me/document/ARKH%202/) |
@@ -70,7 +71,7 @@ Unicode (Linear A block):
 |---|---|---|---|---|
 | [[wiki/linear-a/words/S/SI_DA_TE\|SI-DA-TE]] | ṣēdat | provisions (heading) | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/K/KU_RA\|KU-RA]] | kulla | in all (total), the -a form of KU-RO kull; rival a recipient | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/star/star131B\|\*131B]] | tirōšu | must, new wine (logogram), 5 | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/star/star131B\|\*131B]] | tirōšu | must, new wine (logogram), 5 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/A/A_SI_DA_TO_I\|A-SI-DA-TO-I]] | ʾAšdōdī | the Ashdodite (gentilic), 12 | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/Z/ZU_star301_SE_DE_star21F_star118\|ZU-\*301-SE-DE-\*21F-\*118]] | ṯannān ṣēd ḥiṭṭa | the chariot soldiers: provision of wheat, 6; rival a name ZU-\*301-SE-DE + wheat 6 | SPECULATIVE |  |
 | [[wiki/linear-a/words/A/A_SU_PU_WA\|A-SU-PU-WA]] | ʾasuppūa | store(house), 4; rival a personal designation in -uwa | SPECULATIVE | SPECULATIVE (lexicon) |

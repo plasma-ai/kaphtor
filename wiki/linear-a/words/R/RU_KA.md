@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "ruqāq"
 attestations: ["TY2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:32Z
 ---
 
 # RU-KA
@@ -50,7 +50,8 @@ TY 2 .5 \*309C-\[?\]-RU-KA 30, one of eight qualifiers joined to \*309. RU-KA wr
 | Arabic | ruqāq (الرُقاق) 'thin bread'; ruqāqa 'a single thin, round cake of bread' (Lane 1131) |
 | Hebrew | rāqîq (רָקִיק) 'wafer', beside kikkar leḥem 'round of bread' (Exod 29:23) |
 | Akkadian | raqqatu D '(a type of bread)', Emar (CAD R 171) |
-| Old Syrian | Emar NINDA ru-qa-nu ruqqānu, Ebla ra-ga-gu raqaq 'thin cake, waffle' (GlOS 2, 166) |
+| Emar | NINDA ru-qa-nu ruqqānu 'thin cake, waffle' (GlOS 2, 166) |
+| Eblaite | ra-ga-gu raqaq 'thin cake, waffle' (GlOS 2, 166) |
 
 ### Source
 

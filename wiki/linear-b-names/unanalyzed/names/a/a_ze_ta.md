@@ -8,10 +8,10 @@ form: "a-ze-ta"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # a-ze-ta
@@ -34,6 +34,12 @@ Male personal name (Footnote only) · `𐀀𐀽𐀲`.
 | Greek certainty | Footnote only |
 | Greek candidates | ἀσκητάς, Ἀξέσιον |
 | Consonantal skeleton | `z-t` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Amorite | ʿAzzatum | weak | Gelb 1980 (AS 21), no. 583 | di Mino | From ʿ-z-z 'be strong'. Linear B would have \*a-za-ta. |
 
 ## Attestations (DAMOS)
 

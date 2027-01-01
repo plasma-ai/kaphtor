@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Śīmat"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:33Z
 ---
 
 # SI-MI-TA
@@ -50,7 +50,6 @@ HT 96a .2 SI-MI-TA GRA 5, the first recipient under I-TI-TI-KU-NI · A-PA-RA-NE 
 | Amorite | ŚIJM-AT-UM, ŠI-MA-TUM, fem.; ŚIJM-AT+DAGAN, ŠI-MA-AT-D-DA-GAN, fem. (Gelb 1980 nos. 5893, 5888) |
 | Eblaite | si-mi-dum, śīm(a)t 'destiny' (GlOS 2, 282) |
 | Mari | Šīmatum, ši-ma-tim, daughter of Zimri-Lim (FM IV, 283; FM V, 285) |
-| Hebrew | Šimʿat, PN (2 Kgs 12:22), rival |
 
 ### Source
 

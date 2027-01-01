@@ -8,7 +8,7 @@ form: "MI-TA"
 reading: "mitta"
 attestations: ["HT128a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:37:29Z
 ---
 
 # MI-TA
@@ -27,6 +27,7 @@ updated: 2026-11-11T23:39:03Z
 | Reading | mitta |
 | Meaning | personal name (Mitanni Indo-Aryan type) |
 | Language layer | [[wiki/names/indo-european/_index\|Indo-European]] |
+| Root | [[wiki/names/indo-european/roots/mitra-friend\|mitra- 'friend']] |
 | Reading's standing | CANDIDATE |
 | Standing as a personal name | CANDIDATE |
 | Standing of the layer | CANDIDATE (lexicon_reading) |
@@ -45,7 +46,6 @@ Compare Nuzi Mittar-atti, element mittar- (Gelb, Purves, and MacRae 1943, s.v. M
 | Language | Comparison |
 |---|---|
 | Nuzi | Mittar-atti (Mi-it-ta-ra-at-ti), name element mittar- (Gelb, Purves, and MacRae 1943, s.v. MITTAR-ATTI) |
-| Amarna | Ša-mitta, filed with Indo-Aryan su- (Gelb, Purves, and MacRae 1943, element list, s.v. šu) |
 
 ## Attestations
 

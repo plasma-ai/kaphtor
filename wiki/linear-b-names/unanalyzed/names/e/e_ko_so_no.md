@@ -8,10 +8,10 @@ form: "e-ko-so-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # e-ko-so-no
@@ -33,6 +33,12 @@ Place name (Hedged Greek: Εξώνος) · `𐀁𐀒𐀰𐀜`.
 | Greek certainty | Hedged Greek |
 | Greek candidates | Εξώνος |
 | Consonantal skeleton | `k-s-n` |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | e-ko-so | weak | PY Na 507. DMic I 214. Killen 2024 | di Mino | Cretan place with the same first three signs. The flax place on PY Na 507 is in the Pylos kingdom, and -no is unexplained. |
 
 ## Attestations (DAMOS)
 

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Djed-ka-Re meti"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:13Z
 ---
 
 # DI-DI-KO-RA-ME-TA₂
@@ -33,7 +33,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Reading | Djed-ka-Re meti |
 | Meaning | personal name, 'The ka of Re endures, the reliable one' (Egyptian) |
-| Root | ḏd-kꜣ-rꜥ + mtj |
+| Root | ḏdj 'to endure' + kꜣ 'ka' + rꜥ 'Ra' + mtj 'reliable' (Egyptian) |
 | Language layer | Middle Egyptian |
 | Tags | compound, hapax, personal_name |
 | Semantic field | personal_name |

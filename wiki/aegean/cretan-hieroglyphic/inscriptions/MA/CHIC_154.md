@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_154
 title: "CHIC_154—Pastille #154"
-desc: "Cretan Hieroglyphic inscription CHIC_154 (Pastille (I)), Malia (Palace), MM II."
+desc: "Cretan Hieroglyphic inscription CHIC_154 (Pastille (I)), Malia (Palace), MM III."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_154"
 site: "Malia (Palace)"
-period: "MM II"
+period: "MM III"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_154—Pastille #154
@@ -32,7 +32,7 @@ updated: 2026-12-07T22:45:49Z
 | Material | clay |
 | Site | Malia (Palace) |
 | Site code | MA/P |
-| Date | MM II |
+| Date | MM III |
 | Museum | HM 1403 |
 | CMS reference | CMS II, 6, • |
 | Edition / page ref | ÉM, H. 4. |

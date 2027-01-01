@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_232
 title: "CHIC_232—Three-sided prism #232"
-desc: "Cretan Hieroglyphic inscription CHIC_232 (Prisme à 3 faces (S)), Malia (Quartier Mu), date unspecified."
+desc: "Cretan Hieroglyphic inscription CHIC_232 (Prisme à 3 faces (S)), Malia (Quartier Mu), MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "ma"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_232"
 site: "Malia (Quartier Mu)"
-period: null
+period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_232—Three-sided prism #232
@@ -32,6 +32,7 @@ updated: 2026-12-07T22:45:49Z
 | Material | Stéatite gris vert |
 | Site | Malia (Quartier Mu) |
 | Site code | MA/M |
+| Date | MM II |
 | Museum | HM 1773 |
 | CMS reference | CMS II, 2, 103 |
 | Edition / page ref | CMS II, 2, 103. |

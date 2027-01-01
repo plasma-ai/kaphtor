@@ -8,10 +8,10 @@ form: "i-ma-di-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "hedged"
-substantive: false
+substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:43Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # i-ma-di-jo
@@ -35,6 +35,12 @@ Male personal name (Hedged Greek: δίος, Ἐρμαδίος, Ἐρμαδίων
 | Greek candidates | δίος, Ἐρμαδίος, Ἐρμαδίων, Ἰμονά, Ἰμόν, Ἰμώδιος |
 | Consonantal skeleton | `m-d-y` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]], [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Amorite, Alalakh | iš-ma-a-da, iš-ma-a-du | weak | Buck 2018, 340. Gelb 1980, no. 3808 | di Mino | Yišmaʿ-Hadda, 'Haddu shall hear'. The š, ʿ and h must all go unwritten, and Greek -ios takes the place of -a. |
 
 ## Pylos prosopography (Nakassis 2013)
 

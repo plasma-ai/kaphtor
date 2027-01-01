@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a2-ki-ra
@@ -38,8 +38,6 @@ Place name (No Greek etymology) · `𐁀𐀑𐀨`.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek context | a₂-ka-a₂-ki-ri-jo / a₂-ka-a₂-ki-ri-ja-jo | control | PY Na 856.b, DAMOS 4854; PY An 661.12, DAMOS 4356; PY Cn 3.7, DAMOS 4372. DMic I 127–128. Killen 2024, 938. Lejeune, Mém. I 140 n. 37; Ruijgh, Études 174 | Lejeune and Aura Jorro via DMic I 127–128 | Hand 1 records a₂-ki-ra , we-da-ne-wo SA 10 on PY Na 856.b (with ke in .a). Aura Jorro (DMic I 128) cross-references the compound Pylian regional toponym and ethnic a₂-ka-a₂-ki-ri-jo / a₂-ka-a₂-ki-ri-ja-jo, whose second member -a₂-ki-ri- shares aspirated initial a₂- (/ha-/) and the consonant-vowel sequence ha-k(i)-r-. |
-| Greek proposal | Αἴγιλα | rejected | PY Na 856.b, DAMOS 4854. DMic I 128 n. 2, citing Palmer, Minos 4 (1956), 141; Doria, VII C. I. Onom. 434; Stella, Civiltà 181–182 n. 47 | Palmer, Doria, and Stella, rejected by DMic I 128 | Palmer, Doria, and Stella equate a₂-ki-ra with Laconian Αἴγιλα. Aura Jorro (DMic I 128) rejects this equation because initial a₂- marks aspirated /ha-/ rather than the diphthong /ai-/, which Pylian scribes spell a₃-. |
-| Greek proposal | \*Ἀργίλλα (cf. Ἄργιλος, Ἀργιλία) | rejected | PY Na 856.b, DAMOS 4854. DMic I 128 n. 3, citing Milani, Aevum 32 (1958), 127 | Milani, rejected by DMic I 128 | Milani connects a₂-ki-ra with \*Ἀργίλλα (comparing Ἄργιλος, Ἀργιλία, and Latin Argiletum). Aura Jorro (DMic I 128) rejects this proposal: Greek ἄργιλος has no initial aspiration to justify a₂- (/ha-/), and the cluster -rg- does not match standard Linear B spelling. |
 
 ## Attestations (DAMOS)
 

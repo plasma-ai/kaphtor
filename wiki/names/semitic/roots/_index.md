@@ -3,7 +3,7 @@ name: wiki/names/semitic/roots
 title: "Semitic roots"
 desc: "The roots under the Semitic names, each with the names it carries."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-30T18:37:37Z
+updated: 2027-01-02T15:37:01Z
 ---
 
 # Semitic roots
@@ -46,6 +46,8 @@ updated: 2026-12-30T18:37:37Z
 
 [[wiki/names/semitic/roots/alef-w-r|alef-w-r]]: 1 name: AU-RE-TE.
 
+[[wiki/names/semitic/roots/alef-w-sh|alef-w-sh]]: 1 name: WI-SA.
+
 [[wiki/names/semitic/roots/alef-y|alef-y]]: 1 name: A-JA-KU.
 
 [[wiki/names/semitic/roots/alefakkata|alefakkata]]: 1 name: A-KA-TA.
@@ -69,8 +71,6 @@ updated: 2026-12-30T18:37:37Z
 [[wiki/names/semitic/roots/ayin-l-m|ayin-l-m]]: 1 name: TU-JU-MA.
 
 [[wiki/names/semitic/roots/ayin-m-m|ayin-m-m]]: 5 names: A-MA-JA, A-MA-WA-SI, A-MI-DA-U, A-MI-JA-RU, *306+MI.
-
-[[wiki/names/semitic/roots/ayin-n-k|ayin-n-k]]: 1 name: TA-NI-KA.
 
 [[wiki/names/semitic/roots/ayin-n-t|ayin-n-t]]: 3 names: DA-RU-NE-TE, I-NA-TA-I-ZU-DI-SI-KA, KA-KU-NE-TE.
 
@@ -114,19 +114,17 @@ updated: 2026-12-30T18:37:37Z
 
 [[wiki/names/semitic/roots/d-q-q|d-q-q]]: 5 names: A-DI-KI-TE-TE, DA-KI-TI, JA-DI-KI-TE-TE, JA-DI-KI-TU, RA-O-DI-KI.
 
-[[wiki/names/semitic/roots/d-r-d-ayin|d-r-d-ayin]]: 1 name: DA-RI-DA.
-
 [[wiki/names/semitic/roots/d-r-r|d-r-r]]: 1 name: MI-RU-TA-RA-RE.
 
 [[wiki/names/semitic/roots/d-sh-p|d-sh-p]]: 1 name: TU-SU-PU₂.
 
 [[wiki/names/semitic/roots/d-th-r|d-th-r]]: 3 names: DA-SE-RA-TE, DA-TA-RA, DA-TA-RE.
 
-[[wiki/names/semitic/roots/d-w-d|d-w-d]]: 6 names: DA-DU-MI-NE, DE-DI, DI-DI-ZA-KE, DU-DA-MA, I-DA-DA, RU-JA-TA-DI.
+[[wiki/names/semitic/roots/d-w-d|d-w-d]]: 7 names: DA-DU-MI-NE, DE-DI, DI-DI-ZA-KE, DU-DA-MA, I-DA-DA, RU-JA-TA-DI and 1 more.
 
 [[wiki/names/semitic/roots/d-w-m|d-w-m]]: 2 names: DA-U-*49, DU-ME-DI.
 
-[[wiki/names/semitic/roots/d-w-r|d-w-r]]: 3 names: DA-RU-NE-TE, DA-RU-*329, JA-DU-RA-TI.
+[[wiki/names/semitic/roots/d-w-r|d-w-r]]: 4 names: DA-RI-DA, DA-RU-NE-TE, DA-RU-*329, JA-DU-RA-TI.
 
 [[wiki/names/semitic/roots/d-y-n|d-y-n]]: 5 names: DA-NA-TU, DI-NA-RO, DI-NA-U, DI-RE-DI-NA, O-RA₂-DI-NE.
 
@@ -137,6 +135,8 @@ updated: 2026-12-30T18:37:37Z
 [[wiki/names/semitic/roots/dn-sin|dn-sin]]: 1 name: O-KA-MI-ZA-SI-I-NA.
 
 [[wiki/names/semitic/roots/g-d|g-d]]: 1 name: KU-DA.
+
+[[wiki/names/semitic/roots/g-d-y|g-d-y]]: 1 name: SE-KU-TU.
 
 [[wiki/names/semitic/roots/ganuti|ganuti]]: 1 name: KA-NU-TI.
 
@@ -198,6 +198,8 @@ updated: 2026-12-30T18:37:37Z
 
 [[wiki/names/semitic/roots/kariru|kariru]]: 1 name: KA-RE-RO.
 
+[[wiki/names/semitic/roots/kawd|kawd]]: 1 name: KA-U-DE-TA.
+
 [[wiki/names/semitic/roots/kh-d-k|kh-d-k]]: 1 name: A-DA-KI-SI-KA.
 
 [[wiki/names/semitic/roots/kikkina|kikkina]]: 1 name: KI-KI-NA.
@@ -232,7 +234,7 @@ updated: 2026-12-30T18:37:37Z
 
 [[wiki/names/semitic/roots/m-r|m-r]]: 1 name: *28B-NU-MA-RE.
 
-[[wiki/names/semitic/roots/m-r-alef|m-r-alef]]: 4 names: MA-RE, MA-RI-TA₂, MA-RU, MI-RU-TA-RA-RE.
+[[wiki/names/semitic/roots/m-r-alef|m-r-alef]]: 5 names: MA-RE, MA-RI, MA-RI-TA₂, MA-RU, MI-RU-TA-RA-RE.
 
 [[wiki/names/semitic/roots/m-s-s|m-s-s]]: 3 names: MA-ZA, ME-ZA, MI-ZA-SE.
 
@@ -257,6 +259,8 @@ updated: 2026-12-30T18:37:37Z
 [[wiki/names/semitic/roots/n-t-n|n-t-n]]: 2 names: A-DU-NI-TA-NA, NA-TU-*301-NE.
 
 [[wiki/names/semitic/roots/n-tt-ayin|n-tt-ayin]]: 1 name: NA-TI.
+
+[[wiki/names/semitic/roots/n-w-kh|n-w-kh]]: 1 name: U-NU-*21F.
 
 [[wiki/names/semitic/roots/n-w-r|n-w-r]]: 5 names: JA-I-NWA-RO, NU-RO, QA-MI-*47-NA-RA, *47-NU-RA-JA, *301-U-RA.
 
@@ -336,9 +340,9 @@ updated: 2026-12-30T18:37:37Z
 
 [[wiki/names/semitic/roots/s-g-r|s-g-r]]: 2 names: SU-KI-RI-TA, SU-KI-RI-TE-I-JA.
 
-[[wiki/names/semitic/roots/s-k-n|s-k-n]]: 2 names: SI-KI-NE, *47-KU-NA.
+[[wiki/names/semitic/roots/s-hh-m|s-hh-m]]: 1 name: SA-MA-TI.
 
-[[wiki/names/semitic/roots/sh-k-t|sh-k-t]]: 1 name: SE-KU-TU.
+[[wiki/names/semitic/roots/s-k-n|s-k-n]]: 2 names: SI-KI-NE, *47-KU-NA.
 
 [[wiki/names/semitic/roots/sh-m|sh-m]]: 3 names: JA-DA-SU, JA-SU-MA-TU, SI-MA.
 
@@ -373,8 +377,6 @@ updated: 2026-12-30T18:37:37Z
 [[wiki/names/semitic/roots/ss-d-n|ss-d-n]]: 1 name: SI-DI-*301.
 
 [[wiki/names/semitic/roots/ss-d-q|ss-d-q]]: 2 names: A-SA-DA-KA, SI-DU-*34-KU-MI.
-
-[[wiki/names/semitic/roots/ss-m-d|ss-m-d]]: 1 name: SA-MA-TI.
 
 [[wiki/names/semitic/roots/ss-ss|ss-ss]]: 1 name: ZU-SU.
 
@@ -426,8 +428,6 @@ updated: 2026-12-30T18:37:37Z
 
 [[wiki/names/semitic/roots/udm|udm]]: 1 name: U-DI-MI.
 
-[[wiki/names/semitic/roots/unukhu|unukhu]]: 1 name: U-NU-*21F.
-
 [[wiki/names/semitic/roots/w|w]]: 1 name: U-RE-WI.
 
 [[wiki/names/semitic/roots/w-d-d|w-d-d]]: 2 names: WI-DI-NA, WI-TE-JA-MU.
@@ -441,6 +441,8 @@ updated: 2026-12-30T18:37:37Z
 [[wiki/names/semitic/roots/w-sh-n|w-sh-n]]: 1 name: WI-SA-SA-NE.
 
 [[wiki/names/semitic/roots/w-ss-alef|w-ss-alef]]: 1 name: A-MA-WA-SI.
+
+[[wiki/names/semitic/roots/w-t-n|w-t-n]]: 1 name: O-TA-NI-ZA-SE.
 
 [[wiki/names/semitic/roots/w-t-r|w-t-r]]: 1 name: WI-TE-RO.
 
@@ -477,5 +479,7 @@ updated: 2026-12-30T18:37:37Z
 [[wiki/names/semitic/roots/z-k-y|z-k-y]]: 1 name: DI-DI-ZA-KE.
 
 [[wiki/names/semitic/roots/z-y-t|z-y-t]]: 1 name: MA-TI-ZA-I-TE.
+
+[[wiki/names/semitic/roots/zz-l-l|zz-l-l]]: 1 name: SE-KU-TU.
 
 ***

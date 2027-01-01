@@ -12,7 +12,7 @@ confidence_score: 0.55
 reading: "wannā lū kanasti / winnā lū kanasti"
 attestations: ["PKZa11"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:23Z
 ---
 
 # U-NA-RU-KA-NA-TI
@@ -49,7 +49,8 @@ PK Za 11, after A-SA-SA-RA-ME and before I-PI-NA-MI-NA: U-NA /wannā/ or /winnā
 |---|---|
 | Hebrew | כְּנֶסֶת kəneset 'assembly' (later Hebrew); כָּנַסְתִּי qānastī 'I gathered' (Eccl 2:8) |
 | Akkadian | kamāsu A 'to gather, store' (CAD K 114–117); earlier form via m~n interchange (Greenfield 2001) |
-| Aramaic | knāš 'gathering, collection'; Syriac knuštā 'congregation, assembly' (CAL) |
+| Aramaic | knāš 'gathering, collection' (CAL) |
+| Syriac | knuštā 'congregation, assembly' (CAL) |
 
 ### Source
 

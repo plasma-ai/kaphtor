@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/PE/PE/PE1
 title: "PE1"
-desc: "Tablet, Petras. Translation: incomplete (SPECULATIVE)."
+desc: "Tablet, Petras, LMIB. Translation: incomplete (SPECULATIVE)."
 tags: ["linear-a", "inscription", "translation-incomplete", "tablet"]
 kind: "inscription"
 id: "PE1"
 site: "Petras"
 support: "Tablet"
-period: ""
+period: "LMIB"
 translation: "incomplete"
 words: ["A-SE-SI-NA", "GRA+PA", "KU-PA-RI", "U-KA-RE", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # PE1
@@ -29,7 +29,7 @@ updated: 2026-10-24T16:17:50Z
 | Site | Petras |
 | Findspot |  |
 | Support | Tablet |
-| Period |  |
+| Period | LMIB |
 | Scribe |  |
 | Edition | unattributed |
 | Series | PE |

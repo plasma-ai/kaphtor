@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/MA
 desc: "Cretan Hieroglyphic inscriptions from Malia (Palace, Quartier Mu, and environs)."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-17T16:29:53Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/inscriptions/MA
@@ -41,7 +41,7 @@ updated: 2026-12-17T16:29:53Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_085|CHIC_085]]: Cretan Hieroglyphic inscription CHIC_085 (Lame à 2 faces (Hf)), Malia (Quartier Mu), MM II.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_086|CHIC_086]]: Cretan Hieroglyphic inscription CHIC_086 (Lame à 2 faces (Hf)), Malia (Quartier Mu), MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_086|CHIC_086]]: Cretan Hieroglyphic inscription CHIC_086 (Lame à 2 faces (Hf)), Malia (Quartier Mu), MM II ?.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_087|CHIC_087]]: Cretan Hieroglyphic inscription CHIC_087 (Lame à 2 faces (Hf)), Malia (Quartier Mu), MM II ?.
 
@@ -53,7 +53,7 @@ updated: 2026-12-17T16:29:53Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_091|CHIC_091]]: Cretan Hieroglyphic inscription CHIC_091 (Lame à 2 faces (Hf)), Malia (Quartier Mu), MM II ?.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_092|CHIC_092]]: Cretan Hieroglyphic inscription CHIC_092 (Lame à 2 faces (Hf)), Malia (Quartier Mu), MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_092|CHIC_092]]: Cretan Hieroglyphic inscription CHIC_092 (Lame à 2 faces (Hf)), Malia (Quartier Mu), MM II ?.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_093|CHIC_093]]: Cretan Hieroglyphic inscription CHIC_093 (Lame à 2 faces (Hf)), Malia (Quartier Mu), MM II.
 
@@ -133,7 +133,7 @@ updated: 2026-12-17T16:29:53Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_150|CHIC_150]]: Cretan Hieroglyphic inscription CHIC_150 (Anse d'amphore (I)), Malia (Quartier Mu), MM II.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_154|CHIC_154]]: Cretan Hieroglyphic inscription CHIC_154 (Pastille (I)), Malia (Palace), MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_154|CHIC_154]]: Cretan Hieroglyphic inscription CHIC_154 (Pastille (I)), Malia (Palace), MM III.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_171|CHIC_171]]: Cretan Hieroglyphic inscription CHIC_171 (Boulette (I)), Malia (Quartier Mu), MM II.
 
@@ -141,7 +141,7 @@ updated: 2026-12-17T16:29:53Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_173|CHIC_173]]: Cretan Hieroglyphic inscription CHIC_173 (Scellé conique (I)), Malia (Quartier Mu), MM II.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_187|CHIC_187]]: Cretan Hieroglyphic inscription CHIC_187 (Cachet rond (S)), Malia, MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_187|CHIC_187]]: Cretan Hieroglyphic inscription CHIC_187 (Cachet rond (S)), Malia, date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_188|CHIC_188]]: Cretan Hieroglyphic inscription CHIC_188 (Cachet rond (S)), Malia (Quartier Mu), MM II ?.
 
@@ -165,19 +165,19 @@ updated: 2026-12-17T16:29:53Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_231|CHIC_231]]: Cretan Hieroglyphic inscription CHIC_231 (Prisme à 3 faces (S)), Malia (Quartier Mu), MM II.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_232|CHIC_232]]: Cretan Hieroglyphic inscription CHIC_232 (Prisme à 3 faces (S)), Malia (Quartier Mu), date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_232|CHIC_232]]: Cretan Hieroglyphic inscription CHIC_232 (Prisme à 3 faces (S)), Malia (Quartier Mu), MM II.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_233|CHIC_233]]: Cretan Hieroglyphic inscription CHIC_233 (Prisme à 3 faces (S)), Malia (Quartier Mu), MM II.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_234|CHIC_234]]: Cretan Hieroglyphic inscription CHIC_234 (Prisme à 3 faces (S)), Malia (Quartier Mu), date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_234|CHIC_234]]: Cretan Hieroglyphic inscription CHIC_234 (Prisme à 3 faces (S)), Malia (Quartier Mu), MM II.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_235|CHIC_235]]: Cretan Hieroglyphic inscription CHIC_235 (Prisme à 3 faces (S)), Malia (Quartier Mu), date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_235|CHIC_235]]: Cretan Hieroglyphic inscription CHIC_235 (Prisme à 3 faces (S)), Malia (Quartier Mu), MM II.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_236|CHIC_236]]: Cretan Hieroglyphic inscription CHIC_236 (Prisme à 3 faces (S)), Malia (Town), date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_247|CHIC_247]]: Cretan Hieroglyphic inscription CHIC_247 (Prisme à 3 faces (S)), Malia, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_271|CHIC_271]]: Cretan Hieroglyphic inscription CHIC_271 (Prisme à 3 faces (S)), Malia, MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_271|CHIC_271]]: Cretan Hieroglyphic inscription CHIC_271 (Prisme à 3 faces (S)), Malia, date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_280|CHIC_280]]: Cretan Hieroglyphic inscription CHIC_280 (Prisme à 4 faces (S)), Malia, date unspecified.
 
@@ -185,7 +185,7 @@ updated: 2026-12-17T16:29:53Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_286|CHIC_286]]: Cretan Hieroglyphic inscription CHIC_286 (Prisme à 4 faces (S)), Malia, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_288|CHIC_288]]: Cretan Hieroglyphic inscription CHIC_288 (Prisme à 4 faces (S)), Malia (Town), date unspecified.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_288|CHIC_288]]: Cretan Hieroglyphic inscription CHIC_288 (Prisme à 4 faces (S)), Malia (Town), MM III.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/MA/CHIC_306|CHIC_306]]: Cretan Hieroglyphic inscription CHIC_306 (Prisme à 4 faces (S)), Malia, date unspecified.
 

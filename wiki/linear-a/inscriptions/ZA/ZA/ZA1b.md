@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/ZA/ZA/ZA1b
 title: "ZA1b"
-desc: "Tablet, Zakros, LMIB. Translation: none."
+desc: "Tablet, Zakros, LMI. Translation: none."
 tags: ["linear-a", "inscription", "translation-none", "tablet"]
 kind: "inscription"
 id: "ZA1b"
 site: "Zakros"
 support: "Tablet"
-period: "LMIB"
+period: "LMI"
 translation: "none"
 words: ["RO"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # ZA1b
@@ -29,7 +29,7 @@ updated: 2026-10-24T16:17:50Z
 | Site | Zakros |
 | Findspot | Hogarth's House A, Zakros |
 | Support | Tablet |
-| Period | LMIB |
+| Period | LMI |
 | Scribe |  |
 | Edition | GORILA 1 |
 | Series | ZA |

@@ -8,7 +8,7 @@ form: "I-DU-NE-SI"
 reading: "Yidu-naḥši"
 attestations: ["HT13"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # I-DU-NE-SI
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-HT 13 .5–6 I-DU-NE-SI 5, the last recipient in the VIN · TE list headed KA-U-DE-TA, after TE-KI 27½, KU-ZU-NI 18, DA-SI-ṬA 19, before KU-RO 130½; lines .4–7 over an erasure (GORILA I 27). I-DU = yidu 'arm, strength', as in I-DU-TI; NE-SI = naḥši, ḥ unwritten: the Eblaite name i-du na-sa yidu-naḥša 'strength is alive' word for word (Pagan 1998, row 2469). Cf. Amorite E-DU-NA-SA (Gelb no. 1599), unanalysed. Rivals: Hurrian nešše 'prosperity ?', the vowels match, beside Hurrian TE-KI; Naśiʾ, the god of DA-NA-SI, 'Naśiʾ is strength'. See JA-DI and I-DA.
+HT 13 .5–6 I-DU-NE-SI 5, the last recipient in the VIN · TE list headed KA-U-DE-TA, after TE-KI 27½, KU-ZU-NI 18, DA-SI-ṬA 19, before KU-RO 130½; lines .4–7 over an erasure (GORILA I 27). I-DU = yidu 'arm, strength', as in I-DU-TI; NE-SI = naḥši, ḥ unwritten: the Eblaite name i-du na-sa yidu-naḥša 'strength is alive' word for word (Pagan 1998, row 2469). Cf. Amorite E-DU-NA-SA (Gelb no. 1599), unanalysed. Rivals: Hurrian nešše 'prosperity ?', ne-eš-ši (Laroche, GLH 181), the vowels match, beside Hurrian TE-KI; Naśiʾ, the god of DA-NA-SI, 'Naśiʾ is strength'. See JA-DI and I-DA.
 
 ## As a name
 
@@ -48,7 +48,6 @@ HT 13 .5–6, I-DU-NE-SI 5, intact, the sixth recipient in the VIN · TE list he
 |---|---|
 | Eblaite | i-du na-sa, yidu-naḥša 'strength is alive'; i-du na, yidu-na 'our strength' (Pagan 1998, rows 2469, 2466) |
 | Akkadian | naḫāšu 'to prosper' (CAD N/1 133); naḫšu 'healthy, prosperous', PN Na-aḫ-šum (CAD N/1 142) |
-| Hurrian | nešše 'prospérité ?', ne-eš-ši (Laroche, GLH 181), rival |
 
 ## Attestations
 

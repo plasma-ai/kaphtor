@@ -8,10 +8,10 @@ form: "ko-so-ne"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["PY"]
-created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+created: 2027-01-01T04:52:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ko-so-ne
@@ -35,6 +35,13 @@ Male personal name (Footnote only) · `𐀒𐀰𐀚`.
 | Greek candidates | Κορσώνει, κόρκα, κόρρη |
 | Consonantal skeleton | `k-s-n` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| West Semitic, Amarna letters | Kusuna | speculative | EA 224:17. Hess 1993, no. 103 | di Mino | Spelled ku-sú-na, the father of Šum-Adda. The name of an occupation, 'groom', according to Hess. The final a would be lost before a Greek n-stem ending. |
+| Greek | \*Korsōn | speculative | Georgiev and Landau, via DMic I 388 | Georgiev and Landau via DMic | From korsē, 'temple of the head'. The r is supplied. ko-so-ne is a man with sheep at Pylos (PY Cn 45), in the dative. |
 
 ## Pylos prosopography (Nakassis 2013)
 

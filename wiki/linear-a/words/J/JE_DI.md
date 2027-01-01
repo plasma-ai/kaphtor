@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "yedī"
 attestations: ["HT8a", "HT36", "HT122b", "HT140"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:27Z
 ---
 
 # JE-DI
@@ -41,15 +41,13 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-HT 8a: JE-DI OLE+KI 10, heading the list; HT 36: JE-DI GRA+QE 44½; HT 122b: JE-DI · \*346 · VIR+\[?\], heading a roster of men; HT 140: JE-DI · OLE+KI 1½ in mid-line, JE damaged, with room for a lost sign before it. A recipient on three tablets. yedī 'the Idaean', gentilic of Mount Ida. Rivals: yēdīʿ 'he knows' as a personal name, with ʿ unwritten (Hebrew Yĕdîʿăʾēl, 1 Chr 11:45; Amorite JADAʿ+JAT-UM, Gelb 1980, no. 3168); yehūdī 'Judean', which requires the ū of -hū- to go unwritten (U writes /hu/ in U-NA, so the expected spelling is JE-U-DI) and needs Judah, first attested under Tiglath-pileser III (c. 734 BCE), some 700 years after LM IB. See I-DA and JA-DI.
+HT 8a: JE-DI OLE+KI 10, heading the list; HT 36: JE-DI GRA+QE 44½; HT 122b: JE-DI · \*346 · VIR+\[?\], heading a roster of men; HT 140: JE-DI · OLE+KI 1½ in mid-line, JE damaged, with room for a lost sign before it. A recipient on three tablets. yedī 'the Idaean', gentilic of Mount Ida. Rivals: yēdīʿ 'he knows' as a personal name, with ʿ unwritten (Hebrew Yĕdîʿăʾēl יְדִיעֲאֵל, 1 Chr 11:45, 26:2; Amorite JADAʿ+JAT-UM, Gelb 1980, no. 3168, and bare JID-I, written I-DI, no. 2432); yehūdī יְהוּדִי 'Judean', Akkadian ia-ú-du 'Judah' (Sennacherib, 701 BCE), which requires the ū of -hū- to go unwritten (U writes /hu/ in U-NA, so the expected spelling is JE-U-DI) and needs Judah, first attested under Tiglath-pileser III (c. 734 BCE), some 700 years after LM IB. See I-DA and JA-DI.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Hebrew | yād 'hand' (HALOT 386), the root of Ida (see I-DA); for the rivals, Yĕdîʿăʾēl (יְדִיעֲאֵל), a y-d-ʿ name (1 Chr 11:45; 26:2), and yehūdī (יְהוּדִי) 'Judean' |
-| Amorite | for the rival, JDʿ 'to know' as a name element (Gelb 1980, glossary); JADAʿ+JAT-UM (Gelb 1980, no. 3168); bare JID-I, written I-DI (no. 2432) |
-| Akkadian | for the rival, ia-ú-du 'Judah' (Sennacherib, 701 BCE) |
+| Hebrew | yād 'hand' (HALOT 386), the root of Ida (see I-DA) |
 
 ### Source
 

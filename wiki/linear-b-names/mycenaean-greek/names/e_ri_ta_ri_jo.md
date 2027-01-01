@@ -7,11 +7,11 @@ kind: "lb_name"
 form: "e-ri-ta-ri-jo"
 language_affiliation: "mycenaean_greek"
 confidence_tier: "CANDIDATE"
-greek_certainty: "hedged"
+greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-26T04:17:13Z
-updated: 2026-12-26T04:17:13Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # e-ri-ta-ri-jo
@@ -30,8 +30,8 @@ updated: 2026-12-26T04:17:13Z
 | Gender | Male |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
 | Standing | Candidate |
-| Greek certainty | Hedged Greek |
-| Greek candidates | Ἐριθήλας |
+| Greek certainty | Footnote only |
+| Greek candidates | Ἐριθήλας, Εριθα, έρι, ιων, λίων |
 | Consonantal skeleton | `r-t-r-y` |
 | Root or stratum | Greek ἐρι- 'very' + θάλος 'shoot' |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
@@ -61,7 +61,7 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 
 | Work | Citation |
 |---|---|
-| DMic I–II | s.v. \]e-ri-ta-ri-jo\[; Vol. I, p. 247 |
+| DMic I–II | s.v. je-ri-ta-ri-jo; Vol. I |
 | Killen 2024 | Glossary, p. 958 |
 | Ventris & Chadwick 1956 | p. 418, Appendix II: Index of Personal Names |
 | linearb.xyz | listed |

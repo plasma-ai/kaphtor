@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Lītāy"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:21Z
 ---
 
 # RI-TA-JE
@@ -48,7 +48,7 @@ KH 6 .4 \]CYP+\[ \] J · RI-TA-JE CYP+D\[, intact and undotted, a recipient in a
 | Language | Comparison |
 |---|---|
 | Akkadian | lītu 'victory, victorious might, power', in personal names: ᵈŠul-gi-li-ti, ᵈŠamaš-li-tum, Bēl-li-tim-Marduk (CAD L 222–223) |
-| Amorite | liʔy 'power': li-i-um, li-ú-um, li-i-ᵈda-gan; laʔiy 'powerful', with -aya at Ugarit: la-i-ia, la-i-ia-ya (GlOS 2, 6); rival RAŠIJ-JA, RA-ŠI-A, √r-š-j 'acquire' (Gelb 1980, no. 5264) |
+| Amorite | liʔy 'power': li-i-um, li-ú-um, li-i-ᵈda-gan; laʔiy 'powerful', with -aya at Ugarit: la-i-ia, la-i-ia-ya (GlOS 2, 6) |
 | Ugaritic | lả 'power, strength, vigour' (DULAT 482) |
 
 ### Source

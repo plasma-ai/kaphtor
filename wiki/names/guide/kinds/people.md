@@ -5,7 +5,7 @@ desc: "The personal names, across every layer."
 tags: ["names", "kind"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-29T14:25:47Z
+updated: 2027-01-02T15:42:20Z
 ---
 
 # People
@@ -67,7 +67,7 @@ updated: 2026-12-29T14:25:47Z
 | [[wiki/names/semitic/names/DA_NA_SI\|DA-NA-SI]] | Ḏā-Naśiʾ | He of Naśiʾ (personal name heading HT 126a) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/DA_NA_TU\|DA-NA-TU]] | dānatu | personal name (f.), 'she who judges' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/DA_NE_KU_TI\|DA-NE-KU-TI]] | Ḏā-naquddi | He of the speckled (flock) (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/semitic/names/DA_RI_DA\|DA-RI-DA]] | Dardaʿ | personal name, 'thistle' (Hebrew Dardaʿ) | [[wiki/names/semitic/_index\|Semitic]] | 4 |
+| [[wiki/names/semitic/names/DA_RI_DA\|DA-RI-DA]] | Dārīta | personal name (f.), 'Lasting' | [[wiki/names/semitic/_index\|Semitic]] | 4 |
 | [[wiki/names/semitic/names/DA_RU_NE_TE\|DA-RU-NE-TE]] | Dāru-ʿAnēt | Anat is everlasting (theophoric personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/DA_RU_star329\|DA-RU-\*329]] | Dārum | personal name, 'Eternal' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/DA_SE_RA_TE\|DA-SE-RA-TE]] | Dašurat | Dašurat 'Old (f.)' (woman's name; Amorite dašuratum 'old') | [[wiki/names/semitic/_index\|Semitic]] | 1 |
@@ -131,7 +131,6 @@ updated: 2026-12-29T14:25:47Z
 | [[wiki/names/semitic/names/KA_RO_NA\|KA-RO-NA]] | Qarna | personal name, 'horn' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/KA_SA_RU\|KA-SA-RU]] | Qaṣṣāru | Qaṣṣāru 'Fuller' (personal name); compare Linear B ka-sa-ro | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/KA_TI\|KA-TI]] | Qāti | personal name Qāti 'Hand' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/hurrian/names/KA_U_DE_TA\|KA-U-DE-TA]] | Kaw-tatta | Kaw-tatta (Hurrian personal name), kaw- + tatt- 'love' | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/hurrian/names/KA_U_ZU_NI\|KA-U-ZU-NI]] | Kawṯuni | Kawṯuni (Hurrian personal name Kaw-šuni) | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/semitic/names/KE_KI_RU\|KE-KI-RU]] | Kikkaru | personal name, 'Disk, Round loaf' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/KI_DA_RO\|KI-DA-RO]] | Qidaru | personal name, 'Dark' (√ḳ-d-r 'be dark'; cf. Hebrew Qēdār) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
@@ -150,7 +149,7 @@ updated: 2026-12-29T14:25:47Z
 | [[wiki/names/semitic/names/KU_NI_TE\|KU-NI-TE]] | Kunnīt | personal name, 'Honored' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/KU_PA3_NU\|KU-PA₃-NU]] | Kubānu | devotee of Kubaba (Kubaba + -ān-), personal name or title | [[wiki/names/semitic/_index\|Semitic]] | 7 |
 | [[wiki/names/semitic/names/KU_PA_JA\|KU-PA-JA]] | Kubbaya | personal name, hypocoristic of Kubaba in -aya, cf. Amorite Kubbiya | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/hurrian/names/KU_PA_ZU\|KU-PA-ZU]] | Kapizzi | Kapizzi (Hurrian personal name), 'kapizzi-jewel' | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
+| [[wiki/names/language-unknown/names/KU_PA_ZU\|KU-PA-ZU]] | Kubazu | personal name, as Ebla gú-ba-zú | [[wiki/names/language-unknown/_index\|Language unknown]] | 1 |
 | [[wiki/names/semitic/names/KU_RA_MU\|KU-RA-MU]] | Kurmu | personal name, 'Vineyard' (√k-r-m) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/KU_RE_JU\|KU-RE-JU]] | Kull-ēlu | Kull-ēlu (personal name), 'El is all' (kull + ʾēlu) | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/KU_RU_KU\|KU-RU-KU]] | kurkū | saffron, crocus (PN from plant term) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
@@ -215,13 +214,13 @@ updated: 2026-12-29T14:25:47Z
 | [[wiki/names/semitic/names/RU_NI\|RU-NI]] | Runni | personal name, 'Jubilation' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/aegean/names/RU_SA\|RU-SA]] | Rusa | personal name; compare Egyptian rw-sȝ, one of the 'names of Crete' on BM EA 5647 | [[wiki/names/aegean/_index\|Aegean]] | 1 |
 | [[wiki/names/semitic/names/SA_MA_RO\|SA-MA-RO]] | Samarō | Samarō, personal name, 'guard' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/semitic/names/SA_MA_TI\|SA-MA-TI]] | Ṣamidi | personal name, 'Harnessed'; cf. Amorite Ṣamidum | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/SA_MA_TI\|SA-MA-TI]] | Sāmti | personal name, 'Red' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/SA_QE_RI\|SA-QE-RI]] | Šaqeli | personal name, from √š-q-l 'to weigh' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/SA_RE_JU\|SA-RE-JU]] | Šarr-ēlu | personal name, 'El is king' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/hurrian/names/SA_TA\|SA-TA]] | Šata | Šata (personal name, heading the second section) | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/semitic/names/SA_star301_RI\|SA-\*301-RI]] | šannāri | Cat (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/unread/names/SA_star323_MI\|SA-\*323-MI]] |  |  | [[wiki/names/unread/_index\|Unread]] | 1 |
-| [[wiki/names/semitic/names/SE_KU_TU\|SE-KU-TU]] | Šakūtu | personal name, 'Calm, at rest' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/SE_KU_TU\|SE-KU-TU]] | Ẓil-Gudu | personal name, 'the Kid is protection' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/hurrian/names/SE_SA_PA3\|SE-SA-PA₃]] | Zizapa | Zizapa (Hurrian personal name), ziz- 'chest' | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/semitic/names/SI_DA_RE\|SI-DA-RE]] | Siddāri | personal name, 'Arranger' | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/SI_DA_RO\|SI-DA-RO]] | siddāru | siddāru 'Arranger' (personal name; spelling of SI-DA-RE) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
@@ -235,9 +234,10 @@ updated: 2026-12-29T14:25:47Z
 | [[wiki/names/hurrian/names/TA_I\|TA-I]] | Tai | Tai (Hurrian personal name) | [[wiki/names/hurrian/_index\|Hurrian]] | 3 |
 | [[wiki/names/egyptian/names/TA_I_NU_MA_PA\|TA-I-NU-MA-PA]] | Tainumapa | She of Memphis: Egyptian woman's name Tꜣ-n.t-Mn-nfr | [[wiki/names/egyptian/_index\|Egyptian]] | 1 |
 | [[wiki/names/semitic/names/TA_NA_MA_JE\|TA-NA-MA-JE]] | Tanʿamay | personal name, 'She is gracious' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/language-unknown/names/TA_NI_KA\|TA-NI-KA]] | Daniga | personal name, as Ebla da-ni-ga | [[wiki/names/language-unknown/_index\|Language unknown]] | 2 |
 | [[wiki/names/hurrian/names/TA_RI_NA\|TA-RI-NA]] | Tarinna | Tarinna (Hurrian personal name), stem tarinn- | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/hurrian/names/TA_TA\|TA-TA]] | Tatta | Tatta (Hurrian personal name), stem tatt- | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
-| [[wiki/names/anatolian/names/TA_TI\|TA-TI]] | Tati | personal name | [[wiki/names/anatolian/_index\|Anatolian]] | 2 |
+| [[wiki/names/semitic/names/TA_TI\|TA-TI]] | Tati | personal name | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/TE_JA_RE\|TE-JA-RE]] | Teyar | personal name, 'Merciful (god)' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/hurrian/names/TE_KE\|TE-KE]] | Tegi | Tegi (personal name; spelling of TE-KI) | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/hurrian/names/TE_KI\|TE-KI]] | Tegi | Tegi 'Beautiful' (personal name; Hurrian tagi/tegi 'beautiful') | [[wiki/names/hurrian/_index\|Hurrian]] | 2 |
@@ -267,7 +267,7 @@ updated: 2026-12-29T14:25:47Z
 | [[wiki/names/semitic/names/WI_DI_NA\|WI-DI-NA]] | Widdinā | personal name, 'our Beloved' | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/unread/names/WI_JA_SU\|WI-JA-SU]] |  |  | [[wiki/names/unread/_index\|Unread]] | 1 |
 | [[wiki/names/semitic/names/WI_RA_RE_MI_TE\|WI-RA-RE-MI-TE]] | Wild-rēmti | Calf of the Wild Cow (personal name, compound; wild 'young one' + rēmtu 'wild cow') | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/aegean/names/WI_SA\|WI-SA]] | Wisa | Wisa (personal name) | [[wiki/names/aegean/_index\|Aegean]] | 1 |
+| [[wiki/names/semitic/names/WI_SA\|WI-SA]] | Wisa | Wisa (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/WI_SA_SA_NE\|WI-SA-SA-NE]] | Wiššān | Sleepy (personal name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/WI_TE_JA_MU\|WI-TE-JA-MU]] | Widd-tiyāmu | Beloved of the Deep (title or name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/WI_TE_RO\|WI-TE-RO]] | Witru | personal name (√w-t-r 'exceed, remain over') | [[wiki/names/semitic/_index\|Semitic]] | 1 |

@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "(ʾa)raz"
 attestations: ["HT13", "HT88", "KH86"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:32Z
 ---
 
 # RE-ZA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KH 86 \]RE-ZA CYP, before the aromatic cyperus, broken before, with no numeral of its own; HT 88 RE-ZA 6 before NI KI-KI-NA 7; HT 13 RE-ZA 5½, first entry of the VIN · TE list. ʾarz 'cedar', the aromatic wood, resin and oil, beside cyperus at Khania as cedar beside juniper in Hebrew (1 Kgs 5:22); RE writes the ra of \*ʾaraz-, as Ugarit ar-zi-ma \|ʔarzīma\| &lt; \*\|ʔarazīma\| (GlOS 1, 43), ZA the z. Weak points: initial ʾa- unwritten; KH 20 \]DU-RE-ZA · CYP+E ½ fills the same slot before cyperus, so KH 86 \]RE-ZA can end DU-RE-ZA. Rival: Hieroglyphic Luwian aruza, a measure, attested later.
+KH 86 \]RE-ZA CYP, before the aromatic cyperus, broken before, with no numeral of its own; HT 88 RE-ZA 6 before NI KI-KI-NA 7; HT 13 RE-ZA 5½, first entry of the VIN · TE list. ʾarz 'cedar', the aromatic wood, resin and oil, beside cyperus at Khania as cedar beside juniper in Hebrew (1 Kgs 5:22); RE writes the ra of \*ʾaraz-, as Ugarit ar-zi-ma \|ʔarzīma\| &lt; \*\|ʔarazīma\| (GlOS 1, 43), ZA the z; Ebla has ar-za-tum 'a conifer' (Catagnoti 2012, 188). Weak points: initial ʾa- unwritten; KH 20 \]DU-RE-ZA · CYP+E ½ fills the same slot before cyperus, so KH 86 \]RE-ZA can end DU-RE-ZA. Rival: Hieroglyphic Luwian aruza, a measure equated with Urartian liš, attested later.
 
 ### Cognates
 
@@ -50,11 +50,10 @@ KH 86 \]RE-ZA CYP, before the aromatic cyperus, broken before, with no numeral o
 | Ugaritic | arz 'a conifer; cedar' (DULAT 109) |
 | Eblaite | ar-za-tum /ʔarzatum/ 'cedar' (VE 471) |
 | Hebrew | ʾerez 'cedar' beside bərôš 'juniper' (1 Kgs 5:22) |
-| Hieroglyphic Luwian | aruza, a measure equated with Urartian liš, rival |
 
 ### Source
 
-di Mino; DULAT
+di Mino; DULAT; Catagnoti 2012
 
 ## Attestations
 

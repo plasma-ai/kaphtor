@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/THE/THE/THE8
 title: "THE8"
-desc: "Tablet, Thera. Translation: none."
+desc: "Tablet, Thera, LMIA. Translation: none."
 tags: ["linear-a", "inscription", "translation-none", "tablet"]
 kind: "inscription"
 id: "THE8"
 site: "Thera"
 support: "Tablet"
-period: ""
+period: "LMIA"
 translation: "none"
 words: ["TELA+SE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # THE8
@@ -29,7 +29,7 @@ updated: 2026-12-07T02:51:06Z
 | Site | Thera |
 | Findspot | Akrotiri, room Δ18 (Tzachili 2003, 16; Younger 2023) |
 | Support | Tablet |
-| Period |  |
+| Period | LMIA |
 | Scribe |  |
 | Edition | post_gorila_publication |
 | Series | THE |

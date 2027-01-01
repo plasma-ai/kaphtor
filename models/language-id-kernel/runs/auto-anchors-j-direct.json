@@ -1,0 +1,2551 @@
+{
+  "test": "J",
+  "scope": "Retrospective. Comparisons on previously inspected words. Historical correction unchanged.",
+  "primary": "uncapped.linear_a.common.direct",
+  "statistic": "Best whole Semitic source minus best whole CV rival. Both reselected on each draw.",
+  "control": "Greek minus best other CV dictionary on LB_VESSEL_EXT9",
+  "semitic": [
+    "ba_sem_admin",
+    "akkadian"
+  ],
+  "rivals": [
+    "greek",
+    "anatolian",
+    "hurrian",
+    "sumerian"
+  ],
+  "separate_scale": "Egyptian abjad stays in the six-family audit",
+  "alphabet_size": 59,
+  "beta": 6.0,
+  "grid": [
+    "D",
+    "K",
+    "M",
+    "N",
+    "P",
+    "R",
+    "S",
+    "T"
+  ],
+  "tie_tolerance": 1e-10,
+  "loan_flags": [
+    "A-KA-NU",
+    "KU-NI-SU",
+    "KA-DI"
+  ],
+  "missing": "Exclude a meaning from all arms for common. Uniform over legal outputs for full_uniform.",
+  "uncapped_counts": {
+    "TOTAL": {
+      "ba_sem_admin": 11,
+      "akkadian": 19,
+      "greek": 1047,
+      "anatolian": 13,
+      "hurrian": 1,
+      "sumerian": 9
+    },
+    "DEFICIT": {
+      "ba_sem_admin": 9,
+      "akkadian": 5,
+      "greek": 129,
+      "anatolian": 3,
+      "hurrian": 0,
+      "sumerian": 1
+    },
+    "BOWL": {
+      "ba_sem_admin": 27,
+      "akkadian": 19,
+      "greek": 193,
+      "anatolian": 12,
+      "hurrian": 1,
+      "sumerian": 12
+    },
+    "JAR": {
+      "ba_sem_admin": 47,
+      "akkadian": 25,
+      "greek": 248,
+      "anatolian": 22,
+      "hurrian": 0,
+      "sumerian": 33
+    },
+    "WHEAT": {
+      "ba_sem_admin": 18,
+      "akkadian": 33,
+      "greek": 601,
+      "anatolian": 2,
+      "hurrian": 2,
+      "sumerian": 13
+    },
+    "TRIPOD": {
+      "ba_sem_admin": 3,
+      "akkadian": 1,
+      "greek": 21,
+      "anatolian": 1,
+      "hurrian": 0,
+      "sumerian": 1
+    },
+    "SWORD": {
+      "ba_sem_admin": 7,
+      "akkadian": 6,
+      "greek": 80,
+      "anatolian": 1,
+      "hurrian": 0,
+      "sumerian": 4
+    },
+    "WOOL": {
+      "ba_sem_admin": 83,
+      "akkadian": 46,
+      "greek": 350,
+      "anatolian": 10,
+      "hurrian": 1,
+      "sumerian": 40
+    },
+    "OIL": {
+      "ba_sem_admin": 19,
+      "akkadian": 16,
+      "greek": 393,
+      "anatolian": 7,
+      "hurrian": 0,
+      "sumerian": 9
+    },
+    "WINE": {
+      "ba_sem_admin": 3,
+      "akkadian": 3,
+      "greek": 1776,
+      "anatolian": 3,
+      "hurrian": 0,
+      "sumerian": 2
+    },
+    "VESSEL": {
+      "ba_sem_admin": 34,
+      "akkadian": 24,
+      "greek": 317,
+      "anatolian": 33,
+      "hurrian": 1,
+      "sumerian": 24
+    }
+  },
+  "uncapped": {
+    "linear_b": {
+      "rows": [
+        {
+          "word": "TO-SO",
+          "meaning": "TOTAL",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 11,
+            "akkadian": 19,
+            "greek": 1047,
+            "anatolian": 13,
+            "hurrian": 1,
+            "sumerian": 9
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -8.809287541,
+            "akkadian": -8.95502874,
+            "greek": -8.026686582,
+            "anatolian": -8.570789277,
+            "hurrian": -8.944613171,
+            "sumerian": -8.806315106
+          },
+          "common": true
+        },
+        {
+          "word": "O-PE-RO",
+          "meaning": "DEFICIT",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 9,
+            "akkadian": 5,
+            "greek": 129,
+            "anatolian": 3,
+            "hurrian": 0,
+            "sumerian": 1
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -11.653560275,
+            "akkadian": -11.939561589,
+            "greek": -10.677513647,
+            "anatolian": -13.145039294,
+            "hurrian": -12.232612332,
+            "sumerian": -10.632886213
+          },
+          "common": false
+        },
+        {
+          "word": "TI-RI-PO",
+          "meaning": "TRIPOD",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 3,
+            "akkadian": 1,
+            "greek": 21,
+            "anatolian": 1,
+            "hurrian": 0,
+            "sumerian": 1
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -11.763550639,
+            "akkadian": -13.222968439,
+            "greek": -10.0713081,
+            "anatolian": -11.232886213,
+            "hurrian": -12.232612332,
+            "sumerian": -13.222968439
+          },
+          "common": false
+        },
+        {
+          "word": "A-PI-PO-RE-WE",
+          "meaning": "VESSEL",
+          "length": 5,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 317,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -20.42828854,
+            "akkadian": -20.489259075,
+            "greek": -19.764897807,
+            "anatolian": -19.913781979,
+            "hurrian": -20.375089593,
+            "sumerian": -20.422295669
+          },
+          "common": true
+        },
+        {
+          "word": "PA-KA-NA",
+          "meaning": "SWORD",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 7,
+            "akkadian": 6,
+            "greek": 80,
+            "anatolian": 1,
+            "hurrian": 0,
+            "sumerian": 4
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -12.091927602,
+            "akkadian": -11.51912921,
+            "greek": -11.388003137,
+            "anatolian": -11.252326057,
+            "hurrian": -12.232612332,
+            "sumerian": -11.362550487
+          },
+          "common": false
+        },
+        {
+          "word": "SI-TO",
+          "meaning": "WHEAT",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 18,
+            "akkadian": 33,
+            "greek": 601,
+            "anatolian": 2,
+            "hurrian": 2,
+            "sumerian": 13
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -7.360078374,
+            "akkadian": -7.678505015,
+            "greek": -7.515342864,
+            "anatolian": -9.082877868,
+            "hurrian": -8.016810464,
+            "sumerian": -7.848913047
+          },
+          "common": true
+        },
+        {
+          "word": "DI-PA",
+          "meaning": "VESSEL",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 317,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -8.282962298,
+            "akkadian": -8.162646182,
+            "greek": -8.067540689,
+            "anatolian": -7.974456889,
+            "hurrian": -8.151288243,
+            "sumerian": -7.936207725
+          },
+          "common": true
+        },
+        {
+          "word": "WO-NO",
+          "meaning": "WINE",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 3,
+            "akkadian": 3,
+            "greek": 1776,
+            "anatolian": 3,
+            "hurrian": 0,
+            "sumerian": 2
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -7.876655818,
+            "akkadian": -8.555728908,
+            "greek": -8.336846187,
+            "anatolian": -7.287796294,
+            "hurrian": -8.155074888,
+            "sumerian": -9.176409904
+          },
+          "common": false
+        },
+        {
+          "word": "E-RA-WO",
+          "meaning": "OIL",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 19,
+            "akkadian": 16,
+            "greek": 393,
+            "anatolian": 7,
+            "hurrian": 0,
+            "sumerian": 9
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -11.626042816,
+            "akkadian": -11.581492921,
+            "greek": -11.424528869,
+            "anatolian": -11.889598432,
+            "hurrian": -12.232612332,
+            "sumerian": -11.107207423
+          },
+          "common": false
+        }
+      ],
+      "full_uniform": {
+        "words": [
+          "TO-SO",
+          "O-PE-RO",
+          "TI-RI-PO",
+          "A-PI-PO-RE-WE",
+          "PA-KA-NA",
+          "SI-TO",
+          "DI-PA",
+          "WO-NO",
+          "E-RA-WO"
+        ],
+        "log_likelihood": {
+          "ba_sem_admin": -99.892353904,
+          "akkadian": -102.104320078,
+          "greek": -95.272667883,
+          "anatolian": -100.349552304,
+          "hurrian": -102.573325686,
+          "sumerian": -100.515754012
+        },
+        "direct": {
+          "source": "greek",
+          "rival": "ba_sem_admin",
+          "margin_nats": 4.619686021,
+          "grid": {
+            "extreme": 27,
+            "total": 40320,
+            "p": 0.0006696428571428571
+          },
+          "concept": {
+            "extreme": 1120,
+            "total": 181440,
+            "p": 0.006172839506172839
+          },
+          "concept_within_length": {
+            "extreme": 17,
+            "total": 576,
+            "p": 0.029513888888888888
+          }
+        }
+      },
+      "common": {
+        "words": [
+          "TO-SO",
+          "A-PI-PO-RE-WE",
+          "SI-TO",
+          "DI-PA"
+        ],
+        "log_likelihood": {
+          "ba_sem_admin": -44.880616753,
+          "akkadian": -45.285439012,
+          "greek": -43.374467942,
+          "anatolian": -45.541906014,
+          "hurrian": -45.487801472,
+          "sumerian": -45.013731548
+        },
+        "direct": {
+          "source": "greek",
+          "rival": "ba_sem_admin",
+          "margin_nats": 1.50614881,
+          "grid": {
+            "extreme": 234,
+            "total": 40320,
+            "p": 0.005803571428571429
+          },
+          "concept": {
+            "extreme": 1,
+            "total": 12,
+            "p": 0.08333333333333333
+          },
+          "concept_within_length": {
+            "extreme": 1,
+            "total": 6,
+            "p": 0.16666666666666666
+          }
+        }
+      }
+    },
+    "calibrated": true,
+    "target_performed": true,
+    "linear_a": {
+      "rows": [
+        {
+          "word": "KU-RO",
+          "meaning": "TOTAL",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 11,
+            "akkadian": 19,
+            "greek": 1047,
+            "anatolian": 13,
+            "hurrian": 1,
+            "sumerian": 9
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -6.988192604,
+            "akkadian": -6.985686479,
+            "greek": -7.824712459,
+            "anatolian": -8.455429247,
+            "hurrian": -8.944613171,
+            "sumerian": -6.681047837
+          },
+          "common": true
+        },
+        {
+          "word": "KI-RO",
+          "meaning": "DEFICIT",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 9,
+            "akkadian": 5,
+            "greek": 129,
+            "anatolian": 3,
+            "hurrian": 0,
+            "sumerian": 1
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -7.469141273,
+            "akkadian": -7.137471736,
+            "greek": -7.73489475,
+            "anatolian": -8.75043561,
+            "hurrian": -8.155074888,
+            "sumerian": -8.964063815
+          },
+          "common": false
+        },
+        {
+          "word": "A-KA-NU",
+          "meaning": "VESSEL",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 317,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -10.204342217,
+            "akkadian": -11.027673538,
+            "greek": -11.832270226,
+            "anatolian": -11.52767295,
+            "hurrian": -12.946340323,
+            "sumerian": -11.47943583
+          },
+          "common": true
+        },
+        {
+          "word": "SU-PU",
+          "meaning": "VESSEL",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 317,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -7.073875591,
+            "akkadian": -6.954104872,
+            "greek": -8.156350558,
+            "anatolian": -7.968150165,
+            "hurrian": -9.151288243,
+            "sumerian": -7.971584248
+          },
+          "common": true
+        },
+        {
+          "word": "KA-DI",
+          "meaning": "VESSEL",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 317,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -7.535963838,
+            "akkadian": -7.601616199,
+            "greek": -7.818049621,
+            "anatolian": -8.280691172,
+            "hurrian": -6.851288243,
+            "sumerian": -7.392767501
+          },
+          "common": true
+        },
+        {
+          "word": "KU-NI-SU",
+          "meaning": "WHEAT",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 18,
+            "akkadian": 33,
+            "greek": 601,
+            "anatolian": 2,
+            "hurrian": 2,
+            "sumerian": 13
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -10.405710218,
+            "akkadian": -10.908428503,
+            "greek": -12.311120882,
+            "anatolian": -11.252701989,
+            "hurrian": -12.316969961,
+            "sumerian": -11.344312623
+          },
+          "common": true
+        },
+        {
+          "word": "PA-TA-QE",
+          "meaning": "VESSEL",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 317,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -12.457012129,
+            "akkadian": -12.081692743,
+            "greek": -11.893023769,
+            "anatolian": -12.185963552,
+            "hurrian": -12.246340323,
+            "sumerian": -12.629546915
+          },
+          "common": true
+        },
+        {
+          "word": "DA-RO-PA",
+          "meaning": "VESSEL",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 317,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -12.088298326,
+            "akkadian": -12.215661626,
+            "greek": -11.95646386,
+            "anatolian": -12.033731483,
+            "hurrian": -11.646340323,
+            "sumerian": -12.047947293
+          },
+          "common": true
+        }
+      ],
+      "full_uniform": {
+        "words": [
+          "KU-RO",
+          "KI-RO",
+          "A-KA-NU",
+          "SU-PU",
+          "KA-DI",
+          "KU-NI-SU",
+          "PA-TA-QE",
+          "DA-RO-PA"
+        ],
+        "log_likelihood": {
+          "ba_sem_admin": -74.222536196,
+          "akkadian": -74.912335696,
+          "greek": -79.526886124,
+          "anatolian": -80.454776167,
+          "hurrian": -82.258255477,
+          "sumerian": -78.510706062
+        },
+        "direct": {
+          "source": "ba_sem_admin",
+          "rival": "sumerian",
+          "margin_nats": 4.288169866,
+          "grid": {
+            "extreme": 765,
+            "total": 40320,
+            "p": 0.018973214285714284
+          },
+          "concept": {
+            "extreme": 59,
+            "total": 336,
+            "p": 0.17559523809523808
+          },
+          "concept_within_length": {
+            "extreme": 16,
+            "total": 48,
+            "p": 0.3333333333333333
+          }
+        },
+        "individual": {
+          "ba_sem_admin": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 4.288169866,
+            "grid": {
+              "extreme": 135,
+              "total": 40320,
+              "p": 0.0033482142857142855
+            },
+            "concept": {
+              "extreme": 59,
+              "total": 336,
+              "p": 0.17559523809523808
+            },
+            "concept_within_length": {
+              "extreme": 16,
+              "total": 48,
+              "p": 0.3333333333333333
+            }
+          },
+          "akkadian": {
+            "source": "akkadian",
+            "rival": "sumerian",
+            "margin_nats": 3.598370366,
+            "grid": {
+              "extreme": 2197,
+              "total": 40320,
+              "p": 0.0544890873015873
+            },
+            "concept": {
+              "extreme": 33,
+              "total": 336,
+              "p": 0.09821428571428571
+            },
+            "concept_within_length": {
+              "extreme": 20,
+              "total": 48,
+              "p": 0.4166666666666667
+            }
+          }
+        },
+        "omit_word": {
+          "A-KA-NU": {
+            "source": "akkadian",
+            "rival": "sumerian",
+            "margin_nats": 3.146608074,
+            "grid": {
+              "extreme": 1911,
+              "total": 40320,
+              "p": 0.04739583333333333
+            },
+            "concept": {
+              "extreme": 41,
+              "total": 210,
+              "p": 0.19523809523809524
+            },
+            "concept_within_length": {
+              "extreme": 16,
+              "total": 36,
+              "p": 0.4444444444444444
+            }
+          },
+          "DA-RO-PA": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 4.3285209,
+            "grid": {
+              "extreme": 636,
+              "total": 40320,
+              "p": 0.015773809523809523
+            },
+            "concept": {
+              "extreme": 40,
+              "total": 210,
+              "p": 0.19047619047619047
+            },
+            "concept_within_length": {
+              "extreme": 12,
+              "total": 36,
+              "p": 0.3333333333333333
+            }
+          },
+          "KA-DI": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 4.431366203,
+            "grid": {
+              "extreme": 200,
+              "total": 40320,
+              "p": 0.00496031746031746
+            },
+            "concept": {
+              "extreme": 9,
+              "total": 210,
+              "p": 0.04285714285714286
+            },
+            "concept_within_length": {
+              "extreme": 3,
+              "total": 24,
+              "p": 0.125
+            }
+          },
+          "KI-RO": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.793247324,
+            "grid": {
+              "extreme": 2722,
+              "total": 40320,
+              "p": 0.06750992063492063
+            },
+            "concept": {
+              "extreme": 19,
+              "total": 42,
+              "p": 0.4523809523809524
+            },
+            "concept_within_length": {
+              "extreme": 5,
+              "total": 12,
+              "p": 0.4166666666666667
+            }
+          },
+          "KU-NI-SU": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 3.349567461,
+            "grid": {
+              "extreme": 1660,
+              "total": 40320,
+              "p": 0.04117063492063492
+            },
+            "concept": {
+              "extreme": 11,
+              "total": 42,
+              "p": 0.2619047619047619
+            },
+            "concept_within_length": {
+              "extreme": 6,
+              "total": 12,
+              "p": 0.5
+            }
+          },
+          "KU-RO": {
+            "source": "ba_sem_admin",
+            "rival": "greek",
+            "margin_nats": 4.467830072,
+            "grid": {
+              "extreme": 205,
+              "total": 40320,
+              "p": 0.005084325396825397
+            },
+            "concept": {
+              "extreme": 1,
+              "total": 42,
+              "p": 0.023809523809523808
+            },
+            "concept_within_length": {
+              "extreme": 1,
+              "total": 12,
+              "p": 0.08333333333333333
+            }
+          },
+          "PA-TA-QE": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 4.115635079,
+            "grid": {
+              "extreme": 726,
+              "total": 40320,
+              "p": 0.01800595238095238
+            },
+            "concept": {
+              "extreme": 44,
+              "total": 210,
+              "p": 0.20952380952380953
+            },
+            "concept_within_length": {
+              "extreme": 12,
+              "total": 36,
+              "p": 0.3333333333333333
+            }
+          },
+          "SU-PU": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 3.390461209,
+            "grid": {
+              "extreme": 1421,
+              "total": 40320,
+              "p": 0.035243055555555555
+            },
+            "concept": {
+              "extreme": 44,
+              "total": 210,
+              "p": 0.20952380952380953
+            },
+            "concept_within_length": {
+              "extreme": 14,
+              "total": 24,
+              "p": 0.5833333333333334
+            }
+          }
+        },
+        "omit_meaning": {
+          "DEFICIT": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.793247324,
+            "grid": {
+              "extreme": 2722,
+              "total": 40320,
+              "p": 0.06750992063492063
+            },
+            "concept": {
+              "extreme": 19,
+              "total": 42,
+              "p": 0.4523809523809524
+            },
+            "concept_within_length": {
+              "extreme": 5,
+              "total": 12,
+              "p": 0.4166666666666667
+            }
+          },
+          "TOTAL": {
+            "source": "ba_sem_admin",
+            "rival": "greek",
+            "margin_nats": 4.467830072,
+            "grid": {
+              "extreme": 205,
+              "total": 40320,
+              "p": 0.005084325396825397
+            },
+            "concept": {
+              "extreme": 1,
+              "total": 42,
+              "p": 0.023809523809523808
+            },
+            "concept_within_length": {
+              "extreme": 1,
+              "total": 12,
+              "p": 0.08333333333333333
+            }
+          },
+          "VESSEL": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.12638018,
+            "grid": {
+              "extreme": 936,
+              "total": 40320,
+              "p": 0.023214285714285715
+            },
+            "concept": {
+              "extreme": 2,
+              "total": 6,
+              "p": 0.3333333333333333
+            },
+            "concept_within_length": {
+              "extreme": 2,
+              "total": 2,
+              "p": 1.0
+            }
+          },
+          "WHEAT": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 3.349567461,
+            "grid": {
+              "extreme": 1660,
+              "total": 40320,
+              "p": 0.04117063492063492
+            },
+            "concept": {
+              "extreme": 11,
+              "total": 42,
+              "p": 0.2619047619047619
+            },
+            "concept_within_length": {
+              "extreme": 6,
+              "total": 12,
+              "p": 0.5
+            }
+          }
+        }
+      },
+      "common": {
+        "words": [
+          "KU-RO",
+          "A-KA-NU",
+          "SU-PU",
+          "KA-DI",
+          "KU-NI-SU",
+          "PA-TA-QE",
+          "DA-RO-PA"
+        ],
+        "log_likelihood": {
+          "ba_sem_admin": -66.753394923,
+          "akkadian": -67.77486396,
+          "greek": -71.791991374,
+          "anatolian": -71.704340557,
+          "hurrian": -74.103180589,
+          "sumerian": -69.546642246
+        },
+        "direct": {
+          "source": "ba_sem_admin",
+          "rival": "sumerian",
+          "margin_nats": 2.793247324,
+          "grid": {
+            "extreme": 2722,
+            "total": 40320,
+            "p": 0.06750992063492063
+          },
+          "concept": {
+            "extreme": 19,
+            "total": 42,
+            "p": 0.4523809523809524
+          },
+          "concept_within_length": {
+            "extreme": 5,
+            "total": 12,
+            "p": 0.4166666666666667
+          }
+        },
+        "individual": {
+          "ba_sem_admin": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.793247324,
+            "grid": {
+              "extreme": 588,
+              "total": 40320,
+              "p": 0.014583333333333334
+            },
+            "concept": {
+              "extreme": 19,
+              "total": 42,
+              "p": 0.4523809523809524
+            },
+            "concept_within_length": {
+              "extreme": 5,
+              "total": 12,
+              "p": 0.4166666666666667
+            }
+          },
+          "akkadian": {
+            "source": "akkadian",
+            "rival": "sumerian",
+            "margin_nats": 1.771778286,
+            "grid": {
+              "extreme": 10099,
+              "total": 40320,
+              "p": 0.2504712301587302
+            },
+            "concept": {
+              "extreme": 16,
+              "total": 42,
+              "p": 0.38095238095238093
+            },
+            "concept_within_length": {
+              "extreme": 5,
+              "total": 12,
+              "p": 0.4166666666666667
+            }
+          }
+        },
+        "loan_25pct": {
+          "source": "ba_sem_admin",
+          "rival": "sumerian+ba_sem_admin",
+          "margin_nats": 1.723202389,
+          "grid": {
+            "extreme": 2832,
+            "total": 40320,
+            "p": 0.07023809523809524
+          },
+          "concept": {
+            "extreme": 17,
+            "total": 42,
+            "p": 0.40476190476190477
+          },
+          "concept_within_length": {
+            "extreme": 4,
+            "total": 12,
+            "p": 0.3333333333333333
+          }
+        },
+        "loan_50pct": {
+          "source": "ba_sem_admin",
+          "rival": "sumerian+ba_sem_admin",
+          "margin_nats": 0.983775977,
+          "grid": {
+            "extreme": 2844,
+            "total": 40320,
+            "p": 0.07053571428571428
+          },
+          "concept": {
+            "extreme": 15,
+            "total": 42,
+            "p": 0.35714285714285715
+          },
+          "concept_within_length": {
+            "extreme": 4,
+            "total": 12,
+            "p": 0.3333333333333333
+          }
+        },
+        "equal_concepts": {
+          "source": "ba_sem_admin",
+          "rival": "sumerian",
+          "margin_nats": 1.063815575,
+          "grid": {
+            "extreme": 4222,
+            "total": 40320,
+            "p": 0.10471230158730159
+          },
+          "concept": {
+            "extreme": 5,
+            "total": 42,
+            "p": 0.11904761904761904
+          },
+          "concept_within_length": {
+            "extreme": 2,
+            "total": 12,
+            "p": 0.16666666666666666
+          }
+        },
+        "omit_word": {
+          "A-KA-NU": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 1.51815371,
+            "grid": {
+              "extreme": 9617,
+              "total": 40320,
+              "p": 0.2385168650793651
+            },
+            "concept": {
+              "extreme": 19,
+              "total": 30,
+              "p": 0.6333333333333333
+            },
+            "concept_within_length": {
+              "extreme": 5,
+              "total": 9,
+              "p": 0.5555555555555556
+            }
+          },
+          "DA-RO-PA": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.833598357,
+            "grid": {
+              "extreme": 1829,
+              "total": 40320,
+              "p": 0.04536210317460317
+            },
+            "concept": {
+              "extreme": 14,
+              "total": 30,
+              "p": 0.4666666666666667
+            },
+            "concept_within_length": {
+              "extreme": 5,
+              "total": 9,
+              "p": 0.5555555555555556
+            }
+          },
+          "KA-DI": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.93644366,
+            "grid": {
+              "extreme": 1300,
+              "total": 40320,
+              "p": 0.032242063492063495
+            },
+            "concept": {
+              "extreme": 10,
+              "total": 30,
+              "p": 0.3333333333333333
+            },
+            "concept_within_length": {
+              "extreme": 3,
+              "total": 8,
+              "p": 0.375
+            }
+          },
+          "KU-NI-SU": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 1.854644919,
+            "grid": {
+              "extreme": 5462,
+              "total": 40320,
+              "p": 0.13546626984126983
+            },
+            "concept": {
+              "extreme": 4,
+              "total": 6,
+              "p": 0.6666666666666666
+            },
+            "concept_within_length": {
+              "extreme": 2,
+              "total": 3,
+              "p": 0.6666666666666666
+            }
+          },
+          "KU-RO": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 3.10039209,
+            "grid": {
+              "extreme": 1421,
+              "total": 40320,
+              "p": 0.035243055555555555
+            },
+            "concept": {
+              "extreme": 1,
+              "total": 6,
+              "p": 0.16666666666666666
+            },
+            "concept_within_length": {
+              "extreme": 1,
+              "total": 4,
+              "p": 0.25
+            }
+          },
+          "PA-TA-QE": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.620712537,
+            "grid": {
+              "extreme": 2824,
+              "total": 40320,
+              "p": 0.07003968253968254
+            },
+            "concept": {
+              "extreme": 13,
+              "total": 30,
+              "p": 0.43333333333333335
+            },
+            "concept_within_length": {
+              "extreme": 5,
+              "total": 9,
+              "p": 0.5555555555555556
+            }
+          },
+          "SU-PU": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 1.895538667,
+            "grid": {
+              "extreme": 4715,
+              "total": 40320,
+              "p": 0.11693948412698413
+            },
+            "concept": {
+              "extreme": 14,
+              "total": 30,
+              "p": 0.4666666666666667
+            },
+            "concept_within_length": {
+              "extreme": 4,
+              "total": 8,
+              "p": 0.5
+            }
+          }
+        },
+        "omit_meaning": {
+          "TOTAL": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 3.10039209,
+            "grid": {
+              "extreme": 1421,
+              "total": 40320,
+              "p": 0.035243055555555555
+            },
+            "concept": {
+              "extreme": 1,
+              "total": 6,
+              "p": 0.16666666666666666
+            },
+            "concept_within_length": {
+              "extreme": 1,
+              "total": 4,
+              "p": 0.25
+            }
+          },
+          "VESSEL": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 0.631457638,
+            "grid": {
+              "extreme": 6024,
+              "total": 40320,
+              "p": 0.1494047619047619
+            },
+            "concept": {
+              "extreme": 1,
+              "total": 2,
+              "p": 0.5
+            },
+            "concept_within_length": {
+              "extreme": 1,
+              "total": 1,
+              "p": 1.0
+            }
+          },
+          "WHEAT": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 1.854644919,
+            "grid": {
+              "extreme": 5462,
+              "total": 40320,
+              "p": 0.13546626984126983
+            },
+            "concept": {
+              "extreme": 4,
+              "total": 6,
+              "p": 0.6666666666666666
+            },
+            "concept_within_length": {
+              "extreme": 2,
+              "total": 3,
+              "p": 0.6666666666666666
+            }
+          }
+        }
+      },
+      "common_minus_flagged": {
+        "words": [
+          "KU-RO",
+          "SU-PU",
+          "PA-TA-QE",
+          "DA-RO-PA"
+        ],
+        "log_likelihood": {
+          "ba_sem_admin": -38.60737865,
+          "akkadian": -38.23714572,
+          "greek": -39.830550646,
+          "anatolian": -40.643274447,
+          "hurrian": -41.988582061,
+          "sumerian": -39.330126293
+        },
+        "direct": {
+          "source": "akkadian",
+          "rival": "sumerian",
+          "margin_nats": 1.092980573,
+          "grid": {
+            "extreme": 8470,
+            "total": 40320,
+            "p": 0.21006944444444445
+          },
+          "concept": {
+            "extreme": 1,
+            "total": 4,
+            "p": 0.25
+          },
+          "concept_within_length": {
+            "extreme": 1,
+            "total": 2,
+            "p": 0.5
+          }
+        },
+        "individual": {
+          "ba_sem_admin": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 0.722747643,
+            "grid": {
+              "extreme": 7788,
+              "total": 40320,
+              "p": 0.1931547619047619
+            },
+            "concept": {
+              "extreme": 3,
+              "total": 4,
+              "p": 0.75
+            },
+            "concept_within_length": {
+              "extreme": 1,
+              "total": 2,
+              "p": 0.5
+            }
+          },
+          "akkadian": {
+            "source": "akkadian",
+            "rival": "sumerian",
+            "margin_nats": 1.092980573,
+            "grid": {
+              "extreme": 7364,
+              "total": 40320,
+              "p": 0.18263888888888888
+            },
+            "concept": {
+              "extreme": 1,
+              "total": 4,
+              "p": 0.25
+            },
+            "concept_within_length": {
+              "extreme": 1,
+              "total": 2,
+              "p": 0.5
+            }
+          }
+        }
+      }
+    }
+  },
+  "cap_40": {
+    "linear_b": {
+      "rows": [
+        {
+          "word": "TO-SO",
+          "meaning": "TOTAL",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 11,
+            "akkadian": 19,
+            "greek": 40,
+            "anatolian": 13,
+            "hurrian": 1,
+            "sumerian": 9
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -8.809287541,
+            "akkadian": -8.95502874,
+            "greek": -8.195994142,
+            "anatolian": -8.570789277,
+            "hurrian": -8.944613171,
+            "sumerian": -8.806315106
+          },
+          "common": true
+        },
+        {
+          "word": "O-PE-RO",
+          "meaning": "DEFICIT",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 9,
+            "akkadian": 5,
+            "greek": 40,
+            "anatolian": 3,
+            "hurrian": 0,
+            "sumerian": 1
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -11.653560275,
+            "akkadian": -11.939561589,
+            "greek": -11.099086036,
+            "anatolian": -13.145039294,
+            "hurrian": -12.232612332,
+            "sumerian": -10.632886213
+          },
+          "common": false
+        },
+        {
+          "word": "TI-RI-PO",
+          "meaning": "TRIPOD",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 3,
+            "akkadian": 1,
+            "greek": 21,
+            "anatolian": 1,
+            "hurrian": 0,
+            "sumerian": 1
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -11.763550639,
+            "akkadian": -13.222968439,
+            "greek": -10.0713081,
+            "anatolian": -11.232886213,
+            "hurrian": -12.232612332,
+            "sumerian": -13.222968439
+          },
+          "common": false
+        },
+        {
+          "word": "A-PI-PO-RE-WE",
+          "meaning": "VESSEL",
+          "length": 5,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 40,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -20.42828854,
+            "akkadian": -20.489259075,
+            "greek": -19.94669572,
+            "anatolian": -19.913781979,
+            "hurrian": -20.375089593,
+            "sumerian": -20.422295669
+          },
+          "common": true
+        },
+        {
+          "word": "PA-KA-NA",
+          "meaning": "SWORD",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 7,
+            "akkadian": 6,
+            "greek": 40,
+            "anatolian": 1,
+            "hurrian": 0,
+            "sumerian": 4
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -12.091927602,
+            "akkadian": -11.51912921,
+            "greek": -11.091375072,
+            "anatolian": -11.252326057,
+            "hurrian": -12.232612332,
+            "sumerian": -11.362550487
+          },
+          "common": false
+        },
+        {
+          "word": "SI-TO",
+          "meaning": "WHEAT",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 18,
+            "akkadian": 33,
+            "greek": 40,
+            "anatolian": 2,
+            "hurrian": 2,
+            "sumerian": 13
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -7.360078374,
+            "akkadian": -7.678505015,
+            "greek": -7.533478394,
+            "anatolian": -9.082877868,
+            "hurrian": -8.016810464,
+            "sumerian": -7.848913047
+          },
+          "common": true
+        },
+        {
+          "word": "DI-PA",
+          "meaning": "VESSEL",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 40,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -8.282962298,
+            "akkadian": -8.162646182,
+            "greek": -8.220284936,
+            "anatolian": -7.974456889,
+            "hurrian": -8.151288243,
+            "sumerian": -7.936207725
+          },
+          "common": true
+        },
+        {
+          "word": "WO-NO",
+          "meaning": "WINE",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 3,
+            "akkadian": 3,
+            "greek": 40,
+            "anatolian": 3,
+            "hurrian": 0,
+            "sumerian": 2
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -7.876655818,
+            "akkadian": -8.555728908,
+            "greek": -8.115415802,
+            "anatolian": -7.287796294,
+            "hurrian": -8.155074888,
+            "sumerian": -9.176409904
+          },
+          "common": false
+        },
+        {
+          "word": "E-RA-WO",
+          "meaning": "OIL",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 19,
+            "akkadian": 16,
+            "greek": 40,
+            "anatolian": 7,
+            "hurrian": 0,
+            "sumerian": 9
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -11.626042816,
+            "akkadian": -11.581492921,
+            "greek": -11.156102588,
+            "anatolian": -11.889598432,
+            "hurrian": -12.232612332,
+            "sumerian": -11.107207423
+          },
+          "common": false
+        }
+      ],
+      "full_uniform": {
+        "words": [
+          "TO-SO",
+          "O-PE-RO",
+          "TI-RI-PO",
+          "A-PI-PO-RE-WE",
+          "PA-KA-NA",
+          "SI-TO",
+          "DI-PA",
+          "WO-NO",
+          "E-RA-WO"
+        ],
+        "log_likelihood": {
+          "ba_sem_admin": -99.892353904,
+          "akkadian": -102.104320078,
+          "greek": -95.42974079,
+          "anatolian": -100.349552304,
+          "hurrian": -102.573325686,
+          "sumerian": -100.515754012
+        },
+        "direct": {
+          "source": "greek",
+          "rival": "ba_sem_admin",
+          "margin_nats": 4.462613114,
+          "grid": {
+            "extreme": 13,
+            "total": 40320,
+            "p": 0.0003224206349206349
+          },
+          "concept": {
+            "extreme": 1670,
+            "total": 181440,
+            "p": 0.009204144620811287
+          },
+          "concept_within_length": {
+            "extreme": 13,
+            "total": 576,
+            "p": 0.022569444444444444
+          }
+        }
+      },
+      "common": {
+        "words": [
+          "TO-SO",
+          "A-PI-PO-RE-WE",
+          "SI-TO",
+          "DI-PA"
+        ],
+        "log_likelihood": {
+          "ba_sem_admin": -44.880616753,
+          "akkadian": -45.285439012,
+          "greek": -43.896453193,
+          "anatolian": -45.541906014,
+          "hurrian": -45.487801472,
+          "sumerian": -45.013731548
+        },
+        "direct": {
+          "source": "greek",
+          "rival": "ba_sem_admin",
+          "margin_nats": 0.98416356,
+          "grid": {
+            "extreme": 3780,
+            "total": 40320,
+            "p": 0.09375
+          },
+          "concept": {
+            "extreme": 2,
+            "total": 12,
+            "p": 0.16666666666666666
+          },
+          "concept_within_length": {
+            "extreme": 2,
+            "total": 6,
+            "p": 0.3333333333333333
+          }
+        }
+      }
+    },
+    "calibrated": true,
+    "target_performed": true,
+    "linear_a": {
+      "rows": [
+        {
+          "word": "KU-RO",
+          "meaning": "TOTAL",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 11,
+            "akkadian": 19,
+            "greek": 40,
+            "anatolian": 13,
+            "hurrian": 1,
+            "sumerian": 9
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -6.988192604,
+            "akkadian": -6.985686479,
+            "greek": -7.744185818,
+            "anatolian": -8.455429247,
+            "hurrian": -8.944613171,
+            "sumerian": -6.681047837
+          },
+          "common": true
+        },
+        {
+          "word": "KI-RO",
+          "meaning": "DEFICIT",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 9,
+            "akkadian": 5,
+            "greek": 40,
+            "anatolian": 3,
+            "hurrian": 0,
+            "sumerian": 1
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -7.469141273,
+            "akkadian": -7.137471736,
+            "greek": -7.834434227,
+            "anatolian": -8.75043561,
+            "hurrian": -8.155074888,
+            "sumerian": -8.964063815
+          },
+          "common": false
+        },
+        {
+          "word": "A-KA-NU",
+          "meaning": "VESSEL",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 40,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -10.204342217,
+            "akkadian": -11.027673538,
+            "greek": -11.983675292,
+            "anatolian": -11.52767295,
+            "hurrian": -12.946340323,
+            "sumerian": -11.47943583
+          },
+          "common": true
+        },
+        {
+          "word": "SU-PU",
+          "meaning": "VESSEL",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 40,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -7.073875591,
+            "akkadian": -6.954104872,
+            "greek": -8.421791576,
+            "anatolian": -7.968150165,
+            "hurrian": -9.151288243,
+            "sumerian": -7.971584248
+          },
+          "common": true
+        },
+        {
+          "word": "KA-DI",
+          "meaning": "VESSEL",
+          "length": 2,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 40,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -7.535963838,
+            "akkadian": -7.601616199,
+            "greek": -7.950001148,
+            "anatolian": -8.280691172,
+            "hurrian": -6.851288243,
+            "sumerian": -7.392767501
+          },
+          "common": true
+        },
+        {
+          "word": "KU-NI-SU",
+          "meaning": "WHEAT",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 18,
+            "akkadian": 33,
+            "greek": 40,
+            "anatolian": 2,
+            "hurrian": 2,
+            "sumerian": 13
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -10.405710218,
+            "akkadian": -10.908428503,
+            "greek": -12.483642379,
+            "anatolian": -11.252701989,
+            "hurrian": -12.316969961,
+            "sumerian": -11.344312623
+          },
+          "common": true
+        },
+        {
+          "word": "PA-TA-QE",
+          "meaning": "VESSEL",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 40,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -12.457012129,
+            "akkadian": -12.081692743,
+            "greek": -11.945338742,
+            "anatolian": -12.185963552,
+            "hurrian": -12.246340323,
+            "sumerian": -12.629546915
+          },
+          "common": true
+        },
+        {
+          "word": "DA-RO-PA",
+          "meaning": "VESSEL",
+          "length": 3,
+          "counts": {
+            "ba_sem_admin": 34,
+            "akkadian": 24,
+            "greek": 40,
+            "anatolian": 33,
+            "hurrian": 1,
+            "sumerian": 24
+          },
+          "log_likelihood": {
+            "ba_sem_admin": -12.088298326,
+            "akkadian": -12.215661626,
+            "greek": -11.949456217,
+            "anatolian": -12.033731483,
+            "hurrian": -11.646340323,
+            "sumerian": -12.047947293
+          },
+          "common": true
+        }
+      ],
+      "full_uniform": {
+        "words": [
+          "KU-RO",
+          "KI-RO",
+          "A-KA-NU",
+          "SU-PU",
+          "KA-DI",
+          "KU-NI-SU",
+          "PA-TA-QE",
+          "DA-RO-PA"
+        ],
+        "log_likelihood": {
+          "ba_sem_admin": -74.222536196,
+          "akkadian": -74.912335696,
+          "greek": -80.312525399,
+          "anatolian": -80.454776167,
+          "hurrian": -82.258255477,
+          "sumerian": -78.510706062
+        },
+        "direct": {
+          "source": "ba_sem_admin",
+          "rival": "sumerian",
+          "margin_nats": 4.288169866,
+          "grid": {
+            "extreme": 875,
+            "total": 40320,
+            "p": 0.021701388888888888
+          },
+          "concept": {
+            "extreme": 73,
+            "total": 336,
+            "p": 0.21726190476190477
+          },
+          "concept_within_length": {
+            "extreme": 17,
+            "total": 48,
+            "p": 0.3541666666666667
+          }
+        },
+        "individual": {
+          "ba_sem_admin": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 4.288169866,
+            "grid": {
+              "extreme": 184,
+              "total": 40320,
+              "p": 0.004563492063492064
+            },
+            "concept": {
+              "extreme": 73,
+              "total": 336,
+              "p": 0.21726190476190477
+            },
+            "concept_within_length": {
+              "extreme": 17,
+              "total": 48,
+              "p": 0.3541666666666667
+            }
+          },
+          "akkadian": {
+            "source": "akkadian",
+            "rival": "sumerian",
+            "margin_nats": 3.598370366,
+            "grid": {
+              "extreme": 2291,
+              "total": 40320,
+              "p": 0.05682043650793651
+            },
+            "concept": {
+              "extreme": 48,
+              "total": 336,
+              "p": 0.14285714285714285
+            },
+            "concept_within_length": {
+              "extreme": 20,
+              "total": 48,
+              "p": 0.4166666666666667
+            }
+          }
+        },
+        "omit_word": {
+          "A-KA-NU": {
+            "source": "akkadian",
+            "rival": "sumerian",
+            "margin_nats": 3.146608074,
+            "grid": {
+              "extreme": 2146,
+              "total": 40320,
+              "p": 0.05322420634920635
+            },
+            "concept": {
+              "extreme": 52,
+              "total": 210,
+              "p": 0.24761904761904763
+            },
+            "concept_within_length": {
+              "extreme": 17,
+              "total": 36,
+              "p": 0.4722222222222222
+            }
+          },
+          "DA-RO-PA": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 4.3285209,
+            "grid": {
+              "extreme": 701,
+              "total": 40320,
+              "p": 0.0173859126984127
+            },
+            "concept": {
+              "extreme": 46,
+              "total": 210,
+              "p": 0.21904761904761905
+            },
+            "concept_within_length": {
+              "extreme": 13,
+              "total": 36,
+              "p": 0.3611111111111111
+            }
+          },
+          "KA-DI": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 4.431366203,
+            "grid": {
+              "extreme": 269,
+              "total": 40320,
+              "p": 0.006671626984126984
+            },
+            "concept": {
+              "extreme": 13,
+              "total": 210,
+              "p": 0.06190476190476191
+            },
+            "concept_within_length": {
+              "extreme": 4,
+              "total": 24,
+              "p": 0.16666666666666666
+            }
+          },
+          "KI-RO": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.793247324,
+            "grid": {
+              "extreme": 2776,
+              "total": 40320,
+              "p": 0.06884920634920635
+            },
+            "concept": {
+              "extreme": 20,
+              "total": 42,
+              "p": 0.47619047619047616
+            },
+            "concept_within_length": {
+              "extreme": 6,
+              "total": 12,
+              "p": 0.5
+            }
+          },
+          "KU-NI-SU": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 3.349567461,
+            "grid": {
+              "extreme": 1840,
+              "total": 40320,
+              "p": 0.04563492063492063
+            },
+            "concept": {
+              "extreme": 13,
+              "total": 42,
+              "p": 0.30952380952380953
+            },
+            "concept_within_length": {
+              "extreme": 6,
+              "total": 12,
+              "p": 0.5
+            }
+          },
+          "KU-RO": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 4.595314633,
+            "grid": {
+              "extreme": 189,
+              "total": 40320,
+              "p": 0.0046875
+            },
+            "concept": {
+              "extreme": 2,
+              "total": 42,
+              "p": 0.047619047619047616
+            },
+            "concept_within_length": {
+              "extreme": 2,
+              "total": 12,
+              "p": 0.16666666666666666
+            }
+          },
+          "PA-TA-QE": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 4.115635079,
+            "grid": {
+              "extreme": 814,
+              "total": 40320,
+              "p": 0.020188492063492065
+            },
+            "concept": {
+              "extreme": 49,
+              "total": 210,
+              "p": 0.23333333333333334
+            },
+            "concept_within_length": {
+              "extreme": 15,
+              "total": 36,
+              "p": 0.4166666666666667
+            }
+          },
+          "SU-PU": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 3.390461209,
+            "grid": {
+              "extreme": 1511,
+              "total": 40320,
+              "p": 0.03747519841269841
+            },
+            "concept": {
+              "extreme": 50,
+              "total": 210,
+              "p": 0.23809523809523808
+            },
+            "concept_within_length": {
+              "extreme": 15,
+              "total": 24,
+              "p": 0.625
+            }
+          }
+        },
+        "omit_meaning": {
+          "DEFICIT": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.793247324,
+            "grid": {
+              "extreme": 2776,
+              "total": 40320,
+              "p": 0.06884920634920635
+            },
+            "concept": {
+              "extreme": 20,
+              "total": 42,
+              "p": 0.47619047619047616
+            },
+            "concept_within_length": {
+              "extreme": 6,
+              "total": 12,
+              "p": 0.5
+            }
+          },
+          "TOTAL": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 4.595314633,
+            "grid": {
+              "extreme": 189,
+              "total": 40320,
+              "p": 0.0046875
+            },
+            "concept": {
+              "extreme": 2,
+              "total": 42,
+              "p": 0.047619047619047616
+            },
+            "concept_within_length": {
+              "extreme": 2,
+              "total": 12,
+              "p": 0.16666666666666666
+            }
+          },
+          "VESSEL": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.12638018,
+            "grid": {
+              "extreme": 1104,
+              "total": 40320,
+              "p": 0.02738095238095238
+            },
+            "concept": {
+              "extreme": 2,
+              "total": 6,
+              "p": 0.3333333333333333
+            },
+            "concept_within_length": {
+              "extreme": 2,
+              "total": 2,
+              "p": 1.0
+            }
+          },
+          "WHEAT": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 3.349567461,
+            "grid": {
+              "extreme": 1840,
+              "total": 40320,
+              "p": 0.04563492063492063
+            },
+            "concept": {
+              "extreme": 13,
+              "total": 42,
+              "p": 0.30952380952380953
+            },
+            "concept_within_length": {
+              "extreme": 6,
+              "total": 12,
+              "p": 0.5
+            }
+          }
+        }
+      },
+      "common": {
+        "words": [
+          "KU-RO",
+          "A-KA-NU",
+          "SU-PU",
+          "KA-DI",
+          "KU-NI-SU",
+          "PA-TA-QE",
+          "DA-RO-PA"
+        ],
+        "log_likelihood": {
+          "ba_sem_admin": -66.753394923,
+          "akkadian": -67.77486396,
+          "greek": -72.478091172,
+          "anatolian": -71.704340557,
+          "hurrian": -74.103180589,
+          "sumerian": -69.546642246
+        },
+        "direct": {
+          "source": "ba_sem_admin",
+          "rival": "sumerian",
+          "margin_nats": 2.793247324,
+          "grid": {
+            "extreme": 2776,
+            "total": 40320,
+            "p": 0.06884920634920635
+          },
+          "concept": {
+            "extreme": 20,
+            "total": 42,
+            "p": 0.47619047619047616
+          },
+          "concept_within_length": {
+            "extreme": 6,
+            "total": 12,
+            "p": 0.5
+          }
+        },
+        "individual": {
+          "ba_sem_admin": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.793247324,
+            "grid": {
+              "extreme": 597,
+              "total": 40320,
+              "p": 0.014806547619047618
+            },
+            "concept": {
+              "extreme": 20,
+              "total": 42,
+              "p": 0.47619047619047616
+            },
+            "concept_within_length": {
+              "extreme": 6,
+              "total": 12,
+              "p": 0.5
+            }
+          },
+          "akkadian": {
+            "source": "akkadian",
+            "rival": "sumerian",
+            "margin_nats": 1.771778286,
+            "grid": {
+              "extreme": 10336,
+              "total": 40320,
+              "p": 0.2563492063492063
+            },
+            "concept": {
+              "extreme": 17,
+              "total": 42,
+              "p": 0.40476190476190477
+            },
+            "concept_within_length": {
+              "extreme": 5,
+              "total": 12,
+              "p": 0.4166666666666667
+            }
+          }
+        },
+        "loan_25pct": {
+          "source": "ba_sem_admin",
+          "rival": "sumerian+ba_sem_admin",
+          "margin_nats": 1.723202389,
+          "grid": {
+            "extreme": 2890,
+            "total": 40320,
+            "p": 0.0716765873015873
+          },
+          "concept": {
+            "extreme": 17,
+            "total": 42,
+            "p": 0.40476190476190477
+          },
+          "concept_within_length": {
+            "extreme": 4,
+            "total": 12,
+            "p": 0.3333333333333333
+          }
+        },
+        "loan_50pct": {
+          "source": "ba_sem_admin",
+          "rival": "sumerian+ba_sem_admin",
+          "margin_nats": 0.983775977,
+          "grid": {
+            "extreme": 2914,
+            "total": 40320,
+            "p": 0.0722718253968254
+          },
+          "concept": {
+            "extreme": 15,
+            "total": 42,
+            "p": 0.35714285714285715
+          },
+          "concept_within_length": {
+            "extreme": 4,
+            "total": 12,
+            "p": 0.3333333333333333
+          }
+        },
+        "equal_concepts": {
+          "source": "ba_sem_admin",
+          "rival": "sumerian",
+          "margin_nats": 1.063815575,
+          "grid": {
+            "extreme": 4932,
+            "total": 40320,
+            "p": 0.12232142857142857
+          },
+          "concept": {
+            "extreme": 5,
+            "total": 42,
+            "p": 0.11904761904761904
+          },
+          "concept_within_length": {
+            "extreme": 2,
+            "total": 12,
+            "p": 0.16666666666666666
+          }
+        },
+        "omit_word": {
+          "A-KA-NU": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 1.51815371,
+            "grid": {
+              "extreme": 10406,
+              "total": 40320,
+              "p": 0.2580853174603175
+            },
+            "concept": {
+              "extreme": 19,
+              "total": 30,
+              "p": 0.6333333333333333
+            },
+            "concept_within_length": {
+              "extreme": 5,
+              "total": 9,
+              "p": 0.5555555555555556
+            }
+          },
+          "DA-RO-PA": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.833598357,
+            "grid": {
+              "extreme": 1854,
+              "total": 40320,
+              "p": 0.04598214285714286
+            },
+            "concept": {
+              "extreme": 14,
+              "total": 30,
+              "p": 0.4666666666666667
+            },
+            "concept_within_length": {
+              "extreme": 5,
+              "total": 9,
+              "p": 0.5555555555555556
+            }
+          },
+          "KA-DI": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.93644366,
+            "grid": {
+              "extreme": 1379,
+              "total": 40320,
+              "p": 0.03420138888888889
+            },
+            "concept": {
+              "extreme": 10,
+              "total": 30,
+              "p": 0.3333333333333333
+            },
+            "concept_within_length": {
+              "extreme": 3,
+              "total": 8,
+              "p": 0.375
+            }
+          },
+          "KU-NI-SU": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 1.854644919,
+            "grid": {
+              "extreme": 5493,
+              "total": 40320,
+              "p": 0.13623511904761904
+            },
+            "concept": {
+              "extreme": 4,
+              "total": 6,
+              "p": 0.6666666666666666
+            },
+            "concept_within_length": {
+              "extreme": 2,
+              "total": 3,
+              "p": 0.6666666666666666
+            }
+          },
+          "KU-RO": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 3.10039209,
+            "grid": {
+              "extreme": 1416,
+              "total": 40320,
+              "p": 0.03511904761904762
+            },
+            "concept": {
+              "extreme": 1,
+              "total": 6,
+              "p": 0.16666666666666666
+            },
+            "concept_within_length": {
+              "extreme": 1,
+              "total": 4,
+              "p": 0.25
+            }
+          },
+          "PA-TA-QE": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 2.620712537,
+            "grid": {
+              "extreme": 2850,
+              "total": 40320,
+              "p": 0.07068452380952381
+            },
+            "concept": {
+              "extreme": 13,
+              "total": 30,
+              "p": 0.43333333333333335
+            },
+            "concept_within_length": {
+              "extreme": 5,
+              "total": 9,
+              "p": 0.5555555555555556
+            }
+          },
+          "SU-PU": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 1.895538667,
+            "grid": {
+              "extreme": 4855,
+              "total": 40320,
+              "p": 0.12041170634920635
+            },
+            "concept": {
+              "extreme": 15,
+              "total": 30,
+              "p": 0.5
+            },
+            "concept_within_length": {
+              "extreme": 4,
+              "total": 8,
+              "p": 0.5
+            }
+          }
+        },
+        "omit_meaning": {
+          "TOTAL": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 3.10039209,
+            "grid": {
+              "extreme": 1416,
+              "total": 40320,
+              "p": 0.03511904761904762
+            },
+            "concept": {
+              "extreme": 1,
+              "total": 6,
+              "p": 0.16666666666666666
+            },
+            "concept_within_length": {
+              "extreme": 1,
+              "total": 4,
+              "p": 0.25
+            }
+          },
+          "VESSEL": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 0.631457638,
+            "grid": {
+              "extreme": 6696,
+              "total": 40320,
+              "p": 0.16607142857142856
+            },
+            "concept": {
+              "extreme": 1,
+              "total": 2,
+              "p": 0.5
+            },
+            "concept_within_length": {
+              "extreme": 1,
+              "total": 1,
+              "p": 1.0
+            }
+          },
+          "WHEAT": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 1.854644919,
+            "grid": {
+              "extreme": 5493,
+              "total": 40320,
+              "p": 0.13623511904761904
+            },
+            "concept": {
+              "extreme": 4,
+              "total": 6,
+              "p": 0.6666666666666666
+            },
+            "concept_within_length": {
+              "extreme": 2,
+              "total": 3,
+              "p": 0.6666666666666666
+            }
+          }
+        }
+      },
+      "common_minus_flagged": {
+        "words": [
+          "KU-RO",
+          "SU-PU",
+          "PA-TA-QE",
+          "DA-RO-PA"
+        ],
+        "log_likelihood": {
+          "ba_sem_admin": -38.60737865,
+          "akkadian": -38.23714572,
+          "greek": -40.060772353,
+          "anatolian": -40.643274447,
+          "hurrian": -41.988582061,
+          "sumerian": -39.330126293
+        },
+        "direct": {
+          "source": "akkadian",
+          "rival": "sumerian",
+          "margin_nats": 1.092980573,
+          "grid": {
+            "extreme": 9224,
+            "total": 40320,
+            "p": 0.22876984126984126
+          },
+          "concept": {
+            "extreme": 2,
+            "total": 4,
+            "p": 0.5
+          },
+          "concept_within_length": {
+            "extreme": 1,
+            "total": 2,
+            "p": 0.5
+          }
+        },
+        "individual": {
+          "ba_sem_admin": {
+            "source": "ba_sem_admin",
+            "rival": "sumerian",
+            "margin_nats": 0.722747643,
+            "grid": {
+              "extreme": 8618,
+              "total": 40320,
+              "p": 0.21374007936507936
+            },
+            "concept": {
+              "extreme": 3,
+              "total": 4,
+              "p": 0.75
+            },
+            "concept_within_length": {
+              "extreme": 1,
+              "total": 2,
+              "p": 0.5
+            }
+          },
+          "akkadian": {
+            "source": "akkadian",
+            "rival": "sumerian",
+            "margin_nats": 1.092980573,
+            "grid": {
+              "extreme": 8042,
+              "total": 40320,
+              "p": 0.1994543650793651
+            },
+            "concept": {
+              "extreme": 1,
+              "total": 4,
+              "p": 0.25
+            },
+            "concept_within_length": {
+              "extreme": 1,
+              "total": 2,
+              "p": 0.5
+            }
+          }
+        }
+      }
+    }
+  }
+}

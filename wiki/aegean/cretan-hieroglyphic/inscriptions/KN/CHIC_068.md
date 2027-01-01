@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-31T15:22:00Z
 ---
 
 # CHIC_068—Tablet #068
@@ -57,7 +57,7 @@ updated: 2026-12-13T14:34:21Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | \*156 10 \*151 5 \*175 1 ΠΠΠ \| \*153 15 \*154 8 ΠΠΠ |
 | Words | \*156 10, \*151 5, \*175 1 ΠΠΠ, \*153 15, \*154 8 ΠΠΠ |
-| Gloss | Wine: 10; Men: 5; Double-axe: 1 + 3/4 (or 3/8); Wheat: 15; Olives: 8 + 3/4 (or 3/8) \[5-man ration / ceremonial banquet ledger\] |
+| Gloss | Wine: 10; Men: 5; Double-axe: 1 + 3/4 (or 3/8); Wheat: 15; Olives (\*154, zayt-): 8 + 3/4 (or 3/8) \[5-man ration / ceremonial banquet ledger\] |
 | Notes | \*151 is a human head in profile, CH 003 (VIR), not a horned quadruped: the tablet lists five men beside 10 wine, 15 wheat, 8 olives and a double axe, a ration or banquet list of the kind found in Linear A accounts. The fraction 306 Π is ¼ or ⅛. CHIC prints \*175, the double axe, in italics, as doubtful. |
 
 ## Lexicon entries attested
@@ -66,6 +66,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/156\|\*156]] | `\*156` | Tier 1 (SPECULATIVE) | wine |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/153\|\*153]] | `\*153` | Tier 1 (SPECULATIVE) | wheat |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/154\|\*154]] | `\*154` | Tier 2 (CANDIDATE) | olives |
 
 ## External viewers and seal records
 

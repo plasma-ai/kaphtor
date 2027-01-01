@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-*64-ja
@@ -51,7 +51,6 @@ Groups with West Anatolian coastal workgroups on PY Aa/Ab/Ad and matches confirm
 | Mycenaean Greek / Anatolian ethnic | a-\*64-jo | candidate | KN Sc(1) 261, PY Cn 1287.1, Fn(2) 324.3, Jn(1) 832.11, DAMOS 248, 4409, 4612, 4697. DMic I 126; Nakassis 2013, 219 nos. 116–117 | Aura Jorro; Nakassis 2013 | Masculine counterpart a-\*64-jo occurs as a man's name at both Knossos and Pylos, confirming productive -jo/-ja ethnic inflection on the a-\*64- stem across two Mycenaean kingdoms. |
 | Hittite / Western Anatolian | URU/KUR Aššuwa | candidate | KUB 13.9 + 40.62 i 2 (CTH 142; Puhvel, HED 3, 1991, s.v. harnink-). Morris 2001, 425–426; Killen 2024, 932, 936; Judson 2020, 167–168 | Chadwick; Morris 2001; Killen 2024 | Hittite texts attest the western Anatolian confederation Aššuwa in the late fifteenth century BC, directly underlying Homeric Ἀσίῳ and classical Ἀσία. Reading \*64 = swi aligns singular Aswiā and plural Aswiai with Anatolian coastal personnel at Pylos. |
 | Greek | ἄσις 'mud, swamp' | weak | PY Fr(1) 1206, DAMOS 4635. DMic I 110 n. 2 citing Gérard-Rousseau (1968, 42–43) | Gérard-Rousseau apud DMic I | Rival: Gérard-Rousseau interprets a-si-wi-ja from Greek ἄσις as 'Lady of the Marsh'. That etymology clashes with the parallel Anatolian coastal ethnics describing female labor groups in PY Aa, Ab, and Ad if a-\*64-ja and a-si-wi-ja share one stem. |
-| Greek | Ἀφαία / Ἀ(λ)φαία (\*64 = pha) | rejected | PY Vn 34.2, Aa(2) 701, DAMOS 5041, 4184. DMic I 125–126 nn. 1–2 citing Georgiev (Ét. Myc. 80). Judson 2020, 165 n. 659 | Georgiev apud DMic I; rejected by Aura Jorro and Judson | Rival: Georgiev equates \*64 with \*56 to read Ἀφαία or Ἀλφαία and proposes an occupational term 'laundress'. Aura Jorro (DMic I 126 n. 2) rejects the occupational analysis, and Judson (2020, 165 n. 659) separates \*64 from \*56 palaeographically. |
 
 ## Pylos prosopography (Nakassis 2013)
 

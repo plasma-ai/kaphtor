@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_ke_wa_to
 title: "a-ke-wa-to"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Αρχέτατος, ἄρχω). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Arkhewastos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-ke-wa-to"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ke-wa-to
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Αρχέτατος, ἄρχω, ἄστο, Ἀργεάθαι) · `𐀀𐀐𐀷𐀵`.
+**Arkhewastos** · Man's name · `𐀀𐀐𐀷𐀵`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Αρχέτατος, ἄρχω, ἄστο, �
 | Gender | Male |
 | Linear B script | `𐀀𐀐𐀷𐀵` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Αρχέτατος, ἄρχω, ἄστο, Ἀργεάθαι |
 | Consonantal skeleton | `k-w-t` |
+| Root or stratum | Greek ἄρχω 'rule' + ϝάστυ 'town' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+On a coastguard tablet at Pylos (PY An 661), beside a-ke-wa-ta. DMic has the reading as generally accepted, and Ventris and Chadwick query it.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 925 |
 | Nakassis 2013 | #37, p. 198, certain |
 | Ventris & Chadwick 1956 | p. 415, Appendix II: Index of Personal Names |
+| Literature | DMic I 43; Ventris and Chadwick 1956, 415; Nakassis 2013, 198 |
 
 <!-- END kaphtor:record -->

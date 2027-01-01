@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "ʿŪta"
 attestations: ["HT103"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:34Z
 ---
 
 # U-TA₂
@@ -51,7 +51,8 @@ Rivals: Hurrian Utte, ut-te, at Ašnakkum (Talon 1997, 137, apud Monti 2017, 376
 | Language | Comparison |
 |---|---|
 | Hebrew | ʿÛtay (עוּתַי) PN, short form (Ezra 8:14; 1 Chr 9:4; HALOT 804) |
-| Aramaic | ʿwt = Heb. ʿwš 'to help'; Nabataean PN ʿwtw (HALOT 804) |
+| Aramaic | ʿwt = Heb. ʿwš 'to help' (HALOT 804) |
+| Nabataean | ʿwtw, a personal name (HALOT 804) |
 | Akkadian | ᵐu₂-ta-a PN, Neo-Assyrian (SAA 6 277) |
 
 ### Source

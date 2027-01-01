@@ -10,8 +10,8 @@ confidence_tier: "UNANALYZED"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
-created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+created: 2027-01-01T04:52:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pa-sa-ja
@@ -38,7 +38,7 @@ Personal name (No Greek etymology) · `𐀞𐀭𐀊`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Hurrian | Pašaya | weak | Monti 2017, p. 280, VHN 227, ba-ša-ia. Killen 2024, no. 323 and p. 1004 | di Mino (corpus evaluation) | A woman’s name at Mari. The Knossian offering context favors a divine recipient. Similar spelling does not establish a shared name. |
+| Hurrian | Pašaya | weak | Monti 2017, p. 280, VHN 227, ba-ša-ia. Killen 2024, no. 323 and p. 1004 | di Mino | A woman’s name at Mari. The Knossian offering context favors a divine recipient. Similar spelling does not establish a shared name. |
 
 ## Attestations (DAMOS)
 

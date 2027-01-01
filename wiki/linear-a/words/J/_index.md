@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/J
 desc: "Words whose first sign begins with J."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-29T14:25:50Z
+updated: 2027-01-02T04:30:27Z
 ---
 
 # wiki/linear-a/words/J
@@ -89,7 +89,7 @@ updated: 2026-12-29T14:25:50Z
 
 [[wiki/linear-a/words/J/JA_SU|JA_SU]]: Unread (role only): personal name; 1 occurrence(s).
 
-[[wiki/linear-a/words/J/JA_SU_MA_TU|JA_SU_MA_TU]]: yā Šumāt: O Šumāt! (vocative yā + divine name, plural of *šum- 'name'). Lexicon, CANDIDATE (tier 2).
+[[wiki/linear-a/words/J/JA_SU_MA_TU|JA_SU_MA_TU]]: yā Šumātu: O Šumātu! (vocative yā + divine name, plural of *šum- 'name'). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/J/JA_TA_I_star301_U_JA|JA_TA_I_star301_U_JA]]: yatainawaya: he makes himself a dwelling (3ms tG-stem middle-reflexive denominative of √NWY). Lexicon, CANDIDATE (tier 2).
 

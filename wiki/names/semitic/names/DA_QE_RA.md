@@ -8,7 +8,7 @@ form: "DA-QE-RA"
 reading: "ḏā-Qīra"
 attestations: ["HT6a", "HT57a", "HT120"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # DA-QE-RA
@@ -49,7 +49,6 @@ KA-PA and DA-QE-RA head the two sections of HT 6a; DA-QE-RA heads HT 120, grain 
 | Moabite | qr 'city' (Mesha 11, 12, 24, 29; HALOT 1099) |
 | Ugaritic | qr, a place, 'Wall', by extension 'Walled city' (Astour), or 'Town' (Watson 2001, 121); qr (III) 'wall' (DULAT 697) |
 | Hebrew | qîr קִיר 'wall' (HALOT 1099); qîr Môʾāb beside ʿār Môʾāb (Isa 15:1) |
-| Akkadian | diqāru 'round-bottomed bowl' (CAD D 157), the rival |
 
 ## Attestations
 

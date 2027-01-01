@@ -22,7 +22,7 @@ across four auditable stress-test stages:
       morphology (rank-1 win rate and mean discriminative margin M).
   - L4 (Honest Negative Controls & Code-Separation Boundary):
       Explicitly reports calibrated nulls alongside positive findings:
-        (a) Macro-typological vowel inventories (Kernels A & B: Z_perm < 0; logged prior run),
+        (a) Macro-typological vowel inventories (Kernels A & B: p_perm > 0.05; logged prior run),
         (b) Pre-registered CH -> LA pictographic acrophony null (3/20, p ~ 0.31; logged prior run,
             aligning with Valério & Ferrara 2020 and Ottaviano et al. 2026),
         (c) Live single-sign open-dictionary ligature saturation test proving even Linear B
@@ -384,7 +384,7 @@ def run_l4_negative_controls(n_perm: int = 500, seed: int = 20261124, cap: int =
         "macro_typology_kernels_ab": {
             "source": "logged_prior_run",
             "status": "NULL_NON_DIAGNOSTIC",
-            "note": "Kernels A & B (/a,i,u/ token frequency ~81%) yield Z_perm < 0; consistent with Semitic but non-diagnostic alone.",
+            "note": "Kernels A & B (/a,i,u/ token frequency ~81%) fail their grid null (p > 0.05); consistent with Semitic but non-diagnostic alone.",
         },
         "ch_to_la_pictographic_acrophony": {
             "source": "logged_prior_run",

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # po-*34-wi-do
@@ -51,7 +51,6 @@ Pairs with po-\*34\[ on KN Sc(3) 255 v. (DAMOS 242; Melena 2000 prints Sc 225.v 
 | Linear B, Knossos | po-\*34\[ | candidate | KN Sc(2) 235, DAMOS 222. DMic II 164–165. Killen 2024, 1012. KN Sc(3) 255 v., DAMOS 242. Perpillou, SMEA 25 (1984), 221. Melena 2000, §6.2.1.3. Judson 2020, Appendix | Perpillou, Melena, Killen and Judson | Probable second Room of the Chariot Tablets attestation of the same man's name on Sc(3) 255 v. (printed as Sc 225.v by typo in Melena 2000, §6.2.1.3). Both tablets belong to the Knossos Sc chariot series. |
 | Greek proposal | \*Πολύϝιδος | weak | KN Sc(2) 235, DAMOS 222. DMic II 164–165 n. 1. Ruijgh, Studia Meriggi 555 ff. Duhoux, Res Myc. 111–123. Judson 2020, 132–133 | Ruijgh and Duhoux via DMic | This Greek compound requires \*34 = ru₂/lu. Judson (2020, 132–133) shows that lu lacks contextual control and conflicts with the high word-initial frequency of \*34. |
 | Greek proposal | /Pos-aiwidos/ | weak | KN Sc(2) 235, DAMOS 222. Melena 2000, 21 (§6.2.1.3). Judson 2020, 133 | Melena, reviewed by Judson | Melena (2000, 21) reads \*34 = a₅ (/hai/) to obtain /Pos-aiwidos/. Judson (2020, 133) rejects /hai/ on structural and linguistic grounds, noting that distributional evidence favours /ei/, /oi/ or zu instead. |
-| Greek proposals | \*Ποιμενϝιδος / Poro-wido | rejected | KN Sc(2) 235, DAMOS 222. DMic II 164 n. 1. Georgiev, Suppl. I. Gallavotti, RFIC 34 (1956), 409. Judson 2020, 132–133 | Georgiev and Gallavotti via DMic | Georgiev's po-mé-wi-do and Gallavotti's Poro-wido rely on obsolete values for \*34 without distributional support. |
 
 ## Attestations (DAMOS)
 

@@ -9,7 +9,7 @@ site: "Archanes (Phourni)"
 period: "MM I A"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-29T14:25:45Z
+updated: 2026-12-31T04:13:45Z
 ---
 
 # CHIC_252—Gable seal #252
@@ -29,7 +29,7 @@ updated: 2026-12-29T14:25:45Z
 | Common name | Gable seal #252 |
 | Object type | « Gable » (S) |
 | Category / layer | sceaux |
-| Material | Ivoire |
+| Material | Os |
 | Site | Archanes (Phourni) |
 | Site code | ARKH |
 | Date | MM I A |

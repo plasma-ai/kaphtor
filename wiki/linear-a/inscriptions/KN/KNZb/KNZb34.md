@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/KN/KNZb/KNZb34
 title: "KNZb34"
-desc: "Clay vessel, Knossos. Translation: none."
+desc: "Clay vessel, Knossos, LMIA. Translation: none."
 tags: ["linear-a", "inscription", "translation-none", "clay-vessel"]
 kind: "inscription"
 id: "KNZb34"
 site: "Knossos"
 support: "Clay vessel"
-period: ""
+period: "LMIA"
 translation: "none"
 words: ["VIN+TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # KNZb34
@@ -29,7 +29,7 @@ updated: 2026-12-07T02:51:06Z
 | Site | Knossos |
 | Findspot |  |
 | Support | Clay vessel |
-| Period |  |
+| Period | LMIA |
 | Scribe |  |
 | Edition | GORILA 4 |
 | Series | KNZb |

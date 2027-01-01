@@ -9,7 +9,7 @@ site: "Kato Syme"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-28T22:03:11Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # SY_Hf_001—SY Hf 01
@@ -41,7 +41,7 @@ updated: 2026-12-28T22:03:11Z
 
 ## Signs attested
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_171|CH_\*171]] (curved three-lobed botanical spray logogram (CHIC \*171)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_159|CH_\*159]] (barley / grain stalk logogram (HORD, CHIC \*159)).
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_171|CH_\*171]] (curved three-lobed botanical spray logogram (CHIC \*171)), [[wiki/aegean/cretan-hieroglyphic/signs/CH_159|CH_\*159]] (leafy sprig logogram (CHIC \*159)).
 
 ## Lexicon entries attested
 

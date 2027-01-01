@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "ḥemʾat"
 attestations: ["HT12", "HT23a", "HT23b", "HT34", "HT35", "HT91", "KN1a", "KN1b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # E
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-E stands before a numeral in eight of nine occurrences, at HT and KN: HT 12 E 30, HT 23a E 17, HT 23b E 7, HT 35 E 5, HT 91 E 5 and E 3, KN 1a E 240, KN 1b E 105. ḥemʾat 'butter, ghee', E its first vowel: Heb. ḥemʾâ 'sour milk, cream' (HALOT 325), Ug. ḫmảt 'butter, curd' (DULAT 390), Akk. ḫimētu 'ghee' (CAD Ḫ 189). Weak point: no phonetic complement confirms it. ZA 4a has \]E\[, broken on both sides.
+E stands before a numeral in eight of nine occurrences, at HT and KN: HT 12 E 30, HT 23a E 17, HT 23b E 7, HT 35 E 5, HT 91 E 5 and E 3, KN 1a E 240, KN 1b E 105. ḥemʾat 'butter, ghee', E its first vowel: Heb. ḥemʾâ 'sour milk, cream' (HALOT 325), Ug. ḫmảt 'butter, curd' (DULAT 390), Ebla ḫi-ma-ad /ḫimʾat/ 'butter' (Catagnoti 2012, 201), Akk. ḫimētu 'ghee' (CAD Ḫ 189). Weak point: no phonetic complement confirms it. ZA 4a has \]E\[, broken on both sides.
 
 ### Cognates
 
@@ -56,7 +56,7 @@ E stands before a numeral in eight of nine occurrences, at HT and KN: HT 12 E 30
 
 ### Source
 
-di Mino; HALOT; DULAT; CAD Ḫ
+di Mino; HALOT; DULAT; CAD Ḫ; Catagnoti 2012
 
 ## Attestations
 
@@ -76,11 +76,11 @@ di Mino; HALOT; DULAT; CAD Ḫ
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT12\|HT12]] | ḥemʾat | fat, butter, ghee | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT23a\|HT23a]] |  | commodity, unread | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT23b\|HT23b]] |  | commodity |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT23a\|HT23a]] | ḥemʾat | butter, ghee | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT23b\|HT23b]] | ḥemʾat | butter, ghee | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT34\|HT34]] | ḥemʾat | butter, ghee | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT35\|HT35]] | ḥemʾat | butter, ghee (ḥemʾat), a quantified commodity | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | ḥemʾat | unidentified quantified commodity; perhaps dairy fat |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | ḥemʾat | butter, ghee |  |
 | [[wiki/linear-a/inscriptions/KN/KN/KN1a\|KN1a]] | ḥemʾat | butter, ghee (ḥemʾat), a quantified commodity | CANDIDATE |
 | [[wiki/linear-a/inscriptions/KN/KN/KN1b\|KN1b]] | ḥemʾat | butter, ghee, clarified dairy fat |  |
 

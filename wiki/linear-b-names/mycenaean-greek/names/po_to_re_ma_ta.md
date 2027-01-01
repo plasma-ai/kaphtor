@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/po_to_re_ma_ta
 title: "po-to-re-ma-ta"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Πολεμάτας, Πτολεματάς). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Ptolemātās, cf. Πολεμάτας. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "po-to-re-ma-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # po-to-re-ma-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Πολεμάτας, Πτολεματάς, Πολεματάς, πολεμητής) · `𐀡𐀵𐀩𐀔𐀲`.
+**Ptolemātās, cf. Πολεμάτας** · Man's name, 'warrior' · `𐀡𐀵𐀩𐀔𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Πολεμάτας, Πτολεματάς, Π
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Πολεμάτας, Πτολεματάς, Πολεματάς, πολεμητής, πόλεμος, πτόλεμος |
 | Consonantal skeleton | `p-t-r-m-t` |
+| Root or stratum | Greek πτόλεμος 'war' + -tās |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 601).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1015 |
 | Nakassis 2013 | #674, p. 351, certain |
 | Ventris & Chadwick 1956 | p. 424, Appendix II: Index of Personal Names |
+| Literature | DMic II 163; Killen 2024, 1015; Nakassis 2013, 351 |
 
 <!-- END kaphtor:record -->

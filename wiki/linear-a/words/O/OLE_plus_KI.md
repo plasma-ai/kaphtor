@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "kīnu"
 attestations: ["HT8a", "HT18", "HT28a", "HT42+59", "HT44a", "HT50a", "HT50b", "HT56b", "HT91", "HT101", "HT116a", "HT125a", "HT129", "HT140", "TY3a", "TY3b", "ZA18a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-30T18:37:35Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # OLE+KI
@@ -87,7 +87,7 @@ di Mino; CAD K; HALOT
 | [[wiki/linear-a/inscriptions/HT/HT/HT44a\|HT44a]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT50a\|HT50a]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT56b\|HT56b]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | kīnu | oil subtype; perhaps standard or genuine-grade oil |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | kīnu | genuine, standard-grade oil (kīnu) |  |
 | [[wiki/linear-a/inscriptions/HT/HT/HT129\|HT129]] | — | standard oil (compound logogram) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT140\|HT140]] | kīnu | standard-grade oil: 1½ | CANDIDATE |
 | [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE |

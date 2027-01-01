@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*304", "*312", "CYP", "NI", "QA2+[?]+PU", "RE", "VIR+[?]"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-01T00:14:59Z
 ---
 
 # KH8
@@ -31,6 +31,7 @@ updated: 2026-12-08T00:04:16Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|KH Scribe 1]] |
+| Scribe source | GORILA V, 105 |
 | Edition | GORILA 3 |
 | Series | KH |
 | SigLA | [KH 8](https://sigla.phis.me/document/KH%208/) |

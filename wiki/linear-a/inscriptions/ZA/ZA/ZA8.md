@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["A-RI-NI-TA", "A-TA-RE", "DA-I-PI-TA", "KA-I-RO", "KI-RA", "KU-TU-KO-RE", "MA-KA-I-SE", "NI", "TA-I-NU-MA-PA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:11:03Z
 ---
 
 # ZA8
@@ -31,6 +31,7 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|ZA Scribe 2]] |
+| Scribe source | GORILA V, 113 |
 | Edition | GORILA 3 |
 | Series | ZA |
 | SigLA | [ZA 8](https://sigla.phis.me/document/ZA%208/) |
@@ -77,7 +78,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/A/A_RI_NI_TA\|A-RI-NI-TA]] | ʾarīnīt | She-of-the-Lion (priestess or cult title), 1\[ | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/T/TA_I_NU_MA_PA\|TA-I-NU-MA-PA]] | Tainumapa | She-of-Memphis (Egyptian woman's name), ½ | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/M/MA_KA_I_SE\|MA-KA-I-SE]] | Makī-se | Makī, with the Zakros -SE, 2 + fractions | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/D/DA_I_PI_TA\|DA-I-PI-TA]] | Ṭayyibat | personal name, 'Good (f.)', 2½ | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/D/DA_I_PI_TA\|DA-I-PI-TA]] | Ṭayyibat | personal name, 'Good (f.)', 2½ | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/K/KA_I_RO\|KA-I-RO]] | kāʾil | the measurer (professional-title PN), 4 + fractions; rival a name on g-y-l 'to rejoice' | SPECULATIVE | SPECULATIVE (lexicon) |
 
 ### Notes

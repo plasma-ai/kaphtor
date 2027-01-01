@@ -9,7 +9,7 @@ site: "Malia (Town)"
 period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-30T15:25:41Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # CHIC_328—Table a offrandes #328
@@ -54,14 +54,14 @@ updated: 2026-12-30T15:25:41Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | 062 \| 034-002 \| 056-070 \| 025-019 \| 051-070-094 \| 034-056-077-049 \| 038-029 |
 | Words | SU-PU\*, DU-NA\*, TE-SA, PA\*-NA\*-E\*, SU-DU-RU-TA\*, JA-TE\* |
-| Gloss | \[je\*?\] Bowl (su-pu\*, suppu), vat (du-na\*, dunna). You lift up (te-sa, teśśaʾ) my face (pa\*-na\*-e\*, pānē), my (ja-te\*, yatt) Shelter (su-du-ru-ta\*, sutruta) |
-| Notes | Blue limestone offering table from Malia (HM E 415), the longest continuous Cretan Hieroglyphic inscription, sixteen signs without dividers. The line names two vessels and then addresses a deity, in the order of the Linear A ring KN Zf 13, 'You lift up my head, O ʾAyaku'. Lifting the face is the favour shown to one who brings a gift (Gen 32:21; Mal 1:8), and Deut 32:38 has 'shelter' of the gods who drink libations. The first sign is dubious and stays unread. CHIC prints it as 062 (je\*) in italics, a flake with its left end having been lost since the discovery, and allows 065 (ma\*) in theory. Chapouthier took it in 1937 for a «trait initial», an opening stroke, which may be no sign at all. |
+| Gloss | \[je\*?\] Bowl (su-pu\*, suppu). Strength (du-na\*, dunna)! You lift up (te-sa, teśśaʾ) my face (pa\*-na\*-e\*, pānē), my (ja-te\*, yatt) Shelter (su-du-ru-ta\*, sutruta) |
+| Notes | Blue limestone offering table from Malia (HM E 415), the longest continuous Cretan Hieroglyphic inscription, sixteen signs without dividers. The line names a bowl and strength and then addresses a deity, in the order of the Linear A ring KN Zf 13, 'You lift up my head, O ʾAyaku'. Lifting the face is the favour shown to one who brings a gift (Gen 32:21; Mal 1:8), and Deut 32:38 has 'shelter' of the gods who drink libations. The first sign is dubious and stays unread. CHIC prints it as 062 (je\*) in italics, a flake with its left end having been lost since the discovery, and allows 065 (ma\*) in theory. Chapouthier took it in 1937 for a «trait initial», an opening stroke, which may be no sign at all. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA\|DU-NA\*]] | `056-070` | Tier 1 (SPECULATIVE) | vat, storage vessel |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA\|DU-NA\*]] | `056-070` | Tier 1 (SPECULATIVE) | fortified estate; strength |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/TE_SA\|TE-SA]] | `025-019` | Tier 1 (SPECULATIVE) | you lift up |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_TE\|JA-TE\*]] | `038-029` | Tier 1 (SPECULATIVE) | mine |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_PU\|SU-PU\*]] | `034-002` | Tier 1 (SPECULATIVE) | bowl, basin |

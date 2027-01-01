@@ -8,7 +8,7 @@ form: "O-TE-JA"
 reading: "Ḫuteya"
 attestations: ["PK1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # O-TE-JA
@@ -27,6 +27,7 @@ updated: 2026-12-08T14:15:02Z
 | Reading | Ḫuteya |
 | Meaning | personal name, Hurrian Ḫutiya |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/khud-to-praise\|ḫud- 'to praise]] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

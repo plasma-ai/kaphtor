@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/na_wi_ro
 title: "na-wi-ro"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: ιος, ναῦς). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Nāwilos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "na-wi-ro"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # na-wi-ro
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: ιος, ναῦς, Ἡαίρ) · `𐀙𐀹𐀫`.
+**Nāwilos** · Man's name · `𐀙𐀹𐀫`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: ιος, ναῦς, Ἡαίρ) · `𐀙𐀹�
 | Gender | Male |
 | Linear B script | `𐀙𐀹𐀫` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | ιος, ναῦς, Ἡαίρ |
 | Consonantal skeleton | `n-w-r` |
+| Root or stratum | Greek ναῦς 'ship' + -ilos |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
+
+## Note
+
+A shepherd of pa-i-to at Knossos (KN Db 1507). Killen queries the reading.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. na-wi-ro; Vol. I, p. 466 |
 | Killen 2024 | Glossary, p. 992 |
+| Literature | DMic I 466; Killen 2024, 992 |
 
 <!-- END kaphtor:record -->

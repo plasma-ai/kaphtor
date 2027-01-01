@@ -8,10 +8,10 @@ form: "ko-a-ta"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
-created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+created: 2027-01-01T04:52:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ko-a-ta
@@ -35,6 +35,13 @@ Male personal name (Footnote only) · `𐀒𐀀𐀲`.
 | Greek candidates | γοτάς, κοτάται, ἱεράται |
 | Consonantal skeleton | `k-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_collectors\|Knossos collectors]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Pylos | ko-a2-ta | speculative | PY Jn 706. DMic I 371. Killen 2024, 977 | DMic | A smith at Pylos, whose name has the h written. At Knossos (KN B 798) plain a leaves it open. |
+| Hebrew | Qəhāt, Qŏhāt | speculative | Gen 46:11. HALOT 1080 | di Mino | A son of Levi. The h is supplied, and the -ās is Greek. |
 
 ## Attestations (DAMOS)
 

@@ -3,7 +3,7 @@ name: wiki/linear-a
 title: Linear A
 desc: Inscriptions, words and signs, with the generated ledgers.
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-29T14:26:01Z
+updated: 2027-01-02T15:37:20Z
 ---
 
 # Linear A
@@ -33,18 +33,18 @@ updated: 2026-12-29T14:26:01Z
 ***
 
 <!-- BEGIN kaphtor:summary -->
-The Kaphtor Lexicon sets out the Linear A record as read in kaphtor: 804 words drawn from 1,719 corpus records
+The Kaphtor Lexicon sets out the Linear A record as read in kaphtor: 805 words drawn from 1,719 corpus records
 at 60 sites, each with its reading, the evidence for it, its tier and its rivals. The readings follow the Semitic
 decipherment of Cyrus Gordon and Tom di Mino, in which Minoan is Tinitic, an archaic branch of Central Semitic written
-in the syllabary whose values Linear B inherited. 673 words read as Semitic, 40 as Hurrian, 14 as
-Egyptian and 15 as Aegean loans or names, and 628 derive their Proto-Semitic root from its associated
+in the syllabary whose values Linear B inherited. 677 words read as Semitic, 38 as Hurrian, 15 as
+Egyptian and 12 as Aegean loans or names, and 635 derive their Proto-Semitic root from its associated
 database, so a reading runs from the tablet to its cognates.
 
 The tier carries the doubt. 19 readings are CONFIRMED, where logogram, sound and arithmetic agree; 80
-are PROBABLE, 282 CANDIDATE and 423 SPECULATIVE, and a reading rises one tier at a time, on new
-evidence. The words are filed by field: personal names (259), commodities (162), administrative
+are PROBABLE, 294 CANDIDATE and 412 SPECULATIVE, and a reading rises one tier at a time, on new
+evidence. The words are filed by field: personal names (259), commodities (163), administrative
 terms (81), personnel (67), ritual (69), toponyms (46) and divine names
-(38). Beside them stand one page for every inscription, 591 of 716 translations, the
+(38). Beside them stand one page for every inscription, 592 of 716 translations, the
 398 names of the onomasticon, the signs with their 43 resolved and proposed values, and the 350
 legible words that have no reading yet, each with its witnesses. 77 of them are undamaged in every
 witness.

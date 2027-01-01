@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_pi_me_de
 title: "a-pi-me-de"
-desc: "Linear B male personal name at Knossos, Pylos (Unhedged Greek: Ἀμφιμήδης, μίβος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos, Pylos: Amphimēdēs. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-pi-me-de"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-pi-me-de
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἀμφιμήδης, μίβος, ἀμφί) · `𐀀𐀠𐀕𐀆`.
+**Amphimēdēs (Ἀμφιμήδης)** · Man's name · `𐀀𐀠𐀕𐀆`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Ἀμφιμήδης, μίβος, ἀμφί) 
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἀμφιμήδης, μίβος, ἀμφί |
 | Consonantal skeleton | `p-m-d` |
+| Root or stratum | Greek ἀμφί + -μήδης |
+
+## Note
+
+A landholder and collector at Pylos (PY Eb 473, Ep 539), and a man at Knossos (KN Bk 801). Ventris and Chadwick also allow a title.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 931 |
 | Nakassis 2013 | #77, p. 208, certain |
 | Ventris & Chadwick 1956 | p. 416, Appendix II: Index of Personal Names |
+| Literature | DMic I 82; Killen 2024, 931; Ventris and Chadwick 1956, 416 |
 
 <!-- END kaphtor:record -->

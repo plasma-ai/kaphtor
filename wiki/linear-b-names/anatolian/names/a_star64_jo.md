@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-*64-jo
@@ -52,7 +52,6 @@ Parallel to confirmed Anatolian ethnic a-si-wi-jo under Melena and Judson's \*64
 | Mycenaean Greek / Anatolian ethnic | a-\*64-ja / a-\*64-ja-o | candidate | PY Vn 34.2, Aa(2) 701, Ab 515.B, Ad 315, Ad 326, DAMOS 5041, 4184, 4229, 4270, 4272. DMic I 125–126; DMic Supl. 2020, 62; Judson 2020, 166–167 | Aura Jorro; Judson 2020 | Feminine singular personal name a-\*64-ja on PY Vn 34.2 and plural workgroup ethnics a-\*64-ja / a-\*64-ja-o in the PY A-series share the same stem as a-\*64-jo, forming the sole word family written with \*64 in Linear B. Restored a-\]\*64-jo on KN X 5516 adds a second Knossian witness beside KN Sc(1) 261 (Judson 2020, 166 n. 668). |
 | Hittite / Western Anatolian | URU/KUR Aššuwa | candidate | KUB 13.9 + 40.62 i 2 (CTH 142; Puhvel, HED 3, 1991, s.v. harnink-). Morris 2001, 425–426; Killen 2024, 936; Judson 2020, 167 n. 670 | Chadwick; Morris 2001; Killen 2024 | Hittite annals of Tudḫaliya I/II record the western Anatolian land and coalition Aššuwa—destroyed in KUB 13.9 + 40.62 i 2—as the Bronze Age source of Greek Ἀσία and Homeric Ἀσίῳ (Il. 2.461). Under \*64 = swi, a-\*64-jo reflects the ethnic derivative \*/Aswiyos/ rather than a Pre-Greek Cretan substrate root. |
 | Linear B, Pylos | ki-si-wi-ja(-o) / a-si-wi-ja (same-hand si-wi spellings) | control | PY Aa(2) 770, Ab 194.B, Ad 675, Fr(1) 1206, Jn(1) 832.11, DAMOS 4190, 4217, 4285, 4635, 4697. Melena 2000, 35–36; Judson 2020, 165–169 | Melena 2000; Judson 2020 orthographic control | Pylos Hands 1, 2, 21, and 23 write both \*64 and plene si-wi—Hand 2 writes a-\*64-jo on Jn 832.11 and a-si-wi-ja on Fr 1206—prompting Melena (2000, 35–36) to propose \*64 = twi. Judson (2020, 166, 168–169) rejects /tw/ &gt; /sw/ on phonological grounds, notes that Pylian scribes routinely alternate complex CwV signs with plene sequences, and regards \*64 as a new Linear B creation with swi unconfirmed yet plausible. |
-| Greek | Ἀφαῖος / Ἀλφαῖος (\*64 = pha) | rejected | KN Sc(1) 261, DAMOS 248. DMic I 126 n. 1 citing Georgiev (Ét. Myc. 80). Judson 2020, 165 n. 659 | Georgiev apud DMic I; refuted by Judson | Rival: Georgiev treats \*64 as a graphic variant of \*56 to read Ἀφαῖος or Ἀλφαῖος. Judson (2020, 165 n. 659) rejects any palaeographic link because \*64 has a diagnostic central diagonal cross absent from \*56. |
 
 ## Pylos prosopography (Nakassis 2013)
 

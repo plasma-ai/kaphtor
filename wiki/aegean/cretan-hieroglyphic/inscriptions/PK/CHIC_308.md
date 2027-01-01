@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PK/CHIC_308
 title: "CHIC_308—Four-sided prism #308"
-desc: "Cretan Hieroglyphic inscription CHIC_308 (Prisme à 4 faces (S)), Palaikastro, MM II."
+desc: "Cretan Hieroglyphic inscription CHIC_308 (Prisme à 4 faces (S)), Palaikastro, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pk"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_308"
 site: "Palaikastro"
-period: "MM II"
+period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-30T15:25:41Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_308—Four-sided prism #308
@@ -32,7 +32,6 @@ updated: 2026-12-30T15:25:41Z
 | Material | Jaspe vert foncé |
 | Site | Palaikastro |
 | Site code | PK |
-| Date | MM II |
 | Museum | AM AE.1774 |
 | CMS reference | CMS VI, • |
 | Edition / page ref | CMS VI, •. |

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ku_pa_ri_si_jo
 title: "ku-pa-ri-si-jo"
-desc: "Linear B ethnonym at Pylos (Unhedged Greek: Κυπαρίσσεως, κυπάρισσος). Mycenaean Greek."
+desc: "Linear B ethnonym at Pylos: Kuparissioi. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "ethnonym"]
 kind: "lb_name"
 form: "ku-pa-ri-si-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ku-pa-ri-si-jo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Ethnonym (Unhedged Greek: Κυπαρίσσεως, κυπάρισσος, κυπαρίσσεως) · `𐀓𐀞𐀪𐀯𐀍`.
+**Kuparissioi (Κυπαρίσσιοι), men of ku-pa-ri-so** · Men of Kyparissos · `𐀓𐀞𐀪𐀯𐀍`
 
 | Field | Value |
 |---|---|
@@ -33,7 +33,12 @@ Ethnonym (Unhedged Greek: Κυπαρίσσεως, κυπάρισσος, κυπα
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Κυπαρίσσεως, κυπάρισσος, κυπαρίσσεως |
 | Consonantal skeleton | `k-p-r-s-y` |
+| Root or stratum | Place name Κυπάρισσος, 'Cypress' + Greek ethnic suffix -ios |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+Coast guards at Pylos (PY An 657).
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. ku-pa-ri-si-jo; Vol. I, p. 403 |
 | Killen 2024 | Glossary, p. 982 |
 | Ventris & Chadwick 1956 | p. 148, 10. List of Places Named at Knossos and Pylos—Pylos |
+| Literature | DMic I 403; Killen 2024, 982 |
 
 <!-- END kaphtor:record -->

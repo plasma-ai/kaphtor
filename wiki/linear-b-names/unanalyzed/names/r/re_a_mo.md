@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # re-a-mo
@@ -41,6 +41,7 @@ Male personal name (No Greek etymology) · `𐀩𐀀𐀗`.
 |---|---|---|---|---|---|
 | Egyptian context via Hittite | Reamašja | weak | DMic II 236 s.v. re-a-mo n. 1 citing O. Landau, Namen pp. 121, 273; G. Capovilla, Aegyptus 39 (1959) p. 292; C. Milani, Aevum 54 (1980) p. 81 (het. reamašši). PY An 209.8, DAMOS 4337. Nakassis 2013 no. 729 p. 364 | Landau, Capovilla and Milani via DMic | Landau cites Egyptian Reamašja and Milani adds Hittite reamašši-, both reflecting Ramesside Rꜥ-ms-sw (Riamašeša). Truncating -šja or -šeša to -mo lacks phonological support, and An 209.8 lists re-a-mo among Korinthian ta-te-re with no Egyptian context. |
 | Greek | \*Λέαμος | control | DMic II 236 s.v. re-a-mo n. 1 citing V. Georgiev, Lexique s.v. (cf. Λεαμήδης). Killen 2024 p. 1025. Nakassis 2013 no. 729 p. 364 | Georgiev via DMic; Killen and Nakassis leave the name unanalyzed | Georgiev's short-name proposal \*Λέαμος (beside Λεαμήδης) matches re for le and masculine -os on An 209.8, though Killen and Nakassis leave the lemma unclassified. Internal Greek morphology suffices to test whether three signs require an Egyptian source. |
+| Hebrew | רַעַמְיָה, Raʿamyāh | weak | Neh 7:7. HALOT 1268 | di Mino | A name of unclear meaning, possibly from r-ʿ-m 'thunder'. Its first vowel is a, against the e of re-a-mo. |
 
 ## Pylos prosopography (Nakassis 2013)
 

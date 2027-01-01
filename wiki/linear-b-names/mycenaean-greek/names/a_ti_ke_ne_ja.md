@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_ti_ke_ne_ja
 title: "a-ti-ke-ne-ja"
-desc: "Linear B female personal name at Mycenae (Unhedged Greek: Ἀντιγένεια, γίγνοιαι). Mycenaean Greek."
+desc: "Linear B female personal name at Mycenae: Antigeneia. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-ti-ke-ne-ja"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ti-ke-ne-ja
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Female personal name (Unhedged Greek: Ἀντιγένεια, γίγνοιαι, ἀντί, Ἀντιγένες) · `𐀀𐀴𐀐𐀚𐀊`.
+**Antigeneia (Ἀντιγένεια)** · Woman's name · `𐀀𐀴𐀐𐀚𐀊`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Female personal name (Unhedged Greek: Ἀντιγένεια, γίγνοιαι, �
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἀντιγένεια, γίγνοιαι, ἀντί, Ἀντιγένες, Ἀντιγενοίτα |
 | Consonantal skeleton | `t-k-n-y` |
+| Root or stratum | Greek ἀντί + -γένης |
+
+## Note
+
+On a wool tablet at Mycenae (MY Oe 110).
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. a-ti-ke-ne-ja; Vol. I, p. 119 |
 | Killen 2024 | Glossary, p. 937 |
 | Ventris & Chadwick 1956 | p. 416, Appendix II: Index of Personal Names |
+| Literature | DMic I 119; Killen 2024, 937 |
 
 <!-- END kaphtor:record -->

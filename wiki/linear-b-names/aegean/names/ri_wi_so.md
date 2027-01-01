@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/aegean/names/ri_wi_so
 title: "ri-wi-so"
-desc: "Linear B male personal name at Knossos: Pre-Greek -ssos Knossos personal name. Aegean, Candidate."
+desc: "Linear B male personal name at Knossos: Knossos man's name in -so, no Semitic source found. Aegean, Candidate."
 tags: ["linear-b-names", "aegean", "personal-name"]
 kind: "lb_name"
 form: "ri-wi-so"
@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # ri-wi-so
@@ -22,7 +22,7 @@ updated: 2026-12-17T21:48:24Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Pre-Greek -ssos Knossos personal name (KN Dv 1111, Dv 1114, Ga 419)** · Cross-sector Knossos supervisor at ku-ta-to (D-series flocks + Ga 419 coriander/spice deliveries) · `𐀪𐀹𐀰`
+**Knossos man's name in -so, no Semitic source found** · Cross-sector Knossos supervisor at ku-ta-to (D-series flocks + Ga 419 coriander/spice deliveries) · `𐀪𐀹𐀰`
 
 | Field | Value |
 |---|---|
@@ -33,7 +33,7 @@ updated: 2026-12-17T21:48:24Z
 | Standing | Candidate |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `r-w-s` |
-| Root or stratum | Pre-Greek -ssos suffix |
+| Root or stratum | ri-wi-so, unexplained |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_ssos_sa_suffix\|Aegean -ssos / -sa suffix]] |
 

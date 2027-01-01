@@ -5,6 +5,7 @@ Attribution: di Mino
 from __future__ import annotations
 
 import json
+import math
 import sys
 from pathlib import Path
 
@@ -141,6 +142,25 @@ def test_lodo_and_consonant_only_controls() -> None:
     assert cons["F2_ALL_ULTRA_29"]["winner"] == "semitic"
 
 
+def test_fitted_share_at_zero_at_one_and_in_between() -> None:
+    assert sf.fit_mixture([-1.0, -2.0]) == (0.0, 0.0)
+    assert sf.fit_mixture([1.0, 2.0]) == (3.0, 1.0)
+    # Ratios 2 and 1/2: log(1 + p) + log(1 - p/2) peaks at p = 1/2, where it is log(9/8).
+    gain, share = sf.fit_mixture([math.log(2.0), math.log(0.5)])
+    assert share == pytest.approx(0.5, abs=1e-12)
+    assert gain == pytest.approx(math.log(9 / 8), abs=1e-12)
+    # The fit is never below uniform, never below the unmixed model, and no share on a fine grid beats it.
+    ratios = [2.1, -3.0, 0.4, -0.7, 1.3]
+    gain, share = sf.fit_mixture(ratios)
+    assert 0 < share < 1
+    assert gain > max(0.0, math.fsum(ratios))
+    grid = [math.fsum(math.log1p(p / 1000 * math.expm1(x)) for x in ratios) for p in range(1001)]
+    assert max(grid) <= gain + 1e-12
+    for bad in ([], [math.nan], [math.inf]):
+        with pytest.raises(ValueError, match="finite"):
+            sf.fit_mixture(bad)
+
+
 def test_deterministic_reproducibility_cli_and_signature_guard(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
@@ -154,3 +174,29 @@ def test_deterministic_reproducibility_cli_and_signature_guard(
 
     monkeypatch.setattr(sf, "SIGNATURE", tmp_path / "MISSING_SIGNATURE.txt")
     assert sf.main(["--json"]) == 2
+
+def test_wine_signs_are_distinct_and_preserve_the_transcription():
+    items, sources = sf.adjacent_wine()
+    assert items == [(["ME"], "WINE", "ME-VIN"), (["SU"], "WINE", "VIN-SU")]
+    assert [(r["record"], r["sigla_code"]) for r in sources] == [("ZA15a", "A507"), ("ZA5a", "A593")]
+    assert not any(x in sf.TIER_0_BASE_10 + sf.TIER_1_CORE4_STRICT for x in items)
+    rows = json.loads(sf.WINE_CORPUS.read_text())
+    rows["ZA5a"]["transliteratedWords"][2] = "VIN+SU"
+    with pytest.raises(ValueError, match="ZA5a"):
+        sf.adjacent_wine(corpus=rows)
+
+
+def test_wine_comparison_refits_after_omission():
+    signs = ca.load_signs()
+    tables = sf.build_steelman_tables(json.loads(sf.SYNSETS_PATH.read_text()), cr.load_tables())
+    keys = sorted({k for k in signs.values() if isinstance(k, tuple)})
+    lp, _, lp2 = sf.precompute_logp_tables(tables, keys)
+    items, _ = sf.adjacent_wine()
+    baseline = sf.TIER_0_BASE_10
+    old = sf.mixture_slice(baseline, signs, lp, lp2, 6.0)
+    combined = sf.mixture_slice(baseline + items, signs, lp, lp2, 6.0)
+    assert combined["drop"]["WINE"] == old["drop"]["WINE"]
+    assert combined["drop"]["OIL"]["n"] == old["drop"]["OIL"]["n"] + 2
+    assert set(combined["all"]["scores"]) == set(sf.LANGS_5)
+    with pytest.raises(ValueError, match="Repeated"):
+        sf.mixture_slice(baseline + items + items[:1], signs, lp, lp2, 6.0)

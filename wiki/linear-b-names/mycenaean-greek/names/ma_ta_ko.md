@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ma_ta_ko
 title: "ma-ta-ko"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Μάλθακος, Μαλθάκη). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Malthakos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ma-ta-ko"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ma-ta-ko
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Μάλθακος, Μαλθάκη, Μαλθάκιον, μαλθακός) · `𐀔𐀲𐀒`.
+**Malthakos** · Man's name, 'Mild' · `𐀔𐀲𐀒`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Μάλθακος, Μαλθάκη, Μαλθά
 | Gender | Male |
 | Linear B script | `𐀔𐀲𐀒` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Μάλθακος, Μαλθάκη, Μαλθάκιον, μαλθακός |
 | Consonantal skeleton | `m-t-k` |
+| Root or stratum | Greek μαλθακός 'soft, mild' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 845). DMic has the reading as unanimous, and Killen queries it.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -66,5 +71,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. ma-ta-ko; Vol. I, p. 429 |
 | Killen 2024 | Glossary, p. 986 |
 | Nakassis 2013 | #479, p. 308, certain |
+| Literature | DMic I 429; Killen 2024, 986; Nakassis 2013, 308 |
 
 <!-- END kaphtor:record -->

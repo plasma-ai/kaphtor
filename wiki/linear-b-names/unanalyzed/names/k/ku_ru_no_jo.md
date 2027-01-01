@@ -8,10 +8,10 @@ form: "ku-ru-no-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: true
+substantive: false
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ku-ru-no-jo
@@ -33,12 +33,6 @@ Male personal name (No Greek etymology) · `𐀓𐀬𐀜𐀍`.
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `k-r-n-y` |
-
-## Compared forms
-
-| Language | Form | Status | Source | Attribution | Note |
-|---|---|---|---|---|---|
-| Undetermined | krny | rejected | DULAT 452, RS 19.77:7 | di Mino (corpus evaluation) | The final j belongs to genitive -o-jo in PY Ea 801. The comparison holds only if that j is counted as part of a donor name. |
 
 ## Pylos prosopography (Nakassis 2013)
 

@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "kurkū"
 attestations: ["HT87"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:28Z
 ---
 
 # KU-RU-KU
@@ -48,7 +48,8 @@ HT 87: KU-RU-KU 1, fifth of six men at one unit each under the heading \*21F-TU-
 | Language | Comparison |
 |---|---|
 | Hebrew | karkōm 'saffron', Song 4:14 (HALOT 498) |
-| Aramaic | Jewish Aramaic and Syriac kurkəmā 'saffron' (HALOT 498) |
+| Judaic Aramaic | kurkəmā 'saffron' (HALOT 498) |
+| Syriac | kurkəmā 'saffron' (HALOT 498) |
 | Arabic | kurkum- 'Indian saffron, turmeric; henna' (BK 2, 888) |
 
 ### Source

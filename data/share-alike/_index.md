@@ -4,7 +4,7 @@ title: Share-alike data
 desc: "Share-alike reference corpora: ORAEC/TLA Earlier/Late Egyptian & Demotic, UD_Egyptian-PC, SAE Leipzig glossary, ORACC Amarna Egyptian, Levant LBA, 2nd-millennium Bronze Age Semitic & Hurro-Urartian, Coptic Lexicon v1.2, Wiktionary Egyptian, Trismegistos, LSJ & Diodorus, OSHB Hebrew, EUPT Ugaritic, LatInfLexi Latin, TLHdig Anatolian/Hurrian/Hattic, BONUS_SCRIBA, Hittite Divine Names, ORACC CC0/ePSD2, and DAMOS Linear B."
 tags: [data, share-alike]
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-28T03:51:37Z
+updated: 2027-01-02T00:30:52Z
 ---
 
 # Share-alike data
@@ -31,9 +31,11 @@ updated: 2026-12-28T03:51:37Z
 
 [[data/share-alike/latin/_index|latin/]]: The 816,985 inflected Latin word forms of the LiLa LatInfLexi lexicon, CC BY-SA 4.0.
 
-[[data/share-alike/linear-b/_index|linear-b/]]: DAMOS Linear B inscription corpus (5,932 documents across 22 sites), Pylos and Knossos syllabic tokens, and the firewalled Linear B onomasticon control layer (3,447 entries, 1,294 curated overrides, 3,336 source-level comparisons), CC BY-NC-SA 4.0 / CC BY 4.0.
+[[data/share-alike/linear-b/_index|linear-b/]]: DAMOS Linear B inscription corpus (5,932 documents across 22 sites), Pylos and Knossos syllabic tokens, and the firewalled Linear B onomasticon control layer (3,430 entries, 2,426 curated overrides, 3,819 source-level comparisons), CC BY-NC-SA 4.0 / CC BY 4.0.
 
 [[data/share-alike/oracc-ba-semitic/_index|oracc-ba-semitic/]]: 3,984 unique vocalized 2nd-millennium Bronze Age administrative Semitic lemmas (3,851 Akkadian and 133 Amarna Canaanite) extracted from open ORACC archives (OB, MB/Amarna, Ugarit Akkadian, and Middle Assyrian TCMA) with zero 1st-millennium leakage, CC BY-SA 3.0.
+
+[[data/share-alike/oracc-dcclt-ebla/_index|oracc-dcclt-ebla/]]: The 109 valid structured lexical editions of ORACC dcclt/ebla (5388 tokens: 4437 sux, 941 akk-x-earakk, 10 sux-x-syll; 85 from Ebla), CC BY-SA 3.0.
 
 [[data/share-alike/oracc-hurro-urartian/_index|oracc-hurro-urartian/]]: 1,029 lemmatized Hurrian (154 unique xhu across dcclt, aemw/amarna, and aemw/ugarit plus 121 dcclt/signlists mirrors) and Urartian (754 xur/xur-944/xur-946 from ecut) ORACC glossary entries, CC BY-SA 3.0.
 

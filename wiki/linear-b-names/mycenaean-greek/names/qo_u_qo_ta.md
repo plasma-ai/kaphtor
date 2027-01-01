@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/qo_u_qo_ta
 title: "qo-u-qo-ta"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: βουβότας, Βουβότας). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Gʷougʷotās, cf. βουβότας. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "qo-u-qo-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # qo-u-qo-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: βουβότας, Βουβότας, Γουγ, οτάς) · `𐀦𐀄𐀦𐀲`.
+**Gʷougʷotās, cf. βουβότας** · Man's name, 'oxherd' · `𐀦𐀄𐀦𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: βουβότας, Βουβότας, Γουγ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | βουβότας, Βουβότας, Γουγ, οτάς |
 | Consonantal skeleton | `q-q-t` |
+| Root or stratum | Greek βοῦς 'ox' + βόσκω 'feed' |
+
+## Note
+
+A man on a cloth tablet at Knossos, in the dative (KN L 480). Pindar has βουβότας.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. qo-u-qo-ta; Vol. II, p. 211 |
 | Killen 2024 | Glossary, p. 1022 |
 | Ventris & Chadwick 1956 | p. 407, Appendix I |
+| Literature | DMic II 211; Killen 2024, 1022; Ventris and Chadwick 1956, 407 |
 
 <!-- END kaphtor:record -->

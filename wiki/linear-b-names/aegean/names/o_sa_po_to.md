@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # o-sa-po-to
@@ -44,6 +44,7 @@ Co-occurs on Hand 103's Ap(1) 5748 with pi-ja-mu-nu, o-ri-mo, ki-zo, and pu-zo; 
 ## Rival readings
 
 - Rival: Lycian Οσας- (Ilievski via DMic II:51)
+- Rival: Phoenician ʾspt, a woman's name, with o for its a unexplained
 
 ## Compared forms
 
@@ -51,8 +52,7 @@ Co-occurs on Hand 103's Ap(1) 5748 with pi-ja-mu-nu, o-ri-mo, ki-zo, and pu-zo; 
 |---|---|---|---|---|---|
 | Linear B, Knossos | a-nu-wa-to / sa-ti-qi-to | control | KN Ap 5748.3. DMic II 51. Killen 2024, 999 (printed WN). KN Ap 639. Jiménez Delgado 2024, 439–441, table 2 | Jiménez Delgado | These three women’s names in -to may end in Greek -ώ. The group total MUL 3 follows o-sa-po-to. The ending alone cannot identify a donor language. |
 | Lycian comparison | Οσας- | held | KN Ap 5748.3. DMic II 51. Killen 2024, 999 (printed WN). Ilievski, “Myc. Pu-zo”, Živa Antika 19, paragraph 2, discussion of KN Ap 5748 | Ilievski | Ilievski compares the opening only. The later parallel leaves -po-to unexplained. |
-| Ugarit, syllabic personal name | ṣa-bi-tu₄ | weak | KN Ap 5748.3. DMic II 51. Killen 2024, 999 (printed WN). RS 86.2227 obv. 6′, ORACC P504031 | di Mino | The Ugarit text marks a man’s name. Even allowing po for /bo/, the initial o- and the vowel of po lack support. |
-| Hurrian, Alalaḫ VII | ḫa-ši-ib-ta | weak | KN Ap 5748.3. DMic II 51. Killen 2024, 999 (printed WN). Monti 2017, 473 s.v. Ḫašip-ta, citing Draffkorn 1959, 32 | di Mino | Only the sibilant, labial and dental align approximately. No evidence connects the first syllables or the endings. |
+| Phoenician | ʾspt | speculative | CIS I 119.1, bilingual; Benz 1972, 63; Krahmalkov 2000 s.v. ʾSPT | di Mino | A woman's name, 'gatherer' in Benz. All three consonants and the feminine t agree. The Greek of the bilingual has Ase(p)t, with a where Linear B has o. |
 
 ## Attestations (DAMOS)
 

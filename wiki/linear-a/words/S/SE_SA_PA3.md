@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Zizapa"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:21Z
 ---
 
 # SE-SA-PA₃
@@ -33,6 +33,7 @@ updated: 2026-10-24T16:17:50Z
 |---|---|
 | Reading | Zizapa |
 | Meaning | Zizapa (Hurrian personal name), ziz- 'chest' |
+| Root | ziz- 'chest' (Hurrian) |
 | Language layer | Hurrian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |
@@ -46,7 +47,6 @@ PH 2 .4 SE-SA-PA₃ 60, the last entry before the break, intact and undotted (GO
 | Language | Comparison |
 |---|---|
 | Hurrian | Mari Zizap(-)a, zi-za-ba (VHN 277), Zizapān, zi-za-ba-an, ziz=a=b=ān (Sasson 1974, 372; ARM XVI/1, 244); Zizi, ziz=i 'Chest' (Monti 2017, 319) |
-| Amorite | ¹IZIZ-AB, ʿIziz-ab, the rival (Gelb 1980, no. 2677) |
 
 ### Source
 

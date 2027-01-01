@@ -41,7 +41,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-PE 2: TO-\*49-RE 1, the last entry of a Petras commodity list, after QA-QA-DA ½ and TO-ME ⅓. \*49 is read PALM/TREE as a logogram; at the proposed syllabic value mi, TO-MI-RE gives t-m-r, tōmir, palm or date-palm produce: Proto-Semitic \*tam(V)r-, Heb. tāmār 'date palm' (HALOT 1756), Ugaritic tmrm, read 'dates' by Pardee (DULAT 859), Arb. tamr. TO writes the ō of Heb. tōmer 'palm' (Judg 4:5). Final RE writes the coda /r/. Weak point: \*49 = mi is a proposed value, and TO-MI-RE is one of its two syllabic witnesses, with DA-U-MI. One attestation. See TO-MA-RO.
+PE 2: TO-\*49-RE 1, the last entry of a Petras commodity list, after QA-QA-DA ½ and TO-ME ⅓. \*49 is read PALM/TREE as a logogram; at the proposed syllabic value mi, TO-MI-RE gives t-m-r, tōmir, palm or date-palm produce: Proto-Semitic \*tam(V)r-, Heb. tāmār 'date palm' (HALOT 1756), Ugaritic tmrm, read 'dates' by Pardee (DULAT 859), Arb. tamr. TO writes the ō of Heb. tōmer 'palm' (Judg 4:5). Final RE writes the coda /r/. Linear B ta-\*49-ro, a shepherd at Knossos (KN Da 1588), has the same root at the same value: Tamir 'Date palm'. PE 2 has plain MI as well, in RU-PI-\[?\]-\*305-MI, so \*49 is a marked mi, as would suit a rounded mʷi. One attestation. See TO-MA-RO and DA-U-MI.
 
 ### Cognates
 

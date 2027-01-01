@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "corpus_id": "oracc-dcclt-ebla",
+  "generated_at": "2027-01-01T03:27:34+00:00",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "attribution": "Copyright The DCCLT Project (Niek Veldhuis & Marco Bonechi, ORACC dcclt/ebla); released under CC BY-SA 3.0.",
+  "policy": {
+    "merge_into_linear_a": false,
+    "promotion_allowed": false,
+    "scope": "All 109 valid structured lexical editions from ORACC dcclt/ebla (47 upstream 0-byte placeholder members excluded), preserving token-level surface frag/form, norm, lemma, language tags, and CDLI physical-witness overlap flags. The project's pages state CC BY-SA 3.0 and its JSON package states CC0 1.0; the stricter CC BY-SA 3.0 terms are followed."
+  },
+  "summary": {
+    "valid_editions": 109,
+    "ebla_provenience_editions": 85,
+    "cdli_ebla_overlap_editions": 5,
+    "total_tokens": 5388,
+    "token_languages": {
+      "akk-x-earakk": 941,
+      "sux": 4437,
+      "sux-x-syll": 10
+    }
+  },
+  "outputs": {
+    "dcclt_ebla_docs.jsonl": {
+      "rows": 109,
+      "bytes": 1728168,
+      "sha256": "d2b29e27d5c37c1148dc58bd8de8443533fc45aba8f3830efad61c212b88c850"
+    }
+  }
+}

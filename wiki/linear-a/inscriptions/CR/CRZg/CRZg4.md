@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/CR/CRZg/CRZg4
 title: "CRZg4"
-desc: "Stone object, Crete. Translation: complete (SPECULATIVE)."
+desc: "Stone object, Crete, MMIB–II. A chlorite reel seal, dated by its shape and material (Anastasiadou 2016, cited in Civitillo 2024b, 512–513).. Translation: complete (SPECULATIVE)."
 tags: ["linear-a", "inscription", "translation-complete", "stone-object"]
 kind: "inscription"
 id: "CRZg4"
 site: "Crete"
 support: "Stone object"
-period: ""
+period: "MMIB–II. A chlorite reel seal, dated by its shape and material (Anastasiadou 2016, cited in Civitillo 2024b, 512–513)."
 translation: "complete"
 words: ["A-RO-TE", "I-DA-DA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-31T04:02:06Z
 ---
 
 # CRZg4
@@ -29,7 +29,7 @@ updated: 2026-10-24T16:17:50Z
 | Site | Crete |
 | Findspot |  |
 | Support | Stone object |
-| Period |  |
+| Period | MMIB–II. A chlorite reel seal, dated by its shape and material (Anastasiadou 2016, cited in Civitillo 2024b, 512–513). |
 | Scribe |  |
 | Edition | unattributed |
 | Series | CRZg |
@@ -62,7 +62,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-A steatite reel seal (CMS XII 96, Metropolitan Museum), read from the impression: face a (palm/volute relief) I-DA-DA, face b (lozenge-net relief) A-RO-TE, as the CMS drawing labels them; Younger letters the faces the other way (Younger, Linear A Texts, citing Raison–Pope 1994, 242–43). Unattributed Cretan provenance.
+A chlorite reel seal (CMS XII 96, Metropolitan Museum), read from the impression: face a (palm/volute relief) I-DA-DA, face b (lozenge-net relief) A-RO-TE, as the CMS drawing labels them; Younger letters the faces the other way (Younger, Linear A Texts, citing Raison–Pope 1994, 242–43). Unattributed Cretan provenance.
 
 ## Lexicon words citing this document
 

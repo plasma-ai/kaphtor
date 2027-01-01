@@ -8,7 +8,7 @@ form: "RO-KE"
 reading: "rōqēaḥ"
 attestations: ["HT98a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # RO-KE
@@ -36,7 +36,7 @@ updated: 2026-12-08T14:15:02Z
 
 ## Note
 
-HT 98a .4 RO-KE ½, whole and undotted, between TE-\*301 ¾ and KA-RI-\*310-I ¼, in a list of fractional issues with TA-NA-TI; wine on face b (GORILA I 161). The qōṭēl participle with Canaanite ō, as RO-E rōʿē; KE writes q, the final ḥ unwritten. Ebla rāqiḥ 'oil-perfumer' (GlOS 2, 165) and Ugarit rqḥ 'perfumer, druggist' (DULAT 734) attest the title. Rival: rōkēl 'trader', with KE at k and the final l unwritten, as Linear B drops a word-final liquid (ma-te mātēr, PY An 607); unattested in the Bronze Age. See RO-QA and \*401.
+HT 98a .4 RO-KE ½, whole and undotted, between TE-\*301 ¾ and KA-RI-\*310-I ¼, in a list of fractional issues with TA-NA-TI; wine on face b (GORILA I 161). The qōṭēl participle with Canaanite ō, as RO-E rōʿē; KE writes q, the final ḥ unwritten. Ebla rāqiḥ 'oil-perfumer' (GlOS 2, 165) and Ugarit rqḥ 'perfumer, druggist' (DULAT 734) attest the title. Rival: Hebrew rōkēl 'trader', hā-rōkĕlîm beside the goldsmiths (Neh 3:31–32), ʾabqat rôkēl 'the merchant's powders' (Song 3:6), with KE at k and the final l unwritten, as Linear B drops a word-final liquid (ma-te mātēr, PY An 607); unattested in the Bronze Age. See RO-QA and \*401.
 
 ## As a name
 
@@ -46,9 +46,8 @@ HT 98a .4 RO-KE ½, in a list of fractional issues (GORILA I 161). Ugarit rqḥ 
 
 | Language | Comparison |
 |---|---|
-| Eblaite | rāqiḥ 'oil-perfumer', lexical list (Sanmartín GlOS 2, 165) |
 | Ugaritic | rqḥ (I) 'perfumer' (DULAT 734) |
-| Hebrew (rival) | rōkēl 'trader': hā-rōkĕlîm beside the goldsmiths (Neh 3:31–32); ʾabqat rôkēl 'the merchant's powders' (Song 3:6) |
+| Eblaite | rāqiḥ 'oil-perfumer', lexical list (Sanmartín GlOS 2, 165) |
 
 ## Attestations
 

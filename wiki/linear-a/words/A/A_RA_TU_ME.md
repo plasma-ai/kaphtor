@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾarṣ̂um"
 attestations: ["HTWc3024"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:24Z
 ---
 
 # A-RA-TU-ME
@@ -48,7 +48,6 @@ Hapax heading on the roundel HT Wc 3024. Mimated form of A-RA-TU ʾarṣ̂u (ZA 
 | Language | Comparison |
 |---|---|
 | Akkadian | erṣetum "earth, land, ground", with mimation after the feminine -et- that ʾarṣ̂um lacks |
-| Proto-Semitic | \*ʾar(V)ṣ̂- "earth" (SRJ #768) |
 | Ugaritic | ʾarṣ "earth", syllabic ar-ṣu /ʔarṣu/ (Huehnergard 2008, 110) |
 | Hebrew | ʾereṣ (אֶרֶץ) "earth, land" |
 

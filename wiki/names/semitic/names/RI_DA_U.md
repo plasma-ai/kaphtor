@@ -8,7 +8,7 @@ form: "RI-DA-U"
 reading: "Ridāyu"
 attestations: ["LACHZa1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:37:30Z
 ---
 
 # RI-DA-U
@@ -47,7 +47,8 @@ LACH Za 1 \]-MI(?) · RI-DA-U · SE ¾, a limestone vessel from Tel Lachish (Fin
 | Language | Comparison |
 |---|---|
 | Arabic | ridʾ 'a helper, an aider' (Lane 1065); ridʾan, Q 28:34 |
-| Sabaic, Qatabanic | RDʾ, personal name, 'to aid, support' (Harding 1971, 275) |
+| Sabaic | RDʾ, personal name, 'to aid, support' (Harding 1971, 275) |
+| Qatabanic | RDʾ, personal name (Harding 1971, 275) |
 | Geʿez | radʾ 'help, helper', radāʾi 'helper' (Dillmann) |
 | Eblaite | \|r-d-ʔ/y\| 'to lead' in names: rí-dam-ma-lik, ìr-da-um, ìr-da-ma-lik (GlOS 2, 156) |
 

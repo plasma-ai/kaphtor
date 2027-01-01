@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/tu_we_ta
 title: "tu-we-ta"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Θυέστης). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Thuestās, Θυέστης. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "tu-we-ta"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # tu-we-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Θυέστης) · `𐀶𐀸𐀲`.
+**Thuestās, Θυέστης** · Man's name, 'Perfumer' · `𐀶𐀸𐀲`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,19 @@ Male personal name (Unhedged Greek: Θυέστης) · `𐀶𐀸𐀲`.
 | Gender | Male |
 | Linear B script | `𐀶𐀸𐀲` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Θυέστης |
 | Consonantal skeleton | `t-w-t` |
+| Root or stratum | Greek θύος 'aromatic' + -tās |
+
+## Note
+
+An unguent-boiler who receives tu-we-a 'aromatics' at Pylos, in the dative (PY Un 267).
+
+## Rival readings
+
+- Rival: the occupation 'perfumer' (DMic II 381)
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -66,5 +75,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #879, p. 394, certain |
 | Ventris & Chadwick 1956 | p. 426, Appendix II: Index of Personal Names |
 | linearb.xyz | perfume maker |
+| Literature | DMic II 381; Killen 2024, 749, 1044; Nakassis 2013, 394 |
 
 <!-- END kaphtor:record -->

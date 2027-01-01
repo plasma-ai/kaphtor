@@ -8,7 +8,7 @@ form: "PA-SE-JA"
 reading: "Paššiya"
 attestations: ["HT93a", "HTWc3001", "HTWc3002"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # PA-SE-JA
@@ -27,6 +27,7 @@ updated: 2026-11-11T23:39:03Z
 | Reading | Paššiya |
 | Meaning | Paššiya (personal name; Hurrian hypocoristic on pašš- 'send') |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/pashsh-to-send\|pašš- 'to send']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

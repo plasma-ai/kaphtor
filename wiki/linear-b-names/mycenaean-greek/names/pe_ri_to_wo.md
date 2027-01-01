@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pe_ri_to_wo
 title: "pe-ri-to-wo"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Πειρίθοος, Πει). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Perithowos, Πειρίθοος. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pe-ri-to-wo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pe-ri-to-wo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Πειρίθοος, Πει, Θέω, Πειρίνθ) · `𐀟𐀪𐀵𐀺`.
+**Perithowos, Πειρίθοος** · Man's name · `𐀟𐀪𐀵𐀺`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Πειρίθοος, Πει, Θέω, Πειρ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Πειρίθοος, Πει, Θέω, Πειρίνθ, Πειρίνθος, θέω, ορος, περί |
 | Consonantal skeleton | `p-r-t-w` |
+| Root or stratum | Greek περί 'very' + θοός 'swift' |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Note
+
+A man of da-wo at Knossos (KN V 655), also in KN Vc 195 and X 9198. Peirithoos is in Iliad 12.129. DMic has the reading as unanimous.
 
 ## Attestations (DAMOS)
 
@@ -56,5 +61,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. pe-ri-to-wo; Vol. II, p. 112 |
 | Killen 2024 | Glossary, p. 1008 |
 | Ventris & Chadwick 1956 | p. 423, Appendix II: Index of Personal Names |
+| Literature | DMic II 112; Killen 2024, 1008 |
 
 <!-- END kaphtor:record -->

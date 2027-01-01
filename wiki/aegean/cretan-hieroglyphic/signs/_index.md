@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/signs
 desc: "All 129 Cretan Hieroglyphic signs (CH_001–CH_309) with CHIC p. 17 visual labels, G-series PUA codepoints, corpus distributions, and attesting inscriptions."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-30T15:35:39Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/signs
@@ -217,7 +217,7 @@ updated: 2026-12-30T15:35:39Z
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_158|CH_158]]: Cretan Hieroglyphic sign CH_158 (olive oil logogram, a one-sided sprig (CHIC *158)), CHIC G-series PUA U+F2184; 3 corpus occurrences.
 
-[[wiki/aegean/cretan-hieroglyphic/signs/CH_159|CH_159]]: Cretan Hieroglyphic sign CH_159 (barley / grain stalk logogram (HORD, CHIC *159)), CHIC G-series PUA U+F2185; 2 corpus occurrences.
+[[wiki/aegean/cretan-hieroglyphic/signs/CH_159|CH_159]]: Cretan Hieroglyphic sign CH_159 (leafy sprig logogram (CHIC *159)), CHIC G-series PUA U+F2185; 2 corpus occurrences.
 
 [[wiki/aegean/cretan-hieroglyphic/signs/CH_159BIS|CH_159BIS]]: Cretan Hieroglyphic sign CH_159BIS (three-leaved flowering sprig logogram (CHIC *159bis = CH 023 ri)), CHIC G-series PUA U+F2185; 1 corpus occurrences.
 

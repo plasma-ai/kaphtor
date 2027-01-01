@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/mu_ti_ri
 title: "mu-ti-ri"
-desc: "Linear B female personal name at Pylos (Unhedged Greek: Μυρτιλίς, Μυρτίας). Mycenaean Greek."
+desc: "Linear B female personal name at Pylos: Murtilis. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "mu-ti-ri"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # mu-ti-ri
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Female personal name (Unhedged Greek: Μυρτιλίς, Μυρτίας, μύρτος) · `𐀘𐀴𐀪`.
+**Murtilis** · Woman's name · `𐀘𐀴𐀪`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Female personal name (Unhedged Greek: Μυρτιλίς, Μυρτίας, μύρτ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Μυρτιλίς, Μυρτίας, μύρτος |
 | Consonantal skeleton | `m-t-r` |
+| Root or stratum | Greek μύρτος 'myrtle' + -ilis |
+
+## Note
+
+A servant of the god with land at Pylos (PY Ep 212). She is the mu-ti of PY Eb 858, where the name is shorter.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 991 |
 | Nakassis 2013 | #512, p. 316, certain |
 | Ventris & Chadwick 1956 | p. 421, Appendix II: Index of Personal Names |
+| Literature | DMic I 461; Killen 2024, 991; Nakassis 2013, 316 |
 
 <!-- END kaphtor:record -->

@@ -39,7 +39,13 @@
     "Alberti, Dionisio & Jasink (eds.) (2025), Meaningful Practices (Firenze University Press, DOI 10.36253/979-12-215-0765-2)",
     "Ravanelli, Corazza, Lastilla, Tamburini & Ferrara (2025), 3D imaging metrology for Aegean scripts (Routledge, DOI 10.4324/9781003584155-13)",
     "Santamaría (2025), A Social Network Approach to Cretan Hieroglyphic Seals (Classical Continuum, DOI 10.71160/CASU3920)",
-    "Sbonias, Tzachili & Kordatzaki (2025), Early Bronze Age Seal Impressions from Therasia (ABSA 120, 1–29, DOI 10.1017/S0068245425000024)"
+    "Sbonias, Tzachili & Kordatzaki (2025), Early Bronze Age Seal Impressions from Therasia (ABSA 120, 1–29, DOI 10.1017/S0068245425000024)",
+    "Kanta, Palaima & Perna (2022), A Hieroglyphic Seal from the Cult Centre of the City of Knossos (Kadmos 61, 61–96, DOI 10.1515/kadmos-2022-0003)",
+    "Yule (1980), Early Cretan Seals: A Study of Chronology (Marburger Studien zur Vor- und Frühgeschichte 4, DOI 10.11588/diglit.3044)",
+    "Jasink (2011), A Group of Peculiar Seals in the Hieroglyphic Corpus (SMEA 53, 131–149)",
+    "Schoep (2001), Some Notes on the 'Hieroglyphic' Deposit from Knossos (SMEA 43/1, 143–158)",
+    "Civitillo (2024), Comparing Cretan Hieroglyphic and Linear A seal stones (Ariadne Supplement Series 5, 511–526, DOI 10.26248/ariadne.vi.1871)",
+    "Hughes-Brock & Boardman (2009), Oxford, The Ashmolean Museum (CMS VI, DOI 10.11588/propylaeum.255.337)"
   ],
   "summary": {
     "ch_la_correspondences": 66,
@@ -60,54 +66,54 @@
     "syllabogram_words_pictured": 86,
     "syllabogram_words_abstract": 10,
     "translations": 284,
-    "lexicon_entries": 306,
+    "lexicon_entries": 309,
     "regional_sign_matrix_rows": 105,
     "regional_sign_matrix_corpora": 10
   },
   "files": {
     "cretan_hieroglyphic_ch_la_correspondences.json": {
-      "bytes": 59050,
-      "sha256": "973f026d4cde9051eeaa6931356ed1dbedd5de08b14766564d0882a12ec8406b"
+      "bytes": 58720,
+      "sha256": "dd2a5649442a616aba1722a42c4524da95928484c2aba3d12d640855bf86331f"
     },
     "cretan_hieroglyphic_chic_italics.json": {
       "bytes": 8536,
       "sha256": "550671a1176ea623232c6fadb0c0e4843090d32d310def2e45a01aa204717104"
     },
     "cretan_hieroglyphic_font_map.json": {
-      "bytes": 109043,
-      "sha256": "66229b92943ad5442f41a6691432310879921141cce862a1a30d5d89cc1df248"
+      "bytes": 109028,
+      "sha256": "c8991188eb9646a3c129d4547347fee330cd5a261670986c12c7c9021da515c8"
     },
     "cretan_hieroglyphic_inscriptions.json": {
-      "bytes": 597242,
-      "sha256": "d13fdf09dda9c626839ce77a6075385a3ef90d0ff9fc5efd615d07c138664486"
+      "bytes": 610435,
+      "sha256": "17fb65c00d1ef7204e22f8032aa0f8b8ed30c0bc773242c7e5dfcc8712ff2a2f"
     },
     "cretan_hieroglyphic_lexicon.json": {
-      "bytes": 670313,
-      "sha256": "04a53429ff5dad9250f8d101242c92e3aff4b2e8d1d178908233ae9ad2f9569e"
+      "bytes": 680444,
+      "sha256": "c06eed44aa04266af89d253c06f997ba5bce018fd682c58037897d7f0cb73780"
     },
     "cretan_hieroglyphic_missing_sound_values.json": {
       "bytes": 33335,
       "sha256": "22be2031a602adf9a0c650a0925b1a1dd705c7a9d6484c67f31903ba0157845e"
     },
     "cretan_hieroglyphic_objects.json": {
-      "bytes": 750713,
-      "sha256": "94335282a0d3b39ddcaf33a23401afa090e77c4c4ba2a425ffef4d8fa0cd843f"
+      "bytes": 750852,
+      "sha256": "ce8845ad290b84110af05969ec3f71e98d325a75ea2d0da4321a12310fe907c0"
     },
     "cretan_hieroglyphic_sign_values.json": {
-      "bytes": 203110,
-      "sha256": "6b16d97516e5e0ce062644728f9ef9b8f5e627c01ac45a89f396e982abeb1408"
+      "bytes": 218792,
+      "sha256": "bf57b74511add7a71ccd9acd75fc4ba0cc9650c0eb1820e7851cf84219152c32"
     },
     "cretan_hieroglyphic_signs.json": {
-      "bytes": 368670,
-      "sha256": "3f2652f4abe15581402691feb771684cd91ab0fd6fbd07add34634b4f0b8206d"
+      "bytes": 368878,
+      "sha256": "ab747fb0413362ac868b0567a33d95fb459454d3bfcba0b51eb8d21d2e296448"
     },
     "cretan_hieroglyphic_source_manifest.json": {
       "bytes": 31066,
       "sha256": "b97eaaac0b1b1f062a053fe66d5aafeb4a8a9c7bd1b38de27295997997e87cb8"
     },
     "cretan_hieroglyphic_translations.json": {
-      "bytes": 336321,
-      "sha256": "f9a51eaf42e9f8e49d49f6bd804f51226ef11a6b246c94f3b6557177bcef77e9"
+      "bytes": 337997,
+      "sha256": "ff646ebc2be0e6566faf1a62131ae1f3b2766f111dd470555f3d8a56aba378ab"
     },
     "cretan_regional_sign_matrix.json": {
       "bytes": 167207,
@@ -130,5 +136,5 @@
       "sha256": "11a75de993377b20636b90820dce72a199160ccb1671a252da0cc8694fdc7b8c"
     }
   },
-  "updated_at": "2026-12-30T18:33:43Z"
+  "updated_at": "2026-12-30T23:55:00Z"
 }

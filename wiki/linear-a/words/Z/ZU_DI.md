@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "ṯudī"
 attestations: ["IOZa6"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-02T12:57:44Z
+updated: 2027-01-02T04:30:37Z
 ---
 
 # ZU-DI
@@ -51,7 +51,9 @@ IO Za 6 I-NA-TA-I-ZU-DI-SI-KA: ZU-DI is the first member of the compound epithet
 | Hebrew | šād (du. šādayim) "breast" (KB 1416); šōd "mother's breast" (KB 1418) |
 | Aramaic | taddā "breast" (Jastrow 1647) |
 | Arabic | ṯady-, ṯidy- "breast, teat (of woman)" (BK 2 220) |
-| Modern South Arabian | Mehri ṯódi "breast, bosom", Harsusi ṯōdi "breast", Soqotri tódi "sein" (SED I, no. 280) |
+| Mehri | ṯódi "breast, bosom" (SED I, no. 280) |
+| Harsusi | ṯōdi "breast" (SED I, no. 280) |
+| Soqotri | tódi "sein" (SED I, no. 280) |
 
 ### Source
 

@@ -10,7 +10,7 @@ sign_number: "AB09"
 status: "conventional"
 value: "se"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T05:01:03Z
+updated: 2027-01-02T15:36:42Z
 ---
 
 # SE
@@ -70,7 +70,7 @@ updated: 2026-12-08T05:01:03Z
 | [[wiki/linear-a/words/S/SE\|SE]] | ṣēd | SPECULATIVE |
 | [[wiki/linear-a/words/S/SE_star305\|SE-\*305]] | ṣēdā | SPECULATIVE |
 | [[wiki/linear-a/words/S/SE_DE\|SE-DE]] | ṣēd | SPECULATIVE |
-| [[wiki/linear-a/words/S/SE_KU_TU\|SE-KU-TU]] | Šakūtu | SPECULATIVE |
+| [[wiki/linear-a/words/S/SE_KU_TU\|SE-KU-TU]] | Ẓil-Gudu | SPECULATIVE |
 | [[wiki/linear-a/words/S/SE_SA_PA3\|SE-SA-PA₃]] | Zizapa | SPECULATIVE |
 | [[wiki/linear-a/words/S/SE_TO_I_JA\|SE-TO-I-JA]] | Ṣētiya | PROBABLE |
 | [[wiki/linear-a/words/S/SE_WA_AU_DE\|SE-WA-AU-DE]] | šiwwâ hawd- | SPECULATIVE |
@@ -78,7 +78,7 @@ updated: 2026-12-08T05:01:03Z
 | [[wiki/linear-a/words/S/SI_plus_SE_RA_plus_KA\|SI+SE-RA+KA]] | šeraka | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_JA_SE\|SI-JA-SE]] | šī-yāṣē | CANDIDATE |
 | [[wiki/linear-a/words/T/TE_SU_DE_SE_KE_I\|TE-SU-DE-SE-KE-I]] | tesʾad šeqī | SPECULATIVE |
-| [[wiki/linear-a/words/T/TELA_plus_SE\|TELA+SE]] | šēš | SPECULATIVE |
+| [[wiki/linear-a/words/T/TELA_plus_SE\|TELA+SE]] | šsr | SPECULATIVE |
 | [[wiki/linear-a/words/T/TU_MI_TI_ZA_SE\|TU-MI-TI-ZA-SE]] | tumtiṣa-se | SPECULATIVE |
 | [[wiki/linear-a/words/T/TU_RU_PA3_SE_ME\|TU-RU-PA₃-SE-ME]] | turbaṣim | SPECULATIVE |
 | [[wiki/linear-a/words/U/U_TA_I_SE\|U-TA-I-SE]] | ʿUtay-se | SPECULATIVE |

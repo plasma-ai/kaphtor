@@ -12,7 +12,7 @@ confidence_score: 0.85
 reading: "du"
 attestations: ["ZA10b", "ZA31"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-15T21:56:07Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # DU
@@ -66,7 +66,7 @@ Gordon 1966 §156; Pagan 1998; Gelb 1980; Bean et al. 2018
 
 | Document | Site | Support | Translation |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | incomplete |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | complete |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA31\|ZA31]] | Zakros | Tablet | none |
 
 ## In translations

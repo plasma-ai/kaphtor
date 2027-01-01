@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # ki-ta-ne-to
@@ -43,6 +43,7 @@ Keystone prosopographical case: Civitillo (2025:12-13) links a su-ri-mo D-series
 
 ## Rival readings
 
+- Rival: Linear A KI-TA-NI-TE, kitānit 'linen robe'
 - Rival: obscure Greek compound proposals in DMic I:365 footnote
 
 ## Compared forms
@@ -51,6 +52,7 @@ Keystone prosopographical case: Civitillo (2025:12-13) links a su-ri-mo D-series
 |---|---|---|---|---|---|
 | Linear B, Knossos | ki-ri-ne-to | candidate | KN Am(2) 821.1, Da 1108.B, DAMOS 754, 1015. KN Dg 1248.B, Dq(4) 686.b, DAMOS 1153, 623. DMic I 365. Jiménez Delgado 2024, Ariadne suppl. 5, 439–441. Civitillo 2025, 12–13 | Jiménez Delgado 2024; di Mino | Knossian flock anthroponym in -ne-to, paired with prefixed te-ki-ri-ne-to in Jiménez Delgado’s Pre-Greek -to catalog (2024, 439–441). Both names share the -ne-to termination and occur in Knossian D-series sheep records. |
 | Greek | \*Σκιρταίνετος | weak | KN Am(2) 821.1, Da 1108.B, DAMOS 754, 1015. Doria, Avviamento 242 apud DMic I 365 n. 1. Killen 2024, 976 | Doria apud Aura Jorro | Rival: unattested compound modeled on Σκίρτος and Νικαίνετος. Neither \*Skirtainetos nor any parallel \*Skirt- formation is attested in alphabetic Greek, and Killen (2024, 976) leaves ki-ta-ne-to unglossed. |
+| Linear A | KI-TA-NI-TE | speculative | PK Zb 21. Del Freo 2023, 76 | Del Freo (the comparison); di Mino (the reading) | Incised on a jar from Palaikastro. Del Freo finds the two words 'only partially homomorphic': the third and fourth vowels differ. The Linear A word is a cloth and not a name. Project reading (CANDIDATE, noun): kitānit—linen robe, linen cloth (di Mino, data/lexicon.json s.v. KI-TA-NI-TE) |
 
 ## Attestations (DAMOS)
 

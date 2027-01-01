@@ -8,7 +8,7 @@ form: "I-PA-SA-JA"
 reading: "Ipšaja"
 attestations: ["KH10"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # I-PA-SA-JA
@@ -27,6 +27,7 @@ updated: 2026-11-11T23:39:03Z
 | Reading | Ipšaja |
 | Meaning | Ipšaja (personal name; Hurrian hypocoristic) |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/ipsh\|ipš-]] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

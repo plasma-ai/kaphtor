@@ -8,7 +8,7 @@ form: "U-RE-WI"
 reading: "u-lēwī"
 attestations: ["HT25a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # U-RE-WI
@@ -49,7 +49,7 @@ Also considered: ʾūr-lēwī 'light of the Levite', with r unwritten before l. 
 | Hebrew | lēwî 'Levi; Levite' (HALOT 523–524) |
 | Eblaite | the name la-wi 'one who encircles' (Pagan 1998, row 3460) |
 | Amorite | the name La-wi-AN (Huffmon 1965, 50, 225) |
-| Aramaic | Palmyrene lwy, a man's name (HALOT 523) |
+| Palmyrene | lwy, a man's name (HALOT 523) |
 | Ugaritic | w 'and' (DULAT 926) |
 
 ## Attestations

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pi_re_ta
 title: "pi-re-ta"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Φιλητᾶς, Φιλήτᾱ). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Philētās, Φιλητᾶς. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pi-re-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pi-re-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Φιλητᾶς, Φιλήτᾱ).
+**Philētās, Φιλητᾶς** · Man's name
 
 | Field | Value |
 |---|---|
@@ -33,6 +33,11 @@ Male personal name (Unhedged Greek: Φιλητᾶς, Φιλήτᾱ).
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Φιλητᾶς, Φιλήτᾱ |
 | Consonantal skeleton | `p-r-t` |
+| Root or stratum | Greek φιλέω 'love' + -tās |
+
+## Note
+
+A recipient of barley at Pylos, in the dative (PY Fn 324).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -64,5 +69,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. pi-re-ta; Vol. II, p. 123 |
 | Killen 2024 | Glossary, p. 1009 |
 | Nakassis 2013 | #633, p. 342, certain |
+| Literature | DMic II 123; Killen 2024, 1009; Nakassis 2013, 342 |
 
 <!-- END kaphtor:record -->

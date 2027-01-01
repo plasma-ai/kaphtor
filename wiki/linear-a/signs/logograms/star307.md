@@ -36,7 +36,7 @@ Evidence: \*307-PU₂-RE (PKZa8) ~ DU-PU₂-RE (PKZa15): the sign writes the DU 
 
 ### Note
 
-Value from a spelling variant: JA-DI-KI-TE-TE-\*307-PU₂-RE (PK Za 8) and JA-DI-KI-TE-TE-DU-PU₂-RE (PK Za 15), \*307 in the place of DU. 8/0/0 inscription test (0 LESS READABLE). Forms: VIR+\*307 (sanctuary personnel; KH 9, 14, 19), OLE \*307 1½ (PE Wy 5, two signs), KU-RO \*307 156 (HT 127b), and \*307 doubled (A 638) heading the personnel lists HT 85a and HT 97a and HT 36. Montecchi 2008, 315–16 reads A 307 as a transaction sign for distributing rations or payments, A 638 its doubled variant; Uchitel 2006, 75–76 as a general qualification of personnel groups.
+Value from a spelling variant: JA-DI-KI-TE-TE-\*307-PU₂-RE (PK Za 8) and JA-DI-KI-TE-TE-DU-PU₂-RE (PK Za 15), \*307 in the place of DU. In PK Za 8 \*307 is read from the drawing (GORILA IV 25), where the text on the next page has DỤ, dotted as doubtful (GORILA IV 26). Valério 2015, 329 and Davis 2026b, 129 also have du there. 8/0/0 inscription test (0 LESS READABLE). Forms: VIR+\*307 (sanctuary personnel; KH 9, 14, 19), OLE \*307 1½ (PE Wy 5, two signs), KU-RO \*307 156 (HT 127b), and \*307 doubled (A 638) heading the personnel lists HT 85a and HT 97a and HT 36. Montecchi 2008, 315–16 reads A 307 as a transaction sign for distributing rations or payments, A 638 its doubled variant; Uchitel 2006, 75–76 as a general qualification of personnel groups.
 
 ## Lexicon words written with this sign
 

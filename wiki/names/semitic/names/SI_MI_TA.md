@@ -8,7 +8,7 @@ form: "SI-MI-TA"
 reading: "Śīmat"
 attestations: ["HT96a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # SI-MI-TA
@@ -49,7 +49,6 @@ HT 96a .2 SI-MI-TA GRA 5, the first recipient (GORILA I 156). Śīmat, the women
 | Amorite | ŚIJM-AT-UM, ŠI-MA-TUM, fem.; ŚIJM-AT+DAGAN, ŠI-MA-AT-D-DA-GAN, fem. (Gelb 1980 nos. 5893, 5888) |
 | Eblaite | si-mi-dum, śīm(a)t 'destiny' (GlOS 2, 282) |
 | Mari | Šīmatum, ši-ma-tim, daughter of Zimri-Lim (FM IV, 283; FM V, 285) |
-| Hebrew | Šimʿat, PN (2 Kgs 12:22), rival |
 
 ## Attestations
 

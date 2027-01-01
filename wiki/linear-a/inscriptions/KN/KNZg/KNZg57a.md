@@ -11,7 +11,7 @@ period: ""
 translation: "incomplete"
 words: ["*304", "*401", "*401+*304", "*401+RA", "*401+RU", "*410-VS", "*418+L2", "NI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T15:11:01Z
 ---
 
 # KNZg57a
@@ -55,7 +55,7 @@ Unicode (Linear A block):
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
-| [[wiki/linear-a/words/star/star401_plus_RA\|\*401+RA]] | raqḥ | spiced ointment (\*401 with RA) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/star/star401_plus_RA\|\*401+RA]] | raqḥ | spiced ointment (\*401 with RA) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star401_plus_star304\|\*401+\*304]] | ruqqû pidri | aromatic ointment compounded with fat (\*401 with \*304) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star401_plus_RU\|\*401+RU]] | ruqqû | perfumed-oil vessel (lexicon \*401+RU; first Knossos attestation—all six prior at Khania) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star418_plus_L2\|\*418+L2]] | \*418+L2 | vessel ideogram + 1/20 fraction | CANDIDATE | SPECULATIVE (lexicon) |

@@ -13,6 +13,8 @@ updated: 2026-12-13T05:48:54Z
 
 ***
 
+> The figures here are those of the first run. The current ones, among them a smaller Bayes factor for Test D, a joint score without a p-value and Test G as a description, are in the suite's [README](README.md) and [Multiple Testing & Shared Data](multiple-testing.md).
+
 **Snapshot:** `kaphtor v1.3.0` (`2026-11-23`), evaluated strictly under agreed Linear B syllabogram values (`--strict-lb-only`), zero LLMs, zero project-lexicon inputs, and fixed PRNG seeds (`20261122` / `20261123`). Every figure below is verified verbatim against the scripts and JSON ledgers in `models/language-id-kernel/runs/`.
 
 ---

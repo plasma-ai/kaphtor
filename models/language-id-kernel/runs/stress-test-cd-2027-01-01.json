@@ -1,0 +1,1235 @@
+{
+  "seconds": 71.0,
+  "kernel_d_stress": {
+    "FULL_8": {
+      "n_anchors": 8,
+      "winner": "semitic",
+      "sem_ll": -58.3656,
+      "runner_up": "hurrian",
+      "dLL": 12.374,
+      "sem_z": 7.462,
+      "sem_p": 0.0001
+    },
+    "DROP_KU-RO": {
+      "n_anchors": 7,
+      "winner": "semitic",
+      "sem_ll": -52.7628,
+      "runner_up": "hurrian",
+      "dLL": 9.709,
+      "sem_z": 7.684,
+      "sem_p": 0.0001
+    },
+    "DROP_KI-RO": {
+      "n_anchors": 7,
+      "winner": "semitic",
+      "sem_ll": -52.7898,
+      "runner_up": "hurrian",
+      "dLL": 12.237,
+      "sem_z": 7.74,
+      "sem_p": 0.0001
+    },
+    "DROP_A-KA-NU": {
+      "n_anchors": 7,
+      "winner": "semitic",
+      "sem_ll": -49.4106,
+      "runner_up": "hurrian",
+      "dLL": 11.553,
+      "sem_z": 7.537,
+      "sem_p": 0.0001
+    },
+    "DROP_SU-PU": {
+      "n_anchors": 7,
+      "winner": "semitic",
+      "sem_ll": -53.2642,
+      "runner_up": "hurrian",
+      "dLL": 9.072,
+      "sem_z": 6.582,
+      "sem_p": 0.0001
+    },
+    "DROP_PA-TA-QE": {
+      "n_anchors": 7,
+      "winner": "semitic",
+      "sem_ll": -45.9665,
+      "runner_up": "hurrian",
+      "dLL": 12.139,
+      "sem_z": 7.484,
+      "sem_p": 0.0001
+    },
+    "DROP_KA-DI": {
+      "n_anchors": 7,
+      "winner": "semitic",
+      "sem_ll": -52.4655,
+      "runner_up": "hurrian",
+      "dLL": 11.205,
+      "sem_z": 7.738,
+      "sem_p": 0.0001
+    },
+    "DROP_KU-NI-SU": {
+      "n_anchors": 7,
+      "winner": "semitic",
+      "sem_ll": -49.5527,
+      "runner_up": "hurrian",
+      "dLL": 9.9,
+      "sem_z": 6.715,
+      "sem_p": 0.0001
+    },
+    "DROP_PA-RA": {
+      "n_anchors": 7,
+      "winner": "semitic",
+      "sem_ll": -52.3474,
+      "runner_up": "hurrian",
+      "dLL": 10.803,
+      "sem_z": 6.958,
+      "sem_p": 0.0001
+    },
+    "DROP_3_TRADE_LOANS": {
+      "n_anchors": 5,
+      "winner": "semitic",
+      "sem_ll": -34.6976,
+      "runner_up": "hurrian",
+      "dLL": 7.91,
+      "sem_z": 6.305,
+      "sem_p": 0.0001
+    },
+    "ARITHMETIC_ONLY_2": {
+      "n_anchors": 2,
+      "winner": "semitic",
+      "sem_ll": -11.1787,
+      "runner_up": "hurrian",
+      "dLL": 2.803,
+      "sem_z": 4.635,
+      "sem_p": 0.0064
+    }
+  },
+  "kernel_c_stress": {
+    "IO_ZA_2_7": {
+      "slice": "IO_ZA_2_7",
+      "n_types": 7,
+      "k_types_per_arm": 3000,
+      "perm_mode": "full12",
+      "n_perm": 2000,
+      "winner": "semitic",
+      "tot_bits": {
+        "semitic": -11.025,
+        "anatolian": -16.396,
+        "hurrian": -12.935,
+        "greek": -17.552
+      },
+      "sem_margin_bits": 1.91,
+      "z_sem_margin": -0.151,
+      "p_sem_tot": 0.75362,
+      "p_sem_margin": 0.54623,
+      "p_max_margin": 0.68566,
+      "l1wo_dropped_word": "JA-DI-KI-TU",
+      "l1wo_sem_margin_bits": -1.329,
+      "p_l1wo_margin": 0.76812,
+      "n_pos_words": 3,
+      "top_word_share": 0.839,
+      "words": [
+        {
+          "word": "A-TA-I-*301-WA-JA",
+          "scores": {
+            "semitic": -5.595,
+            "anatolian": -6.733,
+            "hurrian": -4.548,
+            "greek": -7.059
+          },
+          "winner": "hurrian",
+          "focal_margin": -1.046,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "JA-DI-KI-TU",
+          "scores": {
+            "semitic": 1.352,
+            "anatolian": -1.912,
+            "hurrian": -1.887,
+            "greek": -1.712
+          },
+          "winner": "semitic",
+          "focal_margin": 3.064,
+          "best_rival": "greek"
+        },
+        {
+          "word": "JA-SA-SA-RA-ME",
+          "scores": {
+            "semitic": -1.646,
+            "anatolian": -1.845,
+            "hurrian": -1.854,
+            "greek": -1.928
+          },
+          "winner": "semitic",
+          "focal_margin": 0.199,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "U-NA-KA-NA-SI",
+          "scores": {
+            "semitic": -1.692,
+            "anatolian": -0.943,
+            "hurrian": -1.66,
+            "greek": -1.868
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.749,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "I-PI-NA-MA",
+          "scores": {
+            "semitic": -0.26,
+            "anatolian": -0.99,
+            "hurrian": 0.348,
+            "greek": -0.724
+          },
+          "winner": "hurrian",
+          "focal_margin": -0.608,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "SI-RU-TE",
+          "scores": {
+            "semitic": -0.64,
+            "anatolian": -1.572,
+            "hurrian": -1.032,
+            "greek": -1.859
+          },
+          "winner": "semitic",
+          "focal_margin": 0.391,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "TA-NA-RA-TE-U-TI-NU",
+          "scores": {
+            "semitic": -2.543,
+            "anatolian": -2.4,
+            "hurrian": -2.302,
+            "greek": -2.402
+          },
+          "winner": "hurrian",
+          "focal_margin": -0.241,
+          "best_rival": "hurrian"
+        }
+      ]
+    },
+    "CORE_RECURRING_4": {
+      "slice": "CORE_RECURRING_4",
+      "n_types": 4,
+      "k_types_per_arm": 3000,
+      "perm_mode": "full12",
+      "n_perm": 2000,
+      "winner": "hurrian",
+      "tot_bits": {
+        "semitic": -9.573,
+        "anatolian": -11.094,
+        "hurrian": -9.094,
+        "greek": -12.714
+      },
+      "sem_margin_bits": -0.48,
+      "z_sem_margin": -0.273,
+      "p_sem_tot": 0.65267,
+      "p_sem_margin": 0.5977,
+      "p_max_margin": 0.82409,
+      "l1wo_dropped_word": "SI-RU-TE",
+      "l1wo_sem_margin_bits": -0.871,
+      "p_l1wo_margin": 0.62069,
+      "n_pos_words": 2,
+      "top_word_share": 0.663,
+      "words": [
+        {
+          "word": "A-TA-I-*301-WA-JA",
+          "scores": {
+            "semitic": -5.595,
+            "anatolian": -6.733,
+            "hurrian": -4.548,
+            "greek": -7.059
+          },
+          "winner": "hurrian",
+          "focal_margin": -1.046,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "JA-SA-SA-RA-ME",
+          "scores": {
+            "semitic": -1.646,
+            "anatolian": -1.845,
+            "hurrian": -1.854,
+            "greek": -1.928
+          },
+          "winner": "semitic",
+          "focal_margin": 0.199,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "U-NA-KA-NA-SI",
+          "scores": {
+            "semitic": -1.692,
+            "anatolian": -0.943,
+            "hurrian": -1.66,
+            "greek": -1.868
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.749,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "SI-RU-TE",
+          "scores": {
+            "semitic": -0.64,
+            "anatolian": -1.572,
+            "hurrian": -1.032,
+            "greek": -1.859
+          },
+          "winner": "semitic",
+          "focal_margin": 0.391,
+          "best_rival": "hurrian"
+        }
+      ]
+    },
+    "FORMULA_FAMILY_ALL": {
+      "slice": "FORMULA_FAMILY_ALL",
+      "n_types": 39,
+      "k_types_per_arm": 3000,
+      "perm_mode": "full12",
+      "n_perm": 2000,
+      "winner": "semitic",
+      "tot_bits": {
+        "semitic": -82.052,
+        "anatolian": -108.334,
+        "hurrian": -102.763,
+        "greek": -112.14
+      },
+      "sem_margin_bits": 20.71,
+      "z_sem_margin": 0.376,
+      "p_sem_tot": 0.86757,
+      "p_sem_margin": 0.35132,
+      "p_max_margin": 0.35582,
+      "l1wo_dropped_word": "I-DA-MI",
+      "l1wo_sem_margin_bits": 15.142,
+      "p_l1wo_margin": 0.45777,
+      "n_pos_words": 22,
+      "top_word_share": 0.228,
+      "words": [
+        {
+          "word": "A-TA-I-*301-WA-JA",
+          "scores": {
+            "semitic": -5.595,
+            "anatolian": -6.733,
+            "hurrian": -4.548,
+            "greek": -7.059
+          },
+          "winner": "hurrian",
+          "focal_margin": -1.046,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "JA-DI-KI-TU",
+          "scores": {
+            "semitic": 1.352,
+            "anatolian": -1.912,
+            "hurrian": -1.887,
+            "greek": -1.712
+          },
+          "winner": "semitic",
+          "focal_margin": 3.064,
+          "best_rival": "greek"
+        },
+        {
+          "word": "SI-RU-TE",
+          "scores": {
+            "semitic": -0.64,
+            "anatolian": -1.572,
+            "hurrian": -1.032,
+            "greek": -1.859
+          },
+          "winner": "semitic",
+          "focal_margin": 0.391,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "TA-NA-RA-TE-U-TI-NU",
+          "scores": {
+            "semitic": -2.543,
+            "anatolian": -2.4,
+            "hurrian": -2.302,
+            "greek": -2.402
+          },
+          "winner": "hurrian",
+          "focal_margin": -0.241,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "A-TA-I-*301-WA-E",
+          "scores": {
+            "semitic": -5.948,
+            "anatolian": -6.733,
+            "hurrian": -4.55,
+            "greek": -7.059
+          },
+          "winner": "hurrian",
+          "focal_margin": -1.399,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "PI-TE-RI",
+          "scores": {
+            "semitic": -1.452,
+            "anatolian": -1.545,
+            "hurrian": -1.445,
+            "greek": -0.864
+          },
+          "winner": "greek",
+          "focal_margin": -0.589,
+          "best_rival": "greek"
+        },
+        {
+          "word": "A-KO-A-NE",
+          "scores": {
+            "semitic": 1.052,
+            "anatolian": -0.492,
+            "hurrian": -0.85,
+            "greek": 1.946
+          },
+          "winner": "greek",
+          "focal_margin": -0.894,
+          "best_rival": "greek"
+        },
+        {
+          "word": "SA-SA-RA-ME",
+          "scores": {
+            "semitic": -1.561,
+            "anatolian": -1.717,
+            "hurrian": -1.717,
+            "greek": -1.961
+          },
+          "winner": "semitic",
+          "focal_margin": 0.156,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "U-NA-RU-KA-NA-TI",
+          "scores": {
+            "semitic": -1.69,
+            "anatolian": -1.377,
+            "hurrian": -1.738,
+            "greek": -1.754
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.312,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "I-NA-JA-PA-QA",
+          "scores": {
+            "semitic": -1.525,
+            "anatolian": -1.902,
+            "hurrian": -1.848,
+            "greek": -1.851
+          },
+          "winner": "semitic",
+          "focal_margin": 0.323,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "O-SU-QA-RE",
+          "scores": {
+            "semitic": -0.471,
+            "anatolian": -1.612,
+            "hurrian": -1.606,
+            "greek": -1.612
+          },
+          "winner": "semitic",
+          "focal_margin": 1.135,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "JA-SA-SA-RA-ME",
+          "scores": {
+            "semitic": -1.646,
+            "anatolian": -1.845,
+            "hurrian": -1.854,
+            "greek": -1.928
+          },
+          "winner": "semitic",
+          "focal_margin": 0.199,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "TU-RU-SA",
+          "scores": {
+            "semitic": -0.832,
+            "anatolian": -1.552,
+            "hurrian": -0.765,
+            "greek": -0.774
+          },
+          "winner": "hurrian",
+          "focal_margin": -0.067,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "DU-*314-RE",
+          "scores": {
+            "semitic": -4.328,
+            "anatolian": -4.328,
+            "hurrian": -4.328,
+            "greek": -4.328
+          },
+          "winner": "semitic",
+          "focal_margin": 0.0,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "I-DA-A",
+          "scores": {
+            "semitic": -1.329,
+            "anatolian": -1.906,
+            "hurrian": -1.906,
+            "greek": -1.885
+          },
+          "winner": "semitic",
+          "focal_margin": 0.556,
+          "best_rival": "greek"
+        },
+        {
+          "word": "U-NA-KA-NA-SI",
+          "scores": {
+            "semitic": -1.692,
+            "anatolian": -0.943,
+            "hurrian": -1.66,
+            "greek": -1.868
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.749,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "I-PI-NA-MA",
+          "scores": {
+            "semitic": -0.26,
+            "anatolian": -0.99,
+            "hurrian": 0.348,
+            "greek": -0.724
+          },
+          "winner": "hurrian",
+          "focal_margin": -0.608,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "JA-PA-QA",
+          "scores": {
+            "semitic": -1.874,
+            "anatolian": -1.896,
+            "hurrian": -1.888,
+            "greek": -1.89
+          },
+          "winner": "semitic",
+          "focal_margin": 0.014,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "JA-SA-SA-RA",
+          "scores": {
+            "semitic": -1.585,
+            "anatolian": -1.759,
+            "hurrian": -1.701,
+            "greek": -1.968
+          },
+          "winner": "semitic",
+          "focal_margin": 0.116,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "TA-NA-I-*301-U-TI-NU",
+          "scores": {
+            "semitic": -7.182,
+            "anatolian": -5.925,
+            "hurrian": -5.785,
+            "greek": -6.763
+          },
+          "winner": "hurrian",
+          "focal_margin": -1.397,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "I-NA-TA-I-ZU-DI-SI-KA",
+          "scores": {
+            "semitic": -6.8,
+            "anatolian": -7.438,
+            "hurrian": -7.3,
+            "greek": -8.025
+          },
+          "winner": "semitic",
+          "focal_margin": 0.499,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "I-DA-MI",
+          "scores": {
+            "semitic": 3.675,
+            "anatolian": -1.899,
+            "hurrian": -1.894,
+            "greek": -1.289
+          },
+          "winner": "semitic",
+          "focal_margin": 4.964,
+          "best_rival": "greek"
+        },
+        {
+          "word": "JA-TA-I-*301-U-JA",
+          "scores": {
+            "semitic": -7.506,
+            "anatolian": -6.972,
+            "hurrian": -7.172,
+            "greek": -7.643
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.534,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "I-PI-NA-MI-NA",
+          "scores": {
+            "semitic": -0.85,
+            "anatolian": -1.636,
+            "hurrian": -0.183,
+            "greek": -1.227
+          },
+          "winner": "hurrian",
+          "focal_margin": -0.667,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "I-DA",
+          "scores": {
+            "semitic": -0.584,
+            "anatolian": -2.737,
+            "hurrian": -2.736,
+            "greek": -2.573
+          },
+          "winner": "semitic",
+          "focal_margin": 1.989,
+          "best_rival": "greek"
+        },
+        {
+          "word": "JA-DI-KI-TE-TE-*307-PU₂-RE",
+          "scores": {
+            "semitic": -7.147,
+            "anatolian": -8.236,
+            "hurrian": -8.387,
+            "greek": -8.33
+          },
+          "winner": "semitic",
+          "focal_margin": 1.089,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "TU-ME-I",
+          "scores": {
+            "semitic": -0.101,
+            "anatolian": -0.713,
+            "hurrian": -1.896,
+            "greek": -0.888
+          },
+          "winner": "semitic",
+          "focal_margin": 0.612,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "WI-TE-JA-MU",
+          "scores": {
+            "semitic": -1.849,
+            "anatolian": -1.82,
+            "hurrian": -1.966,
+            "greek": -1.969
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.029,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "U-QE-TI",
+          "scores": {
+            "semitic": -0.39,
+            "anatolian": -1.024,
+            "hurrian": -0.649,
+            "greek": -1.807
+          },
+          "winner": "semitic",
+          "focal_margin": 0.259,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "TA-NU-NI-KI-NA",
+          "scores": {
+            "semitic": -1.714,
+            "anatolian": -1.293,
+            "hurrian": -1.475,
+            "greek": -1.911
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.42,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "NI-NU-NI",
+          "scores": {
+            "semitic": -1.378,
+            "anatolian": -1.82,
+            "hurrian": -1.596,
+            "greek": -1.863
+          },
+          "winner": "semitic",
+          "focal_margin": 0.217,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "TA-NA-I-*301-TI",
+          "scores": {
+            "semitic": -5.801,
+            "anatolian": -5.318,
+            "hurrian": -5.131,
+            "greek": -5.969
+          },
+          "winner": "hurrian",
+          "focal_margin": -0.67,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "JA-SU-MA-TU",
+          "scores": {
+            "semitic": -0.59,
+            "anatolian": -1.933,
+            "hurrian": -1.72,
+            "greek": -1.707
+          },
+          "winner": "semitic",
+          "focal_margin": 1.117,
+          "best_rival": "greek"
+        },
+        {
+          "word": "A-JA",
+          "scores": {
+            "semitic": -0.752,
+            "anatolian": -2.735,
+            "hurrian": -2.729,
+            "greek": -2.731
+          },
+          "winner": "semitic",
+          "focal_margin": 1.977,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "JA-I-NWA-ZA",
+          "scores": {
+            "semitic": -4.472,
+            "anatolian": -5.75,
+            "hurrian": -5.551,
+            "greek": -5.75
+          },
+          "winner": "semitic",
+          "focal_margin": 1.079,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "PA₃-NI-WI",
+          "scores": {
+            "semitic": -3.584,
+            "anatolian": -3.418,
+            "hurrian": -3.585,
+            "greek": -3.586
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.165,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "JA-SA",
+          "scores": {
+            "semitic": -1.601,
+            "anatolian": -2.652,
+            "hurrian": -2.736,
+            "greek": -2.737
+          },
+          "winner": "semitic",
+          "focal_margin": 1.051,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "SA-RA-ME",
+          "scores": {
+            "semitic": -0.662,
+            "anatolian": -1.298,
+            "hurrian": -1.403,
+            "greek": -1.888
+          },
+          "winner": "semitic",
+          "focal_margin": 0.636,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "JA-SA-SA-RA-MA",
+          "scores": {
+            "semitic": -0.196,
+            "anatolian": -0.503,
+            "hurrian": -1.592,
+            "greek": -1.93
+          },
+          "winner": "semitic",
+          "focal_margin": 0.307,
+          "best_rival": "anatolian"
+        }
+      ]
+    },
+    "FORMULA_FAMILY_EXCL_IOZA2": {
+      "slice": "FORMULA_FAMILY_EXCL_IOZA2",
+      "n_types": 32,
+      "k_types_per_arm": 3000,
+      "perm_mode": "full12",
+      "n_perm": 2000,
+      "winner": "semitic",
+      "tot_bits": {
+        "semitic": -71.028,
+        "anatolian": -91.938,
+        "hurrian": -89.828,
+        "greek": -94.588
+      },
+      "sem_margin_bits": 18.8,
+      "z_sem_margin": 0.641,
+      "p_sem_tot": 0.86607,
+      "p_sem_margin": 0.25387,
+      "p_max_margin": 0.25637,
+      "l1wo_dropped_word": "I-DA-MI",
+      "l1wo_sem_margin_bits": 13.232,
+      "p_l1wo_margin": 0.3913,
+      "n_pos_words": 19,
+      "top_word_share": 0.274,
+      "words": [
+        {
+          "word": "A-TA-I-*301-WA-E",
+          "scores": {
+            "semitic": -5.948,
+            "anatolian": -6.733,
+            "hurrian": -4.55,
+            "greek": -7.059
+          },
+          "winner": "hurrian",
+          "focal_margin": -1.399,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "PI-TE-RI",
+          "scores": {
+            "semitic": -1.452,
+            "anatolian": -1.545,
+            "hurrian": -1.445,
+            "greek": -0.864
+          },
+          "winner": "greek",
+          "focal_margin": -0.589,
+          "best_rival": "greek"
+        },
+        {
+          "word": "A-KO-A-NE",
+          "scores": {
+            "semitic": 1.052,
+            "anatolian": -0.492,
+            "hurrian": -0.85,
+            "greek": 1.946
+          },
+          "winner": "greek",
+          "focal_margin": -0.894,
+          "best_rival": "greek"
+        },
+        {
+          "word": "SA-SA-RA-ME",
+          "scores": {
+            "semitic": -1.561,
+            "anatolian": -1.717,
+            "hurrian": -1.717,
+            "greek": -1.961
+          },
+          "winner": "semitic",
+          "focal_margin": 0.156,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "U-NA-RU-KA-NA-TI",
+          "scores": {
+            "semitic": -1.69,
+            "anatolian": -1.377,
+            "hurrian": -1.738,
+            "greek": -1.754
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.312,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "I-NA-JA-PA-QA",
+          "scores": {
+            "semitic": -1.525,
+            "anatolian": -1.902,
+            "hurrian": -1.848,
+            "greek": -1.851
+          },
+          "winner": "semitic",
+          "focal_margin": 0.323,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "O-SU-QA-RE",
+          "scores": {
+            "semitic": -0.471,
+            "anatolian": -1.612,
+            "hurrian": -1.606,
+            "greek": -1.612
+          },
+          "winner": "semitic",
+          "focal_margin": 1.135,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "TU-RU-SA",
+          "scores": {
+            "semitic": -0.832,
+            "anatolian": -1.552,
+            "hurrian": -0.765,
+            "greek": -0.774
+          },
+          "winner": "hurrian",
+          "focal_margin": -0.067,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "DU-*314-RE",
+          "scores": {
+            "semitic": -4.328,
+            "anatolian": -4.328,
+            "hurrian": -4.328,
+            "greek": -4.328
+          },
+          "winner": "semitic",
+          "focal_margin": 0.0,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "I-DA-A",
+          "scores": {
+            "semitic": -1.329,
+            "anatolian": -1.906,
+            "hurrian": -1.906,
+            "greek": -1.885
+          },
+          "winner": "semitic",
+          "focal_margin": 0.556,
+          "best_rival": "greek"
+        },
+        {
+          "word": "JA-PA-QA",
+          "scores": {
+            "semitic": -1.874,
+            "anatolian": -1.896,
+            "hurrian": -1.888,
+            "greek": -1.89
+          },
+          "winner": "semitic",
+          "focal_margin": 0.014,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "JA-SA-SA-RA",
+          "scores": {
+            "semitic": -1.585,
+            "anatolian": -1.759,
+            "hurrian": -1.701,
+            "greek": -1.968
+          },
+          "winner": "semitic",
+          "focal_margin": 0.116,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "TA-NA-I-*301-U-TI-NU",
+          "scores": {
+            "semitic": -7.182,
+            "anatolian": -5.925,
+            "hurrian": -5.785,
+            "greek": -6.763
+          },
+          "winner": "hurrian",
+          "focal_margin": -1.397,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "I-NA-TA-I-ZU-DI-SI-KA",
+          "scores": {
+            "semitic": -6.8,
+            "anatolian": -7.438,
+            "hurrian": -7.3,
+            "greek": -8.025
+          },
+          "winner": "semitic",
+          "focal_margin": 0.499,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "I-DA-MI",
+          "scores": {
+            "semitic": 3.675,
+            "anatolian": -1.899,
+            "hurrian": -1.894,
+            "greek": -1.289
+          },
+          "winner": "semitic",
+          "focal_margin": 4.964,
+          "best_rival": "greek"
+        },
+        {
+          "word": "JA-TA-I-*301-U-JA",
+          "scores": {
+            "semitic": -7.506,
+            "anatolian": -6.972,
+            "hurrian": -7.172,
+            "greek": -7.643
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.534,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "I-PI-NA-MI-NA",
+          "scores": {
+            "semitic": -0.85,
+            "anatolian": -1.636,
+            "hurrian": -0.183,
+            "greek": -1.227
+          },
+          "winner": "hurrian",
+          "focal_margin": -0.667,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "I-DA",
+          "scores": {
+            "semitic": -0.584,
+            "anatolian": -2.737,
+            "hurrian": -2.736,
+            "greek": -2.573
+          },
+          "winner": "semitic",
+          "focal_margin": 1.989,
+          "best_rival": "greek"
+        },
+        {
+          "word": "JA-DI-KI-TE-TE-*307-PU₂-RE",
+          "scores": {
+            "semitic": -7.147,
+            "anatolian": -8.236,
+            "hurrian": -8.387,
+            "greek": -8.33
+          },
+          "winner": "semitic",
+          "focal_margin": 1.089,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "TU-ME-I",
+          "scores": {
+            "semitic": -0.101,
+            "anatolian": -0.713,
+            "hurrian": -1.896,
+            "greek": -0.888
+          },
+          "winner": "semitic",
+          "focal_margin": 0.612,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "WI-TE-JA-MU",
+          "scores": {
+            "semitic": -1.849,
+            "anatolian": -1.82,
+            "hurrian": -1.966,
+            "greek": -1.969
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.029,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "U-QE-TI",
+          "scores": {
+            "semitic": -0.39,
+            "anatolian": -1.024,
+            "hurrian": -0.649,
+            "greek": -1.807
+          },
+          "winner": "semitic",
+          "focal_margin": 0.259,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "TA-NU-NI-KI-NA",
+          "scores": {
+            "semitic": -1.714,
+            "anatolian": -1.293,
+            "hurrian": -1.475,
+            "greek": -1.911
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.42,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "NI-NU-NI",
+          "scores": {
+            "semitic": -1.378,
+            "anatolian": -1.82,
+            "hurrian": -1.596,
+            "greek": -1.863
+          },
+          "winner": "semitic",
+          "focal_margin": 0.217,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "TA-NA-I-*301-TI",
+          "scores": {
+            "semitic": -5.801,
+            "anatolian": -5.318,
+            "hurrian": -5.131,
+            "greek": -5.969
+          },
+          "winner": "hurrian",
+          "focal_margin": -0.67,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "JA-SU-MA-TU",
+          "scores": {
+            "semitic": -0.59,
+            "anatolian": -1.933,
+            "hurrian": -1.72,
+            "greek": -1.707
+          },
+          "winner": "semitic",
+          "focal_margin": 1.117,
+          "best_rival": "greek"
+        },
+        {
+          "word": "A-JA",
+          "scores": {
+            "semitic": -0.752,
+            "anatolian": -2.735,
+            "hurrian": -2.729,
+            "greek": -2.731
+          },
+          "winner": "semitic",
+          "focal_margin": 1.977,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "JA-I-NWA-ZA",
+          "scores": {
+            "semitic": -4.472,
+            "anatolian": -5.75,
+            "hurrian": -5.551,
+            "greek": -5.75
+          },
+          "winner": "semitic",
+          "focal_margin": 1.079,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "PA₃-NI-WI",
+          "scores": {
+            "semitic": -3.584,
+            "anatolian": -3.418,
+            "hurrian": -3.585,
+            "greek": -3.586
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.165,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "JA-SA",
+          "scores": {
+            "semitic": -1.601,
+            "anatolian": -2.652,
+            "hurrian": -2.736,
+            "greek": -2.737
+          },
+          "winner": "semitic",
+          "focal_margin": 1.051,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "SA-RA-ME",
+          "scores": {
+            "semitic": -0.662,
+            "anatolian": -1.298,
+            "hurrian": -1.403,
+            "greek": -1.888
+          },
+          "winner": "semitic",
+          "focal_margin": 0.636,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "JA-SA-SA-RA-MA",
+          "scores": {
+            "semitic": -0.196,
+            "anatolian": -0.503,
+            "hurrian": -1.592,
+            "greek": -1.93
+          },
+          "winner": "semitic",
+          "focal_margin": 0.307,
+          "best_rival": "anatolian"
+        }
+      ]
+    }
+  },
+  "formula_family_types": [
+    "A-TA-I-*301-WA-JA",
+    "JA-DI-KI-TU",
+    "SI-RU-TE",
+    "TA-NA-RA-TE-U-TI-NU",
+    "A-TA-I-*301-WA-E",
+    "PI-TE-RI",
+    "A-KO-A-NE",
+    "SA-SA-RA-ME",
+    "U-NA-RU-KA-NA-TI",
+    "I-NA-JA-PA-QA",
+    "O-SU-QA-RE",
+    "JA-SA-SA-RA-ME",
+    "TU-RU-SA",
+    "DU-*314-RE",
+    "I-DA-A",
+    "U-NA-KA-NA-SI",
+    "I-PI-NA-MA",
+    "JA-PA-QA",
+    "JA-SA-SA-RA",
+    "TA-NA-I-*301-U-TI-NU",
+    "I-NA-TA-I-ZU-DI-SI-KA",
+    "I-DA-MI",
+    "JA-TA-I-*301-U-JA",
+    "I-PI-NA-MI-NA",
+    "I-DA",
+    "JA-DI-KI-TE-TE-*307-PU₂-RE",
+    "TU-ME-I",
+    "WI-TE-JA-MU",
+    "U-QE-TI",
+    "TA-NU-NI-KI-NA",
+    "NI-NU-NI",
+    "TA-NA-I-*301-TI",
+    "JA-SU-MA-TU",
+    "A-JA",
+    "JA-I-NWA-ZA",
+    "PA₃-NI-WI",
+    "JA-SA",
+    "SA-RA-ME",
+    "JA-SA-SA-RA-MA"
+  ]
+}

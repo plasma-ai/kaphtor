@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Arum-adal"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:12Z
 ---
 
 # A-RU-DA-RA
@@ -33,6 +33,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Reading | Arum-adal |
 | Meaning | Arum-adal (Hurrian personal name), ar=o=m-adal 'The Strong one gave him' |
+| Root | ar- 'to give' + adal 'strong' (Hurrian) |
 | Language layer | Hurrian |
 | Tags | compound, hapax, personal_name |
 | Semantic field | personal_name |

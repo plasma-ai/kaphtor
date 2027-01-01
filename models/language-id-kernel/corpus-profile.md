@@ -1,17 +1,17 @@
 ---
 name: models/language-id-kernel/corpus-profile
 title: "Linear A Corpus Profile: Word Frequencies, Sign & Vowel Distributions, & Support Breakdown"
-desc: "Programmatically verified descriptive statistics of data/linear-a/corpus.json (1,719 inscriptions; 1,029 undamaged multi-sign syllabic tokens across 715 types; 81.8% hapax rate; top 15 overall, top 10 administrative, and top 10 votive words; 81.0% /a, i, u/ vowel core; support and commodity-logogram counts)."
+desc: "Descriptive statistics of the Linear A corpus: inscriptions, word and sign frequencies, hapax rate, vowels, supports and commodity logograms."
 tags: [linear-a, corpus-statistics, word-frequency, phonology, vowel-distribution, reference]
 created: 2026-12-02T20:49:00Z
-updated: 2026-12-15T20:18:00Z
+updated: 2027-01-02T15:16:43Z
 ---
 
 # Linear A Corpus Profile: Word Frequencies, Sign & Vowel Distributions, & Support Breakdown
 
 [[models/language-id-kernel/_index|..]] · [[models/language-id-kernel/chronology|Chronology]]
 
-This reference sheet records verified descriptive statistics computed directly from `data/linear-a/corpus.json` (`1,719` inscriptions: `1,675` on Crete, `44` off-island; snapshot date `2026-12-02`). All word-frequency, sign-frequency, and length tables filter strictly to **undamaged, pure-syllabic multi-sign words (`>=2` signs)**—excluding damaged tokens (`[`, `]`, `?`), vessel ideograms (`*-VS`), commodity ligatures (`+`), and numerals—so counts match the exact clean universe scored by Tests A–M.
+This reference sheet records verified descriptive statistics computed directly from `data/linear-a/corpus.json` (`1,719` inscriptions: `1,670` on Crete, `49` off-island; snapshot date `2026-12-02`). All word-frequency, sign-frequency, and length tables filter strictly to **undamaged, pure-syllabic multi-sign words (`>=2` signs)**—excluding damaged tokens (`[`, `]`, `?`), vessel ideograms (`*-VS`), commodity ligatures (`+`), and numerals—so counts match the exact clean universe scored by Tests A–M.
 
 ---
 
@@ -19,7 +19,7 @@ This reference sheet records verified descriptive statistics computed directly f
 
 | Metric | Value | Notes |
 |---|---:|---|
-| **Total inscriptions (`corpus.json`)** | **1,719** | `1,675` on Crete (`97.4%`), `44` off-island (`2.6%`) |
+| **Total inscriptions (`corpus.json`)** | **1,719** | `1,670` on Crete (`97.1%`), `49` off-island (`2.9%`) |
 | **Independent SigLA database (`sigla_db.json`)** | **802** | `784` Cretan, `18` off-island (tablets/roundels/nodules with word-division flags) |
 | **Clean multi-sign syllabic tokens (`>=2` signs)** | **1,029** | Excludes damaged strings, numerals, commodity/vessel ideograms (`*-VS`) |
 | **Unique clean multi-sign syllabic types** | **715** | **`585` hapax legomena (`81.8%`)** occur exactly once |
@@ -86,7 +86,7 @@ This reference sheet records verified descriptive statistics computed directly f
 | **16–19 signs** *(scriptio continua)* | 2 | 0.3% | 2 | 0.2% |
 
 - **Two- and three-sign words make up `71.7%` of types and `76.5%` of tokens.**
-- **Longest undivided sign strings:** `KN Zf 13` (19 signs, Mavro Spelio gold ring, `LM IA`: `A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU`), `KO(?) Zf 2` (16 signs, gold pin), `PK Za 15` / `PK Za 8` (8 signs: `JA-DI-KI-TE-TE-DU-PU₂-RE` / `JA-DI-KI-TE-TE-*307-PU₂-RE`), and `IO Za 6` (8 signs: `I-NA-TA-I-ZU-DI-SI-KA`).
+- **Longest undivided sign strings:** `KN Zf 13` (19 signs, Mavro Spelio gold ring, `MM IIIB`: `A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU`), `KO(?) Zf 2` (16 signs, gold pin), `PK Za 15` / `PK Za 8` (8 signs: `JA-DI-KI-TE-TE-DU-PU₂-RE` / `JA-DI-KI-TE-TE-*307-PU₂-RE`), and `IO Za 6` (8 signs: `I-NA-TA-I-ZU-DI-SI-KA`).
 - **Hapax legomena:** **`585 / 715` (`81.8%`)** of clean multi-sign types appear only once—a direct structural consequence of the small surviving corpus, explaining why unsupervised whole-corpus tests (`Tests A, B, I`) must equalize vocabulary budgets and guard against small-sample variance.
 
 ---
@@ -109,7 +109,7 @@ This reference sheet records verified descriptive statistics computed directly f
 |---|---:|---:|---|
 | **`/a/`** | 855 | **40.7%** | Dominant open vowel |
 | **`/i/`** | 508 | **24.2%** | Core three-vowel triangle (`/a, i, u/` = **`81.0%`**) |
-| **`/u/`** | 339 | **16.1%** | Drives macro-typological preference in Tests A & B (`Z_perm < 0`) |
+| **`/u/`** | 339 | **16.1%** | Drives macro-typological preference in Tests A & B (`p_perm > 0.05`) |
 | **`/e/`** | 290 | **13.8%** | Secondary mid vowel |
 | **`/o/`** | 110 | **5.2%** | Strongly depressed vs. Greek/Linear B (`/o/`-heavy) |
 

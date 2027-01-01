@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_u_wa_re
 title: "e-u-wa-re"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Εὐήρης, Εδάρης). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Euārēs. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-u-wa-re"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-u-wa-re
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Εὐήρης, Εδάρης, Εὔφρης, ἀραφίσκω) · `𐀁𐀄𐀷𐀩`.
+**Euārēs (Εὐήρης)** · Man's name, 'Well-fitted' · `𐀁𐀄𐀷𐀩`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Εὐήρης, Εδάρης, Εὔφρης, 
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Εὐήρης, Εδάρης, Εὔφρης, ἀραφίσκω, Ἄρης, ἐδήρης, ἑύς |
 | Consonantal skeleton | `w-r` |
+| Root or stratum | Greek εὖ 'well' + ἀραρίσκω 'fit' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 693).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 960 |
 | Nakassis 2013 | #274, p. 263, certain |
 | Ventris & Chadwick 1956 | p. 418, Appendix II: Index of Personal Names |
+| Literature | DMic I 266; Killen 2024, 960; Nakassis 2013, 263 |
 
 <!-- END kaphtor:record -->

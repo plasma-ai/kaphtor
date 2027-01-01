@@ -8,7 +8,7 @@ form: "ZU-SU"
 reading: "Ṣūṣu"
 attestations: ["HT1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # ZU-SU
@@ -36,7 +36,7 @@ updated: 2026-11-11T23:39:03Z
 
 ## Note
 
-HT 1 .2 ZU-SU 70, whole and undotted, the second entry under QE-RA₂-U, after KI-RO 197 and before DỊ-DI-ZA-KE 52 (GORILA I 3). The personal name zu-zu at Ebla, read ṣūṣu 'chicken' (Pagan 1998, row 5285), and at Late Bronze Ugarit (RSO 7, 3, lower edge 3; ORACC P347841). SU writes ṣ as usual, ZU as ZA does in TU-MI-TI-ZA-SE. Rivals: an opaque Zuzu, with SU for z; an institutional name in the same quantified slot. One document.
+HT 1 .2 ZU-SU 70, whole and undotted, the second entry under QE-RA₂-U, after KI-RO 197 and before DỊ-DI-ZA-KE 52 (GORILA I 3). The personal name zu-zu at Ebla, read ṣūṣu 'chicken' (Pagan 1998, row 5285), and at Late Bronze Ugarit (RSO 7, 3, lower edge 3; ORACC P347841). SU writes ṣ as usual, ZU as ZA does in TU-MI-TI-ZA-SE. Rivals: an opaque Zuzu, the name of a king of Apum (FM V, 286), with SU for z; an institutional name in the same quantified slot. One document.
 
 ## As a name
 
@@ -47,7 +47,6 @@ The quantified HT1 slot favors a personal or institutional name. Late Bronze Uga
 | Language | Comparison |
 |---|---|
 | Eblaite | zu-zu, PN, ṣūṣu 'chicken' (Pagan 1998, row 5285; ARET 8 525, ARET 20 22) |
-| Mari | Zuzu, king of Apum (FM V, 286) |
 | Punic | ṣṣ, a type of bird (Tomback 1978, 280) |
 
 ## Attestations

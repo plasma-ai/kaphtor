@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-28T22:03:11Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # CHIC_061—Four-sided bar #061
@@ -59,15 +59,15 @@ updated: 2026-12-28T22:03:11Z
 | Tier | Tier 2 (CANDIDATE) |
 | Focus sequence | a: \]023-032 1 \| 042-056-031 1 |
 | Words | \]RI\*-ṢU\* 1, A-DU-RE 1, \]•-SU-DU 1, WA\*-SI\*-TE\* 1, NA\*-SA-I\* 1, RU\*-TA\* 1, SU-DU-SA-TA\* 1, DU-NA\*-NA\* 12 |
-| Gloss | \]ri\*-ṣu\* 1 \| noble (a-du-re, ʾaddūr) 1 ‖ \]•-su-du 1 \| issue (wa\*-si\*-te\*, wāṣīt) 1 ‖ \]• \[1\] \| chief (na\*-sa-i\*, naśīʾ-) 1 ‖ \]ru\*-ta\* 1 \| Šu-Dusad (su-du-sa-ta\*, PN) 1 ‖ vats (du-na\*-na\*) 12 |
-| Notes | Knossos bar (HM 1297; CHIC 1996, 115). Faces a–d, each broken at the left, keep eight entries of 1; face e has du-na\*-na\* 12. CHIC prints 009 on c and 092 on d in italics, as doubtful; without 009, na\*-sa is the stem of the Myrtos–Pyrgos seal impression. |
+| Gloss | \]ri\*-ṣu\* 1 \| noble (a-du-re, ʾaddūr) 1 ‖ \]•-su-du 1 \| issue (wa\*-si\*-te\*, wāṣīt) 1 ‖ \]• \[1\] \| chief (na\*-sa-i\*, naśīʾ-) 1 ‖ \]ru\*-ta\* 1 \| Šu-Dusad (su-du-sa-ta\*, PN) 1 ‖ estates (du-na\*-na\*) 12 |
+| Notes | Knossos bar (HM 1297; CHIC 1996, 115). Faces a–d, each broken at the left, keep eight entries of 1; face e, the intact end, has du-na\*-na\* 12, a total if each face has lost one more entry. CHIC prints 009 on c and 092 on d in italics, as doubtful; without 009, na\*-sa is the stem of the Myrtos–Pyrgos seal impression. |
 
 ## Lexicon entries attested
 
 | Word | Sequence | Tier | Meaning |
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/A_DU_RE\|A-DU-RE]] | `042-056-031` | Tier 2 (CANDIDATE) | noble, great (an official title or estate) |
-| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA_NA\|DU-NA\*-NA\*]] | `056-070-070` | Tier 1 (SPECULATIVE) | vats (plural of du-na\*, with the bar's count of 12) |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/DU_NA_NA\|DU-NA\*-NA\*]] | `056-070-070` | Tier 1 (SPECULATIVE) | estates (plural of du-na\*, with the bar's count of 12) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/NA_SA_I\|NA\*-SA-I\*]] | `070-019-009` | Tier 1 (SPECULATIVE) | chief, prince, with a final -i |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/SU_DU_SA_TA\|SU-DU-SA-TA\*]] | `034-056-019-049` | Tier 1 (SPECULATIVE) | Šu-Dusad, 'he of Dusadu' (personal name) |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/WA_SI_TE\|WA\*-SI\*-TE\*]] | `037-011-029` | Tier 1 (SPECULATIVE) | outgoing, issue |

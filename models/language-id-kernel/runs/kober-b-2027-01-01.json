@@ -1,0 +1,597 @@
+{
+  "manifest_sha256": {
+    "models/language-id-kernel/kaphtor_kernel.py": "fd5d62eef767e9dd30113045b603987d9e4e94e9e90cf0f47aed224268f25fd0",
+    "models/language-id-kernel/lid.py": "7b17e907e97b243bd10a68f80377d64e3a275f5656dff483215b0487d0e8ced0",
+    "models/language-id-kernel/kober_b.py": "967c76055c751c4b13543279d643b58345057a8052bcdb53bc6228214f3f4770",
+    "tools/views/counts.py": "c28a1f82a69b4cbd8e96e3e6153bb00e43afb9b6c112ac920296e7a8f681f396",
+    "models/language-id-kernel/liturgy_c.py": "0bac18fa51467b129a5e18c4018abae64f4176474f4486ba6c39fa2344307f5d",
+    "models/language-id-kernel/anchors_d.py": "b342e7eaf3da8f5a3239151750ea1b3d2001cdad10638878acec732dfd19073b",
+    "models/language-id-kernel/kernel-specs.md": "e87d91826e6c13fbb6af8bb5bb75bd7a49cca33c02df57e1a73596b4c9619525",
+    "models/language-id-kernel/preregistration-draft.md": "2d53dc84867467f8ab5324f6ba3c9aaf018cc73d86edca778a55872ba1c0de14",
+    "models/language-id-kernel/render/series.json": "29a1e67c543e7f6ba9c23268aa6f2d21ade7036f5bd316258852b6babbd8d331",
+    "models/language-id-kernel/render/series-a5-proposed.json": "ce2d18c429418887abc09deabb98124031e888e3d3caa9c82eab89785ed56ae3",
+    "models/language-id-kernel/render/signs-a5-proposed.json": "ce14a3848b547feebba6ac183b3d2dedce469da4fced650477f5cedb51bf4b87"
+  },
+  "linear_a_pool": {
+    "documents": 342,
+    "total_tokens": 8488,
+    "kept_tokens": 729,
+    "distinct_types": 505
+  },
+  "primary_channels": {
+    "A_word_shape": {
+      "bits": {
+        "semitic": 5.5376,
+        "anatolian": 6.6706,
+        "greek": 6.46,
+        "hurrian": 6.5667,
+        "hattic": 6.6504,
+        "latin": 6.4785
+      },
+      "winner": "semitic",
+      "margin": 0.9224,
+      "perm_mean": 0.7257,
+      "z_perm": 1.235,
+      "p_perm": 0.0995
+    },
+    "B_kober_trios": {
+      "bits": {
+        "semitic": 20.0633,
+        "anatolian": 22.5977,
+        "greek": 22.7561,
+        "hurrian": 22.7713,
+        "hattic": 23.6337,
+        "latin": 23.1384
+      },
+      "winner": "semitic",
+      "margin": 2.5344,
+      "perm_mean": 2.2212,
+      "z_perm": 0.707,
+      "p_perm": 0.26970486,
+      "method": "exact legal row permutations including identity on fixed pairs",
+      "groups": [
+        "DKMNPRST",
+        "JZ",
+        "QW"
+      ],
+      "ge": 43498,
+      "grids": 161280,
+      "sample": {
+        "types": 505,
+        "linked_types": 401,
+        "pairs": 599,
+        "max_degree": 12
+      },
+      "training": {
+        "hebrew/omission": {
+          "types": 2500,
+          "linked_types": 2421,
+          "pairs": 10189,
+          "max_degree": 12
+        },
+        "akkadian/omission": {
+          "types": 2500,
+          "linked_types": 2432,
+          "pairs": 11278,
+          "max_degree": 12
+        },
+        "arabic/omission": {
+          "types": 0,
+          "linked_types": 0,
+          "pairs": 0,
+          "max_degree": 0
+        },
+        "aramaic/omission": {
+          "types": 919,
+          "linked_types": 844,
+          "pairs": 2483,
+          "max_degree": 12
+        },
+        "syriac/omission": {
+          "types": 0,
+          "linked_types": 0,
+          "pairs": 0,
+          "max_degree": 0
+        },
+        "geez/omission": {
+          "types": 0,
+          "linked_types": 0,
+          "pairs": 0,
+          "max_degree": 0
+        },
+        "ugaritic/omission": {
+          "types": 271,
+          "linked_types": 221,
+          "pairs": 327,
+          "max_degree": 10
+        },
+        "hebrew/plene": {
+          "types": 2500,
+          "linked_types": 2405,
+          "pairs": 10660,
+          "max_degree": 12
+        },
+        "akkadian/plene": {
+          "types": 2500,
+          "linked_types": 2444,
+          "pairs": 11911,
+          "max_degree": 12
+        },
+        "arabic/plene": {
+          "types": 0,
+          "linked_types": 0,
+          "pairs": 0,
+          "max_degree": 0
+        },
+        "aramaic/plene": {
+          "types": 1008,
+          "linked_types": 938,
+          "pairs": 3247,
+          "max_degree": 12
+        },
+        "syriac/plene": {
+          "types": 0,
+          "linked_types": 0,
+          "pairs": 0,
+          "max_degree": 0
+        },
+        "geez/plene": {
+          "types": 0,
+          "linked_types": 0,
+          "pairs": 0,
+          "max_degree": 0
+        },
+        "ugaritic/plene": {
+          "types": 281,
+          "linked_types": 229,
+          "pairs": 392,
+          "max_degree": 12
+        },
+        "hittite/omission": {
+          "types": 2500,
+          "linked_types": 2377,
+          "pairs": 11420,
+          "max_degree": 12
+        },
+        "luwian/omission": {
+          "types": 261,
+          "linked_types": 216,
+          "pairs": 640,
+          "max_degree": 12
+        },
+        "hittite/plene": {
+          "types": 2500,
+          "linked_types": 2296,
+          "pairs": 10302,
+          "max_degree": 12
+        },
+        "luwian/plene": {
+          "types": 275,
+          "linked_types": 232,
+          "pairs": 644,
+          "max_degree": 12
+        },
+        "diodorus/lb": {
+          "types": 2500,
+          "linked_types": 2304,
+          "pairs": 9564,
+          "max_degree": 12
+        },
+        "hurrian/omission": {
+          "types": 2500,
+          "linked_types": 2441,
+          "pairs": 11524,
+          "max_degree": 12
+        },
+        "urartian/omission": {
+          "types": 0,
+          "linked_types": 0,
+          "pairs": 0,
+          "max_degree": 0
+        },
+        "hurrian/plene": {
+          "types": 2500,
+          "linked_types": 2393,
+          "pairs": 11218,
+          "max_degree": 12
+        },
+        "urartian/plene": {
+          "types": 0,
+          "linked_types": 0,
+          "pairs": 0,
+          "max_degree": 0
+        },
+        "hattic/omission": {
+          "types": 810,
+          "linked_types": 729,
+          "pairs": 2586,
+          "max_degree": 12
+        },
+        "hattic/plene": {
+          "types": 871,
+          "linked_types": 771,
+          "pairs": 2754,
+          "max_degree": 12
+        },
+        "latin/omission": {
+          "types": 2500,
+          "linked_types": 2091,
+          "pairs": 7497,
+          "max_degree": 12
+        },
+        "latin/plene": {
+          "types": 2500,
+          "linked_types": 1312,
+          "pairs": 2558,
+          "max_degree": 12
+        }
+      },
+      "pairs_per_draw": 2500,
+      "draws": 5,
+      "linear_b_dev": {
+        "types": 956,
+        "linked_types": 842,
+        "pairs": 2116,
+        "max_degree": 12,
+        "bits": {
+          "semitic": 28.5396,
+          "anatolian": 35.3316,
+          "greek": 26.7392,
+          "hurrian": 35.4106,
+          "hattic": 36.3935,
+          "latin": 28.6992
+        },
+        "winner": "greek"
+      }
+    },
+    "D_anchors": {
+      "winner": "semitic",
+      "n_perm": 10000,
+      "seed": 20261122,
+      "beta": 6.0,
+      "languages": {
+        "semitic": {
+          "ll": -58.3656,
+          "perm_mean": -77.377,
+          "perm_sd": 2.5477,
+          "z_perm": 7.462,
+          "p_perm": 0.0001,
+          "details": [
+            {
+              "concept": "TOTAL",
+              "best_match": "kullu",
+              "best_dist": 0.175,
+              "ll": -5.603
+            },
+            {
+              "concept": "DEFICIT",
+              "best_match": "kilu",
+              "best_dist": 0.175,
+              "ll": -5.576
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "aganu",
+              "best_dist": 0.0,
+              "ll": -8.955
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "suppu",
+              "best_dist": 0.0,
+              "ll": -5.101
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "karpatu",
+              "best_dist": 0.617,
+              "ll": -12.399
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "kadu",
+              "best_dist": 0.175,
+              "ll": -5.9
+            },
+            {
+              "concept": "GRAIN",
+              "best_match": "kunišu",
+              "best_dist": 0.0,
+              "ll": -8.813
+            },
+            {
+              "concept": "GRAIN",
+              "best_match": "barru",
+              "best_dist": 0.175,
+              "ll": -6.018
+            }
+          ]
+        },
+        "greek": {
+          "ll": -74.9492,
+          "perm_mean": -78.6884,
+          "perm_sd": 1.5877,
+          "z_perm": 2.355,
+          "p_perm": 0.0158,
+          "details": [
+            {
+              "concept": "TOTAL",
+              "best_match": "holos",
+              "best_dist": 0.5,
+              "ll": -7.921
+            },
+            {
+              "concept": "DEFICIT",
+              "best_match": "ophelos",
+              "best_dist": 0.583,
+              "ll": -8.172
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "kados",
+              "best_dist": 0.583,
+              "ll": -12.219
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "depas",
+              "best_dist": 0.675,
+              "ll": -8.479
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "phiale",
+              "best_dist": 0.683,
+              "ll": -12.252
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "kados",
+              "best_dist": 0.175,
+              "ll": -6.627
+            },
+            {
+              "concept": "GRAIN",
+              "best_match": "karpos",
+              "best_dist": 0.613,
+              "ll": -12.051
+            },
+            {
+              "concept": "GRAIN",
+              "best_match": "puros",
+              "best_dist": 0.35,
+              "ll": -7.228
+            }
+          ]
+        },
+        "anatolian": {
+          "ll": -74.3109,
+          "perm_mean": -77.6534,
+          "perm_sd": 1.4228,
+          "z_perm": 2.349,
+          "p_perm": 0.0184,
+          "details": [
+            {
+              "concept": "TOTAL",
+              "best_match": "humant",
+              "best_dist": 0.838,
+              "ll": -8.994
+            },
+            {
+              "concept": "DEFICIT",
+              "best_match": "karus",
+              "best_dist": 0.35,
+              "ll": -6.981
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.791
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "ishuzzi",
+              "best_dist": 0.583,
+              "ll": -7.827
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "palhi",
+              "best_dist": 0.583,
+              "ll": -12.245
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "aganni",
+              "best_dist": 0.533,
+              "ll": -7.921
+            },
+            {
+              "concept": "GRAIN",
+              "best_match": "kant",
+              "best_dist": 0.567,
+              "ll": -12.294
+            },
+            {
+              "concept": "GRAIN",
+              "best_match": "halki",
+              "best_dist": 0.65,
+              "ll": -8.259
+            }
+          ]
+        },
+        "hurrian": {
+          "ll": -70.7398,
+          "perm_mean": -77.6053,
+          "perm_sd": 1.8942,
+          "z_perm": 3.625,
+          "p_perm": 0.0013,
+          "details": [
+            {
+              "concept": "TOTAL",
+              "best_match": "heiarunna",
+              "best_dist": 0.59,
+              "ll": -8.268
+            },
+            {
+              "concept": "DEFICIT",
+              "best_match": "kiri",
+              "best_dist": 0.175,
+              "ll": -5.713
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "aganni",
+              "best_dist": 0.117,
+              "ll": -9.776
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "hupri",
+              "best_dist": 0.65,
+              "ll": -8.404
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "turi",
+              "best_dist": 0.7,
+              "ll": -12.634
+            },
+            {
+              "concept": "VESSEL_CUP",
+              "best_match": "kazi",
+              "best_dist": 0.425,
+              "ll": -7.069
+            },
+            {
+              "concept": "GRAIN",
+              "best_match": "hini",
+              "best_dist": 0.367,
+              "ll": -11.287
+            },
+            {
+              "concept": "GRAIN",
+              "best_match": "šari",
+              "best_dist": 0.6,
+              "ll": -7.589
+            }
+          ]
+        }
+      }
+    }
+  },
+  "supporting_channel": {
+    "C_liturgy_ioza2": {
+      "slice": "IO_ZA_2_7",
+      "n_types": 7,
+      "k_types_per_arm": 3000,
+      "perm_mode": "full12",
+      "n_perm": 1000,
+      "winner": "semitic",
+      "tot_bits": {
+        "semitic": -11.025,
+        "anatolian": -16.396,
+        "hurrian": -12.935,
+        "greek": -17.552
+      },
+      "sem_margin_bits": 1.91,
+      "z_sem_margin": -0.094,
+      "p_sem_tot": 0.73327,
+      "p_sem_margin": 0.51349,
+      "p_max_margin": 0.67832,
+      "l1wo_dropped_word": "JA-DI-KI-TU",
+      "l1wo_sem_margin_bits": -1.329,
+      "p_l1wo_margin": 0.72627,
+      "n_pos_words": 3,
+      "top_word_share": 0.839,
+      "words": [
+        {
+          "word": "A-TA-I-*301-WA-JA",
+          "scores": {
+            "semitic": -5.595,
+            "anatolian": -6.733,
+            "hurrian": -4.548,
+            "greek": -7.059
+          },
+          "winner": "hurrian",
+          "focal_margin": -1.046,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "JA-DI-KI-TU",
+          "scores": {
+            "semitic": 1.352,
+            "anatolian": -1.912,
+            "hurrian": -1.887,
+            "greek": -1.712
+          },
+          "winner": "semitic",
+          "focal_margin": 3.064,
+          "best_rival": "greek"
+        },
+        {
+          "word": "JA-SA-SA-RA-ME",
+          "scores": {
+            "semitic": -1.646,
+            "anatolian": -1.845,
+            "hurrian": -1.854,
+            "greek": -1.928
+          },
+          "winner": "semitic",
+          "focal_margin": 0.199,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "U-NA-KA-NA-SI",
+          "scores": {
+            "semitic": -1.692,
+            "anatolian": -0.943,
+            "hurrian": -1.66,
+            "greek": -1.868
+          },
+          "winner": "anatolian",
+          "focal_margin": -0.749,
+          "best_rival": "anatolian"
+        },
+        {
+          "word": "I-PI-NA-MA",
+          "scores": {
+            "semitic": -0.26,
+            "anatolian": -0.99,
+            "hurrian": 0.348,
+            "greek": -0.724
+          },
+          "winner": "hurrian",
+          "focal_margin": -0.608,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "SI-RU-TE",
+          "scores": {
+            "semitic": -0.64,
+            "anatolian": -1.572,
+            "hurrian": -1.032,
+            "greek": -1.859
+          },
+          "winner": "semitic",
+          "focal_margin": 0.391,
+          "best_rival": "hurrian"
+        },
+        {
+          "word": "TA-NA-RA-TE-U-TI-NU",
+          "scores": {
+            "semitic": -2.543,
+            "anatolian": -2.4,
+            "hurrian": -2.302,
+            "greek": -2.402
+          },
+          "winner": "hurrian",
+          "focal_margin": -0.241,
+          "best_rival": "hurrian"
+        }
+      ]
+    }
+  },
+  "joint_stouffer_z_semitic_ABD": 5.429
+}

@@ -8,7 +8,7 @@ form: "RU-MA-TA"
 reading: "rūmatā"
 attestations: ["HT29", "HT99b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # RU-MA-TA
@@ -48,7 +48,7 @@ A toponym, as in the lexicon. √r-w-m "to be high". Distributional proof: bare 
 |---|---|
 | Hebrew | rāmâ 'height, high place' (HALOT 1240), and the town hārāmâ, Judg 4:5 |
 | Ugaritic | rm 'high, lofty'; 'height' (DULAT 730) |
-| Amorite | RWM 'be high': rāmum, rāmatum (Gelb AS 21, 29–30); rival the Mari woman's name ru-ma-tum (FM VI 43 i 19′) |
+| Amorite | RWM 'be high': rāmum, rāmatum (Gelb AS 21, 29–30) |
 | Phoenician | rm 'high, lofty' (Krahmalkov 444) |
 
 ## Attestations

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/wi_pi_no_o
 title: "wi-pi-no-o"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Ἰφίνοος, νέομαι). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Wīphinohos, Ἰφίνοος. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "wi-pi-no-o"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # wi-pi-no-o
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἰφίνοος, νέομαι, νόστος) · `𐀹𐀠𐀜𐀃`.
+**Wīphinohos, Ἰφίνοος** · Man's name · `𐀹𐀠𐀜𐀃`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Ἰφίνοος, νέομαι, νόστος)
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἰφίνοος, νέομαι, νόστος |
 | Consonantal skeleton | `w-p-n` |
+| Root or stratum | Greek ἶφι 'with might' + νέομαι 'return' (\*nes-) |
+
+## Note
+
+A man at Knossos (KN Vs 958). Iphinoos is in Iliad 7.14. DMic has the reading as unanimous.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. wi-pi-no-o; p. 396; modification |
 | Killen 2024 | Glossary, p. 1051 |
 | Ventris & Chadwick 1956 | p. 427, Appendix II: Index of Personal Names |
+| Literature | DMic II 433; DMic Supl. 396; Killen 2024, 1051 |
 
 <!-- END kaphtor:record -->

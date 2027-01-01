@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "u"
 attestations: ["ARKH4b", "HT56a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:34Z
 ---
 
 # U
@@ -50,7 +50,8 @@ GORILA has U after a number on ARKH 4b (RE 10 U̥\[, .2; GORILA III 15) and HT 5
 | Ugaritic | w 'and, but, then' (DULAT 926) |
 | Hebrew | wə- (וְ) 'and'; û- (וּ) before b, m, p and shewa (Gesenius §104e) |
 | Akkadian | u 'and' (Gordon 1966 §163) |
-| Phoenician | w 'and' (Punic w-) |
+| Phoenician | w 'and' |
+| Punic | w- 'and' |
 
 ### Source
 

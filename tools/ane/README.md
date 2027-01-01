@@ -13,6 +13,7 @@ The remote clients fetch one bounded page per call, cache it, and send a project
 | `anatolian_typology_control.py` | T3-isolated comparative typological & acrophony control computing 3-vowel (`/a, i, u/`) inventory, CV homophony, dual-role (`logogram + phonetic`) baseline, glyptic title density, and HMSI monument chronology from the open Anatolian datasets | local |
 | `aneq.py` | DuckDB queries over the local corpora: Egyptian documents, the Akkadian glossary, the ORACC editions of Ugarit and Amarna (`cuneiform`, by find number, with `--translation` and `--text`), Al-Jallad's DIANA, Safaitic and Taymanitic (`diana`, `--volume 2`) and the other views as their data is added; `stats` lists what is present | local |
 | `etymon.py` | A root dossier: the root's reconstruction, Linear A words and names, and its reflexes in each local corpus; `--out DIR` or `--stdout` | local |
+| `find_numbers.py` | Turns a typed find number into a search pattern in which zero padding and spacing do not matter (`RS 16.156` = `RS 16.0156`); used by `aneq.py` | — |
 | `name_elements.py` | Splits a name into the elements of a name-element table given with `--table` | local |
 | `query_deaps.py` | One DEAPS search page or textual-object record | remote |
 | `query_diconab.py` | One public DiCoNab query page or inscription record | remote |

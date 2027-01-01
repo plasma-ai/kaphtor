@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ra_pa_sa_ko
 title: "ra-pa-sa-ko"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Λάμψακος, Λάμφα). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Lampsakos, cf. Λάμψακος. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ra-pa-sa-ko"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ra-pa-sa-ko
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Λάμψακος, Λάμφα, χος) · `𐀨𐀞𐀭𐀒`.
+**Lampsakos, cf. Λάμψακος** · Man's name · `𐀨𐀞𐀭𐀒`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Λάμψακος, Λάμφα, χος) · `�
 | Gender | Male |
 | Linear B script | `𐀨𐀞𐀭𐀒` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Λάμψακος, Λάμφα, χος |
 | Consonantal skeleton | `r-p-s-k` |
+| Root or stratum | The place name Λάμψακος as a man's name |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+A herder at Pylos, in the dative (PY Cn 131). Lampsakos is a town on the Hellespont. Ventris and Chadwick query the reading.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #719, p. 362, certain |
 | Ventris & Chadwick 1956 | p. 424, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 220; Killen 2024, 1023; Nakassis 2013, 362 |
 
 <!-- END kaphtor:record -->

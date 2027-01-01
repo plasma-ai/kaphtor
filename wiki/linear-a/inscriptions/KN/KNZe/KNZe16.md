@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/KN/KNZe/KNZe16
 title: "KNZe16"
-desc: "Architecture, Knossos. Translation: complete (SPECULATIVE)."
+desc: "Architecture, Knossos, LMII. Translation: complete (SPECULATIVE)."
 tags: ["linear-a", "inscription", "translation-complete", "architecture"]
 kind: "inscription"
 id: "KNZe16"
 site: "Knossos"
 support: "Architecture"
-period: ""
+period: "LMII"
 translation: "complete"
 words: ["A-PI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # KNZe16
@@ -29,7 +29,7 @@ updated: 2026-10-24T16:17:50Z
 | Site | Knossos |
 | Findspot |  |
 | Support | Architecture |
-| Period |  |
+| Period | LMII |
 | Scribe |  |
 | Edition | GORILA 4 |
 | Series | KNZe |

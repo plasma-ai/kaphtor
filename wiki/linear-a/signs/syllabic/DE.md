@@ -10,7 +10,7 @@ sign_number: "AB45"
 status: "conventional"
 value: "de"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:11:11Z
 ---
 
 # DE
@@ -48,9 +48,9 @@ updated: 2026-10-24T16:17:50Z
 | [[wiki/linear-a/words/D/DE_DI\|DE-DI]] | Dedī | SPECULATIVE |
 | [[wiki/linear-a/words/D/DE_JU_KU\|DE-JU-KU]] | Dalqu | SPECULATIVE |
 | [[wiki/linear-a/words/D/DI_DE_RU\|DI-DE-RU]] | ʾaddīru | PROBABLE |
-| [[wiki/linear-a/words/K/KA_U_DE_TA\|KA-U-DE-TA]] | Kaw-tatta | SPECULATIVE |
+| [[wiki/linear-a/words/K/KA_U_DE_TA\|KA-U-DE-TA]] | Kawdīt | SPECULATIVE |
 | [[wiki/linear-a/words/M/MA_KI_DE_TE\|MA-KI-DE-TE]] | Majdat | SPECULATIVE |
-| [[wiki/linear-a/words/P/PA_DE\|PA-DE]] | Padī | SPECULATIVE |
+| [[wiki/linear-a/words/P/PA_DE\|PA-DE]] | Padī | CANDIDATE |
 | [[wiki/linear-a/words/P/PU_DE\|PU-DE]] | buddē | CANDIDATE |
 | [[wiki/linear-a/words/Q/QE_DE_MI_NU\|QE-DE-MI-NU]] | Qēdmīnu | SPECULATIVE |
 | [[wiki/linear-a/words/S/SE_DE\|SE-DE]] | ṣēd | SPECULATIVE |

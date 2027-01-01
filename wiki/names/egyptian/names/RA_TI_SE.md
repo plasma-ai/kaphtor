@@ -8,7 +8,7 @@ form: "RA-TI-SE"
 reading: "Ratis"
 attestations: ["HT6b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:37:26Z
 ---
 
 # RA-TI-SE
@@ -27,7 +27,7 @@ updated: 2026-11-11T23:39:03Z
 | Reading | Ratis |
 | Meaning | Ratis (Egyptian personal name rdj⸗s, the name RE-DI-SE), 'the one she has given' |
 | Language layer | [[wiki/names/egyptian/_index\|Egyptian]] |
-| Root | [[wiki/names/egyptian/roots/rdj\|rdj]] |
+| Root | [[wiki/names/egyptian/roots/rdj-to-give\|rdj 'to give']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
@@ -46,7 +46,6 @@ Egyptian rdj⸗s 'the one she has given' (PNM), the name RE-DI-SE, both beside W
 | Language | Comparison |
 |---|---|
 | Egyptian | rdj⸗s, r:D37-s, r:di s, m. and f., 11th Dyn. to SIP (PNM: Cairo CG 23045, Louvre C 31, Berlin ÄM 1190, RILN 10) |
-| Safaitic | rds PN, Ar. radasa 'to stone, break' (Harding 1971, 275) |
 
 ## Attestations
 

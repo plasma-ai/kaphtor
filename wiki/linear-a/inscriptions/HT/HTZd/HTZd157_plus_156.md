@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*319", "MA-TI-TI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T03:29:17Z
 ---
 
 # HTZd157+156
@@ -30,7 +30,8 @@ updated: 2026-12-13T14:34:21Z
 | Findspot |  |
 | Support | Graffito |
 | Period | LMIB |
-| Scribe | [[wiki/linear-a/by_scribe\|HT Zd Scribe 112]] |
+| Scribe | [[wiki/linear-a/by_scribe\|HT Zd Scribe 112]] (?) |
+| Scribe source | GORILA V, 87 |
 | Edition | unattributed |
 | Series | HTZd |
 | Images |  |

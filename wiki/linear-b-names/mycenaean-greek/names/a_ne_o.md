@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_ne_o
 title: "a-ne-o"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ανέιδων, Ανέιος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Anehōn. Mycenaean Greek, Speculative."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-ne-o"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "SPECULATIVE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ne-o
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ανέιδων, Ανέιος, Ανιος, Κεφαλών) · `𐀀𐀚𐀃`.
+**Anehōn (\*Ἀνέhων)** · Man's name · `𐀀𐀚𐀃`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,19 @@ Male personal name (Unhedged Greek: Ανέιδων, Ανέιος, Ανιος, Κ
 | Gender | Male |
 | Linear B script | `𐀀𐀚𐀃` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Speculative |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ανέιδων, Ανέιος, Ανιος, Κεφαλών, ἄνος, Ἀνέιος, Ἀνής, Ἀνεῖος |
 | Consonantal skeleton | `n` |
+| Root or stratum | Greek \*ἄνος 'face' (Ruijgh) |
+
+## Note
+
+A landholder at Pylos (PY Es 644, 648, 650). DMic prefers Anehōn and finds no proposal fully satisfactory. Nakassis has it with 'perhaps'.
+
+## Rival readings
+
+- Rival: Greek \*Aneios, \*Aineos or \*Ainēs
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +76,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 928 |
 | Nakassis 2013 | #56, p. 203, certain |
 | Ventris & Chadwick 1956 | p. 415, Appendix II: Index of Personal Names |
+| Literature | DMic I 65; Killen 2024, 928; Nakassis 2013, 203 |
 
 <!-- END kaphtor:record -->

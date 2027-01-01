@@ -8,7 +8,7 @@ form: "TA₂-TI-TE"
 reading: "Tati-te"
 attestations: ["PK1"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # TA₂-TI-TE
@@ -27,6 +27,7 @@ updated: 2026-12-13T14:34:21Z
 | Reading | Tati-te |
 | Meaning | Tati-te, '(Teššup) loved' (Hurrian personal name, hypocoristic) |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/tad-to-love\|tad- 'to love']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

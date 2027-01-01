@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_ko_to_ri_jo
 title: "e-ko-to-ri-jo"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Εκτόριος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Hektoriōi, dative of Hektorios, from Hektōr. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-ko-to-ri-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-ko-to-ri-jo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Εκτόριος) · `𐀁𐀒𐀵𐀪𐀍`.
+**Hektoriōi, dative of Hektorios, from Hektōr** · Man's name · `𐀁𐀒𐀵𐀪𐀍`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Εκτόριος) · `𐀁𐀒𐀵𐀪𐀍`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Εκτόριος |
 | Consonantal skeleton | `k-t-r-y` |
+| Root or stratum | Greek ἔχω 'hold' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+A herder at Pylos (PY Cn 45). Homer has Ἑκτόρεος (Iliad 2.416), and the base is e-ko-to.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -70,5 +75,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #209, p. 246, certain |
 | Ventris & Chadwick 1956 | p. 417, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I 215; Killen 2024, 952; Nakassis 2013, 246; Ventris and Chadwick 1956, 417 |
 
 <!-- END kaphtor:record -->

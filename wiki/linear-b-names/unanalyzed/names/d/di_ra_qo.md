@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # di-ra-qo
@@ -40,7 +40,6 @@ Male personal name (No Greek etymology) · `𐀇𐀨𐀦`.
 |---|---|---|---|---|---|
 | Linear B, obsolete reading | di-ra-ro | control | KN Dk(2) 1075.2 (Hand 119). Landau 1958, 43; Palmer Interpr. 413; revised in DMic I 177, Docs.² 540, Killen 2024, 946 | Aura Jorro (DMic I 177 n. 1) | Landau (1958, 43) and Palmer (Interpr. 413) read di-ra-ro on KN Dk(2) 1075.2 (di-ra-qo / ku-ta-to o LANA 12\[) before epigraphic revision confirmed final labiovelar -qo. Any proposal assuming a final liquid -ro is excluded. |
 | Linear B, Knossos and Pylos | di-ra / di-qo | control | KN Uf 432.4 (di-ra); PY An 724.10 (di-qo). DMic I 177. Killen 2024, 946 | di Mino | Internal Linear B comparanda for the opening di-ra- sequence and final labiovelar -qo (/kʷo/, /gʷo/, or /kʷʰo/). Neither di-ra-qo nor di-qo has an established Greek compound interpretation. |
-| Ugaritic | ḏrq | rejected | DULAT 289 (ḏrq 'fragment, lump (?)') | di Mino | Semantically unsuited to an anthroponym and mismatches Semitic interdental ḏ and uvular q against Mycenaean d- and labiovelar -qo. |
 
 ## Attestations (DAMOS)
 

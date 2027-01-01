@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ne_do_wo_te
 title: "ne-do-wo-te"
-desc: "Linear B place name at Pylos (Unhedged Greek: Νέδων). Mycenaean Greek."
+desc: "Linear B place name at Pylos: Nedwontei, 'at the Nedōn'. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "place-name"]
 kind: "lb_name"
 form: "ne-do-wo-te"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ne-do-wo-te
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Unhedged Greek: Νέδων).
+**Nedwontei, 'at the Nedōn'** · Place, on the river Nedon of eastern Messenia
 
 | Field | Value |
 |---|---|
@@ -32,7 +32,12 @@ Place name (Unhedged Greek: Νέδων).
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Νέδων |
 | Consonantal skeleton | `n-d-w-t` |
+| Root or stratum | River name Νέδων, dative-locative |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+A place with sheep at Pylos (PY Cn 4). ne-do-wo-ta-de is the same name with -de 'to'.
 
 ## Attestations (DAMOS)
 
@@ -53,5 +58,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | Killen 2024 | Glossary, p. 992 |
 | linearb.xyz | (ne-do-(wo)-te), Chadwick & Ventris 1973 |
+| Literature | DMic I 468; Killen 2024, 992 |
 
 <!-- END kaphtor:record -->

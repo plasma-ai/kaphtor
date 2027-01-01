@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "raqḥ"
 attestations: ["CRZg3", "KEZb5", "ZA15b", "ZA6b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # VIN+RA
@@ -68,7 +68,7 @@ di Mino
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/CR/CRZg/CRZg3\|CRZg3]] | — | RA-qualified wine; exact variety unknown | CANDIDATE |
+| [[wiki/linear-a/inscriptions/CR/CRZg/CRZg3\|CRZg3]] | raqḥ | spiced wine (?) (Hebrew yayin hāreqaḥ) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA6b\|ZA6b]] | raqḥ | spiced wine, 40 | CANDIDATE |
 | [[wiki/linear-a/inscriptions/ZA/ZA/ZA15b\|ZA15b]] | raqḥ | spiced wine (Hebrew yayin hāreqaḥ) | CANDIDATE |
 

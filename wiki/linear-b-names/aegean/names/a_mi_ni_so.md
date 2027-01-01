@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/aegean/names/a_mi_ni_so
 title: "a-mi-ni-so"
-desc: "Linear B place name at Knossos, Pylos: Major Cretan Pre-Greek -σσος port and sanctuary toponym Ἀμνισός. Aegean, Confirmed."
+desc: "Linear B place name at Knossos, Pylos: Amnisos. Aegean, Confirmed."
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "a-mi-ni-so"
@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # a-mi-ni-so
@@ -22,7 +22,7 @@ updated: 2026-12-17T21:48:24Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Major Cretan Pre-Greek -σσος port and sanctuary toponym Ἀμνισός (base of allative a-mi-ni-so-de; Egyptian ʾa-m(a,i)-ni-š(a,u))** · Port and Eileithyia sanctuary of Knossos, Amnisos · `𐀀𐀖𐀛𐀰`
+**Amnisos (Ἀμνισός), Cretan place name in -so (allative a-mi-ni-so-de; Egyptian ʾa-m(a,i)-ni-š(a,u))** · Port and Eileithyia sanctuary of Knossos, Amnisos · `𐀀𐀖𐀛𐀰`
 
 | Field | Value |
 |---|---|
@@ -33,12 +33,12 @@ updated: 2026-12-17T21:48:24Z
 | Greek certainty | Hedged Greek |
 | Greek candidates | Ἀμνισός, Αμν, Εἰλεί, θοισ, θός |
 | Consonantal skeleton | `m-n-s` |
-| Root or stratum | Pre-Greek / Minoan -σσος toponym \*Amnisos |
+| Root or stratum | Amnisos, unexplained |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]], [[wiki/linear-b-names/guide/strata/kn_ak\|Knossos Ak textile workshops]], [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
 
 ## Note
 
-Landmark Cretan Pre-Greek -ssos toponym matched in Amenhotep III's Kom el-Hetan Aegean List and paired with allative a-mi-ni-so-de (DMic I:56–57; Beekes 2014).
+Cretan place name matched in Amenhotep III's Kom el-Hetan Aegean List and paired with allative a-mi-ni-so-de (DMic I:56–57; Beekes 2014).
 
 ## Attestations (DAMOS)
 

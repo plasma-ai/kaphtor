@@ -12,7 +12,7 @@ reading: "Dumāta"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # DU-MU*-TA* (056-044-060)
@@ -51,6 +51,6 @@ updated: 2026-12-23T04:19:26Z
 
 ## Notes
 
-Face γ of the three-sided steatite prism CHIC_271 from Malia, 060-044-056 &gt;&lt;, read leftward from 056 (HM 97, MM II; CHIC 1996, 263).  Dumātu, with mu where the cuneiform spellings have ma. The Mari letters of the 18th century BC have a land Māt Dumātim in Upper Mesopotamia, near the seal in date (ARM 1 23, 1 42, 4 29, 5 67). The town Dumātu in the kingdom of Ugarit is known only from the Ugarit archive, 14th to 12th centuries BC. One witness.
+Face γ of the three-sided steatite prism CHIC_271 from Malia, 060-044-056 &gt;&lt;, read leftward from 056 (HM 97; CHIC 1996, 263).  Dumātu, with mu where the cuneiform spellings have ma. The Mari letters of the 18th century BC have a land Māt Dumātim in Upper Mesopotamia, near the seal in date (ARM 1 23, 1 42, 4 29, 5 67). The town Dumātu in the kingdom of Ugarit is known only from the Ugarit archive, 14th to 12th centuries BC. One witness.
 
 <!-- END kaphtor:record -->

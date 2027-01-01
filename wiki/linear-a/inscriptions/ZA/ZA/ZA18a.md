@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["GRA+PA", "OLE", "OLE+KI", "OLIV"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2027-01-01T00:14:59Z
 ---
 
 # ZA18a
@@ -31,6 +31,7 @@ updated: 2026-12-07T02:51:06Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|ZA Scribe 1]] |
+| Scribe source | GORILA V, 113 |
 | Edition | GORILA 3 |
 | Series | ZA |
 | SigLA | [ZA 18a](https://sigla.phis.me/document/ZA%2018a/) |

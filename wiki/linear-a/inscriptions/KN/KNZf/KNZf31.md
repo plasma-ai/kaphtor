@@ -11,7 +11,7 @@ period: ""
 translation: "incomplete"
 words: ["A-DA-RA", "A-WA-PI", "DA-DU-MI-NE", "QA-MI-*47-NA-RA", "TA-SA-ZA", "TA-TE-I-KE-ZA-RE", "TE-SU-DE-SE-KE-I", "TI-DI-TE-QA-TI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T00:14:59Z
 ---
 
 # KNZf31
@@ -30,7 +30,8 @@ updated: 2026-12-13T14:34:21Z
 | Findspot |  |
 | Support | Metal object |
 | Period |  |
-| Scribe |  |
+| Scribe | [[wiki/linear-a/by_scribe\|KN Scribe A]] |
+| Scribe source | Godart and Sacconi 2025, 51 |
 | Edition | GORILA 4 |
 | Series | KNZf |
 | Images | © École Française d'Athènes |

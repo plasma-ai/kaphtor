@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # *47-ti-jo
@@ -22,7 +22,7 @@ updated: 2026-12-28T03:50:10Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Knossian personal name in -ti-jo formed on Cretan \*47- toponym stem with Linear A AB47 (KN K(1) 740.5, V(3) 503.2)** · Knossos personal name (KN K(1) 740.5, V(3) 503.2)
+**Knossian personal name in -ti-jo formed on Cretan \*47- toponym stem with Linear A AB47 (KN V(3) 503.2, K(2) 775.1)** · Knossos personal name (KN V(3) 503.2, K(2) 775.1)
 
 | Field | Value |
 |---|---|

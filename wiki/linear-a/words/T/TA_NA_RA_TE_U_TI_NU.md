@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "tan-raṣē-u-tī-n(u)"
 attestations: ["IOZa2"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:33Z
 ---
 
 # TA-NA-RA-TE-U-TI-NU
@@ -55,7 +55,8 @@ The root is the verb of acceptance at the altar: Hebrew wə-nirṣāh lô 'and i
 | Amorite | Ra-ṣa-ᵈDa-gan 'Dagan is pleased' (Huffmon 1965, 265); \|r-ṣ́-y\| 'to be content, satisfied' at Ebla and Mari (GlOS 2, 174) |
 | Samʾalian | yrqy 'to look favourably upon (a sacrifice)' (KAI 214:22; DNWSI 1083) |
 | Arabic | raḍiya (رضي) 'to be pleased, satisfied, accept' (Lane 1099); riḍā 'acceptance, divine pleasure' |
-| Epigraphic South Arabian | Hadramitic rḍwt ʿlh-n-s¹ 'She was pleased by him' (Raybūn-Kafas/Naʿmān 148); Sabaic rḍw 'goodwill, satisfaction, good pleasure' (Beeston 1982, 115) |
+| Hadramitic | rḍwt ʿlh-n-s¹ 'She was pleased by him' (Raybūn-Kafas/Naʿmān 148) |
+| Sabaic | rḍw 'goodwill, satisfaction, good pleasure' (Beeston 1982, 115) |
 
 ### Source
 

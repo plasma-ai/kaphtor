@@ -11,8 +11,8 @@
     "inputs": {
       "ch_inscriptions": {
         "path": "data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_inscriptions.json",
-        "bytes": 597242,
-        "sha256": "d13fdf09dda9c626839ce77a6075385a3ef90d0ff9fc5efd615d07c138664486"
+        "bytes": 610435,
+        "sha256": "17fb65c00d1ef7204e22f8032aa0f8b8ed30c0bc773242c7e5dfcc8712ff2a2f"
       },
       "ch_chic_italics": {
         "path": "data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_chic_italics.json",
@@ -21,13 +21,13 @@
       },
       "ch_sign_values": {
         "path": "data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_sign_values.json",
-        "bytes": 203110,
-        "sha256": "6b16d97516e5e0ce062644728f9ef9b8f5e627c01ac45a89f396e982abeb1408"
+        "bytes": 218792,
+        "sha256": "bf57b74511add7a71ccd9acd75fc4ba0cc9650c0eb1820e7851cf84219152c32"
       },
       "linear_a_corpus": {
         "path": "data/linear-a/corpus.json",
-        "bytes": 2320383,
-        "sha256": "4213f4e6de27d4844bdb3111adeeb2a0d3887cbfb271a8987cd7dc199424716c"
+        "bytes": 2367520,
+        "sha256": "d680fa34c543b0c9148a76f0db597af2973574702ffa9f18203a75f300f0dc75"
       },
       "linear_b_tokens": {
         "path": "data/share-alike/linear-b/linear_b_tokens.jsonl",
@@ -72,7 +72,7 @@
     },
     "optional_ane_inputs": {}
   },
-  "generated_at_utc": "2026-12-30T18:35:08Z",
+  "generated_at_utc": "2027-01-02T15:20:56Z",
   "seed": 20261203,
   "parameters": {
     "perms": 5000,
@@ -1848,5 +1848,5 @@
       }
     }
   },
-  "elapsed_seconds": 23.25
+  "elapsed_seconds": 23.72
 }

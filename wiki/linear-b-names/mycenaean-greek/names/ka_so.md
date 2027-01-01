@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ka_so
 title: "ka-so"
-desc: "Linear B male personal name at Knossos, Pylos (Unhedged Greek: Κάσος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos, Pylos: Kasos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ka-so"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ka-so
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Κάσος) · `𐀏𐀰`.
+**Kasos** · Man's name (PY Cn 599) · `𐀏𐀰`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Κάσος) · `𐀏𐀰`.
 | Gender | Male |
 | Linear B script | `𐀏𐀰` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Κάσος |
 | Consonantal skeleton | `k-s` |
+| Root or stratum | The island name Κάσος |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+DMic has \*Κάσος as probable, after the island of Iliad 2.676. On KN V 684 the word is obscure, and Killen asks whether it names a material.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 969 |
 | Nakassis 2013 | #354, p. 280, certain |
 | Ventris & Chadwick 1956 | p. 419, Appendix II: Index of Personal Names |
+| Literature | DMic I 329; Killen 2024, 969; Nakassis 2013, 280 |
 
 <!-- END kaphtor:record -->

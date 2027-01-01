@@ -5,7 +5,7 @@ desc: "The divine names, across every layer."
 tags: ["names", "kind"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-29T14:25:47Z
+updated: 2027-01-02T04:30:40Z
 ---
 
 # Gods
@@ -38,7 +38,7 @@ updated: 2026-12-29T14:25:47Z
 | [[wiki/names/semitic/names/JA_DI_KI_TU\|JA-DI-KI-TU]] | yā Diqqitu | O Diqqitu! (vocative invocation of the proposed goat-goddess Diqqitu) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/JA_I_NWA_RO\|JA-I-NWA-RO]] | yā ʾanwaru | O Radiant One (vocative + elative of √n-w-r 'light'), divine epithet | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/JA_JA\|JA-JA]] | ḥayyā | 'the Living One', title of the Goddess | [[wiki/names/semitic/_index\|Semitic]] | 2 |
-| [[wiki/names/semitic/names/JA_SU_MA_TU\|JA-SU-MA-TU]] | yā Šumāt | O Šumāt! (vocative yā + divine name, plural of \*šum- 'name') | [[wiki/names/semitic/_index\|Semitic]] | 1 |
+| [[wiki/names/semitic/names/JA_SU_MA_TU\|JA-SU-MA-TU]] | yā Šumātu | O Šumātu! (vocative yā + divine name, plural of \*šum- 'name') | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/hurrian/names/JA_TI_star321\|JA-TI-\*321]] | yā Tiṯub\[a\] | O Teššub! (vocative yā + the Hurrian storm god), restored JA-TI-ZU-\[PA\] | [[wiki/names/hurrian/_index\|Hurrian]] | 1 |
 | [[wiki/names/egyptian/names/JA_star21F\|JA-\*21F]] | Iaḥ | Iah, the Egyptian moon god, receiving goods beside Baʿal on HT28b | [[wiki/names/egyptian/_index\|Egyptian]] | 2 |
 | [[wiki/names/semitic/names/KA_NI_JA_MI\|KA-NI-JA-MI]] | qāniy-yammi | Creator of the Sea (El epithet) | [[wiki/names/semitic/_index\|Semitic]] | 1 |

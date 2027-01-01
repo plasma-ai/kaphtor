@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/wo_wo
 title: "wo-wo"
-desc: "Linear B male personal name at Pylos, Knossos (Unhedged Greek: ὅρος, οὖρος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos, Knossos: worwos 'boundary', ὅρος. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name", "place-name"]
 kind: "lb_name"
 form: "wo-wo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # wo-wo
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: ὅρος, οὖρος, ὄρρος, φόρος) · `𐀺𐀺`.
+**worwos 'boundary', ὅρος** · 'Boundary', in place names of Pylos · `𐀺𐀺`
 
 | Field | Value |
 |---|---|
@@ -30,12 +30,17 @@ Male personal name (Unhedged Greek: ὅρος, οὖρος, ὄρρος, φόρ�
 | Gender | Male |
 | Linear B script | `𐀺𐀺` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | ὅρος, οὖρος, ὄρρος, φόρος, εὐλέω, οὖρον, οὗλος, πλνυμι |
 | Consonantal skeleton | `w-w` |
+| Root or stratum | Greek ὅρος 'boundary', from \*worwos |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]], [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]], [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
 | Morphology | [[wiki/linear-b-names/guide/morphology/minoan_reduplicated_name\|Minoan reduplicated names]] |
+
+## Note
+
+After a man's name in the genitive at Pylos (PY Na 105, Cn 40, Cn 600). Killen has the reading as 'probable'. The shepherd wo-wo at Knossos (KN Dc 5228, Dk 1071) is another word, without a reading.
 
 ## Attestations (DAMOS)
 
@@ -57,5 +62,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. wo-wo; Vol. II, p. 450 |
 | Killen 2024 | Glossary, p. 1053 |
 | Ventris & Chadwick 1956 | p. 411, Appendix I |
+| Literature | DMic II 450; Killen 2024, 1053 |
 
 <!-- END kaphtor:record -->

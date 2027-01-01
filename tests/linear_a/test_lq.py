@@ -127,6 +127,18 @@ def test_scribe_with_a_label_shows_the_records_their_parts_and_shared_words(data
     assert "KU-RO" in done.stdout.split("Words on two or more of these records:")[1]
 
 
+def test_scribe_with_a_label_gives_each_source_and_who_agrees_or_disputes_with_their_records(data):
+    path = data / "linear-a" / "corpus.json"
+    corpus = json.loads(path.read_text(encoding="utf-8"))
+    corpus["HT6b"] |= {"scribe_source": "GORILA V, 83", "scribe_agrees": ["Montecchi 2019, 68"]}
+    corpus["HT17"] |= {"scribe_source": "Younger 2023", "scribe_disputes": ["Schoep 2002, 169"]}
+    path.write_text(json.dumps(corpus, ensure_ascii=False), encoding="utf-8")
+    second = run("scribe", "ht 18", data=data).stdout
+    assert "\nSource: GORILA V, 83 (HT6b)\n" in second and "\nSource: Younger 2023 (HT17)\n" in second
+    assert "\nDisputes: Schoep 2002, 169 (HT17)\n" in second and "Agrees:" not in second
+    assert "\nAgrees: Montecchi 2019, 68 (HT6b)\n" in run("scribe", "ht 17", data=data).stdout
+
+
 def test_scribe_with_no_match_says_so(data):
     done = run("scribe", "KH 54", data=data)
     assert done.returncode == 1 and "No scribe matching 'KH 54'" in done.stderr

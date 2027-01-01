@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "Yašʿaya"
 attestations: ["KNZg55"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-31T04:02:06Z
 ---
 
 # JA-SA-JA
@@ -41,7 +41,7 @@ updated: 2026-10-24T16:17:50Z
 
 ### Note
 
-KN Zg 55, a steatite disk seal (CMS II 2, no. 213): face a a boar's head and knife, face b JA-SA-JA, the whole text, SA underlined in Younger's text (Younger, Linear A Texts, Other Texts: Knossos). Amorite JŠʿ 'to help', jišʿum 'help', and the hypocoristic name Jišʿ-ija (Gelb 1980, 22; no. 3768): ʿ unwritten, -JA the hypocoristic ending. Rival: an abbreviation of JA-SA-SA-RA (Younger). One attestation. See JA-SI and JA-SI-E.
+KN Zg 55, a chlorite disk seal (CMS II 2, no. 213): face a a boar's head and knife, face b JA-SA-JA, the whole text, SA underlined in Younger's text (Younger, Linear A Texts, Other Texts: Knossos). Amorite JŠʿ 'to help', jišʿum 'help', and the hypocoristic name Jišʿ-ija (Gelb 1980, 22; no. 3768): ʿ unwritten, -JA the hypocoristic ending. The Ebla names have the verb with the same SA and no ʿ, a-sa-i₃ yāšaʿ-ʾil 'ʾIl helped', and also alone, i-ša 'he helped' (Pagan 1998, rows 796, 2614). Rival: an abbreviation of JA-SA-SA-RA (Younger). One attestation. See JA-SI and JA-SI-E.
 
 ### Cognates
 
@@ -53,7 +53,7 @@ KN Zg 55, a steatite disk seal (CMS II 2, no. 213): face a a boar's head and kni
 
 ### Source
 
-di Mino; Gelb 1980; GlOS 2; Younger, Linear A Texts
+di Mino; Gelb 1980; GlOS 2; Younger, Linear A Texts; Pagan 1998
 
 ## Attestations
 
@@ -82,6 +82,6 @@ di Mino; Gelb 1980; GlOS 2; Younger, Linear A Texts
 
 ### Note
 
-KN Zg 55, a steatite disk seal: face b JA-SA-JA, the whole text, in the owner's slot. Yašʿaya '(DN) has helped', hypocoristic, as Amorite Jišʿ-ija (Gelb 1980, no. 3768), ʿayin unwritten. Weak point: the root's interdental would be written in the T series, so the spelling needs a donor form after \*ṯ &gt; š. Rival: an abbreviation of JA-SA-SA-RA (Younger). One attestation.
+KN Zg 55, a chlorite disk seal: face b JA-SA-JA, the whole text, in the owner's slot. Yašʿaya '(DN) has helped', hypocoristic, as Amorite Jišʿ-ija (Gelb 1980, no. 3768) and Ebla a-sa-i₃ 'ʾIl helped' (Pagan 1998, row 796), ʿayin unwritten. The root's interdental would be written in the T series, so the spelling needs a donor form after \*ṯ &gt; š. Rival: an abbreviation of JA-SA-SA-RA (Younger). One attestation.
 
 <!-- END kaphtor:record -->

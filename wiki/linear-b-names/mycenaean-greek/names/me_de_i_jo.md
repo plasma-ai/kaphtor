@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/me_de_i_jo
 title: "me-de-i-jo"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Μήδειος, Μήδελα). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Mēdeios. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "me-de-i-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # me-de-i-jo
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Μήδειος, Μήδελα, Μηδέλιος, Μηδέλος) · `𐀕𐀆𐀂𐀍`.
+**Mēdeios (Μήδειος)** · Man's name · `𐀕𐀆𐀂𐀍`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Μήδειος, Μήδελα, Μηδέλιο
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Μήδειος, Μήδελα, Μηδέλιος, Μηδέλος, ιων, μήδο, μήδος, μαι |
 | Consonantal skeleton | `m-d-y` |
+| Root or stratum | Greek μήδεα 'counsels' |
+
+## Note
+
+A man at Knossos (KN Bk 800).
 
 ## Attestations (DAMOS)
 
@@ -56,5 +61,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. me-de-i-jo; p. 212; modification |
 | Killen 2024 | Glossary, p. 987 |
 | Ventris & Chadwick 1956 | p. 421, Appendix II: Index of Personal Names |
+| Literature | DMic I 433; DMic Supl. 212; Killen 2024, 987 |
 
 <!-- END kaphtor:record -->

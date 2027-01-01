@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ra_ke_da_no
 title: "ra-ke-da-no"
-desc: "Linear B male personal name at Mycenae (Unhedged Greek: Λακεδαίμων, Λάκων). Mycenaean Greek."
+desc: "Linear B male personal name at Mycenae: Lakedānōr, cf. Λακεδαίμων. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ra-ke-da-no"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ra-ke-da-no
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Λακεδαίμων, Λάκων, άνω, λακ) · `𐀨𐀐𐀅𐀜`.
+**Lakedānōr, cf. Λακεδαίμων** · Man's name · `𐀨𐀐𐀅𐀜`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: Λακεδαίμων, Λάκων, άνω, λ
 | Gender | Male |
 | Linear B script | `𐀨𐀐𐀅𐀜` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Λακεδαίμων, Λάκων, άνω, λακ, λακεδάνω, λακενάνω, ρακεδάκων, ὄνδρ |
 | Consonantal skeleton | `r-k-d-n` |
+| Root or stratum | The first part of Λακεδαίμων + Greek ἀνήρ 'man' |
+
+## Note
+
+A man with spices at Mycenae (MY Ge 603). Killen queries the reading.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. ra-ke-da-no; Vol. II, p. 216 |
 | Killen 2024 | Glossary, p. 1022 |
 | Ventris & Chadwick 1956 | p. 424, Appendix II: Index of Personal Names |
+| Literature | DMic II 216; Killen 2024, 1022 |
 
 <!-- END kaphtor:record -->

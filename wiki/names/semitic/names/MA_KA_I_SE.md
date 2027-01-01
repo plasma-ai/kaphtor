@@ -8,7 +8,7 @@ form: "MA-KA-I-SE"
 reading: "Makī-se"
 attestations: ["ZA8"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # MA-KA-I-SE
@@ -47,7 +47,7 @@ ZA 8 MA-KA-I-SE 2, in a roster of names. Makī, the Amorite name me-ki-im maqīm
 | Language | Comparison |
 |---|---|
 | Amorite | me-ki-im maqīm 'Established', PN at Alalakh and Apišal (Buck 2019, 307; Gelb 1980 no. 4648 ME-QWIM, no. 4649 ME-KWIN) |
-| Egyptian | mkj, men, Middle Kingdom (Ranke I, 166.12–13), one a ruler 'aus ḳdm' in Sinuhe B 219, Mkj⟨m⟩ 'semit. Königstitel' of Qatna in TLA; rival |
+| Egyptian | mkj, men, Middle Kingdom (Ranke I, 166.12–13), one a ruler 'aus ḳdm' in Sinuhe B 219, Mkj⟨m⟩ 'semit. Königstitel' of Qatna in TLA |
 | Eblaite | /qām, qawm/ 'the standing one, protector': cf. names a-du-ga-mu, a-ḫu-kam₄, ga-ma-bí (GlOS 1, 361–362) |
 
 ## Attestations

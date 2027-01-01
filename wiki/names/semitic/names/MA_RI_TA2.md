@@ -8,7 +8,7 @@ form: "MA-RI-TA₂"
 reading: "marʾitā"
 attestations: ["HT90"]
 created: 2026-12-08T14:23:58Z
-updated: 2026-12-08T16:53:31Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # MA-RI-TA₂
@@ -51,7 +51,8 @@ HT 90, the second word of SI-RU-MA-RI-TA₂ šīru marʾitā 'singer of the Lady
 | Sabaic | mrʾt 'woman, girl; lady, divine or human' (Biella 1982, 283) |
 | Akkadian | mārtu (marʾatu, merʾatu) 'daughter, girl, woman' (CAD M/1 300) |
 | Amorite | MA-RA-TUM maʾratum, MA-RI-TUM maʾritum, names (Gelb 1980, nos. 4536, 4541) |
-| Aramaic | mrʾ f. 'lady, mistress'; Hatran mrtn 'our lady' (DNWSI 683–85) |
+| Aramaic | mrʾ f. 'lady, mistress' (DNWSI 683–85) |
+| Hatran | mrtn 'our lady' (DNWSI 683–85) |
 
 ## Attestations
 

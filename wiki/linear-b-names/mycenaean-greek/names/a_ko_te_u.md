@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_ko_te_u
 title: "a-ko-te-u"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ἀκοντεύς, ἀκοντίζω). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Akonteus. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-ko-te-u"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ko-te-u
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἀκοντεύς, ἀκοντίζω, ἄκων, Ἀκοντέος) · `𐀀𐀒𐀳𐀄`.
+**Akonteus** · Man's name · `𐀀𐀒𐀳𐀄`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Ἀκοντεύς, ἀκοντίζω, ἄκ�
 | Gender | Male |
 | Linear B script | `𐀀𐀒𐀳𐀄` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἀκοντεύς, ἀκοντίζω, ἄκων, Ἀκοντέος |
 | Consonantal skeleton | `k-t` |
+| Root or stratum | Greek ἄκων 'javelin' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+A herder at Pylos (PY Cn 643). Killen queries the reading, and Nakassis accepts it. The n is unwritten.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. a-ko-te-u; Vol. I, p. 51 |
 | Killen 2024 | Glossary, p. 926 |
 | Nakassis 2013 | #42, p. 200, certain |
+| Literature | DMic I 51; Killen 2024, 926; Nakassis 2013, 200 |
 
 <!-- END kaphtor:record -->

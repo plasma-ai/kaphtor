@@ -8,7 +8,7 @@ form: "PI-RU-E-JU"
 reading: "Pirʾu-ʾēlu"
 attestations: ["PH2"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # PI-RU-E-JU
@@ -32,22 +32,21 @@ updated: 2026-11-11T23:39:03Z
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; CAD P |
+| Source | di Mino; CAD P; Pagan 1998 |
 
 ## Note
 
-PH 2 .3 PI-RU-E-JU 60, between RA-O-DI-KI 60 and SE-SA-PA₃ 60, under the heading A-SE-TU-\*21F 1 (GORILA I 288–289). pirʾ(u) + ʾēlu: the ʾ of pirʾu goes unwritten, and E-JU writes ʾē-lu as in SA-RE-JU. The name type is Akkadian Pirḫi-ilišu 'Offspring-of-His-God', also written Pi-ir-i-ì-lí-šu (CAD P 418). Rival: pir- 'fruit', 'Fruit of El', a type with no attested name. One witness.
+PH 2 .3 PI-RU-E-JU 60, between RA-O-DI-KI 60 and SE-SA-PA₃ 60, under the heading A-SE-TU-\*21F 1 (GORILA I 288–289). pirʾ(u) + ʾēlu: the ʾ of pirʾu goes unwritten, and E-JU writes ʾē-lu as in SA-RE-JU. The name type is Akkadian Pirḫi-ilišu 'Offspring-of-His-God', also written Pi-ir-i-ì-lí-šu (CAD P 418). An Ebla name has it with ʾIl himself and another noun, en-bu il ʿinbu-ʾil 'offspring of ʾIl' (Pagan 1998, row 1771). Rival: pir- 'fruit', Hebrew pərî (semitic_roots no. 756), 'Fruit of El', a type with no attested name. One witness.
 
 ## As a name
 
-PH 2 .3, one of three entries of 60 under A-SE-TU-\*21F (GORILA I 288–289). Pirʾu-ʾēlu 'Offspring of El': Pir-ḫi-ì-lí-šu 'Offspring-of-His-God' (CAD P 418). Rival: pir- 'fruit'. One witness.
+PH 2 .3, one of three entries of 60 under A-SE-TU-\*21F (GORILA I 288–289). Pirʾu-ʾēlu 'Offspring of El': Pir-ḫi-ì-lí-šu 'Offspring-of-His-God' (CAD P 418); Ebla en-bu il 'offspring of ʾIl' (Pagan 1998, row 1771). Rival: pir- 'fruit'. One witness.
 
 ## Cognates
 
 | Language | Comparison |
 |---|---|
 | Akkadian | pirʾu, pirḫu '1. shoot, 2. offspring' (CAD P 416); Pir-ḫi-ì-lí-šu 'Offspring-of-His-God', wr. Pi-ir-i-ì-lí-šu (CAD P 418) |
-| Hebrew | pərî 'fruit' (semitic_roots no. 756), rival |
 
 ## Attestations
 

@@ -8,11 +8,11 @@ form: "U-RE-WI"
 datasets: ["lexicon", "onomasticon"]
 tier: 1
 confidence: "SPECULATIVE"
-confidence_score: 0.5
+confidence_score: 0.3
 reading: "u-lēwī"
 attestations: ["HT25a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:34Z
 ---
 
 # U-RE-WI
@@ -27,7 +27,7 @@ updated: 2026-10-24T16:17:50Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.50
+**SPECULATIVE**, tier 1 of 4, score 0.30
 
 | Field | Value |
 |---|---|
@@ -54,7 +54,7 @@ Also considered: ʾūr-lēwī 'light of the Levite', with r unwritten before l. 
 | Hebrew | lēwî 'Levi; Levite' (HALOT 523–524) |
 | Eblaite | the name la-wi 'one who encircles' (Pagan 1998, row 3460) |
 | Amorite | the name La-wi-AN (Huffmon 1965, 50, 225) |
-| Aramaic | Palmyrene lwy, a man's name (HALOT 523) |
+| Palmyrene | lwy, a man's name (HALOT 523) |
 | Ugaritic | w 'and' (DULAT 926) |
 
 ### Source

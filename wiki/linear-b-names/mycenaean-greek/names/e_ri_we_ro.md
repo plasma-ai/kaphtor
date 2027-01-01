@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_ri_we_ro
 title: "e-ri-we-ro"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: ἐρίπρος, Ερίπρος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Eriwērōi, dative of Eriwēros. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-ri-we-ro"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-ri-we-ro
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: ἐρίπρος, Ερίπρος, έρι, έριπρος) · `𐀁𐀪𐀸𐀫`.
+**Eriwērōi, dative of Eriwēros (\*Ἐρίϝηρος)** · Man's name · `𐀁𐀪𐀸𐀫`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: ἐρίπρος, Ερίπρος, έρι, έ�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | ἐρίπρος, Ερίπρος, έρι, έριπρος, ήρα |
 | Consonantal skeleton | `r-w-r` |
+| Root or stratum | Greek ἐρίηρος 'trusty' |
+
+## Note
+
+A man at Pylos (PY Vn 130, Un 1320).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 958 |
 | Nakassis 2013 | #237, p. 253, certain |
 | Ventris & Chadwick 1956 | p. 418, Appendix II: Index of Personal Names |
+| Literature | DMic I 248; Killen 2024, 958; Nakassis 2013, 253; Ventris and Chadwick 1956, 418 |
 
 <!-- END kaphtor:record -->

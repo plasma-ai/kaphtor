@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-31T17:46:14Z
 ---
 
 # di-ra
@@ -38,6 +38,7 @@ Male personal name (No Greek etymology) · `𐀇𐀨`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Amorite, Old Babylonian Kiš and Damrum | Dila | weak | de Boer 2014, 399 | di Mino | Both signs fit, with r for l. De Boer marks the name as linguistically uncertain. |
 | Linear B, Knossos and Pylos | di-ra-qo / di-ra-wo-no\[ | control | KN Uf 432.4 (di-ra DA 1 PA 2); KN Dk(2) 1075.2 (di-ra-qo); PY Jn 750.12 (di-ra-wo-no\[). DMic I 177–178. DMic Supl. 2020, 84. Killen 2024, 946 | Aura Jorro (DMic I 177); Killen 2024, 946 | Intact Knossian landholder name (distinct from the suppressed fragment \]di-ra, → \]di-\*18 in DMic Supl. 2020, 84). Shares its di-ra- opening with Knossian di-ra-qo and Pylian di-ra-wo-no\[, none of which carries an accepted etymology. |
 | Greek phonological control | /Dīrās/ / /Deirās/ / /Dilās/ | control | KN Uf 432.4. Landau 1958, 43; Docs.² 540; Killen 2024, 946 | di Mino | Linear B orthography allows multiple Greek and non-Greek bisyllabic realizations (including liquid r/l and final -s or -n). Neither Aura Jorro (DMic I 177) nor Killen (2024, 946) assigns a Greek gloss, and a two-syllable CV-CV name is underdetermined. |
 

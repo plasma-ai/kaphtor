@@ -10,7 +10,7 @@ sign_number: "AB38"
 status: "conventional"
 value: "e"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T15:11:11Z
 ---
 
 # E
@@ -54,7 +54,7 @@ updated: 2026-12-08T00:04:16Z
 | [[wiki/linear-a/words/E/E_NA_SI\|E-NA-SI]] | ʾenāš | CANDIDATE |
 | [[wiki/linear-a/words/G/GRA_plus_E\|GRA+E]] | (logogram) | CANDIDATE |
 | [[wiki/linear-a/words/J/JA_SI_E\|JA-SI-E]] | yašīʿ-ē | CANDIDATE |
-| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ellu | SPECULATIVE |
+| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ellu | CANDIDATE |
 | [[wiki/linear-a/words/P/PA3_E\|PA₃-E]] | bē | CANDIDATE |
 | [[wiki/linear-a/words/P/PI_RU_E_JU\|PI-RU-E-JU]] | Pirʾu-ʾēlu | SPECULATIVE |
 | [[wiki/linear-a/words/Q/QE_SI_ZU_E\|QE-SI-ZU-E]] | qīši ṯuʿē | SPECULATIVE |

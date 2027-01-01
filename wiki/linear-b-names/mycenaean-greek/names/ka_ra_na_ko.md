@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ka_ra_na_ko
 title: "ka-ra-na-ko"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Κράνάρχος, κράνά). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Krānarkhos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ka-ra-na-ko"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ka-ra-na-ko
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Κράνάρχος, κράνά, αρχος, αγος) · `𐀏𐀨𐀙𐀒`.
+**Krānarkhos** · Man's name, 'Master of the spring' · `𐀏𐀨𐀙𐀒`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,19 @@ Male personal name (Unhedged Greek: Κράνάρχος, κράνά, αρχος, 
 | Gender | Male |
 | Linear B script | `𐀏𐀨𐀙𐀒` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Κράνάρχος, κράνά, αρχος, αγος, κρηναρχίη, ἀρχὴ, ἐπὶ, τῆς |
 | Consonantal skeleton | `k-r-n-k` |
+| Root or stratum | Greek κράνα 'spring' + ἀρχός 'leader' |
+
+## Note
+
+On KN B 988. DMic Supl. prefers a name to a title. Killen has 'obscure; MN?'.
+
+## Rival readings
+
+- Rival: an official's title with the same sense (DMic I 320)
 
 ## Attestations (DAMOS)
 
@@ -54,5 +63,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. ka-ra-na-ko; Vol. I, p. 320 |
 | DMic Supl. 2020 | s.v. ka-ra-na-ko; p. 152; modification; Nueva redacción |
 | Killen 2024 | Glossary, p. 968 |
+| Literature | DMic I 320; DMic Supl. 152; Killen 2024, 968 |
 
 <!-- END kaphtor:record -->

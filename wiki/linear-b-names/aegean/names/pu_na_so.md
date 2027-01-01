@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/aegean/names/pu_na_so
 title: "pu-na-so"
-desc: "Linear B place name at Knossos: Major central Cretan Pre-Greek -σσος toponym. Aegean, Confirmed."
+desc: "Linear B place name at Knossos: Cretan place name in -so, no Semitic source found. Aegean, Confirmed."
 tags: ["linear-b-names", "aegean", "place-name"]
 kind: "lb_name"
 form: "pu-na-so"
@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # pu-na-so
@@ -22,7 +22,7 @@ updated: 2026-12-17T21:48:24Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Major central Cretan Pre-Greek -σσος toponym (10 KN witnesses incl. Cg 979 pu-na-so-qe; ethnic pu-na-si-jo; pair pu-na-to)** · Central Cretan palatial district (KN Dn 1096.2, E 843.6, Cg 979, Da/Db/Dc/De/Ga) · `𐀢𐀙𐀰`
+**Cretan place name in -so, no Semitic source found (ethnic pu-na-si-jo)** · Central Cretan palatial district (KN Dn 1096.2, E 843.6, Cg 979, Da/Db/Dc/De/Ga) · `𐀢𐀙𐀰`
 
 | Field | Value |
 |---|---|
@@ -32,13 +32,13 @@ updated: 2026-12-17T21:48:24Z
 | Standing | Confirmed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `p-n-s` |
-| Root or stratum | Pre-Greek / Minoan toponymic stem pu-na- + -so/-to |
+| Root or stratum | pu-na-so, unexplained |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]] |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_so_alternation\|Aegean -to / -so alternation]] |
 
 ## Note
 
-Major Knossian administrative district distinct from pa-na-so (both co-occur on KN E 843, DAMOS 776), with ethnic pu-na-si-jo and -so/-to pair pu-na-to (DMic II:170; DMic Supl. 2020:286; Killen 2024).
+Major Knossian administrative district distinct from pa-na-so (both co-occur on KN E 843, DAMOS 776), with ethnic pu-na-si-jo (DMic II:170; DMic Supl. 2020:286; Killen 2024). The man's name pu-na-to is read as Semitic Bunat- + -os, with the feminine ending -t, and is then a different name.
 
 ## Rival readings
 

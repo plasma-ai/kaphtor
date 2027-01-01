@@ -8,7 +8,7 @@ form: "I-JA-PA-ME"
 reading: "yabame"
 attestations: ["KH7a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # I-JA-PA-ME
@@ -47,7 +47,7 @@ Reading from the lexicon (di Mino). Tell Rimah ia-ba-mi-ša 'her brother-in-law'
 | Language | Comparison |
 |---|---|
 | Hebrew | יָבָם (yābām) 'brother-in-law'; יְבָמָה (yᵊbāmāh) 'levirate widow' |
-| Ugaritic | ybm 'brother-in-law' (DULAT 937); ybmt 'widow sister-in-law, nubile widow', Anat's epithet ybmt lỉmm, the rival |
+| Ugaritic | ybm 'brother-in-law' (DULAT 937) |
 | Old Syrian | Tell Rimah ia-ba-mi-ša 'her brother-in-law' (GlOS 2, 341) |
 
 ## Attestations

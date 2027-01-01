@@ -8,7 +8,7 @@ form: "KU-RU-KU"
 reading: "kurkū"
 attestations: ["HT87"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # KU-RU-KU
@@ -47,7 +47,8 @@ HT 87, a one-unit entry in the \*21F-TU-NE · MA-KA-RI-TE roster. kurkū, PS \*k
 | Language | Comparison |
 |---|---|
 | Hebrew | karkōm 'saffron', Song 4:14 (HALOT 498) |
-| Aramaic | Jewish Aramaic and Syriac kurkəmā 'saffron' (HALOT 498) |
+| Judaic Aramaic | kurkəmā 'saffron' (HALOT 498) |
+| Syriac | kurkəmā 'saffron' (HALOT 498) |
 | Arabic | kurkum- 'Indian saffron, turmeric; henna' (BK 2, 888) |
 
 ## Attestations

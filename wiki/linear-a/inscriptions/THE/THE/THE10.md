@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/THE/THE/THE10
 title: "THE10"
-desc: "Tablet, Thera. Translation: none."
+desc: "Tablet, Thera, LMIA. Translation: none."
 tags: ["linear-a", "inscription", "translation-none", "tablet"]
 kind: "inscription"
 id: "THE10"
 site: "Thera"
 support: "Tablet"
-period: ""
+period: "LMIA"
 translation: "none"
 words: []
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # THE10
@@ -29,7 +29,7 @@ updated: 2026-10-24T16:17:50Z
 | Site | Thera |
 | Findspot | Akrotiri, room Δ18 (Tzachili 2003, 16; Younger 2023) |
 | Support | Tablet |
-| Period |  |
+| Period | LMIA |
 | Scribe |  |
 | Edition | post_gorila_publication |
 | Series | THE |

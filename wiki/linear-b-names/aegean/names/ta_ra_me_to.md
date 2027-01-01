@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # ta-ra-me-to
@@ -44,6 +44,7 @@ Early Knossian RCT -to personal name with no established Greek etymon (DMic II:3
 ## Rival readings
 
 - Rival: Greek θάλαμος (weak; DMic II:315–316)
+- Rival: Akkadian Tarām-Eštar, a woman's name at Mari
 
 ## Compared forms
 
@@ -51,7 +52,7 @@ Early Knossian RCT -to personal name with no established Greek etymon (DMic II:3
 |---|---|---|---|---|---|
 | Pre-Hellenic anthroponymic formation | -to | candidate | KN Ce 59.2a, DAMOS 56. DMic II 315–316. Killen 2024, 495, 1033. Jiménez Delgado 2024, Ariadne suppl. 5, 438, 441, table 2 | Jiménez Delgado | Hand 124-C enters ta-ra-me-to in the upper register of KN Ce 59.2a above ten working oxen at ku-\]ṭạ-to. Killen (2024, 495, 1033) takes the word as an apparent man's name whose tie to the oxen stays obscure, and Jiménez Delgado (2024, 438, 441) groups it among Knossian Pre-Greek -to anthroponyms. |
 | Greek / Pre-Greek substrate | θάλαμος (cf. ta-ra-ma-ta, ta-ra-mi-ka) | weak | KN Ce 59.2a, DAMOS 56. DMic II 315–316. Jiménez Delgado 2024, Ariadne suppl. 5, 438. Beekes 2014, 125 | Jiménez Delgado | Rival: Jiménez Delgado (2024, 438) floats a link to θάλαμος ‘inner room’ while noting that the noun itself lacks an Indo-European etymology (Beekes 2014, 125). Unlike Pylian ta-ra-ma-ta (Θαλαμάτᾱς) and ta-ra-mi-ka (Θαλαμίσκᾱ), ta-ra-me-to has medial -e- without any attested Greek -μετος derivative. |
-| Middle Assyrian archive, El-Qitar | tal-ma-ʾe-e | weak | KN Ce 59.2a. DMic II 315–316. Jiménez Delgado 2024, 438, 441. Snell, Abr-Nahrain 22 (1983–84), rev. 32. ORACC tcma P543068, Talmaʾe | di Mino | DUMU precedes the name. Reading ra as /la/ still leaves the vowels and final -to unexplained. The Knossian name also has a proposed link to θάλαμος. |
+| Akkadian, Mari | ta-ra-am-eš-târ | speculative | FM 4, no. 13 iv 22 and no. 32:16 (Ziegler 1999, 285) | di Mino | Rival: Tarām-Eštar 'she loved Ištar'. Linear B leaves š before t and the final r unwritten, so every consonant agrees. The bearers at Mari are women, and final -o for a is unexplained. |
 | Linear A | TA-RA | control | KN Ce 59.2a. DMic II 315–316. Jiménez Delgado 2024, 438, 441. HT 89, TA-RA 5 immediately before KU-RO 87 | di Mino | The list provides the opening signs alone. It gives no evidence for assigning -me-to to a separate element. |
 
 ## Attestations (DAMOS)

@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "durār"
 attestations: ["KNZc7"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-15T21:56:07Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # DU-RA-RE
@@ -41,7 +41,7 @@ updated: 2026-12-15T21:56:07Z
 
 ### Note
 
-KN Zc 7, an inked cup of MM IIIA: A-KA-NU-ZA-TI · DU-RA-RE · A-ZU-RA · (GORILA IV 125), between 'this bowl' and the Goddess. durār is Hebrew dərôr, 'a kind of bird, trad. swallow or dove', which finds a nest at YHWH's altars (Ps 84:4) and flies (Prov 26:2; HALOT 230), and Deir ʿAlla drr, 'swallow or dove?' (DNWSI 262). DU writes the u, and final RE the coda r, as in KI-\*310-RE kinnār. The name comes from the root of free movement: the Mishnah has ṣippŏrîm dərôr for the wild birds of the leper's rite (m. Negaʿim 14:1), sparrows to the rabbis, named for 'freedom' (Milgrom 1991, 833), and Old Babylonian darāru A is 'to move about freely, to run off' (CAD D 109), as TA-RA-RE darār in MI-RU-TA-RA-RE.
+KN Zc 7, an inked cup of MM IIIB: A-KA-NU-ZA-TI · DU-RA-RE · A-ZU-RA · (GORILA IV 125), between 'this bowl' and the Goddess. durār is Hebrew dərôr, 'a kind of bird, trad. swallow or dove', which finds a nest at YHWH's altars (Ps 84:4) and flies (Prov 26:2; HALOT 230), and Deir ʿAlla drr, 'swallow or dove?' (DNWSI 262). DU writes the u, and final RE the coda r, as in KI-\*310-RE kinnār. The name comes from the root of free movement: the Mishnah has ṣippŏrîm dərôr for the wild birds of the leper's rite (m. Negaʿim 14:1), sparrows to the rabbis, named for 'freedom' (Milgrom 1991, 833), and Old Babylonian darāru A is 'to move about freely, to run off' (CAD D 109), as TA-RA-RE darār in MI-RU-TA-RA-RE.
 
 The cups lay on a later floor above the crypt where the MM I dove vase was found (Evans, PoM I 146, 587, 616). At Knossos doves perch on terracotta columns of MM II, 'the outward and visible sign of the divine presence' (PoM I 222), and in the LM IIIB Shrine of the Double Axes a votary holds out a dove, 'the clay embodiment both of self-dedication and of offering' (PoM II 339). Dever relates doves to Asherah and finds them often with Tanit and on model shrines of the 9th–8th centuries (2005, 232). In Ugaritic sacrificial lists the dove ynt and the turtledove tr are offered (Milgrom 1991, 758).
 

@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/we_ka_di_jo
 title: "we-ka-di-jo"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Ἐργάδεις, Ἐπεκαδάμοε). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Wergadios, cf. Ἐργάδεις. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "we-ka-di-jo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # we-ka-di-jo
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἐργάδεις, Ἐπεκαδάμοε, ίαν, δίος) · `𐀸𐀏𐀇𐀍`.
+**Wergadios, cf. Ἐργάδεις** · Man's name · `𐀸𐀏𐀇𐀍`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,19 @@ Male personal name (Unhedged Greek: Ἐργάδεις, Ἐπεκαδάμοε, ί
 | Gender | Male |
 | Linear B script | `𐀸𐀏𐀇𐀍` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἐργάδεις, Ἐπεκαδάμοε, ίαν, δίος, ρεγγάδιος, ρικαδίος, ρικαδίους, ρικαδίωμος |
 | Consonantal skeleton | `w-k-d-y` |
+| Root or stratum | Greek ἔργον 'work' |
+
+## Note
+
+Men at Knossos (KN U 4478, V 831). Killen queries both readings.
+
+## Rival readings
+
+- Rival: Greek Wekadios, cf. Boeotian Ϝhεκαδάμοε
 
 ## Attestations (DAMOS)
 
@@ -55,5 +64,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. we-ka-di-jo; Vol. II, p. 418 |
 | Killen 2024 | Glossary, p. 1048 |
 | Ventris & Chadwick 1956 | p. 427, Appendix II: Index of Personal Names |
+| Literature | DMic II 418; Killen 2024, 1048 |
 
 <!-- END kaphtor:record -->

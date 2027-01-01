@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # we-da-ne-wo
@@ -44,6 +44,14 @@ DMic II:415's morphological note «εὔς» gives the declension only, not a Gr
 ## Rival readings
 
 - Rival: Greek \*Wedaneus / \*Werdaneus (hypothetical; DMic II:415 notes only the -eus declension, Killen 2024:1048 and Nakassis 2013:402 leave etymology uncertain)
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Greek | \*Ϝεδανεύς | weak | DMic II 415 | Georgiev | Compared with ἑδανός and given with a question mark. |
+| Greek | \*Ϝερδανεύς | weak | DMic II 415 | Heubeck | A priest's title, compared with \*Ϝέρδανον 'offering, cult'. DMic rejects a title here. |
+| Greek, place name | \*wedana | weak | DMic II 415 | Ilievski | An ethnic of a place, compared with Ἀνδανία under a question mark. |
 
 ## Pylos prosopography (Nakassis 2013)
 

@@ -3,7 +3,7 @@ name: wiki/names/semitic/names
 title: "Semitic names"
 desc: "The Semitic names, one page each."
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-30T18:37:36Z
+updated: 2027-01-02T15:37:00Z
 ---
 
 # Semitic names
@@ -116,7 +116,7 @@ updated: 2026-12-30T18:37:36Z
 
 [[wiki/names/semitic/names/DA_DU_MI_NE|DA_DU_MI_NE]]: dādu-Mīnō: Beloved of Minos (theophoric PN). Semitic, SPECULATIVE.
 
-[[wiki/names/semitic/names/DA_I_PI_TA|DA_I_PI_TA]]: Ṭayyibat: Good (f.) (personal name). Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/DA_I_PI_TA|DA_I_PI_TA]]: Ṭayyibat: Good (f.) (personal name). Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/DA_KI_TI|DA_KI_TI]]: Daqqiti: of Daqqitu, the goddess to whom the incense is offered. Semitic, SPECULATIVE.
 
@@ -132,7 +132,7 @@ updated: 2026-12-30T18:37:36Z
 
 [[wiki/names/semitic/names/DA_QE_RA|DA_QE_RA]]: ḏā-Qīra: the (district) of Qīr, the walled town; heading opposite KA-PA 'village'. Semitic, CANDIDATE.
 
-[[wiki/names/semitic/names/DA_RI_DA|DA_RI_DA]]: Dardaʿ: personal name, 'thistle' (Hebrew Dardaʿ). Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/DA_RI_DA|DA_RI_DA]]: Dārīta: personal name (f.), 'Lasting'. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/DA_RU_NE_TE|DA_RU_NE_TE]]: Dāru-ʿAnēt: Anat is everlasting (theophoric personal name). Semitic, SPECULATIVE.
 
@@ -202,7 +202,7 @@ updated: 2026-12-30T18:37:36Z
 
 [[wiki/names/semitic/names/I_JA_PA_ME|I_JA_PA_ME]]: yabame: brother-in-law (kin title); I-JA-PA-ME · TA-TA 'the brother-in-law of Tatta'. Semitic, CANDIDATE.
 
-[[wiki/names/semitic/names/I_KA|I_KA]]: ʾikkār: farmer, plowman (recipient). Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/I_KA|I_KA]]: ʾikkār: farmer, plowman (recipient). Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/I_KI_RA|I_KI_RA]]: ikkara: farmer, tenant farmer (occupational title). Semitic, SPECULATIVE.
 
@@ -254,7 +254,7 @@ updated: 2026-12-30T18:37:36Z
 
 [[wiki/names/semitic/names/JA_SA_MU|JA_SA_MU]]: yaśmaʿu: 'He hears'—yaqtal hypocoristic personal name with nominative -u. Semitic, CANDIDATE.
 
-[[wiki/names/semitic/names/JA_SU_MA_TU|JA_SU_MA_TU]]: yā Šumāt: O Šumāt! (vocative yā + divine name, plural of *šum- 'name'). Semitic, CANDIDATE.
+[[wiki/names/semitic/names/JA_SU_MA_TU|JA_SU_MA_TU]]: yā Šumātu: O Šumātu! (vocative yā + divine name, plural of *šum- 'name'). Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/JA_WA_PI|JA_WA_PI]]: Yawpiʿ: Yawpiʿ 'He has shone forth' (personal name). Semitic, SPECULATIVE.
 
@@ -295,6 +295,8 @@ updated: 2026-12-30T18:37:36Z
 [[wiki/names/semitic/names/KA_TA_RE|KA_TA_RE]]: Katare: Katara, a town of western Crete (place name; Linear B ka-ta-ra). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/KA_TI|KA_TI]]: Qāti: personal name Qāti 'Hand'. Semitic, SPECULATIVE.
+
+[[wiki/names/semitic/names/KA_U_DE_TA|KA_U_DE_TA]]: Kawdīt: the one of Kauda (Kaudos, now Gavdos). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/KE_KI_RU|KE_KI_RU]]: Kikkaru: personal name, 'Disk, Round loaf'. Semitic, SPECULATIVE.
 
@@ -350,19 +352,21 @@ updated: 2026-12-30T18:37:36Z
 
 [[wiki/names/semitic/names/KU_ZU_NI|KU_ZU_NI]]: Kuṯinu: personal name, as Ugaritic kṯn. Semitic, CANDIDATE.
 
-[[wiki/names/semitic/names/MA_DI|MA_DI]]: Maʾdi: place name: a unit of men and livestock in the HT rosters. Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/MA_DI|MA_DI]]: Maʾdi: place name: a unit of men and livestock in the HT rosters. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/MA_I_MI|MA_I_MI]]: mayimi: water(-men), water-drawers of the sanctuary. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/MA_KA_I_SE|MA_KA_I_SE]]: Makī-se: personal name: Makī with the Zakros -SE; Amorite maqīm 'Established'. Semitic, SPECULATIVE.
 
-[[wiki/names/semitic/names/MA_KA_I_TA|MA_KA_I_TA]]: Makīt: personal name (f.), the feminine of Makī (MA-KA-I-SE). Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/MA_KA_I_TA|MA_KA_I_TA]]: Makīt: personal name (f.), the feminine of Makī (MA-KA-I-SE). Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/MA_KA_RI_TE|MA_KA_RI_TE]]: makkārītu: merchants (heading of a roster of men). Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/MA_KI_DE_TE|MA_KI_DE_TE]]: Majdat: personal name, 'glory' (feminine). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/MA_RE|MA_RE]]: mārē: lord, master (title, an entry in a KI-RO roster). Semitic, SPECULATIVE.
+
+[[wiki/names/semitic/names/MA_RI|MA_RI]]: Mari: Mari, 'lord' (place name; Linear B ma-ri). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/MA_RI_TA2|MA_RI_TA2]]: marʾitā: the Lady (divine title). Semitic, SPECULATIVE.
 
@@ -398,13 +402,15 @@ updated: 2026-12-30T18:37:36Z
 
 [[wiki/names/semitic/names/O_RA2_DI_NE|O_RA2_DI_NE]]: ʾŌl-dīn: personal name, 'the Foremost is judge' (Ugaritic PN ảwldn). Semitic, SPECULATIVE.
 
+[[wiki/names/semitic/names/O_TA_NI_ZA_SE|O_TA_NI_ZA_SE]]: Utanizza-se: for the (men) of Itanos (gentilic with the terminative -SE). Semitic, SPECULATIVE.
+
 [[wiki/names/semitic/names/PA3_NI|PA3_NI]]: bānī: builder (a personnel class). Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/PA3_NI_NA|PA3_NI_NA]]: banīna: our builder. Semitic, PROBABLE.
 
 [[wiki/names/semitic/names/PA3_NI_WI|PA3_NI_WI]]: bānīy: the builder (nisba/gentilic). Semitic, CANDIDATE.
 
-[[wiki/names/semitic/names/PA_DE|PA_DE]]: Padī: personal name 'redeemer' (p-d-y); recipient of wine. Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/PA_DE|PA_DE]]: Padī: personal name 'redeemer' (p-d-y); recipient of wine. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/PA_NA_TU|PA_NA_TU]]: banātu / panātu / (Ku)bānatu: daughters (fem. pl.). Semitic, CANDIDATE.
 
@@ -498,7 +504,7 @@ updated: 2026-12-30T18:37:36Z
 
 [[wiki/names/semitic/names/SA_MA_RO|SA_MA_RO]]: Samarō: Samarō, personal name, 'guard'. Semitic, SPECULATIVE.
 
-[[wiki/names/semitic/names/SA_MA_TI|SA_MA_TI]]: Ṣamidi: personal name, 'Harnessed'; cf. Amorite Ṣamidum. Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/SA_MA_TI|SA_MA_TI]]: Sāmti: personal name, 'Red'. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/SA_QE_RI|SA_QE_RI]]: Šaqeli: personal name, from √š-q-l 'to weigh'. Semitic, CANDIDATE.
 
@@ -512,11 +518,11 @@ updated: 2026-12-30T18:37:36Z
 
 [[wiki/names/semitic/names/SA_star301_RI|SA_star301_RI]]: šannāri: Cat (personal name). Semitic, SPECULATIVE.
 
-[[wiki/names/semitic/names/SE_KU_TU|SE_KU_TU]]: Šakūtu: personal name, 'Calm, at rest'. Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/SE_KU_TU|SE_KU_TU]]: Ẓil-Gudu: personal name, 'the Kid is protection'. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/SE_TO_I_JA|SE_TO_I_JA]]: Ṣētiya: the Eastern (place), a central Cretan toponym. Semitic, PROBABLE.
 
-[[wiki/names/semitic/names/SI_DA_RE|SI_DA_RE]]: Siddāri: personal name, 'Arranger'. Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/SI_DA_RE|SI_DA_RE]]: Siddāri: personal name, 'Arranger'. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/SI_DA_RO|SI_DA_RO]]: siddāru: siddāru 'Arranger' (personal name; spelling of SI-DA-RE). Semitic, SPECULATIVE.
 
@@ -552,17 +558,17 @@ updated: 2026-12-30T18:37:36Z
 
 [[wiki/names/semitic/names/TA_NA_TI|TA_NA_TI]]: Tanāti: the goddess TNT (Tinnit), feminine of √t-n-n 'sea-dragon'. Semitic, CANDIDATE.
 
-[[wiki/names/semitic/names/TA_NI_KA|TA_NI_KA]]: Taʿnaku: Taanach (place name). Semitic, SPECULATIVE.
-
 [[wiki/names/semitic/names/TA_PA|TA_PA]]: tappāʾu: partners, the heading of a shares account. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/TA_RA|TA_RA]]: ṯa(ġ)ra: gatekeepers (of the sanctuary). Semitic, SPECULATIVE.
+
+[[wiki/names/semitic/names/TA_TI|TA_TI]]: Tati: personal name. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/TE_JA_RE|TE_JA_RE]]: Teyar: personal name, 'Merciful (god)'. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/TE_RI|TE_RI]]: tēri: attendant, courtier (recipient). Semitic, CANDIDATE.
 
-[[wiki/names/semitic/names/TE_TU|TE_TU]]: Tetu: personal name; Ugaritic tt, syllabic te-et-te, tu-tu. Semitic, SPECULATIVE.
+[[wiki/names/semitic/names/TE_TU|TE_TU]]: Tetu: personal name; Ugaritic tt, syllabic te-et-te, tu-tu. Semitic, CANDIDATE.
 
 [[wiki/names/semitic/names/TE_star301|TE_star301]]: Tēnā: Fig (personal name); a recipient in allocation lists. Semitic, CANDIDATE.
 
@@ -615,6 +621,8 @@ updated: 2026-12-30T18:37:36Z
 [[wiki/names/semitic/names/WI_DI_NA|WI_DI_NA]]: Widdinā: personal name, 'our Beloved'. Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/WI_RA_RE_MI_TE|WI_RA_RE_MI_TE]]: Wild-rēmti: Calf of the Wild Cow (personal name, compound; wild 'young one' + rēmtu 'wild cow'). Semitic, SPECULATIVE.
+
+[[wiki/names/semitic/names/WI_SA|WI_SA]]: Wisa: Wisa (personal name). Semitic, SPECULATIVE.
 
 [[wiki/names/semitic/names/WI_SA_SA_NE|WI_SA_SA_NE]]: Wiššān: Sleepy (personal name). Semitic, SPECULATIVE.
 

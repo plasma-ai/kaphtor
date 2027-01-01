@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/te_qa_ja
 title: "te-qa-ja"
-desc: "Linear B female personal name at Knossos, Pylos (Unhedged Greek: Θηγαία). Mycenaean Greek."
+desc: "Linear B female personal name at Knossos, Pylos: Thēgʷaiā, 'Theban woman'. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name", "ethnonym"]
 kind: "lb_name"
 form: "te-qa-ja"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN", "PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # te-qa-ja
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Female personal name (Unhedged Greek: Θηγαία) · `𐀳𐀣𐀊`.
+**Thēgʷaiā, 'Theban woman'** · Woman's name, 'Theban' · `𐀳𐀣𐀊`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Female personal name (Unhedged Greek: Θηγαία) · `𐀳𐀣𐀊`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Θηγαία |
 | Consonantal skeleton | `t-q-y` |
+| Root or stratum | Place name Θῆβαι + Greek ethnic suffix -aia |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]] |
+
+## Note
+
+Women at Knossos (KN Ap 639) and Pylos (PY Ep 539).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -70,5 +75,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #822, p. 383, certain |
 | Ventris & Chadwick 1956 | p. 426, Appendix II: Index of Personal Names |
 | linearb.xyz | theban woman |
+| Literature | DMic II 333; Killen 2024, 1037; Nakassis 2013, 383 |
 
 <!-- END kaphtor:record -->

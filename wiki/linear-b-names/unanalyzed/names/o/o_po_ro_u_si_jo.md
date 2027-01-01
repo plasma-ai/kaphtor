@@ -8,10 +8,10 @@ form: "o-po-ro-u-si-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "none"
-substantive: true
+substantive: false
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # o-po-ro-u-si-jo
@@ -32,12 +32,6 @@ Male personal name (No Greek etymology).
 | Standing | Unanalyzed |
 | Greek certainty | No Greek etymology |
 | Consonantal skeleton | `p-r-s-y` |
-
-## Compared forms
-
-| Language | Form | Status | Source | Attribution | Note |
-|---|---|---|---|---|---|
-| Semitic | plsy | rejected | DULAT 662, RS 11.839:2 | di Mino (corpus evaluation) | píl-sí-ia does not explain the initial o- or medial -ro-u-. Killen (Minos 10, p. 152) considers an ethnic in -o-u-si-jo. |
 
 ## Attestations (DAMOS)
 

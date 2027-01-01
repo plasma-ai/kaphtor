@@ -18,5 +18,12 @@ and the name-layer checks read the shipped data or a fixture, so no test reaches
 | `test_query_diconab.py` | `query_diconab`: parsers, conservative defaults, the refusals, the throttle on every live call, and auditable page requests |
 | `test_query_hathitrust.py` | `query_hathitrust`: the Extracted Features path for plain, ark and dotted volume ids, page search across header, body and footer with the printed-page offset, catalog items, a local file read with no request, and the refusals |
 | `test_hurro_urartian_glossary.py` | `data/share-alike/oracc-hurro-urartian/` (1,029 ORACC `xhu`/`xur` rows) and `query_hurro_urartian_glossary.py`: `MANIFEST.json` SHA-256/byte/count pins, T5 copyright & path firewall, NFKD folding, gloss search, and default `dcclt/signlists` deduplication |
+| `test_anatolian_hieroglyphs.py` | the 583-sign Anatolian Hieroglyphs signary, its font and `anatolian_hieroglyph_lookup.py` |
+| `test_anatolian_phase2.py` | the open Anatolian and Luwian sets, `query_anatolian_open.py` and `anatolian_typology_control.py`: manifest hashes, licences, queries and the firewall |
+| `test_egyptian_open.py` | the 14 open Egyptian and Coptic sets and `query_egyptian_open.py`: manifest hashes, the Coptic links, no withheld source, and `query_tla_lexfcs.py`'s parser |
+| `test_hieroglyph_open_companions.py` | the CMS seal pointers, LuwianSiteAtlas and PALaC sets: manifest hashes, counts and queries |
+| `test_hittite_open.py` | the open Hittite lexicon and the Hittite Divine Names: manifest hashes, queries, and no text from a copyrighted dictionary |
+| `test_oracc_levant.py` | the ORACC editions of Ugarit and Amarna: manifest hashes, a tablet by its find number, its translation and its names |
+| `test_small_open_sets.py` | the Ugarit Texts Database, ELiSiR, IG XV 1 and I.Sicily sets: each matches its manifest and is read by `aneq.py` |
 
 Run with `PYTHONDONTWRITEBYTECODE=1 uv run --with pytest python -m pytest tests/ane`.

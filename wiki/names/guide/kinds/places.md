@@ -5,7 +5,7 @@ desc: "The place names, across every layer."
 tags: ["names", "kind"]
 kind: "ledger"
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T15:36:57Z
 ---
 
 # Places
@@ -32,7 +32,7 @@ updated: 2026-11-11T23:39:03Z
 | [[wiki/names/semitic/names/KA_TA_RE\|KA-TA-RE]] | Katare | Katara, a town of western Crete (place name; Linear B ka-ta-ra) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/KU_PA3_RI_JA\|KU-PA₃-RI-JA]] | Kubariya | Kubariya, a town of Ugarit, (wool) of Kubariya: a section heading | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/MA_DI\|MA-DI]] | Maʾdi | place name: a unit of men and livestock in the HT rosters | [[wiki/names/semitic/_index\|Semitic]] | 6 |
-| [[wiki/names/aegean/names/MA_RI\|MA-RI]] | Mari | Mari (place name; Linear B ma-ri) | [[wiki/names/aegean/_index\|Aegean]] | 1 |
+| [[wiki/names/semitic/names/MA_RI\|MA-RI]] | Mari | Mari, 'lord' (place name; Linear B ma-ri) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/NA_TI\|NA-TI]] | naṭʿ | the Plantation (place name) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/aegean/names/PA_I_TO\|PA-I-TO]] | Paito | Phaistos (place name) | [[wiki/names/aegean/_index\|Aegean]] | 2 |
 | [[wiki/names/semitic/names/PI_TA_KA_SE\|PI-TA-KA-SE]] | Bīt-kissē | House of the Throne, the crown estate (institution heading) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
@@ -44,7 +44,6 @@ updated: 2026-11-11T23:39:03Z
 | [[wiki/names/semitic/names/SI_DU_star34_KU_MI\|SI-DU-\*34-KU-MI]] | Ṣiduqi-kummi | the cella of Ṣiduq, the Just One (heading an aromatic list) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/semitic/names/SI_TE\|SI-TE]] | Ṣīt | the East, lit. 'the going-out (of the sun)', a name for eastern Crete | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/SU_KI_RI_TA\|SU-KI-RI-TA]] | Sukrita | Sukrita (place name; Linear B su-ki-ri-ta) | [[wiki/names/semitic/_index\|Semitic]] | 1 |
-| [[wiki/names/semitic/names/TA_NI_KA\|TA-NI-KA]] | Taʿnaku | Taanach (place name) | [[wiki/names/semitic/_index\|Semitic]] | 2 |
 | [[wiki/names/semitic/names/U_NU_star21F\|U-NU-\*21F]] | Unuḫu | (the men of) Unuḫu, a town named in a text from Ugarit (RS 17.251), location unknown | [[wiki/names/semitic/_index\|Semitic]] | 1 |
 | [[wiki/names/aegean/names/WI_NA_DU\|WI-NA-DU]] | Winadu | Inatos (place name on the south coast; Linear B wi-na-to) | [[wiki/names/aegean/_index\|Aegean]] | 1 |
 <!-- END kaphtor:record -->

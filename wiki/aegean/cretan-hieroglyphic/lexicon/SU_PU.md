@@ -12,7 +12,7 @@ reading: "suppu / *su-pu"
 attestations: 2
 status: "SPECULATIVE"
 created: 2026-12-10T22:11:12Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-31T15:53:52Z
 ---
 
 # SU-PU* (034-002)
@@ -62,6 +62,6 @@ updated: 2026-12-13T14:34:21Z
 
 ## Notes
 
-Face c of the Knossos four-sided clay bar CHIC_058, wi\*-na\*-ṯ 60 X su-pu\* 20, with 002 in italics, as doubtful, for wear at the lower edge (HM 1287; CHIC 1996, 111). Signs 2–3 of the blue limestone offering table CHIC_328 from Malia, after a dubious first sign and before du-na\* 'vat', where the pair stands undamaged (HM E 415; CHIC 1996, 315). Linear A SU-PU is the bowl of HT 31, written into the vessel sign \*415 and counted 10; the Knossos bar records 20. Gordon (1966, § 147) thought the u of Linear A su-pu a possible exception beside Hebrew sap; Ebla and Hittite have it, in what Sanmartín calls a culture word (GlOS 2, 203). On the offering table the word can designate the vessel itself, as Akkadian šappu stands on its stand for libations. Rival: on CHIC_328, su-pu\*-du from √s-p-d 'lament' (Akkadian sapādu 'to mourn', CAD S 150).
+Face c of the Knossos four-sided clay bar CHIC_058, wi\*-na\*-ṯ 60 X su-pu\* 20, with 002 in italics, as doubtful, for wear at the lower edge (HM 1287; CHIC 1996, 111). Signs 2–3 of the blue limestone offering table CHIC_328 from Malia, after a dubious first sign and before du-na\* 'strength', where the pair stands undamaged (HM E 415; CHIC 1996, 315). Linear A SU-PU is the bowl of HT 31, written into the vessel sign \*415 and counted 10; the Knossos bar records 20. Gordon (1966, § 147) thought the u of Linear A su-pu a possible exception beside Hebrew sap; Ebla and Hittite have it, in what Sanmartín calls a culture word (GlOS 2, 203). On the offering table the word can designate the vessel itself, as Akkadian šappu stands on its stand for libations. Rival: on CHIC_328, su-pu\*-du from √s-p-d 'lament' (Akkadian sapādu 'to mourn', CAD S 150).
 
 <!-- END kaphtor:record -->

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ra_wo_do_ko
 title: "ra-wo-do-ko"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Λαδόκος, Λάρο). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Lāwodokos, Λαόδοκος. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ra-wo-do-ko"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ra-wo-do-ko
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Λαδόκος, Λάρο, δοχος, Λαόδοχος) · `𐀨𐀺𐀈𐀒`.
+**Lāwodokos, Λαόδοκος** · Man's name, 'who receives the host' · `𐀨𐀺𐀈𐀒`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Λαδόκος, Λάρο, δοχος, Λαό
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Λαδόκος, Λάρο, δοχος, Λαόδοχος, λαρός, δέχομαι |
 | Consonantal skeleton | `r-w-d-k` |
+| Root or stratum | Greek λαός 'host' + δέχομαι 'receive' |
+
+## Note
+
+A landholder at Pylos (PY Ea 802). Laodokos is in Iliad 4.87.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #724, p. 363, certain |
 | Ventris & Chadwick 1956 | p. 424, Appendix II: Index of Personal Names |
 | linearb.xyz | Aura Jorro 1999, Chadwick & Ventris 1973 |
+| Literature | DMic II 234; Killen 2024, 1024; Nakassis 2013, 363 |
 
 <!-- END kaphtor:record -->

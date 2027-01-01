@@ -581,12 +581,152 @@ def eval_f2_tier(
     return out
 
 
+def fit_mixture(log_ratios: list[float]) -> tuple[float, float]:
+    """Maximize sum log(1 + pi * (P_model/P_uniform - 1)) on the closed unit interval."""
+    if not log_ratios or not all(map(math.isfinite, log_ratios)):
+        raise ValueError("Expected finite per-item log ratios")
+    slopes = [math.expm1(x) for x in log_ratios]
+    if math.fsum(slopes) <= 0:
+        return 0.0, 0.0
+    if math.fsum(-math.expm1(-x) for x in log_ratios) >= 0:
+        return math.fsum(log_ratios), 1.0
+    # Concave log-likelihood. The derivative is monotone and changes sign inside (0, 1).
+    lo, hi = 0.0, 1.0
+    for _ in range(52):
+        mid = (lo + hi) / 2
+        if math.fsum(x / (1 + mid * x) for x in slopes) > 0:
+            lo = mid
+        else:
+            hi = mid
+    share = (lo + hi) / 2
+    return math.fsum(math.log1p(share * x) for x in slopes), share
+
+
+def mixture_slice(items, sign_table, logp_1, logp_2, beta):
+    """One observation per domain and rendered sequence. Refit all arms after each deletion."""
+    parsed = [(tuple(parse_item_keys(a, sign_table)), d, label) for a, d, label in items]
+    if len({(ks, d) for ks, d, _ in parsed}) != len(parsed):
+        raise ValueError("Repeated commodity and sign prediction")
+    ratios = {
+        lang: [score_items_fast([row], lang, logp_1, logp_2, beta=beta) + len(row[0]) * math.log(59)
+               for row in parsed]
+        for lang in LANGS_5
+    }
+
+    def compare(drop):
+        keep = [i for i, (_, dom, _) in enumerate(parsed) if dom != drop]
+        scores = {}
+        for lang, values in ratios.items():
+            selected = [values[i] for i in keep]
+            gain, share = fit_mixture(selected)
+            scores[lang] = {"fixed_gain": math.fsum(selected), "gain": gain, "share": share}
+        first, second = sorted(LANGS_5, key=lambda lang: scores[lang]["gain"], reverse=True)[:2]
+        gap = scores[first]["gain"] - scores[second]["gain"]
+        return {"n": len(keep), "scores": scores, "winner": first if gap > 1e-9 else None,
+                "runner_up": second if gap > 1e-9 else None, "margin": gap}
+
+    full = compare(None)
+    drops = {d: compare(d) for d in sorted({d for _, d, _ in parsed})}
+    unstable = [d for d, row in drops.items() if row["winner"] != full["winner"] or row["margin"] < 3]
+    return {"items": [label for _, _, label in parsed], "all": full, "drop": drops,
+            "stable_at_3_nats": full["margin"] >= 3 and not unstable, "failed_drops": unstable}
+
+
+# Broader sensitivity sample only. Preserve the order and separators in the edition.
+WINE_CORPUS = HERE.parents[1] / "data/linear-a/corpus.json"
+WINE_SIGLA = WINE_CORPUS.with_name("sigla_db.json")
+WINE_ROWS = (
+    ("ZA15a", 10, "ME-VIN", "ME", "ZA 15a", 14, "A507", "GORILA III p. 183, line 3"),
+    ("ZA5a", 3, "VIN-SU", "SU", "ZA 5a", 3, "A593", "GORILA III pp. 152–153, line 1"),
+)
+
+
+def adjacent_wine(*, corpus=None, documents=None):
+    """Verify the two observed sequences. Their function as qualifiers is a hypothesis."""
+    if corpus is None:
+        corpus = json.loads(WINE_CORPUS.read_text(encoding="utf-8"))
+    if documents is None:
+        documents = json.loads(WINE_SIGLA.read_text(encoding="utf-8"))["documents"]
+    items, sources = [], []
+    for key, index, form, adjunct, doc, pos, code, plate in WINE_ROWS:
+        tokens = corpus.get(key, {}).get("transliteratedWords") or []
+        entry = documents.get(doc, {})
+        positions = [p for p in entry.get("positions", []) if p["position"] == pos]
+        if tokens[index - 1:index] != [form] or sorted(form.split("-")) != sorted(["VIN", adjunct]):
+            raise ValueError(f"Check the wine sequence on {key}")
+        if entry.get("corpus_key") != key or len(positions) != 1:
+            raise ValueError(f"Check the SigLA position on {key}")
+        p = positions[0]
+        if ([s["code"] for s in p["signs"]] != [code] or p["role"] != "logogram"
+                or not (p["read"] and p["certain"] and p["role_certain"]) or p["hidden"] or p["erased"]):
+            raise ValueError(f"Check the SigLA reading on {key}")
+        items.append(([adjunct], "WINE", form))
+        sources.append({"record": key, "token_1based": index, "form": form, "adjunct": adjunct,
+                        "sigla_document": doc, "sigla_position": pos, "sigla_code": code, "plate": plate})
+    return items, sources
+
+
+def wine_comparison(primary, lb_items, sign_table, logp_1, logp_2, beta):
+    additions, sources = adjacent_wine()
+
+    def key(item):
+        return item[1], tuple(parse_item_keys(item[0], sign_table))
+
+    if set(map(key, additions)).intersection(map(key, lb_items)):
+        raise ValueError("Wine prediction overlaps calibration")
+
+    def fit(rows):
+        return mixture_slice(rows, sign_table, logp_1, logp_2, beta)
+
+    both = fit(primary + additions)
+    if len(both["items"]) != 31 or both["drop"]["OIL"]["n"] != 21:
+        raise ValueError("Review the membership of the expanded wine comparison")
+    return {
+        "sources": sources, "basis": "adjacent signs, either order, one prediction per commodity and adjunct",
+        "omit_one": {item[2]: fit(primary + [other])["all"]
+                     for item, other in (additions, additions[::-1])},
+        "added_log_probabilities": {
+            form: {lang: logp_1[domain][lang][parse_item_keys(ks, sign_table)[0]]
+                   for lang in LANGS_5} for ks, domain, form in additions
+        },
+        "combined": both,
+    }
+
+
+def mixture_report(lb_items, specs, sign_table, logp_1, logp_2, beta, gates):
+    """Descriptive sensitivity only. No new p-value or independent replication."""
+    control = mixture_slice(lb_items, sign_table, logp_1, logp_2, beta)
+    if control["all"]["winner"] != "greek":
+        raise ValueError("The Linear B mixture failed to recover Greek")
+    names = {"F2_BASE_10", "F2_ALL_ULTRA_29", "F2_OOS_ALL_NEW_ULTRA_19", "F2_FULL_36"}
+    tiers = {name: mixture_slice(items, sign_table, logp_1, logp_2, beta)
+             for name, items, _, _ in specs if name in names}
+    if set(tiers) != names:
+        raise ValueError("Incomplete mixture comparison")
+    primary = next(rows for name, rows, _, _ in specs if name == "F2_ALL_ULTRA_29")
+    wine = wine_comparison(primary, lb_items, sign_table, logp_1, logp_2, beta)
+    if wine["combined"]["drop"]["WINE"] != tiers["F2_ALL_ULTRA_29"]["drop"]["WINE"]:
+        raise ValueError("Only the wine domain may change")
+    tiers["F2_LIGATURES_AND_SIGNS_31"] = wine.pop("combined")
+    files = ("../../data/linear-a/corpus.json", "../../data/linear-a/sigla_db.json",
+             "acrophony_f.py", "sensitivity_f_prime.py", "steelman_ligature_synsets.json",
+             "SIGNATURE.txt", "render/c_align.py", "render/c_render.py", "render/series.json",
+             "render/series-a5-proposed.json", "render/signs-a5-proposed.json")
+    return {"mode": "retrospective", "promotion_allowed": False, "beta": beta,
+            "input_sha256": {p: _sha256(HERE / p) for p in files},
+            "stable_margin_nats": 3, "linear_b_fixed_gates": gates,
+            "linear_b": control, "linear_a": tiers, "wine_signs": wine}
+
+
 def run_all(
     n_perm: int = 10000,
     n_perm_ablation: int = 2000,
     seed: int = 20261122,
     beta: float = 6.0,
+    *, mixture_only: bool = False,
 ) -> dict:
+    if mixture_only and (not SIGNATURE.is_file() or (n_perm, seed, beta) != (10000, 20261122, 6.0)):
+        raise ValueError("The mixture requires the signature and the default calibration")
     synsets = json.loads(SYNSETS_PATH.read_text(encoding="utf-8"))
     tables = cr.load_tables()
     sign_table = ca.load_signs()
@@ -596,7 +736,8 @@ def run_all(
     logp_1, raw_1, logp_2 = precompute_logp_tables(st_tables, all_keys, beta=beta, consonant_only=False)
 
     # Part 1: Frozen Test F' sensitivity ladder
-    f_prime = run_frozen_f_prime(tables, sign_table, n_perm=n_perm, seed=seed, beta=beta)
+    if not mixture_only:
+        f_prime = run_frozen_f_prime(tables, sign_table, n_perm=n_perm, seed=seed, beta=beta)
 
     # Part 2A: Linear B -> Greek calibration gates (n=6 original, n=16 rock-solid, n=18 verified)
     lb_base_6: list[Item] = [([adj], dom, f"{dom}+{adj}") for adj, dom in af.LINEAR_B_LIGATURES]
@@ -647,6 +788,14 @@ def run_all(
         ("F2_FULL_36", full_36, "All 36 clean deduplicated pre-linguistic ligatures across 9 domains (incl. LB overlaps)", False),
         ("F2_FULL_37_WITH_MARU", full_37_maru, "All 37 incl. 2-syl MA+RU (WOOL monogram; anti-circularity disclosure)", True),
     ]
+
+    if mixture_only:
+        if len(all_keys) != 59 or any(
+            g["winner"] != "greek" or max(g["languages"]["greek"][p] for p in ("p_perm_13", "p_perm_59", "p_domain")) >= 0.05
+            for g in cal_gates.values()
+        ):
+            raise ValueError("The 59-key Linear B calibration must identify Greek")
+        return mixture_report(lb_all_18, f2_specs, sign_table, logp_1, logp_2, beta, cal_gates)
 
     f2_ladder = {}
     for name, items, scope, want_det in f2_specs:
@@ -788,6 +937,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--n-perm-ablation", type=int, default=2000)
     ap.add_argument("--seed", type=int, default=20261122)
     ap.add_argument("--beta", type=float, default=6.0)
+    ap.add_argument("--mixture", action="store_true", help="Print partial acrophony fits including the two adjacent wine signs")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--write-ledger", "--out", dest="write_ledger", nargs="?", const=str(DEFAULT_LEDGER))
     ap.add_argument("--check", nargs="?", const=str(DEFAULT_LEDGER))
@@ -796,6 +946,13 @@ def main(argv: list[str] | None = None) -> int:
     if not SIGNATURE.is_file():
         print("REFUSED: SIGNATURE.txt not found beside pre-registration.", file=sys.stderr)
         return 2
+
+    if args.mixture:
+        settings = (args.n_perm, args.n_perm_ablation, args.seed, args.beta)
+        if args.check or args.write_ledger or settings != (10000, 2000, 20261122, 6.0):
+            ap.error("--mixture uses the fixed settings and writes only to stdout")
+        print(json.dumps(run_all(mixture_only=True), indent=2, ensure_ascii=False, allow_nan=False))
+        return 0
 
     res = run_all(n_perm=args.n_perm, n_perm_ablation=args.n_perm_ablation, seed=args.seed, beta=args.beta)
     payload = json.dumps(res, indent=2, ensure_ascii=False) + "\n"

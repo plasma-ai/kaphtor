@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/qe_ra_di_ri_jo
 title: "qe-ra-di-ri-jo"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Τήλανδρος, Κελένδερος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Kʷēlandrios. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "qe-ra-di-ri-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # qe-ra-di-ri-jo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Τήλανδρος, Κελένδερος, Κελανδέ, Κηλάνως) · `𐀤𐀨𐀇𐀪𐀍`.
+**Kʷēlandrios** · Man's name, cf. Τήλανδρος · `𐀤𐀨𐀇𐀪𐀍`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,16 @@ Male personal name (Unhedged Greek: Τήλανδρος, Κελένδερος, Κ
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Τήλανδρος, Κελένδερος, Κελανδέ, Κηλάνως, Κηλανδρος, Κηλανδρως, Λειψάδρος, Τηλανδρος |
 | Consonantal skeleton | `q-r-d-r-y` |
+| Root or stratum | Greek τῆλε 'far' + ἀνήρ 'man' |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Note
+
+A man on a chariot tablet at Knossos (KN Sc 246). García Ramón has the same two words and finds the sense of the compound obscure. In DMic Aura Jorro rejects Georgiev's Κελένδερος.
+
+## Rival readings
+
+- Rival: a name in -iōn from \*Kʷēlandros (Ruijgh).
 
 ## Attestations (DAMOS)
 
@@ -56,5 +65,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. qe-ra-di-ri-jo; Vol. II, p. 195 |
 | Killen 2024 | Glossary, p. 1019 |
 | Ventris & Chadwick 1956 | p. 424, Appendix II: Index of Personal Names |
+| Literature | DMic II 195; Killen 2024, 1019; García Ramón 2025, 46 |
 
 <!-- END kaphtor:record -->

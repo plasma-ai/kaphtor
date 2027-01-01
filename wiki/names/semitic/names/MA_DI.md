@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/MA_DI
 title: "MA-DI"
-desc: "Maʾdi: place name: a unit of men and livestock in the HT rosters. Semitic, SPECULATIVE."
+desc: "Maʾdi: place name: a unit of men and livestock in the HT rosters. Semitic, CANDIDATE."
 tags: ["names", "place-name", "semitic"]
 kind: "name"
 form: "MA-DI"
 reading: "Maʾdi"
 attestations: ["HT118", "HT3", "HT69", "HT85b", "HT97a", "PH(?)31a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T15:11:22Z
 ---
 
 # MA-DI
@@ -29,10 +29,10 @@ updated: 2026-11-11T23:39:03Z
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
 | Root | [[wiki/names/semitic/roots/m-alef-d\|m-ʾ-d]] |
 | Proto-Semitic | \*mVʾad- (#1704) |
-| Reading's standing | SPECULATIVE |
-| Standing as a place name | SPECULATIVE |
-| Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; Gelb 1980; de Martino 2011; Peruzzi 1958 |
+| Reading's standing | CANDIDATE |
+| Standing as a place name | CANDIDATE |
+| Standing of the layer | CANDIDATE (lexicon_reading) |
+| Source | di Mino; Gelb 1980; GlOS 2; de Martino 2011; Peruzzi 1958 |
 
 ## Note
 
@@ -48,7 +48,7 @@ HT 97a .4 MA-DI 5 in the KA-RU list of men by place, after PA-I-TO 6 (GORILA I 1
 |---|---|
 | Amorite | MAʾD-IJA, MA-DI-IA, PN (Gelb 1980, no. 4453; cf. nos. 4454–55) |
 | Linear B | ma-di (KN As 603.2, Db 1168); ma-di-qo (KN Bk 806, Db 1460, Dl 930); \]ma-di-jo\[ (KH Z 3); ma-di-je (TH Av 101, Fq 214, 254, 258, 263) |
-| Hurrian | Madi PN, madi 'wisdom' (de Martino 2011, 68), rival |
+| Eblaite | ma-da a ma-da-ma 'more and more' (GlOS 2, 28) |
 
 ## Linear B
 

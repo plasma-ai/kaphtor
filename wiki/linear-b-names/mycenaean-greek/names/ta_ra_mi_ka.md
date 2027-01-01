@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ta_ra_mi_ka
 title: "ta-ra-mi-ka"
-desc: "Linear B female personal name at Pylos (Unhedged Greek: Θαλάμαι, Θαλαμικά). Mycenaean Greek."
+desc: "Linear B female personal name at Pylos: Thalamikā or Thalamiskā. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ta-ra-mi-ka"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ta-ra-mi-ka
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Female personal name (Unhedged Greek: Θαλάμαι, Θαλαμικά, Θαλαμωκά, θάλαιμος) · `𐀲𐀨𐀖𐀏`.
+**Thalamikā or Thalamiskā** · Woman's name · `𐀲𐀨𐀖𐀏`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Female personal name (Unhedged Greek: Θαλάμαι, Θαλαμικά, Θαλα
 | Gender | Female |
 | Linear B script | `𐀲𐀨𐀖𐀏` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Θαλάμαι, Θαλαμικά, Θαλαμωκά, θάλαιμος, ύκος |
 | Consonantal skeleton | `t-r-m-k` |
+| Root or stratum | Greek θάλαμος 'chamber', or the place name Θαλάμαι, + -ikā or -iskā |
+
+## Note
+
+A servant of the god with land at Pylos (PY Eb 464, Ep 705). Killen queries the reading.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1034 |
 | Nakassis 2013 | #804, p. 379, certain |
 | Ventris & Chadwick 1956 | p. 101, IV.2 Women's names |
+| Literature | DMic II 316; Killen 2024, 1034; Nakassis 2013, 379 |
 
 <!-- END kaphtor:record -->

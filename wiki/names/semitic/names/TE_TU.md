@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/TE_TU
 title: "TE-TU"
-desc: "Tetu: personal name; Ugaritic tt, syllabic te-et-te, tu-tu. Semitic, SPECULATIVE."
+desc: "Tetu: personal name; Ugaritic tt, syllabic te-et-te, tu-tu. Semitic, CANDIDATE."
 tags: ["names", "personal-name", "semitic"]
 kind: "name"
 form: "TE-TU"
 reading: "Tetu"
 attestations: ["HT7a", "HT13", "HT85b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T15:11:22Z
 ---
 
 # TE-TU
@@ -28,9 +28,9 @@ updated: 2026-12-08T14:15:02Z
 | Meaning | personal name; Ugaritic tt, syllabic te-et-te, tu-tu |
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
 | Root | [[wiki/names/semitic/roots/tetu\|Tetu]] |
-| Reading's standing | SPECULATIVE |
-| Standing as a personal name | SPECULATIVE |
-| Standing of the layer | SPECULATIVE (lexicon_reading) |
+| Reading's standing | CANDIDATE |
+| Standing as a personal name | CANDIDATE |
+| Standing of the layer | CANDIDATE (lexicon_reading) |
 | Source | di Mino; DULAT; Burlingame 2020 |
 
 ## Note

@@ -142,7 +142,8 @@ def counts_page(model: Model) -> tuple[str, str]:
     types = Counter(o.get("type") or "(none)" for o in model.onomasticon.values())
     body += ["## Onomasticon by type", ""] + table(["Type", "Entries"], [
         [esc(_words(t)), str(n)] for t, n in sorted(types.items(), key=lambda kv: (-kv[1], kv[0]))]) + [""]
-    layers = Counter(o.get("affiliation") or "unknown" for o in model.onomasticon.values())
+    layers = Counter(names.aff(o) if (o.get("affiliation") or "unknown") in names.LAYERS else o["affiliation"]
+                     for o in model.onomasticon.values())
     ono_total = len(model.onomasticon)
     body += ["## Onomasticon by language layer", ""] + table(["Layer", "Entries", "Share"], [
         [esc(names.LAYERS[a][1] if a in names.LAYERS else _words(a)), f"{n:,}",
@@ -254,11 +255,13 @@ def by_scribe(model: Model) -> tuple[str, str]:
     index = scribes.scribe_index(model.corpus)
     assigned = {key for keys in index.values() for key in keys}
     doubted = sum(1 for key in assigned if model.corpus[key].get("scribe_doubt"))
-    body = [(f"{len(index):,} scribes are assigned {len(assigned):,} records, {doubted:,} of them with a question "
-             "mark in the edition. A scribe is numbered within one site and one class of document. A record that two "
-             "scribes wrote stands under each, with the part each wrote."), "",
+    body = [(f"{len(index):,} scribes are assigned {len(assigned):,} records, {doubted:,} of them marked (?), where the "
+             "edition prints a question mark or another edition rejects the attribution. A scribe is numbered within "
+             "one site and one class of document. A record that two scribes wrote stands under each, with the part each "
+             "wrote."), "",
             ("The numbers are GORILA V's, except on the Haghia Triada tablets, which follow Militello 1989's "
-             "numbering; for those the column GORILA V gives the cells GORILA V prints for the same tablets."), ""]
+             "numbering; for those the column GORILA V gives the cells GORILA V prints for the same tablets. A scribe "
+             "whose source gives no number has a letter here."), ""]
 
     def record(key: str, label: str) -> str:
         rec, part = model.corpus[key], scribes.scribe_part(model.corpus[key], label)

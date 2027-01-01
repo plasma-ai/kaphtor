@@ -9,7 +9,7 @@ site: "Knossos"
 period: "[MM II]"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-28T22:03:11Z
+updated: 2026-12-31T04:02:06Z
 ---
 
 # CHIC_067—Four-sided bar #067
@@ -59,7 +59,7 @@ updated: 2026-12-28T22:03:11Z
 | Focus sequence | a: \]Δ \*171 100 \*155 ΔΘ \*156 1 \| b: \]\*180 1 \| c: \]\*152 1 X 092-031 1 \| d: X •\[ |
 | Words | \*156, RU\*-RE |
 | Gloss | \] ¼ · olive oil (\*171, šamn-) 100 · figs (\*155) ⅜ · wine (\*156, wayn) 1 ‖ \] butter (\*180, ḥemʾat) 1 ‖ \] calf (\*152) 1 · Reuel (ru\*-re, Ruʿ-ʾil PN) 1 ‖ \[unread\] \[ |
-| Notes | One end is lost on all four faces. The fractions are read Δ (302) ¼ and Θ (303) ⅛. CHIC doubts the 100 after \*171 and prints \*155, \*156, \*171 and \*180 in italics. On d stands a trace of one or two signs. Reuel is counted 1 on the sister bar CHIC_065 too. |
+| Notes | One end is lost on all four faces. The fractions are read Δ (302) ¼ and Θ (303) ⅛. CHIC doubts the 100 after \*171, possibly an open circle as on CHIC_065 (Schoep 2001, 157), and prints \*155, \*156, \*171 and \*180 in italics. On d stands a trace of one or two signs. Reuel is counted 1 on the sister bar CHIC_065 too. |
 
 ## Lexicon entries attested
 

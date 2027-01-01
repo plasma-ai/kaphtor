@@ -24,12 +24,13 @@ rival-evidence layers; none can confirm a Linear A analysis on its own.
 | Cypro-Minoan translations | 98 texts, incomplete; 601 words; 72 sign values | di Mino's readings: the sign groups of the words read, each with its line and Appendix A page, and no group for a word left unread; never counted with Linear A |
 | Cypro-Minoan grammar, lexicon, onomasticon & grid | 22 grammar hypotheses (1 CONFIRMED, 13 PROBABLE, 7 CANDIDATE, 1 SPECULATIVE after blind 41-text §7 holdout); 387 lexicon entries (17 paradigm stems, 19 lexical, 95 onomastic refs, 256 phonetic; 40 with IG XV 1 Amathus Eteocypriot comparanda); 95 onomasticon entries; 72 ruled / 28 unvalued aggregate grid | Read-word analytical layers built exclusively from ruled signs (T5 compliant: unvalued-sign hypotheses and `unread_words.json` stay unshipped) with deterministic statistical tests in `models/cypro-minoan-kernel/`; never counted with Linear A |
 | Old Assyrian Text-Fabric | 4,775 documents; 314,012 words | CDLI-derived: matching P-numbers must not be counted independently |
+| Ebla, open texts | 1,618 CDLI transliteration blocks (1,395 from Ebla, 222 from Tell Beydar, 1 from Tuttul; 1,359 tagged Eblaite), 109 DCCLT/Ebla lexical texts and 31 published ELiSiR entries | Shipped in `data/ane/cdli-ebla-oakk/`, `data/share-alike/oracc-dcclt-ebla/` and `data/ane/elisir-eblaite/`; five of the lexical texts are also CDLI blocks and count once |
 | Ebla Vocabulary | 142 pages; 904 links | Manuscript/source pages, VE entries, and later scholarship are explicitly typed |
 | Morphology evidence bank | 3,917,227 unique source-qualified rows from ORACC, Old Assyrian, TLHdig, and DAPCA | Analysis/token rows, not witness counts; 2,026,874 pass the strict typed-preservation filter |
 | Witness graph | 182,912 nodes; 12,187 links | Partial identity/discovery graph; only 5,953 adjudicated identity links are deduplicable |
 
 Of these, the repository ships the ORACC Hurro-Urartian glossary (`data/share-alike/oracc-hurro-urartian/`, read by
-`tools/ane/query_hurro_urartian_glossary.py`), the TLHdig 0.3 document records (`data/share-alike/anatolian/`), the
+`tools/ane/query_hurro_urartian_glossary.py`), the open Ebla texts, the TLHdig 0.3 document records (`data/share-alike/anatolian/`), the
 Cypro-Minoan catalogue, di Mino's readings of 98 translated texts, and the read-word analytical layers
 (`grammar_hypotheses.json`, `lexicon.json`, `onomasticon.json`, `grid.json` in `data/ane/cypro-minoan/`, read by
 `tools/linear_a/cypro_minoan_lookup.py` and rendered under `wiki/aegean/cypro-minoan/`) alongside IG XV 1's records

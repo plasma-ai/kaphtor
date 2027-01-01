@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "piqitti"
 attestations: ["HT116a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:36:45Z
 ---
 
 # PI-*34-TE
@@ -50,10 +50,11 @@ HT 116a PI-\*34-TE GRA 5, then OLE 5, OLE+MI 1, \*OLIV+TU 2: one of six entries 
 | Akkadian | piqittu 'provisioning, control, muster, charge' (CAD P 388) |
 | Hebrew | piqqādôn 'deposit, stored goods', wəhāyâ hāʾōkel ləpiqqādôn lāʾāreṣ 'and the food shall be a store for the land' (Gen 41:36; HALOT 958) |
 | Phoenician | mpqd 'depository, storehouse, warehouse' (Krahmalkov 302) |
+| Eblaite | ib-gi-du, PN, from /p-q-d/ 'to provide, care for' (GlOS 2, 126) |
 
 ### Source
 
-di Mino; Huehnergard 1997; CAD P; DULAT; HALOT; CAD B; Younger, Linear A Texts
+di Mino; Huehnergard 1997; CAD P; DULAT; HALOT; CAD B; GlOS 2; Younger, Linear A Texts
 
 ## Attestations
 

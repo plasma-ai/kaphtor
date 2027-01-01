@@ -6,17 +6,17 @@
     "documents": 1603
   },
   "lexicon": {
-    "entries": 804,
+    "entries": 805,
     "tiers": {
       "CONFIRMED": 19,
       "PROBABLE": 80,
-      "CANDIDATE": 282,
-      "SPECULATIVE": 423
+      "CANDIDATE": 294,
+      "SPECULATIVE": 412
     }
   },
   "translations": {
-    "complete": 591,
-    "incomplete": 125
+    "complete": 592,
+    "incomplete": 124
   },
   "sign_values": {
     "total": 43,

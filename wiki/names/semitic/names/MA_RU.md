@@ -8,7 +8,7 @@ form: "MA-RU"
 reading: "Maruʾ"
 attestations: ["HT117a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # MA-RU
@@ -49,7 +49,6 @@ HT 117a, one of ten men counted 1 each under MA-KA-RI-TE (KU-RO 10), between KU-
 | Amorite | MARUʾ+JAT-UM, MARUʾ+LI+ʾEL, MAʾR-U+ZAʾT-U-HU, all written MA-RU- (Gelb 1980, nos. 4542, 4543, 4545); Tuttul dādu-marʾum 'my beloved is fat' (Buck 2018, 327) |
 | Ugaritic | mrủ 'fattened; fatling' (DULAT 563); syll. ma-ru-u 'fattened' (GlOS 2, 46) |
 | Hebrew | mərîʾ 'fatted steer' (HALOT 635) |
-| Linear A | rival MA+RU (A559), the wool logogram, and MA+RU-ME (HT 24a) |
 
 ## Attestations
 

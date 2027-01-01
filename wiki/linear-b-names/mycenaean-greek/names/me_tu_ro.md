@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/me_tu_ro
 title: "me-tu-ro"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Μέθυλλος, Μέγωλος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Methullos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "me-tu-ro"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # me-tu-ro
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Μέθυλλος, Μέγωλος, μέθο) · `𐀕𐀶𐀫`.
+**Methullos** · Man's name · `𐀕𐀶𐀫`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: Μέθυλλος, Μέγωλος, μέθο) 
 | Gender | Male |
 | Linear B script | `𐀕𐀶𐀫` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Μέθυλλος, Μέγωλος, μέθο |
 | Consonantal skeleton | `m-t-r` |
+| Root or stratum | Greek μέθυ 'wine' + -ullos |
+
+## Note
+
+A man with goats at Knossos (KN C 954). Μέθυλλος is a later Greek name, and Killen queries the match.
 
 ## Attestations (DAMOS)
 
@@ -53,5 +58,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. me-tu-ro; Vol. I, p. 446 |
 | Killen 2024 | Glossary, p. 989 |
+| Literature | DMic I 446; Killen 2024, 989 |
 
 <!-- END kaphtor:record -->

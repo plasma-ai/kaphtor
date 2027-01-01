@@ -10,8 +10,8 @@ confidence_tier: "UNANALYZED"
 greek_certainty: "none"
 substantive: true
 sites: ["KN"]
-created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:51Z
+created: 2027-01-01T04:52:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # te-jo
@@ -38,6 +38,8 @@ Male personal name (No Greek etymology) · `𐀳𐀍`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Akkadian context at Ugarit | ti-ya | speculative | RS 17.316, 9′. Kinlaw 1967, 120 | di Mino | Tiya, a man of Ura, a merchant and a witness. With e for i and Greek -os it gives both signs. |
+| Hurrian, Nuzi | Ar-te-ia | speculative | NPN 34, 264 | di Mino | Ar-teya, a common man's name. The second element -teya also ends Akku-teya (NPN 18) and Akip-teya (NPN 16). |
 | Linear B, Knossos | ze-ro | control | KN Dv 7617.B, L 565.1, X 7810, DAMOS 2535, 516, 2669. DMic II 326. KN Da 5218, DAMOS 1709. Killen 2024, 1036, 1054 | di Mino | Both precede e-ko-so in flock accounts. The comparison supports a personal name in Dv 7617. X 7810 has only \]te-jo \[. |
 
 ## Attestations (DAMOS)

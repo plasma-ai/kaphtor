@@ -8,7 +8,7 @@ form: "I-TI-NI-SA"
 reading: "ʾItniša"
 attestations: ["ZA15a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # I-TI-NI-SA
@@ -47,7 +47,7 @@ ZA 15a .2 I-TI-NI-SA 10, intact, second entry under the first wine heading, afte
 | Language | Comparison |
 |---|---|
 | Amorite | IT-NU-ŠA, Mari (Gelb 1980, AS 21, 610, no. 3828) |
-| Ugaritic | ỉtn PN, syll. it-ta-na\[; ỉtnn 'present' (DULAT 119) |
+| Ugaritic | ỉtn PN, syll. it-ta-na\[ (DULAT 119) |
 
 ## Attestations
 

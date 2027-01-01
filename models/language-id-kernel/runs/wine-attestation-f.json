@@ -1,0 +1,5047 @@
+{
+  "mode": "retrospective",
+  "promotion_allowed": false,
+  "domain": "WINE",
+  "source": "runs/acrophony-f-mixture.json",
+  "reference_sha256": "bb6b3ffe38936f8e94d4d1d9219148bb2147a1e0131495188494d8bf02c48d08",
+  "script_sha256": "cb3c6cd4253301e3c38d29065d9bf5820e23f3231f9090d8a88d7099cfc909bb",
+  "linear_b_n": 18,
+  "linear_b_wine": 0,
+  "classes": {
+    "wine": "Wine or must sense in a lexicon or a proposed wine name in context",
+    "qualifier": "Modifier used with wine in a cited phrase",
+    "related": "Vine, fruit, service, container or indirect reference",
+    "generic": "General description without verified use for wine here",
+    "other": "Other beverage or no specific grape wine identification",
+    "unverified": "Supplied form or beverage sense unresolved"
+  },
+  "inventory": [
+    {
+      "id": "expanded/WINE/semitic/1",
+      "list": "expanded",
+      "language": "semitic",
+      "headword": "yaynu",
+      "initial": "JA",
+      "supplied_gloss": "wine",
+      "supplied_source": "DULAT³ 954 s.v. yn (/yēn-/); EA ye-nu; HALOT 409 s.v. יַיִן",
+      "class": "wine",
+      "locator": "DULAT³ 954, yn",
+      "assessment": "Wine. The entry does not establish the model vowels."
+    },
+    {
+      "id": "expanded/WINE/semitic/2",
+      "list": "expanded",
+      "language": "semitic",
+      "headword": "karānu",
+      "initial": "KA",
+      "supplied_gloss": "wine, grape",
+      "supplied_source": "CAD K:202 (Akk. karānu); ORACC",
+      "class": "wine",
+      "locator": "CAD K 202, karānu 1",
+      "assessment": "Akkadian wine."
+    },
+    {
+      "id": "expanded/WINE/semitic/3",
+      "list": "expanded",
+      "language": "semitic",
+      "headword": "ḥamru",
+      "initial": "A",
+      "supplied_gloss": "fermented/sparkling wine",
+      "supplied_source": "DULAT³ 364 s.v. ḫmr; HALOT 330 s.v. חֶמֶר",
+      "class": "wine",
+      "locator": "DULAT³ 390, ḫmr, KTU 1.3 I 16 and 1.23:6",
+      "assessment": "Wine. Sparkling is uncertain. Compare NW Semitic ḥmr. Ugaritic ḫ and project ḥ differ."
+    },
+    {
+      "id": "expanded/WINE/semitic/4",
+      "list": "expanded",
+      "language": "semitic",
+      "headword": "tīrōšu",
+      "initial": "TI",
+      "supplied_gloss": "new wine, must",
+      "supplied_source": "DULAT³ 878 s.v. trt; HALOT 1727 s.v. תִּירוֹשׁ",
+      "class": "wine",
+      "locator": "HALOT תירוש 10146, DULAT³ 867, trṯ",
+      "assessment": "Hebrew must or new wine. The Ugaritic parallel is trṯ."
+    },
+    {
+      "id": "expanded/WINE/semitic/5",
+      "list": "expanded",
+      "language": "semitic",
+      "headword": "ṭābu",
+      "initial": "TA",
+      "supplied_gloss": "good wine",
+      "supplied_source": "DULAT³ 873 s.v. ṭb (Ug. yn ṭb, KTU 4.213)",
+      "class": "qualifier",
+      "locator": "DULAT³ 873, ṭb, KTU 4.213:1–2",
+      "assessment": "Ugaritic yn ṭb contrasts with yn d l ṭb. The vowels are supplied."
+    },
+    {
+      "id": "expanded/WINE/semitic/6",
+      "list": "expanded",
+      "language": "semitic",
+      "headword": "misku",
+      "initial": "MI",
+      "supplied_gloss": "mixed wine, mixed drink",
+      "supplied_source": "DULAT³ 575 s.v. msk (KTU 1.19 IV 61, parallel to yn)",
+      "class": "wine",
+      "locator": "DULAT³ 575, msk, KTU 1.19 IV 61",
+      "assessment": "Mixed wine or drink parallel to yn. A vessel interpretation is also possible."
+    },
+    {
+      "id": "legacy/WINE/semitic/1",
+      "list": "legacy",
+      "language": "semitic",
+      "headword": "raqḥu",
+      "initial": "RA",
+      "supplied_gloss": "Heb. yayin hāreqaḥ 'spiced wine'",
+      "supplied_source": null,
+      "class": "qualifier",
+      "locator": "OSHB Song 8:2, יין הרקח",
+      "assessment": "Spiced wine. A nominal modifier in later Hebrew."
+    },
+    {
+      "id": "legacy/WINE/semitic/2",
+      "list": "legacy",
+      "language": "semitic",
+      "headword": "ṭābu",
+      "initial": "TA",
+      "supplied_gloss": "Ug. yn ṭb 'good wine'",
+      "supplied_source": null,
+      "class": "qualifier",
+      "locator": "DULAT³ 873, ṭb, KTU 4.213:1–2",
+      "assessment": "Ugaritic yn ṭb contrasts with yn d l ṭb. The vowels are supplied."
+    },
+    {
+      "id": "legacy/WINE/semitic/3",
+      "list": "legacy",
+      "language": "semitic",
+      "headword": "ḥamru",
+      "initial": "A",
+      "supplied_gloss": "Ug. ḫmr 'fermented wine'",
+      "supplied_source": null,
+      "class": "wine",
+      "locator": "DULAT³ 390, ḫmr, KTU 1.3 I 16 and 1.23:6",
+      "assessment": "Wine. Sparkling is uncertain. Compare NW Semitic ḥmr. Ugaritic ḫ and project ḥ differ."
+    },
+    {
+      "id": "legacy/WINE/semitic/4",
+      "list": "legacy",
+      "language": "semitic",
+      "headword": "kadu",
+      "initial": "KA",
+      "supplied_gloss": "Ug. kd yn 'jar of wine'",
+      "supplied_source": null,
+      "class": "related",
+      "locator": "DULAT³ 424, kd I, KTU 1.91 I 27",
+      "assessment": "Jar in kd yn, a container."
+    },
+    {
+      "id": "expanded/WINE/greek/1",
+      "list": "expanded",
+      "language": "greek",
+      "headword": "woinos",
+      "initial": "WO",
+      "supplied_gloss": "wine",
+      "supplied_source": "Myc. wo-no, Gk. οἶνος, PY Vn 20; DMic II:443; CB63",
+      "class": "wine",
+      "locator": "DMic II 443, wo-no, PY Vn 20.2",
+      "assessment": "Mycenaean wine."
+    },
+    {
+      "id": "expanded/WINE/greek/2",
+      "list": "expanded",
+      "language": "greek",
+      "headword": "methu",
+      "initial": "ME",
+      "supplied_gloss": "wine, sweet drink",
+      "supplied_source": "Gk. μέθυ (Hom.; LSJ)",
+      "class": "wine",
+      "locator": "LSJ μέθυ, Il. 9.469 and Od. 4.746",
+      "assessment": "Homeric wine."
+    },
+    {
+      "id": "expanded/WINE/greek/3",
+      "list": "expanded",
+      "language": "greek",
+      "headword": "dereuko",
+      "initial": "DE",
+      "supplied_gloss": "sweet new wine",
+      "supplied_source": "Myc. de-re-u-ko (*dleukos), KN Uc 160; DMic I:168; CB63 (gleukos deduplicated)",
+      "class": "wine",
+      "locator": "DMic I, de-re-u-ko, KN Uc 160[+]8032.4",
+      "assessment": "Damaged Mycenaean entry by VIN. Sweet new wine is an interpretation."
+    },
+    {
+      "id": "expanded/WINE/greek/4",
+      "list": "expanded",
+      "language": "greek",
+      "headword": "eruthros",
+      "initial": "E",
+      "supplied_gloss": "red (wine)",
+      "supplied_source": "Myc. e-ru-ta-ra, Gk. ἐρυθρός (Hom.; DMic I:249; CB63)",
+      "class": "qualifier",
+      "locator": "LSJ οἶνος, Od. 5.165 and 9.163",
+      "assessment": "Homeric ἐρυθρός with wine. Mycenaean e-ru-ta-ra at MY Ge 603.1 concerns ka-na-ko."
+    },
+    {
+      "id": "expanded/WINE/greek/5",
+      "list": "expanded",
+      "language": "greek",
+      "headword": "nektar",
+      "initial": "NE",
+      "supplied_gloss": "nectar, ritual drink",
+      "supplied_source": "Gk. νέκταρ (Hom.; LSJ)",
+      "class": "wine",
+      "locator": "LSJ νέκταρ, Call. Fr. 115 and Nic. Al. 44",
+      "assessment": "Later wine sense. The Homeric comparison in Od. 9.359 alone would be insufficient."
+    },
+    {
+      "id": "expanded/WINE/greek/6",
+      "list": "expanded",
+      "language": "greek",
+      "headword": "oxos",
+      "initial": "O",
+      "supplied_gloss": "sour wine, vinegar",
+      "supplied_source": "Gk. ὄξος (LSJ)",
+      "class": "wine",
+      "locator": "LSJ ὄξος I, Ar. Ach. 35",
+      "assessment": "Classical poor wine. Also vinegar."
+    },
+    {
+      "id": "legacy/WINE/greek/1",
+      "list": "legacy",
+      "language": "greek",
+      "headword": "woinos",
+      "initial": "WO",
+      "supplied_gloss": "Myc. wo-no 'wine'",
+      "supplied_source": null,
+      "class": "wine",
+      "locator": "DMic II 443, wo-no, PY Vn 20.2",
+      "assessment": "Mycenaean wine."
+    },
+    {
+      "id": "legacy/WINE/greek/2",
+      "list": "legacy",
+      "language": "greek",
+      "headword": "methu",
+      "initial": "ME",
+      "supplied_gloss": "Gk. μέθυ 'wine'",
+      "supplied_source": null,
+      "class": "wine",
+      "locator": "LSJ μέθυ, Il. 9.469 and Od. 4.746",
+      "assessment": "Homeric wine."
+    },
+    {
+      "id": "legacy/WINE/greek/3",
+      "list": "legacy",
+      "language": "greek",
+      "headword": "gleukos",
+      "initial": "KE",
+      "supplied_gloss": "Gk. γλεῦκος 'sweet wine'",
+      "supplied_source": null,
+      "class": "wine",
+      "locator": "LSJ γλεῦκος, Arist. Mete. 380b32",
+      "assessment": "Classical must."
+    },
+    {
+      "id": "legacy/WINE/greek/4",
+      "list": "legacy",
+      "language": "greek",
+      "headword": "deuka",
+      "initial": "DE",
+      "supplied_gloss": "Myc. de-re-u-ko 'new wine'",
+      "supplied_source": null,
+      "class": "unverified",
+      "locator": "Compare DMic I, de-re-u-ko, KN Uc 160[+]8032.4",
+      "assessment": "The supplied deuka is a compression of the same damaged witness cited for dereuko."
+    },
+    {
+      "id": "expanded/WINE/anatolian/1",
+      "list": "expanded",
+      "language": "anatolian",
+      "headword": "wiyana",
+      "initial": "WI",
+      "supplied_gloss": "wine",
+      "supplied_source": "Hitt. wiyana- (Kloekhorst EDHIL 1012; TLHdig)",
+      "class": "wine",
+      "locator": "Kloekhorst EDHIL 1012, KBo 6.26 i 18",
+      "assessment": "Hittite wine under u̯ii̯an-."
+    },
+    {
+      "id": "expanded/WINE/anatolian/2",
+      "list": "expanded",
+      "language": "anatolian",
+      "headword": "maddu",
+      "initial": "MA",
+      "supplied_gloss": "wine",
+      "supplied_source": "CLuw. maddu- (Melchert CLL 143)",
+      "class": "wine",
+      "locator": "Melchert CLL 144, KBo VII 68 ii 10",
+      "assessment": "Cuneiform Luwian wine."
+    },
+    {
+      "id": "expanded/WINE/anatolian/3",
+      "list": "expanded",
+      "language": "anatolian",
+      "headword": "walḫi",
+      "initial": "WA",
+      "supplied_gloss": "cultic fermented beverage",
+      "supplied_source": "Hitt. walḫi- (TLHdig; EDHIL)",
+      "class": "other",
+      "locator": "CHD L–N 193 §6′, KBo 13.114 ii 16–18",
+      "assessment": "A drink listed separately from GEŠTIN and beer."
+    },
+    {
+      "id": "expanded/WINE/anatolian/4",
+      "list": "expanded",
+      "language": "anatolian",
+      "headword": "tawal",
+      "initial": "TA",
+      "supplied_gloss": "cultic beverage",
+      "supplied_source": "Hitt. tawal (TLHdig)",
+      "class": "other",
+      "locator": "CHD L–N 193 §6′, KBo 13.114 ii 16–18",
+      "assessment": "A drink listed separately from GEŠTIN and beer."
+    },
+    {
+      "id": "expanded/WINE/anatolian/5",
+      "list": "expanded",
+      "language": "anatolian",
+      "headword": "mitgaima",
+      "initial": "MI",
+      "supplied_gloss": "sweet, sweetened",
+      "supplied_source": "CLuw. mitgaima/i- (Melchert CLL 147; TLHdig)",
+      "class": "generic",
+      "locator": "Melchert CLL 148, mitgaima/i-, CHD L–N 305–306",
+      "assessment": "Sweet. The syllabic evidence there concerns bread. The reading of GEŠTIN KU₇ is unresolved."
+    },
+    {
+      "id": "expanded/WINE/anatolian/6",
+      "list": "expanded",
+      "language": "anatolian",
+      "headword": "išpanduzzi",
+      "initial": "I",
+      "supplied_gloss": "libation (wine)",
+      "supplied_source": "Hitt. išpanduzzi- (TLHdig; EDHIL 404)",
+      "class": "related",
+      "locator": "Puhvel HED 1–2, 437, KUB II 13 IV 9–11",
+      "assessment": "Wine libation. The term concerns the offering or vessel."
+    },
+    {
+      "id": "legacy/WINE/anatolian/1",
+      "list": "legacy",
+      "language": "anatolian",
+      "headword": "wiyana",
+      "initial": "WI",
+      "supplied_gloss": "Hitt. wiyana- 'wine'",
+      "supplied_source": null,
+      "class": "wine",
+      "locator": "Kloekhorst EDHIL 1012, KBo 6.26 i 18",
+      "assessment": "Hittite wine under u̯ii̯an-."
+    },
+    {
+      "id": "legacy/WINE/anatolian/2",
+      "list": "legacy",
+      "language": "anatolian",
+      "headword": "maddu",
+      "initial": "MA",
+      "supplied_gloss": "Luw. maddu- 'wine'",
+      "supplied_source": null,
+      "class": "wine",
+      "locator": "Melchert CLL 144, KBo VII 68 ii 10",
+      "assessment": "Cuneiform Luwian wine."
+    },
+    {
+      "id": "legacy/WINE/anatolian/3",
+      "list": "legacy",
+      "language": "anatolian",
+      "headword": "marnuwan",
+      "initial": "MA",
+      "supplied_gloss": "Hitt. fermented drink",
+      "supplied_source": null,
+      "class": "other",
+      "locator": "Kloekhorst EDHIL 561, marnuu̯ant-",
+      "assessment": "A kind of beer."
+    },
+    {
+      "id": "legacy/WINE/anatolian/4",
+      "list": "legacy",
+      "language": "anatolian",
+      "headword": "walhi",
+      "initial": "WA",
+      "supplied_gloss": "Hitt. walḫi- 'beverage'",
+      "supplied_source": null,
+      "class": "other",
+      "locator": "CHD L–N 193 §6′, KBo 13.114 ii 16–18",
+      "assessment": "Legacy spelling for walḫi. Listed separately from wine."
+    },
+    {
+      "id": "expanded/WINE/hurrian/1",
+      "list": "expanded",
+      "language": "hurrian",
+      "headword": "tuli",
+      "initial": "TU",
+      "supplied_gloss": "vine, vineyard",
+      "supplied_source": "Hurr. (GIŠ.)tuli [Boğ] = sumgr. (GIŠ.)GEŠTIN, Hitt. wiyana-, Akk. karānu, Urart. uldi (Richter BGH 467; Haas 1989a:269, 2003a:251)",
+      "class": "related",
+      "locator": "Richter BGH 467, (GIŠ.)tuli",
+      "assessment": "Grapevine or vineyard."
+    },
+    {
+      "id": "expanded/WINE/hurrian/2",
+      "list": "expanded",
+      "language": "hurrian",
+      "headword": "ḥaluli",
+      "initial": "KA",
+      "supplied_gloss": "grape, vine-fruit",
+      "supplied_source": "Hurr. ḥaluli [Boğ], ḥalūlu [Nuzi] = (GIŠ.)GEŠTIN, Hitt. muri-, Urart. ḥaluli 'wine' (Richter BGH 122; Haas 1989a:269, 2003a:254)",
+      "class": "related",
+      "locator": "Richter BGH 122, ḥaluli",
+      "assessment": "Fruit, possibly grape. The wine comparison there is Urartian."
+    },
+    {
+      "id": "expanded/WINE/hurrian/3",
+      "list": "expanded",
+      "language": "hurrian",
+      "headword": "šuḫi",
+      "initial": "SU",
+      "supplied_gloss": "new, fresh (vintage)",
+      "supplied_source": "Hurr. šuhī [Ug] = sum. GIBIL, Akk. eššu, Urart. šuhī (Richter BGH 403; André-Salvini/Salvini 1998:17)",
+      "class": "generic",
+      "locator": "Richter BGH 403, šuḫi [Ug]",
+      "assessment": "New, compared with [GI]BIL and Akkadian eššu. Vintage is inferred."
+    },
+    {
+      "id": "expanded/WINE/hurrian/4",
+      "list": "expanded",
+      "language": "hurrian",
+      "headword": "niri",
+      "initial": "NI",
+      "supplied_gloss": "good, fine (wine/offering)",
+      "supplied_source": "Hurr. niri I [passim] 'good' (Richter BGH 276; Laroche GLH 185)",
+      "class": "generic",
+      "locator": "Richter BGH 276, niri I",
+      "assessment": "Good. No wine phrase located."
+    },
+    {
+      "id": "expanded/WINE/hurrian/5",
+      "list": "expanded",
+      "language": "hurrian",
+      "headword": "timeri",
+      "initial": "TI",
+      "supplied_gloss": "dark (wine)",
+      "supplied_source": "Hurr. tima/eri I [Boğ] 'dark', = Hitt. dankui- (Richter BGH 459; Neu 1991a:374)",
+      "class": "generic",
+      "locator": "Richter BGH 459, tima/eri I",
+      "assessment": "Dark. No wine phrase located."
+    },
+    {
+      "id": "expanded/WINE/hurrian/6",
+      "list": "expanded",
+      "language": "hurrian",
+      "headword": "šeḫali",
+      "initial": "SE",
+      "supplied_gloss": "pure, clear (drink/offering)",
+      "supplied_source": "Hurr. šeḫali [Boğ] 'pure, clean' (Richter BGH 368-369; Laroche GLH 224)",
+      "class": "generic",
+      "locator": "Richter BGH 368–369, še/iḫali",
+      "assessment": "Pure, including ritual purity."
+    },
+    {
+      "id": "legacy/WINE/hurrian/1",
+      "list": "legacy",
+      "language": "hurrian",
+      "headword": "taršu",
+      "initial": "TA",
+      "supplied_gloss": "Hurr. beverage",
+      "supplied_source": null,
+      "class": "unverified",
+      "locator": "Legacy list, no locator. Richter BGH search inconclusive.",
+      "assessment": "Beverage gloss unconfirmed."
+    },
+    {
+      "id": "legacy/WINE/hurrian/2",
+      "list": "legacy",
+      "language": "hurrian",
+      "headword": "šiye",
+      "initial": "SI",
+      "supplied_gloss": "Hurr. drink",
+      "supplied_source": null,
+      "class": "related",
+      "locator": "Compare Richter BGH 366, šie/a, Campbell 2015, 58 ex. 4.40 n. 103",
+      "assessment": "Water. Campbell interprets good water in a libation as a euphemism for wine."
+    },
+    {
+      "id": "legacy/WINE/hurrian/3",
+      "list": "legacy",
+      "language": "hurrian",
+      "headword": "kuri",
+      "initial": "KU",
+      "supplied_gloss": "Hurr. drink",
+      "supplied_source": null,
+      "class": "unverified",
+      "locator": "Compare Richter BGH 227, kuri",
+      "assessment": "A possible homonym means anger. The drink gloss lacks a locator."
+    },
+    {
+      "id": "legacy/WINE/hurrian/4",
+      "list": "legacy",
+      "language": "hurrian",
+      "headword": "madi",
+      "initial": "MA",
+      "supplied_gloss": "Hurr. drink",
+      "supplied_source": null,
+      "class": "unverified",
+      "locator": "Compare Richter BGH 248, madi",
+      "assessment": "A possible homonym concerns understanding. The drink gloss lacks a locator."
+    },
+    {
+      "id": "expanded/WINE/egyptian/1",
+      "list": "expanded",
+      "language": "egyptian",
+      "headword": "jrp",
+      "initial": "JU",
+      "supplied_gloss": "wine",
+      "supplied_source": "Eg. jrp (TLA 29740; Wikt recon. /ˈjuːɾap/, Copt. ērp)",
+      "class": "wine",
+      "locator": "TLA 29740, ORAEC oraec6-s27",
+      "assessment": "Wine."
+    },
+    {
+      "id": "expanded/WINE/egyptian/2",
+      "list": "expanded",
+      "language": "egyptian",
+      "headword": "šdḥ",
+      "initial": "SE",
+      "supplied_gloss": "sweet wine, shedeh",
+      "supplied_source": "Eg. šdḥ (TLA 158910; Egyptological filler e)",
+      "class": "wine",
+      "locator": "TLA 158910, ORAEC oraec9-s89",
+      "assessment": "Shedeh, glossed as wine. Color unresolved."
+    },
+    {
+      "id": "expanded/WINE/egyptian/3",
+      "list": "expanded",
+      "language": "egyptian",
+      "headword": "wnšt",
+      "initial": "WE",
+      "supplied_gloss": "wine",
+      "supplied_source": "Eg. wnš.t (TLA 47060; Egyptological filler e)",
+      "class": "wine",
+      "locator": "TLA 47060, wnš.t",
+      "assessment": "Wine lemma. No sentence in the local ORAEC sample."
+    },
+    {
+      "id": "expanded/WINE/egyptian/4",
+      "list": "expanded",
+      "language": "egyptian",
+      "headword": "bnjt",
+      "initial": "PI",
+      "supplied_gloss": "date wine",
+      "supplied_source": "Eg. bnj.t (TLA 55990; cf. bnr /biˈniɾ/)",
+      "class": "other",
+      "locator": "TLA 55990, bnr.t, ORAEC oraec2145-s5",
+      "assessment": "Date wine. Different fruit."
+    },
+    {
+      "id": "expanded/WINE/egyptian/5",
+      "list": "expanded",
+      "language": "egyptian",
+      "headword": "nḏm",
+      "initial": "NA",
+      "supplied_gloss": "sweet",
+      "supplied_source": "Eg. nḏm (TLA 500020; Wikt recon. /ˈnaːtʼam/)",
+      "class": "qualifier",
+      "locator": "TLA 91410, ORAEC oraec569-s17 and oraec102-s20",
+      "assessment": "Sweet in jrp nḏm. The supplied 500020 identifies the verb. The parallel is counted once."
+    },
+    {
+      "id": "expanded/WINE/egyptian/6",
+      "list": "expanded",
+      "language": "egyptian",
+      "headword": "dšr",
+      "initial": "DA",
+      "supplied_gloss": "red (wine)",
+      "supplied_source": "Eg. dšr (TLA 180690; Wikt recon. /tʼaˈʃaɾ/)",
+      "class": "generic",
+      "locator": "TLA 180690, ORAEC oraec7-s129",
+      "assessment": "Be red. A translation of šdḥ as red wine would not attest this word with wine."
+    }
+  ],
+  "samples": {
+    "29": [
+      "GRA+KU",
+      "GRA+PA",
+      "GRA+QE",
+      "OLE+KI",
+      "OLE+MI",
+      "OLE+DI",
+      "OLE+TA",
+      "OLE+NE",
+      "OLE+RI",
+      "VIN+RA",
+      "GRA+DA",
+      "OLE+TU",
+      "OLE+U",
+      "VIN+KA",
+      "VIN+SA",
+      "VIN+TE",
+      "VIN+WA",
+      "VINb+WI",
+      "OLE+KI+ME[ME]",
+      "OLE+QE+DI[QE]",
+      "*404/*407+A",
+      "*406VAS+KE",
+      "*413+SU",
+      "TI+*412VAS",
+      "*OLIV+TU",
+      "CAPm+KU",
+      "HIDE+SA[B/L]",
+      "QI+SI",
+      "VIR+KA"
+    ],
+    "29_no_oil": [
+      "GRA+KU",
+      "GRA+PA",
+      "GRA+QE",
+      "VIN+RA",
+      "GRA+DA",
+      "VIN+KA",
+      "VIN+SA",
+      "VIN+TE",
+      "VIN+WA",
+      "VINb+WI",
+      "*404/*407+A",
+      "*406VAS+KE",
+      "*413+SU",
+      "TI+*412VAS",
+      "*OLIV+TU",
+      "CAPm+KU",
+      "HIDE+SA[B/L]",
+      "QI+SI",
+      "VIR+KA"
+    ],
+    "29_wine": [
+      "VIN+RA",
+      "VIN+KA",
+      "VIN+SA",
+      "VIN+TE",
+      "VIN+WA",
+      "VINb+WI"
+    ],
+    "31": [
+      "GRA+KU",
+      "GRA+PA",
+      "GRA+QE",
+      "OLE+KI",
+      "OLE+MI",
+      "OLE+DI",
+      "OLE+TA",
+      "OLE+NE",
+      "OLE+RI",
+      "VIN+RA",
+      "GRA+DA",
+      "OLE+TU",
+      "OLE+U",
+      "VIN+KA",
+      "VIN+SA",
+      "VIN+TE",
+      "VIN+WA",
+      "VINb+WI",
+      "OLE+KI+ME[ME]",
+      "OLE+QE+DI[QE]",
+      "*404/*407+A",
+      "*406VAS+KE",
+      "*413+SU",
+      "TI+*412VAS",
+      "*OLIV+TU",
+      "CAPm+KU",
+      "HIDE+SA[B/L]",
+      "QI+SI",
+      "VIR+KA",
+      "ME-VIN",
+      "VIN-SU"
+    ],
+    "31_no_oil": [
+      "GRA+KU",
+      "GRA+PA",
+      "GRA+QE",
+      "VIN+RA",
+      "GRA+DA",
+      "VIN+KA",
+      "VIN+SA",
+      "VIN+TE",
+      "VIN+WA",
+      "VINb+WI",
+      "*404/*407+A",
+      "*406VAS+KE",
+      "*413+SU",
+      "TI+*412VAS",
+      "*OLIV+TU",
+      "CAPm+KU",
+      "HIDE+SA[B/L]",
+      "QI+SI",
+      "VIR+KA",
+      "ME-VIN",
+      "VIN-SU"
+    ],
+    "31_wine": [
+      "VIN+RA",
+      "VIN+KA",
+      "VIN+SA",
+      "VIN+TE",
+      "VIN+WA",
+      "VINb+WI",
+      "ME-VIN",
+      "VIN-SU"
+    ],
+    "no_oil_drop_VIN+RA": [
+      "GRA+KU",
+      "GRA+PA",
+      "GRA+QE",
+      "GRA+DA",
+      "VIN+KA",
+      "VIN+SA",
+      "VIN+TE",
+      "VIN+WA",
+      "VINb+WI",
+      "*404/*407+A",
+      "*406VAS+KE",
+      "*413+SU",
+      "TI+*412VAS",
+      "*OLIV+TU",
+      "CAPm+KU",
+      "HIDE+SA[B/L]",
+      "QI+SI",
+      "VIR+KA",
+      "ME-VIN",
+      "VIN-SU"
+    ],
+    "no_oil_drop_VIN+KA": [
+      "GRA+KU",
+      "GRA+PA",
+      "GRA+QE",
+      "VIN+RA",
+      "GRA+DA",
+      "VIN+SA",
+      "VIN+TE",
+      "VIN+WA",
+      "VINb+WI",
+      "*404/*407+A",
+      "*406VAS+KE",
+      "*413+SU",
+      "TI+*412VAS",
+      "*OLIV+TU",
+      "CAPm+KU",
+      "HIDE+SA[B/L]",
+      "QI+SI",
+      "VIR+KA",
+      "ME-VIN",
+      "VIN-SU"
+    ],
+    "no_oil_drop_VIN+SA": [
+      "GRA+KU",
+      "GRA+PA",
+      "GRA+QE",
+      "VIN+RA",
+      "GRA+DA",
+      "VIN+KA",
+      "VIN+TE",
+      "VIN+WA",
+      "VINb+WI",
+      "*404/*407+A",
+      "*406VAS+KE",
+      "*413+SU",
+      "TI+*412VAS",
+      "*OLIV+TU",
+      "CAPm+KU",
+      "HIDE+SA[B/L]",
+      "QI+SI",
+      "VIR+KA",
+      "ME-VIN",
+      "VIN-SU"
+    ],
+    "no_oil_drop_VIN+TE": [
+      "GRA+KU",
+      "GRA+PA",
+      "GRA+QE",
+      "VIN+RA",
+      "GRA+DA",
+      "VIN+KA",
+      "VIN+SA",
+      "VIN+WA",
+      "VINb+WI",
+      "*404/*407+A",
+      "*406VAS+KE",
+      "*413+SU",
+      "TI+*412VAS",
+      "*OLIV+TU",
+      "CAPm+KU",
+      "HIDE+SA[B/L]",
+      "QI+SI",
+      "VIR+KA",
+      "ME-VIN",
+      "VIN-SU"
+    ],
+    "no_oil_drop_VIN+WA": [
+      "GRA+KU",
+      "GRA+PA",
+      "GRA+QE",
+      "VIN+RA",
+      "GRA+DA",
+      "VIN+KA",
+      "VIN+SA",
+      "VIN+TE",
+      "VINb+WI",
+      "*404/*407+A",
+      "*406VAS+KE",
+      "*413+SU",
+      "TI+*412VAS",
+      "*OLIV+TU",
+      "CAPm+KU",
+      "HIDE+SA[B/L]",
+      "QI+SI",
+      "VIR+KA",
+      "ME-VIN",
+      "VIN-SU"
+    ],
+    "no_oil_drop_VINb+WI": [
+      "GRA+KU",
+      "GRA+PA",
+      "GRA+QE",
+      "VIN+RA",
+      "GRA+DA",
+      "VIN+KA",
+      "VIN+SA",
+      "VIN+TE",
+      "VIN+WA",
+      "*404/*407+A",
+      "*406VAS+KE",
+      "*413+SU",
+      "TI+*412VAS",
+      "*OLIV+TU",
+      "CAPm+KU",
+      "HIDE+SA[B/L]",
+      "QI+SI",
+      "VIR+KA",
+      "ME-VIN",
+      "VIN-SU"
+    ],
+    "no_oil_drop_ME-VIN": [
+      "GRA+KU",
+      "GRA+PA",
+      "GRA+QE",
+      "VIN+RA",
+      "GRA+DA",
+      "VIN+KA",
+      "VIN+SA",
+      "VIN+TE",
+      "VIN+WA",
+      "VINb+WI",
+      "*404/*407+A",
+      "*406VAS+KE",
+      "*413+SU",
+      "TI+*412VAS",
+      "*OLIV+TU",
+      "CAPm+KU",
+      "HIDE+SA[B/L]",
+      "QI+SI",
+      "VIR+KA",
+      "VIN-SU"
+    ],
+    "no_oil_drop_VIN-SU": [
+      "GRA+KU",
+      "GRA+PA",
+      "GRA+QE",
+      "VIN+RA",
+      "GRA+DA",
+      "VIN+KA",
+      "VIN+SA",
+      "VIN+TE",
+      "VIN+WA",
+      "VINb+WI",
+      "*404/*407+A",
+      "*406VAS+KE",
+      "*413+SU",
+      "TI+*412VAS",
+      "*OLIV+TU",
+      "CAPm+KU",
+      "HIDE+SA[B/L]",
+      "QI+SI",
+      "VIR+KA",
+      "ME-VIN"
+    ]
+  },
+  "scopes": {
+    "original": [
+      "generic",
+      "other",
+      "qualifier",
+      "related",
+      "unverified",
+      "wine"
+    ],
+    "omit_generic": [
+      "other",
+      "qualifier",
+      "related",
+      "unverified",
+      "wine"
+    ],
+    "related": [
+      "qualifier",
+      "related",
+      "wine"
+    ],
+    "documented": [
+      "qualifier",
+      "wine"
+    ],
+    "names": [
+      "wine"
+    ],
+    "qualifiers": [
+      "qualifier"
+    ]
+  },
+  "results": {
+    "original": {
+      "initials": {
+        "semitic": [
+          "A",
+          "JA",
+          "KA",
+          "MI",
+          "TA",
+          "TI"
+        ],
+        "greek": [
+          "DE",
+          "E",
+          "ME",
+          "NE",
+          "O",
+          "WO"
+        ],
+        "anatolian": [
+          "I",
+          "MA",
+          "MI",
+          "TA",
+          "WA",
+          "WI"
+        ],
+        "hurrian": [
+          "KA",
+          "NI",
+          "SE",
+          "SU",
+          "TI",
+          "TU"
+        ],
+        "egyptian": [
+          "DA",
+          "JU",
+          "NA",
+          "PI",
+          "SE",
+          "WE"
+        ]
+      },
+      "missing": [],
+      "scores": {
+        "semitic": {
+          "29": {
+            "fixed_gain": -1.5477740892947054,
+            "gain": 7.128614696711737,
+            "share": 0.504711250259735
+          },
+          "29_no_oil": {
+            "fixed_gain": -4.307244283027771,
+            "gain": 3.5069080094245284,
+            "share": 0.40529660256449895
+          },
+          "29_wine": {
+            "fixed_gain": -4.939163049828239,
+            "gain": 0.1259756198849103,
+            "share": 0.12032846813221953
+          },
+          "31": {
+            "fixed_gain": -4.158683195120065,
+            "gain": 6.454170245686398,
+            "share": 0.4645371352899964
+          },
+          "31_no_oil": {
+            "fixed_gain": -6.9181533888531295,
+            "gain": 3.010108593027975,
+            "share": 0.3558596716484749
+          },
+          "31_wine": {
+            "fixed_gain": -7.550072155653599,
+            "gain": 0.03157807902536824,
+            "share": 0.05157969953668873
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -5.189964051138233,
+            "gain": 3.377410309218796,
+            "share": 0.3922967114404786
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -8.741596146437935,
+            "gain": 2.016925425416755,
+            "share": 0.29789318668645126
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -5.189964051138233,
+            "gain": 3.377410309218796,
+            "share": 0.3922967114404786
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -7.3514475145944935,
+            "gain": 2.836699205950305,
+            "share": 0.34244811575208967
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -5.189964051138233,
+            "gain": 3.377410309218796,
+            "share": 0.3922967114404786
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -4.906821468843415,
+            "gain": 3.4032551402152778,
+            "share": 0.39544196927806474
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -6.715023687911803,
+            "gain": 3.07833647724829,
+            "share": 0.3616938597372209
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -4.510373983969098,
+            "gain": 3.4301251736510583,
+            "share": 0.398822520756302
+          },
+          "wine_probability": {
+            "VIN+RA": 0.003010266151754424,
+            "VIN+KA": 0.10496853017978126,
+            "VIN+SA": 0.003010266151754424,
+            "VIN+TE": 0.026141182930296505,
+            "VIN+WA": 0.003010266151754424,
+            "VINb+WI": 0.0022679717164046744,
+            "ME-VIN": 0.013833430105675717,
+            "VIN-SU": 0.0015256772810549259
+          }
+        },
+        "greek": {
+          "29": {
+            "fixed_gain": -25.19954440655054,
+            "gain": 0.05656744117590098,
+            "share": 0.04223405787506007
+          },
+          "29_no_oil": {
+            "fixed_gain": -17.08844847914515,
+            "gain": 0.0498127919420569,
+            "share": 0.04673310180972379
+          },
+          "29_wine": {
+            "fixed_gain": -9.439975512063107,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31": {
+            "fixed_gain": -25.811277239787586,
+            "gain": 0.2864034330880164,
+            "share": 0.08927623268851403
+          },
+          "31_no_oil": {
+            "fixed_gain": -17.7001813123822,
+            "gain": 0.3140814383069069,
+            "share": 0.10896485768742548
+          },
+          "31_wine": {
+            "fixed_gain": -10.051708345300153,
+            "gain": 0.0010552570510738747,
+            "share": 0.008565155943925373
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -15.958293881698392,
+            "gain": 0.4180491753932719,
+            "share": 0.13089178243347666
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -17.48335351847196,
+            "gain": 0.336004993109466,
+            "share": 0.11353845317160716
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -17.48335351847196,
+            "gain": 0.336004993109466,
+            "share": 0.11353845317160716
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -19.509925976998094,
+            "gain": 0.016517047188898685,
+            "share": 0.025644721231234624
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "wine_probability": {
+            "VIN+RA": 0.001504920897807931,
+            "VIN+KA": 0.001504920897807931,
+            "VIN+SA": 0.001504920897807931,
+            "VIN+TE": 0.002969312380798309,
+            "VIN+WA": 0.013645230425140797,
+            "VINb+WI": 0.013645230425140797,
+            "ME-VIN": 0.10354046471119226,
+            "VIN-SU": 0.001504920897807931
+          }
+        },
+        "anatolian": {
+          "29": {
+            "fixed_gain": -23.177329243429764,
+            "gain": 0.19049059782132557,
+            "share": 0.06831738149820599
+          },
+          "29_no_oil": {
+            "fixed_gain": -10.632225337213507,
+            "gain": 1.0730129306747576,
+            "share": 0.2157586220917379
+          },
+          "29_wine": {
+            "fixed_gain": -1.9157024814446686,
+            "gain": 1.1239122537505932,
+            "share": 0.3551300956237845
+          },
+          "31": {
+            "fixed_gain": -25.15032938242788,
+            "gain": 0.16415800963455274,
+            "share": 0.06212276630535796
+          },
+          "31_no_oil": {
+            "fixed_gain": -12.605225476211626,
+            "gain": 0.9711803799253635,
+            "share": 0.19779734654246173
+          },
+          "31_wine": {
+            "fixed_gain": -3.8887026204427864,
+            "gain": 0.9382667965512854,
+            "share": 0.29265201867106294
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -10.746195335572011,
+            "gain": 1.1686113442065884,
+            "share": 0.22727917333102965
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -10.746195335572011,
+            "gain": 1.1686113442065884,
+            "share": 0.22727917333102965
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -10.746195335572011,
+            "gain": 1.1686113442065884,
+            "share": 0.22727917333102965
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -12.402838345342573,
+            "gain": 1.0085873962943246,
+            "share": 0.20299987752944737
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -14.537113011883237,
+            "gain": 0.3143117696341266,
+            "share": 0.11562074729615912
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -14.537113011883237,
+            "gain": 0.3143117696341266,
+            "share": 0.11562074729615912
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -13.039262172025264,
+            "gain": 0.8723233893023234,
+            "share": 0.18465319009481262
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -10.198188641399868,
+            "gain": 1.1874341499542689,
+            "share": 0.23041488087385498
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0026410793926160063,
+            "VIN+KA": 0.0026410793926160063,
+            "VIN+SA": 0.0026410793926160063,
+            "VIN+TE": 0.01384370621176133,
+            "VIN+WA": 0.11699197828118589,
+            "VINb+WI": 0.11699197828118589,
+            "ME-VIN": 0.026160601799437636,
+            "VIN-SU": 0.0015268106240850176
+          }
+        },
+        "hurrian": {
+          "29": {
+            "fixed_gain": -13.368945586853268,
+            "gain": 2.0707874066006804,
+            "share": 0.2637574552985359
+          },
+          "29_no_oil": {
+            "fixed_gain": -2.819283834894485,
+            "gain": 3.422012598031574,
+            "share": 0.4426964905235312
+          },
+          "29_wine": {
+            "fixed_gain": -3.8123346162241436,
+            "gain": 0.3145334539255997,
+            "share": 0.22436018327311757
+          },
+          "31": {
+            "fixed_gain": -13.67384785385109,
+            "gain": 2.736633598204312,
+            "share": 0.28674717958435536
+          },
+          "31_no_oil": {
+            "fixed_gain": -3.1241861018923065,
+            "gain": 4.184335068361752,
+            "share": 0.44767167138088604
+          },
+          "31_wine": {
+            "fixed_gain": -4.117236883221965,
+            "gain": 0.9788820255067974,
+            "share": 0.31394073494487784
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -0.912734065232057,
+            "gain": 4.732182358460866,
+            "share": 0.5007641367921795
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -4.915549441660104,
+            "gain": 3.052390543969659,
+            "share": 0.3923637346348777
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -3.550162807106823,
+            "gain": 3.9741034048083264,
+            "share": 0.43339303561387965
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -3.550162807106823,
+            "gain": 3.9741034048083264,
+            "share": 0.43339303561387965
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -0.912734065232057,
+            "gain": 4.732182358460866,
+            "share": 0.5007641367921795
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -1.0914388087918314,
+            "gain": 4.713079938246862,
+            "share": 0.49833194745755083
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -0.912734065232057,
+            "gain": 4.732182358460866,
+            "share": 0.5007641367921795
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -5.030735871554734,
+            "gain": 2.95988885540532,
+            "share": 0.38964187951880314
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0018566351651399494,
+            "VIN+KA": 0.1016546388802025,
+            "VIN+SA": 0.025950595057943504,
+            "VIN+TE": 0.025950595057943504,
+            "VIN+WA": 0.0018566351651399494,
+            "VINb+WI": 0.002219918629814971,
+            "ME-VIN": 0.0018566351651399494,
+            "VIN-SU": 0.11406490229127929
+          }
+        },
+        "egyptian": {
+          "29": {
+            "fixed_gain": -28.586938832226718,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "29_no_oil": {
+            "fixed_gain": -15.060814815963628,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "29_wine": {
+            "fixed_gain": -5.8621762390757635,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31": {
+            "fixed_gain": -30.55819303381269,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31_no_oil": {
+            "fixed_gain": -17.0320690175496,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31_wine": {
+            "fixed_gain": -7.8334304406617346,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -15.129102744600212,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -15.129102744600212,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -16.98957427175409,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -15.129102744600212,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -16.98957427175409,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -16.963781088913017,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -15.129102744600212,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -16.963781088913017,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "wine_probability": {
+            "VIN+RA": 0.002527552800568758,
+            "VIN+KA": 0.002527552800568758,
+            "VIN+SA": 0.01624399154429938,
+            "VIN+TE": 0.002527552800568758,
+            "VIN+WA": 0.01624399154429938,
+            "VINb+WI": 0.015830364609416548,
+            "ME-VIN": 0.002527552800568758,
+            "VIN-SU": 0.015830364609416548
+          }
+        }
+      },
+      "comparisons": {
+        "29": {
+          "winner": "semitic",
+          "lead": 5.057827290111057,
+          "best_rival": "hurrian",
+          "semitic_margin": 5.057827290111057
+        },
+        "29_no_oil": {
+          "winner": "semitic",
+          "lead": 0.08489541139295431,
+          "best_rival": "hurrian",
+          "semitic_margin": 0.08489541139295431
+        },
+        "29_wine": {
+          "winner": "anatolian",
+          "lead": 0.8093787998249935,
+          "best_rival": "anatolian",
+          "semitic_margin": -0.997936633865683
+        },
+        "31": {
+          "winner": "semitic",
+          "lead": 3.7175366474820857,
+          "best_rival": "hurrian",
+          "semitic_margin": 3.7175366474820857
+        },
+        "31_no_oil": {
+          "winner": "hurrian",
+          "lead": 1.1742264753337768,
+          "best_rival": "hurrian",
+          "semitic_margin": -1.1742264753337768
+        },
+        "31_wine": {
+          "winner": "hurrian",
+          "lead": 0.04061522895551195,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.9473039464814291
+        },
+        "no_oil_drop_VIN+RA": {
+          "winner": "hurrian",
+          "lead": 1.35477204924207,
+          "best_rival": "hurrian",
+          "semitic_margin": -1.35477204924207
+        },
+        "no_oil_drop_VIN+KA": {
+          "winner": "hurrian",
+          "lead": 1.0354651185529042,
+          "best_rival": "hurrian",
+          "semitic_margin": -1.0354651185529042
+        },
+        "no_oil_drop_VIN+SA": {
+          "winner": "hurrian",
+          "lead": 0.5966930955895302,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.5966930955895302
+        },
+        "no_oil_drop_VIN+TE": {
+          "winner": "hurrian",
+          "lead": 1.1374041988580212,
+          "best_rival": "hurrian",
+          "semitic_margin": -1.1374041988580212
+        },
+        "no_oil_drop_VIN+WA": {
+          "winner": "hurrian",
+          "lead": 1.35477204924207,
+          "best_rival": "hurrian",
+          "semitic_margin": -1.35477204924207
+        },
+        "no_oil_drop_VINb+WI": {
+          "winner": "hurrian",
+          "lead": 1.3098247980315842,
+          "best_rival": "hurrian",
+          "semitic_margin": -1.3098247980315842
+        },
+        "no_oil_drop_ME-VIN": {
+          "winner": "hurrian",
+          "lead": 1.6538458812125763,
+          "best_rival": "hurrian",
+          "semitic_margin": -1.6538458812125763
+        },
+        "no_oil_drop_VIN-SU": {
+          "winner": "semitic",
+          "lead": 0.4702363182457381,
+          "best_rival": "hurrian",
+          "semitic_margin": 0.4702363182457381
+        }
+      },
+      "matched": {
+        "initials_per_language": 6,
+        "combinations": 1,
+        "semitic_margin_range": {
+          "29": [
+            5.057827290111057,
+            5.057827290111057
+          ],
+          "29_no_oil": [
+            0.08489541139295431,
+            0.08489541139295431
+          ],
+          "29_wine": [
+            -0.997936633865683,
+            -0.997936633865683
+          ],
+          "31": [
+            3.7175366474820857,
+            3.7175366474820857
+          ],
+          "31_no_oil": [
+            -1.1742264753337768,
+            -1.1742264753337768
+          ],
+          "31_wine": [
+            -0.9473039464814291,
+            -0.9473039464814291
+          ],
+          "no_oil_drop_VIN+RA": [
+            -1.35477204924207,
+            -1.35477204924207
+          ],
+          "no_oil_drop_VIN+KA": [
+            -1.0354651185529042,
+            -1.0354651185529042
+          ],
+          "no_oil_drop_VIN+SA": [
+            -0.5966930955895302,
+            -0.5966930955895302
+          ],
+          "no_oil_drop_VIN+TE": [
+            -1.1374041988580212,
+            -1.1374041988580212
+          ],
+          "no_oil_drop_VIN+WA": [
+            -1.35477204924207,
+            -1.35477204924207
+          ],
+          "no_oil_drop_VINb+WI": [
+            -1.3098247980315842,
+            -1.3098247980315842
+          ],
+          "no_oil_drop_ME-VIN": [
+            -1.6538458812125763,
+            -1.6538458812125763
+          ],
+          "no_oil_drop_VIN-SU": [
+            0.4702363182457381,
+            0.4702363182457381
+          ]
+        }
+      }
+    },
+    "omit_generic": {
+      "initials": {
+        "semitic": [
+          "A",
+          "JA",
+          "KA",
+          "MI",
+          "TA",
+          "TI"
+        ],
+        "greek": [
+          "DE",
+          "E",
+          "ME",
+          "NE",
+          "O",
+          "WO"
+        ],
+        "anatolian": [
+          "I",
+          "MA",
+          "TA",
+          "WA",
+          "WI"
+        ],
+        "hurrian": [
+          "KA",
+          "TU"
+        ],
+        "egyptian": [
+          "JU",
+          "NA",
+          "PI",
+          "SE",
+          "WE"
+        ]
+      },
+      "missing": [],
+      "scores": {
+        "semitic": {
+          "29": {
+            "fixed_gain": -1.5477740892947054,
+            "gain": 7.128614696711737,
+            "share": 0.504711250259735
+          },
+          "29_no_oil": {
+            "fixed_gain": -4.307244283027771,
+            "gain": 3.5069080094245284,
+            "share": 0.40529660256449895
+          },
+          "29_wine": {
+            "fixed_gain": -4.939163049828239,
+            "gain": 0.1259756198849103,
+            "share": 0.12032846813221953
+          },
+          "31": {
+            "fixed_gain": -4.158683195120065,
+            "gain": 6.454170245686398,
+            "share": 0.4645371352899964
+          },
+          "31_no_oil": {
+            "fixed_gain": -6.9181533888531295,
+            "gain": 3.010108593027975,
+            "share": 0.3558596716484749
+          },
+          "31_wine": {
+            "fixed_gain": -7.550072155653599,
+            "gain": 0.03157807902536824,
+            "share": 0.05157969953668873
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -5.189964051138233,
+            "gain": 3.377410309218796,
+            "share": 0.3922967114404786
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -8.741596146437935,
+            "gain": 2.016925425416755,
+            "share": 0.29789318668645126
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -5.189964051138233,
+            "gain": 3.377410309218796,
+            "share": 0.3922967114404786
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -7.3514475145944935,
+            "gain": 2.836699205950305,
+            "share": 0.34244811575208967
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -5.189964051138233,
+            "gain": 3.377410309218796,
+            "share": 0.3922967114404786
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -4.906821468843415,
+            "gain": 3.4032551402152778,
+            "share": 0.39544196927806474
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -6.715023687911803,
+            "gain": 3.07833647724829,
+            "share": 0.3616938597372209
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -4.510373983969098,
+            "gain": 3.4301251736510583,
+            "share": 0.398822520756302
+          },
+          "wine_probability": {
+            "VIN+RA": 0.003010266151754424,
+            "VIN+KA": 0.10496853017978126,
+            "VIN+SA": 0.003010266151754424,
+            "VIN+TE": 0.026141182930296505,
+            "VIN+WA": 0.003010266151754424,
+            "VINb+WI": 0.0022679717164046744,
+            "ME-VIN": 0.013833430105675717,
+            "VIN-SU": 0.0015256772810549259
+          }
+        },
+        "greek": {
+          "29": {
+            "fixed_gain": -25.19954440655054,
+            "gain": 0.05656744117590098,
+            "share": 0.04223405787506007
+          },
+          "29_no_oil": {
+            "fixed_gain": -17.08844847914515,
+            "gain": 0.0498127919420569,
+            "share": 0.04673310180972379
+          },
+          "29_wine": {
+            "fixed_gain": -9.439975512063107,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31": {
+            "fixed_gain": -25.811277239787586,
+            "gain": 0.2864034330880164,
+            "share": 0.08927623268851403
+          },
+          "31_no_oil": {
+            "fixed_gain": -17.7001813123822,
+            "gain": 0.3140814383069069,
+            "share": 0.10896485768742548
+          },
+          "31_wine": {
+            "fixed_gain": -10.051708345300153,
+            "gain": 0.0010552570510738747,
+            "share": 0.008565155943925373
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -15.958293881698392,
+            "gain": 0.4180491753932719,
+            "share": 0.13089178243347666
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -17.48335351847196,
+            "gain": 0.336004993109466,
+            "share": 0.11353845317160716
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -17.48335351847196,
+            "gain": 0.336004993109466,
+            "share": 0.11353845317160716
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -19.509925976998094,
+            "gain": 0.016517047188898685,
+            "share": 0.025644721231234624
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "wine_probability": {
+            "VIN+RA": 0.001504920897807931,
+            "VIN+KA": 0.001504920897807931,
+            "VIN+SA": 0.001504920897807931,
+            "VIN+TE": 0.002969312380798309,
+            "VIN+WA": 0.013645230425140797,
+            "VINb+WI": 0.013645230425140797,
+            "ME-VIN": 0.10354046471119226,
+            "VIN-SU": 0.001504920897807931
+          }
+        },
+        "anatolian": {
+          "29": {
+            "fixed_gain": -22.386487468018778,
+            "gain": 0.3492717635340694,
+            "share": 0.08827821090550503
+          },
+          "29_no_oil": {
+            "fixed_gain": -9.841383561802523,
+            "gain": 1.371101803075241,
+            "share": 0.23558829816732818
+          },
+          "29_wine": {
+            "fixed_gain": -1.124860706033684,
+            "gain": 1.5056145934421967,
+            "share": 0.3965241892603494
+          },
+          "31": {
+            "fixed_gain": -24.823160200303448,
+            "gain": 0.2696454310419751,
+            "share": 0.07471127038975045
+          },
+          "31_no_oil": {
+            "fixed_gain": -12.278056294087191,
+            "gain": 1.1415334914038884,
+            "share": 0.20333159408630685
+          },
+          "31_wine": {
+            "fixed_gain": -3.561533438318353,
+            "gain": 1.1198604523026499,
+            "share": 0.2961348237046758
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -10.504525485801656,
+            "gain": 1.340051959569593,
+            "share": 0.2309698510216841
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -10.504525485801656,
+            "gain": 1.340051959569593,
+            "share": 0.2309698510216841
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -10.504525485801656,
+            "gain": 1.340051959569593,
+            "share": 0.2309698510216841
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -12.243929275884756,
+            "gain": 1.1483936440043072,
+            "share": 0.20420496090884843
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -14.394579045294645,
+            "gain": 0.3627152753740281,
+            "share": 0.11815783160997728
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -14.391392279905094,
+            "gain": 0.364392900702991,
+            "share": 0.11834577672525748
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -12.243929275884756,
+            "gain": 1.1483936440043072,
+            "share": 0.20420496090884843
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -9.875510580004958,
+            "gain": 1.3631829274971885,
+            "share": 0.23459443741128816
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0028768243421338664,
+            "VIN+KA": 0.0028768243421338664,
+            "VIN+SA": 0.0028768243421338664,
+            "VIN+TE": 0.01638048712303868,
+            "VIN+WA": 0.14071556539933158,
+            "VINb+WI": 0.14026785166395955,
+            "ME-VIN": 0.01638048712303868,
+            "VIN-SU": 0.0015336831360176662
+          }
+        },
+        "hurrian": {
+          "29": {
+            "fixed_gain": -13.95153846468321,
+            "gain": 2.7014526181744505,
+            "share": 0.2619257933189184
+          },
+          "29_no_oil": {
+            "fixed_gain": -3.401876712724427,
+            "gain": 3.97152422292747,
+            "share": 0.4123715038954555
+          },
+          "29_wine": {
+            "fixed_gain": -4.394927494054086,
+            "gain": 0.9443891034127563,
+            "share": 0.2355009647435372
+          },
+          "31": {
+            "fixed_gain": -18.26192132646065,
+            "gain": 2.225693185136769,
+            "share": 0.22056100518658017
+          },
+          "31_no_oil": {
+            "fixed_gain": -7.712259574501868,
+            "gain": 3.183245608281721,
+            "share": 0.3313663664015484
+          },
+          "31_wine": {
+            "fixed_gain": -8.705310355831527,
+            "gain": 0.58978710773692,
+            "share": 0.14373360188070883
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -5.83107149069922,
+            "gain": 3.5335269747913154,
+            "share": 0.3665936604667487
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -10.592393301104861,
+            "gain": 1.4086711745049818,
+            "share": 0.2484039391263989
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -5.83107149069922,
+            "gain": 3.5335269747913154,
+            "share": 0.3665936604667487
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -8.50995738322753,
+            "gain": 2.854255627402595,
+            "share": 0.30709261516680375
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -5.83107149069922,
+            "gain": 3.5335269747913154,
+            "share": 0.3665936604667487
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -5.283064796527077,
+            "gain": 3.568628857488484,
+            "share": 0.37094714671875384
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -5.283064796527077,
+            "gain": 3.568628857488484,
+            "share": 0.37094714671875384
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -5.83107149069922,
+            "gain": 3.5335269747913154,
+            "share": 0.3665936604667487
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0025832020944899937,
+            "VIN+KA": 0.3019772132396776,
+            "VIN+SA": 0.0025832020944899937,
+            "VIN+TE": 0.03763429153967024,
+            "VIN+WA": 0.0025832020944899937,
+            "VINb+WI": 0.0014933517004649278,
+            "ME-VIN": 0.0014933517004649278,
+            "VIN-SU": 0.0025832020944899937
+          }
+        },
+        "egyptian": {
+          "29": {
+            "fixed_gain": -28.188208238583893,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "29_no_oil": {
+            "fixed_gain": -14.662084222320802,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "29_wine": {
+            "fixed_gain": -5.463445645432937,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31": {
+            "fixed_gain": -29.873541388166547,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31_no_oil": {
+            "fixed_gain": -16.347417371903457,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31_wine": {
+            "fixed_gain": -7.148778795015591,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -14.333262240413015,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -14.333262240413015,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -16.472516255468754,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -14.536985338755503,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -16.472516255468754,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -16.472516255468754,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -14.536985338755503,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -16.472516255468754,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0022615777825775673,
+            "VIN+KA": 0.0022615777825775673,
+            "VIN+SA": 0.019207805226542397,
+            "VIN+TE": 0.0027726008146075373,
+            "VIN+WA": 0.019207805226542397,
+            "VINb+WI": 0.019207805226542397,
+            "ME-VIN": 0.0027726008146075373,
+            "VIN-SU": 0.019207805226542397
+          }
+        }
+      },
+      "comparisons": {
+        "29": {
+          "winner": "semitic",
+          "lead": 4.427162078537286,
+          "best_rival": "hurrian",
+          "semitic_margin": 4.427162078537286
+        },
+        "29_no_oil": {
+          "winner": "hurrian",
+          "lead": 0.46461621350294147,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.46461621350294147
+        },
+        "29_wine": {
+          "winner": "anatolian",
+          "lead": 0.5612254900294404,
+          "best_rival": "anatolian",
+          "semitic_margin": -1.3796389735572865
+        },
+        "31": {
+          "winner": "semitic",
+          "lead": 4.228477060549629,
+          "best_rival": "hurrian",
+          "semitic_margin": 4.228477060549629
+        },
+        "31_no_oil": {
+          "winner": "hurrian",
+          "lead": 0.17313701525374592,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.17313701525374592
+        },
+        "31_wine": {
+          "winner": "anatolian",
+          "lead": 0.5300733445657299,
+          "best_rival": "anatolian",
+          "semitic_margin": -1.0882823732772817
+        },
+        "no_oil_drop_VIN+RA": {
+          "winner": "hurrian",
+          "lead": 0.15611666557251924,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.15611666557251924
+        },
+        "no_oil_drop_VIN+KA": {
+          "winner": "semitic",
+          "lead": 0.608254250911773,
+          "best_rival": "hurrian",
+          "semitic_margin": 0.608254250911773
+        },
+        "no_oil_drop_VIN+SA": {
+          "winner": "hurrian",
+          "lead": 0.15611666557251924,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.15611666557251924
+        },
+        "no_oil_drop_VIN+TE": {
+          "winner": "hurrian",
+          "lead": 0.01755642145228986,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.01755642145228986
+        },
+        "no_oil_drop_VIN+WA": {
+          "winner": "hurrian",
+          "lead": 0.15611666557251924,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.15611666557251924
+        },
+        "no_oil_drop_VINb+WI": {
+          "winner": "hurrian",
+          "lead": 0.16537371727320638,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.16537371727320638
+        },
+        "no_oil_drop_ME-VIN": {
+          "winner": "hurrian",
+          "lead": 0.49029238024019417,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.49029238024019417
+        },
+        "no_oil_drop_VIN-SU": {
+          "winner": "hurrian",
+          "lead": 0.1034018011402571,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.1034018011402571
+        }
+      },
+      "matched": {
+        "initials_per_language": 2,
+        "combinations": 22500,
+        "semitic_margin_range": {
+          "29": [
+            1.9621556260962394,
+            5.687294762839947
+          ],
+          "29_no_oil": [
+            -2.33011373658584,
+            0.7130976395405391
+          ],
+          "29_wine": [
+            -2.7790254228786195,
+            0.05541139546465501
+          ],
+          "31": [
+            1.7640712351637604,
+            4.985062034387074
+          ],
+          "31_no_oil": [
+            -1.9333357057123228,
+            0.6120895825994497
+          ],
+          "31_wine": [
+            -2.1476777480231,
+            0.018810297067231474
+          ],
+          "no_oil_drop_VIN+RA": [
+            -2.100220104601844,
+            0.6034184767452446
+          ],
+          "no_oil_drop_VIN+KA": [
+            -0.9906477252819519,
+            1.1384069252474307
+          ],
+          "no_oil_drop_VIN+SA": [
+            -2.100220104601844,
+            0.6034184767452446
+          ],
+          "no_oil_drop_VIN+TE": [
+            -1.4591995882721043,
+            1.2861727291006328
+          ],
+          "no_oil_drop_VIN+WA": [
+            -2.100220104601844,
+            0.6034184767452446
+          ],
+          "no_oil_drop_VINb+WI": [
+            -2.0955288925339386,
+            0.6424070219744964
+          ],
+          "no_oil_drop_ME-VIN": [
+            -2.1735728183579934,
+            0.6424070219744964
+          ],
+          "no_oil_drop_VIN-SU": [
+            -2.06042700983677,
+            0.6775089046716651
+          ]
+        }
+      }
+    },
+    "related": {
+      "initials": {
+        "semitic": [
+          "A",
+          "JA",
+          "KA",
+          "MI",
+          "TA",
+          "TI"
+        ],
+        "greek": [
+          "DE",
+          "E",
+          "ME",
+          "NE",
+          "O",
+          "WO"
+        ],
+        "anatolian": [
+          "I",
+          "MA",
+          "WI"
+        ],
+        "hurrian": [
+          "KA",
+          "TU"
+        ],
+        "egyptian": [
+          "JU",
+          "NA",
+          "SE",
+          "WE"
+        ]
+      },
+      "missing": [],
+      "scores": {
+        "semitic": {
+          "29": {
+            "fixed_gain": -1.5477740892947054,
+            "gain": 7.128614696711737,
+            "share": 0.504711250259735
+          },
+          "29_no_oil": {
+            "fixed_gain": -4.307244283027771,
+            "gain": 3.5069080094245284,
+            "share": 0.40529660256449895
+          },
+          "29_wine": {
+            "fixed_gain": -4.939163049828239,
+            "gain": 0.1259756198849103,
+            "share": 0.12032846813221953
+          },
+          "31": {
+            "fixed_gain": -4.158683195120065,
+            "gain": 6.454170245686398,
+            "share": 0.4645371352899964
+          },
+          "31_no_oil": {
+            "fixed_gain": -6.9181533888531295,
+            "gain": 3.010108593027975,
+            "share": 0.3558596716484749
+          },
+          "31_wine": {
+            "fixed_gain": -7.550072155653599,
+            "gain": 0.03157807902536824,
+            "share": 0.05157969953668873
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -5.189964051138233,
+            "gain": 3.377410309218796,
+            "share": 0.3922967114404786
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -8.741596146437935,
+            "gain": 2.016925425416755,
+            "share": 0.29789318668645126
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -5.189964051138233,
+            "gain": 3.377410309218796,
+            "share": 0.3922967114404786
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -7.3514475145944935,
+            "gain": 2.836699205950305,
+            "share": 0.34244811575208967
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -5.189964051138233,
+            "gain": 3.377410309218796,
+            "share": 0.3922967114404786
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -4.906821468843415,
+            "gain": 3.4032551402152778,
+            "share": 0.39544196927806474
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -6.715023687911803,
+            "gain": 3.07833647724829,
+            "share": 0.3616938597372209
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -4.510373983969098,
+            "gain": 3.4301251736510583,
+            "share": 0.398822520756302
+          },
+          "wine_probability": {
+            "VIN+RA": 0.003010266151754424,
+            "VIN+KA": 0.10496853017978126,
+            "VIN+SA": 0.003010266151754424,
+            "VIN+TE": 0.026141182930296505,
+            "VIN+WA": 0.003010266151754424,
+            "VINb+WI": 0.0022679717164046744,
+            "ME-VIN": 0.013833430105675717,
+            "VIN-SU": 0.0015256772810549259
+          }
+        },
+        "greek": {
+          "29": {
+            "fixed_gain": -25.19954440655054,
+            "gain": 0.05656744117590098,
+            "share": 0.04223405787506007
+          },
+          "29_no_oil": {
+            "fixed_gain": -17.08844847914515,
+            "gain": 0.0498127919420569,
+            "share": 0.04673310180972379
+          },
+          "29_wine": {
+            "fixed_gain": -9.439975512063107,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31": {
+            "fixed_gain": -25.811277239787586,
+            "gain": 0.2864034330880164,
+            "share": 0.08927623268851403
+          },
+          "31_no_oil": {
+            "fixed_gain": -17.7001813123822,
+            "gain": 0.3140814383069069,
+            "share": 0.10896485768742548
+          },
+          "31_wine": {
+            "fixed_gain": -10.051708345300153,
+            "gain": 0.0010552570510738747,
+            "share": 0.008565155943925373
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -15.958293881698392,
+            "gain": 0.4180491753932719,
+            "share": 0.13089178243347666
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -17.48335351847196,
+            "gain": 0.336004993109466,
+            "share": 0.11353845317160716
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -17.48335351847196,
+            "gain": 0.336004993109466,
+            "share": 0.11353845317160716
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -19.509925976998094,
+            "gain": 0.016517047188898685,
+            "share": 0.025644721231234624
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "wine_probability": {
+            "VIN+RA": 0.001504920897807931,
+            "VIN+KA": 0.001504920897807931,
+            "VIN+SA": 0.001504920897807931,
+            "VIN+TE": 0.002969312380798309,
+            "VIN+WA": 0.013645230425140797,
+            "VINb+WI": 0.013645230425140797,
+            "ME-VIN": 0.10354046471119226,
+            "VIN-SU": 0.001504920897807931
+          }
+        },
+        "anatolian": {
+          "29": {
+            "fixed_gain": -26.73104649214782,
+            "gain": 0.09878303681178328,
+            "share": 0.04101239327505157
+          },
+          "29_no_oil": {
+            "fixed_gain": -14.18594258593156,
+            "gain": 0.6688221148672775,
+            "share": 0.14918352073028907
+          },
+          "29_wine": {
+            "fixed_gain": -5.4694197301627225,
+            "gain": 0.5191716253332427,
+            "share": 0.1845440144275151
+          },
+          "31": {
+            "fixed_gain": -28.70256038736118,
+            "gain": 0.0836854656978748,
+            "share": 0.03696323297292958
+          },
+          "31_no_oil": {
+            "fixed_gain": -16.157456481144923,
+            "gain": 0.6045067788815153,
+            "share": 0.13676190097400165
+          },
+          "31_wine": {
+            "fixed_gain": -7.440933625376086,
+            "gain": 0.43991971769404187,
+            "share": 0.15586332454880625
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -14.147610253099861,
+            "gain": 0.7418010178828606,
+            "share": 0.1600692574762862
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -14.147610253099861,
+            "gain": 0.7418010178828606,
+            "share": 0.1600692574762862
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -14.147610253099861,
+            "gain": 0.7418010178828606,
+            "share": 0.1600692574762862
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -13.751162768225544,
+            "gain": 0.750029643482637,
+            "share": 0.16157086297845547
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -16.620236211602496,
+            "gain": 0.5303116952535156,
+            "share": 0.12508611560604754
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -18.6610894175792,
+            "gain": 7.424776004763566e-05,
+            "share": 0.0018176288795809237
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -16.592236298850942,
+            "gain": 0.5354501781367363,
+            "share": 0.12588198065558676
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -13.751162768225544,
+            "gain": 0.750029643482637,
+            "share": 0.16157086297845547
+          },
+          "wine_probability": {
+            "VIN+RA": 0.002271343728024832,
+            "VIN+KA": 0.002271343728024832,
+            "VIN+SA": 0.002271343728024832,
+            "VIN+TE": 0.0015279456521651634,
+            "VIN+WA": 0.02692344761633833,
+            "VINb+WI": 0.20723445216912395,
+            "ME-VIN": 0.026180049540478662,
+            "VIN-SU": 0.0015279456521651634
+          }
+        },
+        "hurrian": {
+          "29": {
+            "fixed_gain": -13.95153846468321,
+            "gain": 2.7014526181744505,
+            "share": 0.2619257933189184
+          },
+          "29_no_oil": {
+            "fixed_gain": -3.401876712724427,
+            "gain": 3.97152422292747,
+            "share": 0.4123715038954555
+          },
+          "29_wine": {
+            "fixed_gain": -4.394927494054086,
+            "gain": 0.9443891034127563,
+            "share": 0.2355009647435372
+          },
+          "31": {
+            "fixed_gain": -18.26192132646065,
+            "gain": 2.225693185136769,
+            "share": 0.22056100518658017
+          },
+          "31_no_oil": {
+            "fixed_gain": -7.712259574501868,
+            "gain": 3.183245608281721,
+            "share": 0.3313663664015484
+          },
+          "31_wine": {
+            "fixed_gain": -8.705310355831527,
+            "gain": 0.58978710773692,
+            "share": 0.14373360188070883
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -5.83107149069922,
+            "gain": 3.5335269747913154,
+            "share": 0.3665936604667487
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -10.592393301104861,
+            "gain": 1.4086711745049818,
+            "share": 0.2484039391263989
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -5.83107149069922,
+            "gain": 3.5335269747913154,
+            "share": 0.3665936604667487
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -8.50995738322753,
+            "gain": 2.854255627402595,
+            "share": 0.30709261516680375
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -5.83107149069922,
+            "gain": 3.5335269747913154,
+            "share": 0.3665936604667487
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -5.283064796527077,
+            "gain": 3.568628857488484,
+            "share": 0.37094714671875384
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -5.283064796527077,
+            "gain": 3.568628857488484,
+            "share": 0.37094714671875384
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -5.83107149069922,
+            "gain": 3.5335269747913154,
+            "share": 0.3665936604667487
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0025832020944899937,
+            "VIN+KA": 0.3019772132396776,
+            "VIN+SA": 0.0025832020944899937,
+            "VIN+TE": 0.03763429153967024,
+            "VIN+WA": 0.0025832020944899937,
+            "VINb+WI": 0.0014933517004649278,
+            "ME-VIN": 0.0014933517004649278,
+            "VIN-SU": 0.0025832020944899937
+          }
+        },
+        "egyptian": {
+          "29": {
+            "fixed_gain": -27.139305307917354,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "29_no_oil": {
+            "fixed_gain": -13.613181291654264,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "29_wine": {
+            "fixed_gain": -4.414542714766398,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31": {
+            "fixed_gain": -28.443711953689974,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31_no_oil": {
+            "fixed_gain": -14.917587937426882,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31_wine": {
+            "fixed_gain": -5.718949360539018,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -13.002397089017352,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -13.002397089017352,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -15.291447181622214,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -13.239322047458932,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -15.291447181622214,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -15.263974321056834,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -13.239322047458932,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -15.291447181622214,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0024968426324560853,
+            "VIN+KA": 0.0024968426324560853,
+            "VIN+SA": 0.024632755441759836,
+            "VIN+TE": 0.0031643635493071158,
+            "VIN+WA": 0.024632755441759836,
+            "VINb+WI": 0.0239652345249088,
+            "ME-VIN": 0.0031643635493071158,
+            "VIN-SU": 0.024632755441759836
+          }
+        }
+      },
+      "comparisons": {
+        "29": {
+          "winner": "semitic",
+          "lead": 4.427162078537286,
+          "best_rival": "hurrian",
+          "semitic_margin": 4.427162078537286
+        },
+        "29_no_oil": {
+          "winner": "hurrian",
+          "lead": 0.46461621350294147,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.46461621350294147
+        },
+        "29_wine": {
+          "winner": "hurrian",
+          "lead": 0.4252174780795136,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.818413483527846
+        },
+        "31": {
+          "winner": "semitic",
+          "lead": 4.228477060549629,
+          "best_rival": "hurrian",
+          "semitic_margin": 4.228477060549629
+        },
+        "31_no_oil": {
+          "winner": "hurrian",
+          "lead": 0.17313701525374592,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.17313701525374592
+        },
+        "31_wine": {
+          "winner": "hurrian",
+          "lead": 0.14986739004287813,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.5582090287115518
+        },
+        "no_oil_drop_VIN+RA": {
+          "winner": "hurrian",
+          "lead": 0.15611666557251924,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.15611666557251924
+        },
+        "no_oil_drop_VIN+KA": {
+          "winner": "semitic",
+          "lead": 0.608254250911773,
+          "best_rival": "hurrian",
+          "semitic_margin": 0.608254250911773
+        },
+        "no_oil_drop_VIN+SA": {
+          "winner": "hurrian",
+          "lead": 0.15611666557251924,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.15611666557251924
+        },
+        "no_oil_drop_VIN+TE": {
+          "winner": "hurrian",
+          "lead": 0.01755642145228986,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.01755642145228986
+        },
+        "no_oil_drop_VIN+WA": {
+          "winner": "hurrian",
+          "lead": 0.15611666557251924,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.15611666557251924
+        },
+        "no_oil_drop_VINb+WI": {
+          "winner": "hurrian",
+          "lead": 0.16537371727320638,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.16537371727320638
+        },
+        "no_oil_drop_ME-VIN": {
+          "winner": "hurrian",
+          "lead": 0.49029238024019417,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.49029238024019417
+        },
+        "no_oil_drop_VIN-SU": {
+          "winner": "hurrian",
+          "lead": 0.1034018011402571,
+          "best_rival": "hurrian",
+          "semitic_margin": -0.1034018011402571
+        }
+      },
+      "matched": {
+        "initials_per_language": 2,
+        "combinations": 4050,
+        "semitic_margin_range": {
+          "29": [
+            1.9621556260962394,
+            5.687294762839947
+          ],
+          "29_no_oil": [
+            -2.33011373658584,
+            0.7130976395405391
+          ],
+          "29_wine": [
+            -1.0060263675876606,
+            0.05541139546465501
+          ],
+          "31": [
+            1.7640712351637604,
+            4.985062034387074
+          ],
+          "31_no_oil": [
+            -1.9333357057123228,
+            0.6120895825994497
+          ],
+          "31_wine": [
+            -1.0314547826434004,
+            0.018810297067231474
+          ],
+          "no_oil_drop_VIN+RA": [
+            -2.100220104601844,
+            0.6034184767452446
+          ],
+          "no_oil_drop_VIN+KA": [
+            -0.298480763125502,
+            1.1384069252474307
+          ],
+          "no_oil_drop_VIN+SA": [
+            -2.100220104601844,
+            0.6034184767452446
+          ],
+          "no_oil_drop_VIN+TE": [
+            -1.4591995882721043,
+            1.2861727291006328
+          ],
+          "no_oil_drop_VIN+WA": [
+            -2.100220104601844,
+            0.6034184767452446
+          ],
+          "no_oil_drop_VINb+WI": [
+            -2.0955288925339386,
+            0.6424070219744964
+          ],
+          "no_oil_drop_ME-VIN": [
+            -2.1735728183579934,
+            0.6424070219744964
+          ],
+          "no_oil_drop_VIN-SU": [
+            -2.06042700983677,
+            0.6775089046716651
+          ]
+        }
+      }
+    },
+    "documented": {
+      "initials": {
+        "semitic": [
+          "A",
+          "JA",
+          "KA",
+          "MI",
+          "TA",
+          "TI"
+        ],
+        "greek": [
+          "DE",
+          "E",
+          "ME",
+          "NE",
+          "O",
+          "WO"
+        ],
+        "anatolian": [
+          "MA",
+          "WI"
+        ],
+        "hurrian": [],
+        "egyptian": [
+          "JU",
+          "NA",
+          "SE",
+          "WE"
+        ]
+      },
+      "missing": [
+        "hurrian"
+      ],
+      "scores": {
+        "semitic": {
+          "29": {
+            "fixed_gain": -1.5477740892947054,
+            "gain": 7.128614696711737,
+            "share": 0.504711250259735
+          },
+          "29_no_oil": {
+            "fixed_gain": -4.307244283027771,
+            "gain": 3.5069080094245284,
+            "share": 0.40529660256449895
+          },
+          "29_wine": {
+            "fixed_gain": -4.939163049828239,
+            "gain": 0.1259756198849103,
+            "share": 0.12032846813221953
+          },
+          "31": {
+            "fixed_gain": -4.158683195120065,
+            "gain": 6.454170245686398,
+            "share": 0.4645371352899964
+          },
+          "31_no_oil": {
+            "fixed_gain": -6.9181533888531295,
+            "gain": 3.010108593027975,
+            "share": 0.3558596716484749
+          },
+          "31_wine": {
+            "fixed_gain": -7.550072155653599,
+            "gain": 0.03157807902536824,
+            "share": 0.05157969953668873
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -5.189964051138233,
+            "gain": 3.377410309218796,
+            "share": 0.3922967114404786
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -8.741596146437935,
+            "gain": 2.016925425416755,
+            "share": 0.29789318668645126
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -5.189964051138233,
+            "gain": 3.377410309218796,
+            "share": 0.3922967114404786
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -7.3514475145944935,
+            "gain": 2.836699205950305,
+            "share": 0.34244811575208967
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -5.189964051138233,
+            "gain": 3.377410309218796,
+            "share": 0.3922967114404786
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -4.906821468843415,
+            "gain": 3.4032551402152778,
+            "share": 0.39544196927806474
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -6.715023687911803,
+            "gain": 3.07833647724829,
+            "share": 0.3616938597372209
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -4.510373983969098,
+            "gain": 3.4301251736510583,
+            "share": 0.398822520756302
+          },
+          "wine_probability": {
+            "VIN+RA": 0.003010266151754424,
+            "VIN+KA": 0.10496853017978126,
+            "VIN+SA": 0.003010266151754424,
+            "VIN+TE": 0.026141182930296505,
+            "VIN+WA": 0.003010266151754424,
+            "VINb+WI": 0.0022679717164046744,
+            "ME-VIN": 0.013833430105675717,
+            "VIN-SU": 0.0015256772810549259
+          }
+        },
+        "greek": {
+          "29": {
+            "fixed_gain": -25.19954440655054,
+            "gain": 0.05656744117590098,
+            "share": 0.04223405787506007
+          },
+          "29_no_oil": {
+            "fixed_gain": -17.08844847914515,
+            "gain": 0.0498127919420569,
+            "share": 0.04673310180972379
+          },
+          "29_wine": {
+            "fixed_gain": -9.439975512063107,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31": {
+            "fixed_gain": -25.811277239787586,
+            "gain": 0.2864034330880164,
+            "share": 0.08927623268851403
+          },
+          "31_no_oil": {
+            "fixed_gain": -17.7001813123822,
+            "gain": 0.3140814383069069,
+            "share": 0.10896485768742548
+          },
+          "31_wine": {
+            "fixed_gain": -10.051708345300153,
+            "gain": 0.0010552570510738747,
+            "share": 0.008565155943925373
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -15.958293881698392,
+            "gain": 0.4180491753932719,
+            "share": 0.13089178243347666
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -17.48335351847196,
+            "gain": 0.336004993109466,
+            "share": 0.11353845317160716
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -17.48335351847196,
+            "gain": 0.336004993109466,
+            "share": 0.11353845317160716
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -19.509925976998094,
+            "gain": 0.016517047188898685,
+            "share": 0.025644721231234624
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -15.278703814529257,
+            "gain": 0.43096180581579646,
+            "share": 0.13369663157437073
+          },
+          "wine_probability": {
+            "VIN+RA": 0.001504920897807931,
+            "VIN+KA": 0.001504920897807931,
+            "VIN+SA": 0.001504920897807931,
+            "VIN+TE": 0.002969312380798309,
+            "VIN+WA": 0.013645230425140797,
+            "VINb+WI": 0.013645230425140797,
+            "ME-VIN": 0.10354046471119226,
+            "VIN-SU": 0.001504920897807931
+          }
+        },
+        "anatolian": {
+          "29": {
+            "fixed_gain": -25.420698749513214,
+            "gain": 0.3356584100779035,
+            "share": 0.06849659278648035
+          },
+          "29_no_oil": {
+            "fixed_gain": -12.875594843296959,
+            "gain": 1.099483330383324,
+            "share": 0.17911103904431303
+          },
+          "29_wine": {
+            "fixed_gain": -4.159071987528121,
+            "gain": 1.0060263675876606,
+            "share": 0.24367971807080313
+          },
+          "31": {
+            "fixed_gain": -26.983093078024808,
+            "gain": 0.3568397252677183,
+            "share": 0.07071118413950861
+          },
+          "31_no_oil": {
+            "fixed_gain": -14.43798917180855,
+            "gain": 1.130935905245418,
+            "share": 0.17837862762677548
+          },
+          "31_wine": {
+            "fixed_gain": -5.721466316039711,
+            "gain": 1.0314547826434004,
+            "share": 0.2343835571435232
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -12.591352408374672,
+            "gain": 1.3056057651735902,
+            "share": 0.20273452467727393
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -12.591352408374672,
+            "gain": 1.3056057651735902,
+            "share": 0.20273452467727393
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -12.591352408374672,
+            "gain": 1.3056057651735902,
+            "share": 0.20273452467727393
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -12.043345714202527,
+            "gain": 1.3221384251695327,
+            "share": 0.20529642688868355
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -15.298785885216326,
+            "gain": 0.9266343423821873,
+            "share": 0.15403618256125318
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -17.35267421878031,
+            "gain": 0.03189850657106673,
+            "share": 0.03929958745772766
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -15.27023830090298,
+            "gain": 0.9351639559108754,
+            "share": 0.15499316409926112
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -12.043345714202527,
+            "gain": 1.3221384251695327,
+            "share": 0.20529642688868355
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0026740149556243155,
+            "VIN+KA": 0.0026740149556243155,
+            "VIN+SA": 0.0026740149556243155,
+            "VIN+TE": 0.001545850705822772,
+            "VIN+WA": 0.04008549501229164,
+            "VINb+WI": 0.3125932679378984,
+            "ME-VIN": 0.03895733076249009,
+            "VIN-SU": 0.001545850705822772
+          }
+        },
+        "hurrian": null,
+        "egyptian": {
+          "29": {
+            "fixed_gain": -27.139305307917354,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "29_no_oil": {
+            "fixed_gain": -13.613181291654264,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "29_wine": {
+            "fixed_gain": -4.414542714766398,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31": {
+            "fixed_gain": -28.443711953689974,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31_no_oil": {
+            "fixed_gain": -14.917587937426882,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31_wine": {
+            "fixed_gain": -5.718949360539018,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -13.002397089017352,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -13.002397089017352,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -15.291447181622214,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -13.239322047458932,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -15.291447181622214,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -15.263974321056834,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -13.239322047458932,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -15.291447181622214,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0024968426324560853,
+            "VIN+KA": 0.0024968426324560853,
+            "VIN+SA": 0.024632755441759836,
+            "VIN+TE": 0.0031643635493071158,
+            "VIN+WA": 0.024632755441759836,
+            "VINb+WI": 0.0239652345249088,
+            "ME-VIN": 0.0031643635493071158,
+            "VIN-SU": 0.024632755441759836
+          }
+        }
+      },
+      "comparisons": {
+        "29": null,
+        "29_no_oil": null,
+        "29_wine": null,
+        "31": null,
+        "31_no_oil": null,
+        "31_wine": null,
+        "no_oil_drop_VIN+RA": null,
+        "no_oil_drop_VIN+KA": null,
+        "no_oil_drop_VIN+SA": null,
+        "no_oil_drop_VIN+TE": null,
+        "no_oil_drop_VIN+WA": null,
+        "no_oil_drop_VINb+WI": null,
+        "no_oil_drop_ME-VIN": null,
+        "no_oil_drop_VIN-SU": null
+      },
+      "matched": null
+    },
+    "names": {
+      "initials": {
+        "semitic": [
+          "A",
+          "JA",
+          "KA",
+          "MI",
+          "TI"
+        ],
+        "greek": [
+          "DE",
+          "ME",
+          "NE",
+          "O",
+          "WO"
+        ],
+        "anatolian": [
+          "MA",
+          "WI"
+        ],
+        "hurrian": [],
+        "egyptian": [
+          "JU",
+          "SE",
+          "WE"
+        ]
+      },
+      "missing": [
+        "hurrian"
+      ],
+      "scores": {
+        "semitic": {
+          "29": {
+            "fixed_gain": -1.9010011797286772,
+            "gain": 7.018211136862816,
+            "share": 0.4953023322094715
+          },
+          "29_no_oil": {
+            "fixed_gain": -4.660471373461743,
+            "gain": 3.437888408682551,
+            "share": 0.392403044343986
+          },
+          "29_wine": {
+            "fixed_gain": -5.292390140262211,
+            "gain": 0.14473713516727152,
+            "share": 0.1125365746874013
+          },
+          "31": {
+            "fixed_gain": -4.337673912013346,
+            "gain": 6.433077487382553,
+            "share": 0.45932056290862355
+          },
+          "31_no_oil": {
+            "fixed_gain": -7.097144105746411,
+            "gain": 3.0145077649836094,
+            "share": 0.34942426487860934
+          },
+          "31_wine": {
+            "fixed_gain": -7.72906287254688,
+            "gain": 0.060041011360439954,
+            "share": 0.06333862372819354
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -5.323613297460875,
+            "gain": 3.3781568120255527,
+            "share": 0.38556374925727865
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -9.102166058711363,
+            "gain": 1.900086388766221,
+            "share": 0.2867914497459373
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -5.323613297460875,
+            "gain": 3.3781568120255527,
+            "share": 0.38556374925727865
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -7.063017087543976,
+            "gain": 3.026317402677509,
+            "share": 0.35041121569902145
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -5.323613297460875,
+            "gain": 3.3781568120255527,
+            "share": 0.38556374925727865
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -5.15445145557829,
+            "gain": 3.393303549648771,
+            "share": 0.38739899538861333
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -7.063017087543976,
+            "gain": 3.026317402677509,
+            "share": 0.35041121569902145
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -4.694598391664178,
+            "gain": 3.4246539192293963,
+            "share": 0.3913112880140156
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0028768243421338664,
+            "VIN+KA": 0.12586876141231057,
+            "VIN+SA": 0.0028768243421338664,
+            "VIN+TE": 0.01638048712303868,
+            "VIN+WA": 0.0028768243421338664,
+            "VINb+WI": 0.0024291106067617996,
+            "ME-VIN": 0.01638048712303868,
+            "VIN-SU": 0.0015336831360176662
+          }
+        },
+        "greek": {
+          "29": {
+            "fixed_gain": -24.9079954974807,
+            "gain": 0.0692935816610335,
+            "share": 0.047138668657864424
+          },
+          "29_no_oil": {
+            "fixed_gain": -16.79689957007531,
+            "gain": 0.06412036137193758,
+            "share": 0.05370928016739296
+          },
+          "29_wine": {
+            "fixed_gain": -9.148426602993267,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31": {
+            "fixed_gain": -25.33852079728337,
+            "gain": 0.3878481439789015,
+            "share": 0.10196834502307472
+          },
+          "31_no_oil": {
+            "fixed_gain": -17.22742486987798,
+            "gain": 0.4317761035650624,
+            "share": 0.12535561236586623
+          },
+          "31_wine": {
+            "fixed_gain": -9.578951902795934,
+            "gain": 0.040051107653261614,
+            "share": 0.05027408786571652
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -14.808378386453054,
+            "gain": 0.5657905460844611,
+            "share": 0.15056696739382913
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -14.808378386453054,
+            "gain": 0.5657905460844611,
+            "share": 0.15056696739382913
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -14.808378386453054,
+            "gain": 0.5657905460844611,
+            "share": 0.15056696739382913
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -15.437393292249752,
+            "gain": 0.5524160819112534,
+            "share": 0.1479364705931635
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -17.17679708233285,
+            "gain": 0.438011957536388,
+            "share": 0.12648885186866432
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -17.17679708233285,
+            "gain": 0.438011957536388,
+            "share": 0.12648885186866432
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -19.21594605350024,
+            "gain": 0.024676312272958648,
+            "share": 0.0317289772560031
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -14.808378386453054,
+            "gain": 0.5657905460844611,
+            "share": 0.15056696739382913
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0015085838327434178,
+            "VIN+KA": 0.0015085838327434178,
+            "VIN+SA": 0.0015085838327434178,
+            "VIN+TE": 0.002829744026171439,
+            "VIN+WA": 0.016112414269901218,
+            "VINb+WI": 0.016112414269901218,
+            "ME-VIN": 0.12380887163374474,
+            "VIN-SU": 0.0015085838327434178
+          }
+        },
+        "anatolian": {
+          "29": {
+            "fixed_gain": -25.420698749513214,
+            "gain": 0.3356584100779035,
+            "share": 0.06849659278648035
+          },
+          "29_no_oil": {
+            "fixed_gain": -12.875594843296959,
+            "gain": 1.099483330383324,
+            "share": 0.17911103904431303
+          },
+          "29_wine": {
+            "fixed_gain": -4.159071987528121,
+            "gain": 1.0060263675876606,
+            "share": 0.24367971807080313
+          },
+          "31": {
+            "fixed_gain": -26.983093078024808,
+            "gain": 0.3568397252677183,
+            "share": 0.07071118413950861
+          },
+          "31_no_oil": {
+            "fixed_gain": -14.43798917180855,
+            "gain": 1.130935905245418,
+            "share": 0.17837862762677548
+          },
+          "31_wine": {
+            "fixed_gain": -5.721466316039711,
+            "gain": 1.0314547826434004,
+            "share": 0.2343835571435232
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -12.591352408374672,
+            "gain": 1.3056057651735902,
+            "share": 0.20273452467727393
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -12.591352408374672,
+            "gain": 1.3056057651735902,
+            "share": 0.20273452467727393
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -12.591352408374672,
+            "gain": 1.3056057651735902,
+            "share": 0.20273452467727393
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -12.043345714202527,
+            "gain": 1.3221384251695327,
+            "share": 0.20529642688868355
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -15.298785885216326,
+            "gain": 0.9266343423821873,
+            "share": 0.15403618256125318
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -17.35267421878031,
+            "gain": 0.03189850657106673,
+            "share": 0.03929958745772766
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -15.27023830090298,
+            "gain": 0.9351639559108754,
+            "share": 0.15499316409926112
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -12.043345714202527,
+            "gain": 1.3221384251695327,
+            "share": 0.20529642688868355
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0026740149556243155,
+            "VIN+KA": 0.0026740149556243155,
+            "VIN+SA": 0.0026740149556243155,
+            "VIN+TE": 0.001545850705822772,
+            "VIN+WA": 0.04008549501229164,
+            "VINb+WI": 0.3125932679378984,
+            "ME-VIN": 0.03895733076249009,
+            "VIN-SU": 0.001545850705822772
+          }
+        },
+        "hurrian": null,
+        "egyptian": {
+          "29": {
+            "fixed_gain": -26.400310250639073,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "29_no_oil": {
+            "fixed_gain": -12.874186234375982,
+            "gain": 4.1255703268369616e-05,
+            "share": 0.0017179450724645884
+          },
+          "29_wine": {
+            "fixed_gain": -3.6755476574881167,
+            "gain": 0.021930543562796695,
+            "share": 0.09292037065069436
+          },
+          "31": {
+            "fixed_gain": -27.144432845604133,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31_no_oil": {
+            "fixed_gain": -13.618308829341043,
+            "gain": 0.001960834459277376,
+            "share": 0.011694768412945478
+          },
+          "31_wine": {
+            "fixed_gain": -4.419670252453177,
+            "gain": 0.043088403031862385,
+            "share": 0.11333967265565936
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -11.471915776585469,
+            "gain": 0.027730050610796315,
+            "share": 0.04711022134587439
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -11.471915776585469,
+            "gain": 0.027730050610796315,
+            "share": 0.04711022134587439
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -14.312989307210865,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -12.151505843754604,
+            "gain": 0.022473559308204025,
+            "share": 0.041936294866597446
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -14.312989307210865,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -14.312989307210865,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -12.151505843754604,
+            "gain": 0.022473559308204025,
+            "share": 0.041936294866597446
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -14.34098921996242,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0019814418411980656,
+            "VIN+KA": 0.0019814418411980656,
+            "VIN+SA": 0.03395032113258388,
+            "VIN+TE": 0.003909520958524237,
+            "VIN+WA": 0.03395032113258388,
+            "VINb+WI": 0.03395032113258388,
+            "ME-VIN": 0.003909520958524237,
+            "VIN-SU": 0.03491436069124697
+          }
+        }
+      },
+      "comparisons": {
+        "29": null,
+        "29_no_oil": null,
+        "29_wine": null,
+        "31": null,
+        "31_no_oil": null,
+        "31_wine": null,
+        "no_oil_drop_VIN+RA": null,
+        "no_oil_drop_VIN+KA": null,
+        "no_oil_drop_VIN+SA": null,
+        "no_oil_drop_VIN+TE": null,
+        "no_oil_drop_VIN+WA": null,
+        "no_oil_drop_VINb+WI": null,
+        "no_oil_drop_ME-VIN": null,
+        "no_oil_drop_VIN-SU": null
+      },
+      "matched": null
+    },
+    "qualifiers": {
+      "initials": {
+        "semitic": [
+          "TA"
+        ],
+        "greek": [
+          "E"
+        ],
+        "anatolian": [],
+        "hurrian": [],
+        "egyptian": [
+          "NA"
+        ]
+      },
+      "missing": [
+        "anatolian",
+        "hurrian"
+      ],
+      "scores": {
+        "semitic": {
+          "29": {
+            "fixed_gain": -3.7098792687811097,
+            "gain": 6.171711273503711,
+            "share": 0.4657571356931346
+          },
+          "29_no_oil": {
+            "fixed_gain": -6.469349462514175,
+            "gain": 2.7345322390300844,
+            "share": 0.35043450590360503
+          },
+          "29_wine": {
+            "fixed_gain": -7.101268229314643,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31": {
+            "fixed_gain": -8.576968678552658,
+            "gain": 5.16733745792206,
+            "share": 0.4014074920000522
+          },
+          "31_no_oil": {
+            "fixed_gain": -11.336438872285722,
+            "gain": 2.0629610947519064,
+            "share": 0.27781463985102695
+          },
+          "31_wine": {
+            "fixed_gain": -11.968357639086191,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -9.802894167399948,
+            "gain": 2.3221849087326105,
+            "share": 0.30492513316225456
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -9.802894167399948,
+            "gain": 2.3221849087326105,
+            "share": 0.30492513316225456
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -9.802894167399948,
+            "gain": 2.3221849087326105,
+            "share": 0.30492513316225456
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -12.802894167399948,
+            "gain": 1.4479846436696455,
+            "share": 0.23165695632235128
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -9.802894167399948,
+            "gain": 2.3221849087326105,
+            "share": 0.30492513316225456
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -8.90289416739995,
+            "gain": 2.3756281727238955,
+            "share": 0.31149776123689865
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -8.90289416739995,
+            "gain": 2.3756281727238955,
+            "share": 0.31149776123689865
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -8.90289416739995,
+            "gain": 2.3756281727238955,
+            "share": 0.31149776123689865
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0036571096788172532,
+            "VIN+KA": 0.0036571096788172532,
+            "VIN+SA": 0.0036571096788172532,
+            "VIN+TE": 0.0734550114860309,
+            "VIN+WA": 0.0036571096788172532,
+            "VINb+WI": 0.001486869837750782,
+            "ME-VIN": 0.001486869837750782,
+            "VIN-SU": 0.001486869837750782
+          }
+        },
+        "greek": {
+          "29": {
+            "fixed_gain": -29.46083712380208,
+            "gain": 0.013193167524597706,
+            "share": 0.019385120818005697
+          },
+          "29_no_oil": {
+            "fixed_gain": -21.34974119639669,
+            "gain": 0.0063928706963061535,
+            "share": 0.015532426855110804
+          },
+          "29_wine": {
+            "fixed_gain": -13.701268229314644,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31": {
+            "fixed_gain": -33.427926533573626,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31_no_oil": {
+            "fixed_gain": -25.31683060616824,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31_wine": {
+            "fixed_gain": -17.668357639086192,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -22.883285901282463,
+            "gain": 2.4013536660927044e-05,
+            "share": 0.0009185094399065674
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -22.883285901282463,
+            "gain": 2.4013536660927044e-05,
+            "share": 0.0009185094399065674
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -22.883285901282463,
+            "gain": 2.4013536660927044e-05,
+            "share": 0.0009185094399065674
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -23.783285901282465,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -22.883285901282463,
+            "gain": 2.4013536660927044e-05,
+            "share": 0.0009185094399065674
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -22.883285901282463,
+            "gain": 2.4013536660927044e-05,
+            "share": 0.0009185094399065674
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -23.783285901282465,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -22.883285901282463,
+            "gain": 2.4013536660927044e-05,
+            "share": 0.0009185094399065674
+          },
+          "wine_probability": {
+            "VIN+RA": 0.001486869837750782,
+            "VIN+KA": 0.001486869837750782,
+            "VIN+SA": 0.001486869837750782,
+            "VIN+TE": 0.0036571096788172532,
+            "VIN+WA": 0.001486869837750782,
+            "VINb+WI": 0.001486869837750782,
+            "ME-VIN": 0.0036571096788172532,
+            "VIN-SU": 0.001486869837750782
+          }
+        },
+        "anatolian": null,
+        "hurrian": null,
+        "egyptian": {
+          "29": {
+            "fixed_gain": -33.726030822465596,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "29_no_oil": {
+            "fixed_gain": -20.19990680620251,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "29_wine": {
+            "fixed_gain": -11.001268229314643,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31": {
+            "fixed_gain": -38.59312023223715,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31_no_oil": {
+            "fixed_gain": -25.066996215974058,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "31_wine": {
+            "fixed_gain": -15.868357639086192,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+RA": {
+            "fixed_gain": -23.533451511088284,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+KA": {
+            "fixed_gain": -23.533451511088284,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+SA": {
+            "fixed_gain": -23.533451511088284,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+TE": {
+            "fixed_gain": -22.633451511088282,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN+WA": {
+            "fixed_gain": -23.533451511088284,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VINb+WI": {
+            "fixed_gain": -22.633451511088282,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_ME-VIN": {
+            "fixed_gain": -22.633451511088282,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "no_oil_drop_VIN-SU": {
+            "fixed_gain": -22.633451511088282,
+            "gain": 0.0,
+            "share": 0.0
+          },
+          "wine_probability": {
+            "VIN+RA": 0.0036571096788172532,
+            "VIN+KA": 0.0036571096788172532,
+            "VIN+SA": 0.0036571096788172532,
+            "VIN+TE": 0.001486869837750782,
+            "VIN+WA": 0.0036571096788172532,
+            "VINb+WI": 0.001486869837750782,
+            "ME-VIN": 0.001486869837750782,
+            "VIN-SU": 0.001486869837750782
+          }
+        }
+      },
+      "comparisons": {
+        "29": null,
+        "29_no_oil": null,
+        "29_wine": null,
+        "31": null,
+        "31_no_oil": null,
+        "31_wine": null,
+        "no_oil_drop_VIN+RA": null,
+        "no_oil_drop_VIN+KA": null,
+        "no_oil_drop_VIN+SA": null,
+        "no_oil_drop_VIN+TE": null,
+        "no_oil_drop_VIN+WA": null,
+        "no_oil_drop_VINb+WI": null,
+        "no_oil_drop_ME-VIN": null,
+        "no_oil_drop_VIN-SU": null
+      },
+      "matched": null
+    }
+  },
+  "omit_wine": {
+    "31": {
+      "n": 23,
+      "scores": {
+        "semitic": {
+          "fixed_gain": 3.3913889605335337,
+          "gain": 8.003621058767294,
+          "share": 0.6160723356305736
+        },
+        "greek": {
+          "fixed_gain": -15.759568894487435,
+          "gain": 0.39730284637479396,
+          "share": 0.1311498666097376
+        },
+        "anatolian": {
+          "fixed_gain": -21.261626761985095,
+          "gain": 0.0,
+          "share": 0.0
+        },
+        "hurrian": {
+          "fixed_gain": -9.556610970629125,
+          "gain": 1.765562783276515,
+          "share": 0.27465131284535726
+        },
+        "egyptian": {
+          "fixed_gain": -22.724762593150956,
+          "gain": 0.0,
+          "share": 0.0
+        }
+      },
+      "comparison": {
+        "winner": "semitic",
+        "lead": 6.238058275490779,
+        "best_rival": "hurrian",
+        "semitic_margin": 6.238058275490779
+      }
+    },
+    "31_no_oil": {
+      "n": 13,
+      "scores": {
+        "semitic": {
+          "fixed_gain": 0.6319187668004687,
+          "gain": 4.031281386823685,
+          "share": 0.5481715952520102
+        },
+        "greek": {
+          "fixed_gain": -7.6484729670820455,
+          "gain": 0.5108651730166814,
+          "share": 0.19412305159065124
+        },
+        "anatolian": {
+          "fixed_gain": -8.716522855768838,
+          "gain": 0.17379747781108473,
+          "share": 0.11520490240004866
+        },
+        "hurrian": {
+          "fixed_gain": 0.9930507813296585,
+          "gain": 3.4379469853478235,
+          "share": 0.5639901502770938
+        },
+        "egyptian": {
+          "fixed_gain": -9.198638576887864,
+          "gain": 0.0,
+          "share": 0.0
+        }
+      },
+      "comparison": {
+        "winner": "semitic",
+        "lead": 0.5933344014758615,
+        "best_rival": "hurrian",
+        "semitic_margin": 0.5933344014758615
+      }
+    }
+  },
+  "probe_source": "Campbell 2015 p. 142 ex. 6.72 nn. 148–149, ChS 1/4 7 ii 18′′. Compare Richter BGH 416.",
+  "probe_policy": "One disputed witness outside both lists. Alternative encodings, never combined.",
+  "probes": {
+    "campbell": {
+      "source_form": "šōvali",
+      "model_segments": [
+        "š",
+        "o",
+        "v",
+        "a",
+        "l",
+        "i"
+      ],
+      "initial": "SO",
+      "result": {
+        "initials": {
+          "semitic": [
+            "A",
+            "JA",
+            "KA",
+            "MI",
+            "TA",
+            "TI"
+          ],
+          "greek": [
+            "DE",
+            "E",
+            "ME",
+            "NE",
+            "O",
+            "WO"
+          ],
+          "anatolian": [
+            "MA",
+            "WI"
+          ],
+          "hurrian": [
+            "SO"
+          ],
+          "egyptian": [
+            "JU",
+            "NA",
+            "SE",
+            "WE"
+          ]
+        },
+        "missing": [],
+        "scores": {
+          "semitic": {
+            "29": {
+              "fixed_gain": -1.5477740892947054,
+              "gain": 7.128614696711737,
+              "share": 0.504711250259735
+            },
+            "29_no_oil": {
+              "fixed_gain": -4.307244283027771,
+              "gain": 3.5069080094245284,
+              "share": 0.40529660256449895
+            },
+            "29_wine": {
+              "fixed_gain": -4.939163049828239,
+              "gain": 0.1259756198849103,
+              "share": 0.12032846813221953
+            },
+            "31": {
+              "fixed_gain": -4.158683195120065,
+              "gain": 6.454170245686398,
+              "share": 0.4645371352899964
+            },
+            "31_no_oil": {
+              "fixed_gain": -6.9181533888531295,
+              "gain": 3.010108593027975,
+              "share": 0.3558596716484749
+            },
+            "31_wine": {
+              "fixed_gain": -7.550072155653599,
+              "gain": 0.03157807902536824,
+              "share": 0.05157969953668873
+            },
+            "no_oil_drop_VIN+RA": {
+              "fixed_gain": -5.189964051138233,
+              "gain": 3.377410309218796,
+              "share": 0.3922967114404786
+            },
+            "no_oil_drop_VIN+KA": {
+              "fixed_gain": -8.741596146437935,
+              "gain": 2.016925425416755,
+              "share": 0.29789318668645126
+            },
+            "no_oil_drop_VIN+SA": {
+              "fixed_gain": -5.189964051138233,
+              "gain": 3.377410309218796,
+              "share": 0.3922967114404786
+            },
+            "no_oil_drop_VIN+TE": {
+              "fixed_gain": -7.3514475145944935,
+              "gain": 2.836699205950305,
+              "share": 0.34244811575208967
+            },
+            "no_oil_drop_VIN+WA": {
+              "fixed_gain": -5.189964051138233,
+              "gain": 3.377410309218796,
+              "share": 0.3922967114404786
+            },
+            "no_oil_drop_VINb+WI": {
+              "fixed_gain": -4.906821468843415,
+              "gain": 3.4032551402152778,
+              "share": 0.39544196927806474
+            },
+            "no_oil_drop_ME-VIN": {
+              "fixed_gain": -6.715023687911803,
+              "gain": 3.07833647724829,
+              "share": 0.3616938597372209
+            },
+            "no_oil_drop_VIN-SU": {
+              "fixed_gain": -4.510373983969098,
+              "gain": 3.4301251736510583,
+              "share": 0.398822520756302
+            },
+            "wine_probability": {
+              "VIN+RA": 0.003010266151754424,
+              "VIN+KA": 0.10496853017978126,
+              "VIN+SA": 0.003010266151754424,
+              "VIN+TE": 0.026141182930296505,
+              "VIN+WA": 0.003010266151754424,
+              "VINb+WI": 0.0022679717164046744,
+              "ME-VIN": 0.013833430105675717,
+              "VIN-SU": 0.0015256772810549259
+            }
+          },
+          "greek": {
+            "29": {
+              "fixed_gain": -25.19954440655054,
+              "gain": 0.05656744117590098,
+              "share": 0.04223405787506007
+            },
+            "29_no_oil": {
+              "fixed_gain": -17.08844847914515,
+              "gain": 0.0498127919420569,
+              "share": 0.04673310180972379
+            },
+            "29_wine": {
+              "fixed_gain": -9.439975512063107,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "31": {
+              "fixed_gain": -25.811277239787586,
+              "gain": 0.2864034330880164,
+              "share": 0.08927623268851403
+            },
+            "31_no_oil": {
+              "fixed_gain": -17.7001813123822,
+              "gain": 0.3140814383069069,
+              "share": 0.10896485768742548
+            },
+            "31_wine": {
+              "fixed_gain": -10.051708345300153,
+              "gain": 0.0010552570510738747,
+              "share": 0.008565155943925373
+            },
+            "no_oil_drop_VIN+RA": {
+              "fixed_gain": -15.278703814529257,
+              "gain": 0.43096180581579646,
+              "share": 0.13369663157437073
+            },
+            "no_oil_drop_VIN+KA": {
+              "fixed_gain": -15.278703814529257,
+              "gain": 0.43096180581579646,
+              "share": 0.13369663157437073
+            },
+            "no_oil_drop_VIN+SA": {
+              "fixed_gain": -15.278703814529257,
+              "gain": 0.43096180581579646,
+              "share": 0.13369663157437073
+            },
+            "no_oil_drop_VIN+TE": {
+              "fixed_gain": -15.958293881698392,
+              "gain": 0.4180491753932719,
+              "share": 0.13089178243347666
+            },
+            "no_oil_drop_VIN+WA": {
+              "fixed_gain": -17.48335351847196,
+              "gain": 0.336004993109466,
+              "share": 0.11353845317160716
+            },
+            "no_oil_drop_VINb+WI": {
+              "fixed_gain": -17.48335351847196,
+              "gain": 0.336004993109466,
+              "share": 0.11353845317160716
+            },
+            "no_oil_drop_ME-VIN": {
+              "fixed_gain": -19.509925976998094,
+              "gain": 0.016517047188898685,
+              "share": 0.025644721231234624
+            },
+            "no_oil_drop_VIN-SU": {
+              "fixed_gain": -15.278703814529257,
+              "gain": 0.43096180581579646,
+              "share": 0.13369663157437073
+            },
+            "wine_probability": {
+              "VIN+RA": 0.001504920897807931,
+              "VIN+KA": 0.001504920897807931,
+              "VIN+SA": 0.001504920897807931,
+              "VIN+TE": 0.002969312380798309,
+              "VIN+WA": 0.013645230425140797,
+              "VINb+WI": 0.013645230425140797,
+              "ME-VIN": 0.10354046471119226,
+              "VIN-SU": 0.001504920897807931
+            }
+          },
+          "anatolian": {
+            "29": {
+              "fixed_gain": -25.420698749513214,
+              "gain": 0.3356584100779035,
+              "share": 0.06849659278648035
+            },
+            "29_no_oil": {
+              "fixed_gain": -12.875594843296959,
+              "gain": 1.099483330383324,
+              "share": 0.17911103904431303
+            },
+            "29_wine": {
+              "fixed_gain": -4.159071987528121,
+              "gain": 1.0060263675876606,
+              "share": 0.24367971807080313
+            },
+            "31": {
+              "fixed_gain": -26.983093078024808,
+              "gain": 0.3568397252677183,
+              "share": 0.07071118413950861
+            },
+            "31_no_oil": {
+              "fixed_gain": -14.43798917180855,
+              "gain": 1.130935905245418,
+              "share": 0.17837862762677548
+            },
+            "31_wine": {
+              "fixed_gain": -5.721466316039711,
+              "gain": 1.0314547826434004,
+              "share": 0.2343835571435232
+            },
+            "no_oil_drop_VIN+RA": {
+              "fixed_gain": -12.591352408374672,
+              "gain": 1.3056057651735902,
+              "share": 0.20273452467727393
+            },
+            "no_oil_drop_VIN+KA": {
+              "fixed_gain": -12.591352408374672,
+              "gain": 1.3056057651735902,
+              "share": 0.20273452467727393
+            },
+            "no_oil_drop_VIN+SA": {
+              "fixed_gain": -12.591352408374672,
+              "gain": 1.3056057651735902,
+              "share": 0.20273452467727393
+            },
+            "no_oil_drop_VIN+TE": {
+              "fixed_gain": -12.043345714202527,
+              "gain": 1.3221384251695327,
+              "share": 0.20529642688868355
+            },
+            "no_oil_drop_VIN+WA": {
+              "fixed_gain": -15.298785885216326,
+              "gain": 0.9266343423821873,
+              "share": 0.15403618256125318
+            },
+            "no_oil_drop_VINb+WI": {
+              "fixed_gain": -17.35267421878031,
+              "gain": 0.03189850657106673,
+              "share": 0.03929958745772766
+            },
+            "no_oil_drop_ME-VIN": {
+              "fixed_gain": -15.27023830090298,
+              "gain": 0.9351639559108754,
+              "share": 0.15499316409926112
+            },
+            "no_oil_drop_VIN-SU": {
+              "fixed_gain": -12.043345714202527,
+              "gain": 1.3221384251695327,
+              "share": 0.20529642688868355
+            },
+            "wine_probability": {
+              "VIN+RA": 0.0026740149556243155,
+              "VIN+KA": 0.0026740149556243155,
+              "VIN+SA": 0.0026740149556243155,
+              "VIN+TE": 0.001545850705822772,
+              "VIN+WA": 0.04008549501229164,
+              "VINb+WI": 0.3125932679378984,
+              "ME-VIN": 0.03895733076249009,
+              "VIN-SU": 0.001545850705822772
+            }
+          },
+          "hurrian": {
+            "29": {
+              "fixed_gain": -20.25787919994377,
+              "gain": 1.1777703902732188,
+              "share": 0.18358096981191585
+            },
+            "29_no_oil": {
+              "fixed_gain": -9.708217447984985,
+              "gain": 1.9614007970411618,
+              "share": 0.2976005717837572
+            },
+            "29_wine": {
+              "fixed_gain": -10.701268229314644,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "31": {
+              "fixed_gain": -21.22496860971532,
+              "gain": 1.4801664036373008,
+              "share": 0.20057207167759883
+            },
+            "31_no_oil": {
+              "fixed_gain": -10.675306857756535,
+              "gain": 2.3363177022238157,
+              "share": 0.3093076103534832
+            },
+            "31_wine": {
+              "fixed_gain": -11.668357639086192,
+              "gain": 0.028233840453621498,
+              "share": 0.04907484847177923
+            },
+            "no_oil_drop_VIN+RA": {
+              "fixed_gain": -8.241762152870761,
+              "gain": 2.6919549847035564,
+              "share": 0.34754696884259884
+            },
+            "no_oil_drop_VIN+KA": {
+              "fixed_gain": -8.241762152870761,
+              "gain": 2.6919549847035564,
+              "share": 0.34754696884259884
+            },
+            "no_oil_drop_VIN+SA": {
+              "fixed_gain": -12.141762152870761,
+              "gain": 1.6676352392386433,
+              "share": 0.2612386426144927
+            },
+            "no_oil_drop_VIN+TE": {
+              "fixed_gain": -8.241762152870761,
+              "gain": 2.6919549847035564,
+              "share": 0.34754696884259884
+            },
+            "no_oil_drop_VIN+WA": {
+              "fixed_gain": -8.241762152870761,
+              "gain": 2.6919549847035564,
+              "share": 0.34754696884259884
+            },
+            "no_oil_drop_VINb+WI": {
+              "fixed_gain": -8.241762152870761,
+              "gain": 2.6919549847035564,
+              "share": 0.34754696884259884
+            },
+            "no_oil_drop_ME-VIN": {
+              "fixed_gain": -8.241762152870761,
+              "gain": 2.6919549847035564,
+              "share": 0.34754696884259884
+            },
+            "no_oil_drop_VIN-SU": {
+              "fixed_gain": -12.141762152870761,
+              "gain": 1.6676352392386433,
+              "share": 0.2612386426144927
+            },
+            "wine_probability": {
+              "VIN+RA": 0.001486869837750782,
+              "VIN+KA": 0.001486869837750782,
+              "VIN+SA": 0.0734550114860309,
+              "VIN+TE": 0.001486869837750782,
+              "VIN+WA": 0.001486869837750782,
+              "VINb+WI": 0.001486869837750782,
+              "ME-VIN": 0.001486869837750782,
+              "VIN-SU": 0.0734550114860309
+            }
+          },
+          "egyptian": {
+            "29": {
+              "fixed_gain": -27.139305307917354,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "29_no_oil": {
+              "fixed_gain": -13.613181291654264,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "29_wine": {
+              "fixed_gain": -4.414542714766398,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "31": {
+              "fixed_gain": -28.443711953689974,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "31_no_oil": {
+              "fixed_gain": -14.917587937426882,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "31_wine": {
+              "fixed_gain": -5.718949360539018,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VIN+RA": {
+              "fixed_gain": -13.002397089017352,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VIN+KA": {
+              "fixed_gain": -13.002397089017352,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VIN+SA": {
+              "fixed_gain": -15.291447181622214,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VIN+TE": {
+              "fixed_gain": -13.239322047458932,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VIN+WA": {
+              "fixed_gain": -15.291447181622214,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VINb+WI": {
+              "fixed_gain": -15.263974321056834,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_ME-VIN": {
+              "fixed_gain": -13.239322047458932,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VIN-SU": {
+              "fixed_gain": -15.291447181622214,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "wine_probability": {
+              "VIN+RA": 0.0024968426324560853,
+              "VIN+KA": 0.0024968426324560853,
+              "VIN+SA": 0.024632755441759836,
+              "VIN+TE": 0.0031643635493071158,
+              "VIN+WA": 0.024632755441759836,
+              "VINb+WI": 0.0239652345249088,
+              "ME-VIN": 0.0031643635493071158,
+              "VIN-SU": 0.024632755441759836
+            }
+          }
+        },
+        "comparisons": {
+          "29": {
+            "winner": "semitic",
+            "lead": 5.950844306438518,
+            "best_rival": "hurrian",
+            "semitic_margin": 5.950844306438518
+          },
+          "29_no_oil": {
+            "winner": "semitic",
+            "lead": 1.5455072123833666,
+            "best_rival": "hurrian",
+            "semitic_margin": 1.5455072123833666
+          },
+          "29_wine": {
+            "winner": "anatolian",
+            "lead": 0.8800507477027504,
+            "best_rival": "anatolian",
+            "semitic_margin": -0.8800507477027504
+          },
+          "31": {
+            "winner": "semitic",
+            "lead": 4.974003842049097,
+            "best_rival": "hurrian",
+            "semitic_margin": 4.974003842049097
+          },
+          "31_no_oil": {
+            "winner": "semitic",
+            "lead": 0.6737908908041592,
+            "best_rival": "hurrian",
+            "semitic_margin": 0.6737908908041592
+          },
+          "31_wine": {
+            "winner": "anatolian",
+            "lead": 0.9998767036180322,
+            "best_rival": "anatolian",
+            "semitic_margin": -0.9998767036180322
+          },
+          "no_oil_drop_VIN+RA": {
+            "winner": "semitic",
+            "lead": 0.6854553245152397,
+            "best_rival": "hurrian",
+            "semitic_margin": 0.6854553245152397
+          },
+          "no_oil_drop_VIN+KA": {
+            "winner": "hurrian",
+            "lead": 0.6750295592868016,
+            "best_rival": "hurrian",
+            "semitic_margin": -0.6750295592868016
+          },
+          "no_oil_drop_VIN+SA": {
+            "winner": "semitic",
+            "lead": 1.7097750699801528,
+            "best_rival": "hurrian",
+            "semitic_margin": 1.7097750699801528
+          },
+          "no_oil_drop_VIN+TE": {
+            "winner": "semitic",
+            "lead": 0.14474422124674868,
+            "best_rival": "hurrian",
+            "semitic_margin": 0.14474422124674868
+          },
+          "no_oil_drop_VIN+WA": {
+            "winner": "semitic",
+            "lead": 0.6854553245152397,
+            "best_rival": "hurrian",
+            "semitic_margin": 0.6854553245152397
+          },
+          "no_oil_drop_VINb+WI": {
+            "winner": "semitic",
+            "lead": 0.7113001555117213,
+            "best_rival": "hurrian",
+            "semitic_margin": 0.7113001555117213
+          },
+          "no_oil_drop_ME-VIN": {
+            "winner": "semitic",
+            "lead": 0.38638149254473353,
+            "best_rival": "hurrian",
+            "semitic_margin": 0.38638149254473353
+          },
+          "no_oil_drop_VIN-SU": {
+            "winner": "semitic",
+            "lead": 1.762489934412415,
+            "best_rival": "hurrian",
+            "semitic_margin": 1.762489934412415
+          }
+        },
+        "matched": {
+          "initials_per_language": 1,
+          "combinations": 288,
+          "semitic_margin_range": {
+            "29": [
+              3.371855927932984,
+              6.793742847250951
+            ],
+            "29_no_oil": [
+              -0.41463570146130313,
+              2.5138109887852296
+            ],
+            "29_wine": [
+              -1.980055238176646,
+              1.1578105237663632
+            ],
+            "31": [
+              2.464223637301127,
+              5.458145605169002
+            ],
+            "31_no_oil": [
+              -1.1096835951113324,
+              1.3997475965549477
+            ],
+            "31_wine": [
+              -1.4907297800380954,
+              0.8459993646154744
+            ],
+            "no_oil_drop_VIN+RA": [
+              -1.2803987544664808,
+              1.3318867397634544
+            ],
+            "no_oil_drop_VIN+KA": [
+              -1.2803987544664808,
+              -0.3697700759709459
+            ],
+            "no_oil_drop_VIN+SA": [
+              -0.38455754895936156,
+              2.3562064852283675
+            ],
+            "no_oil_drop_VIN+TE": [
+              -1.3495560138336717,
+              1.3917063016920186
+            ],
+            "no_oil_drop_VIN+WA": [
+              -1.2803987544664808,
+              1.3318867397634544
+            ],
+            "no_oil_drop_VINb+WI": [
+              -1.243970341033911,
+              1.3917063016920186
+            ],
+            "no_oil_drop_ME-VIN": [
+              -1.3495560138336717,
+              1.3917063016920186
+            ],
+            "no_oil_drop_VIN-SU": [
+              -0.3481291355267917,
+              2.4160260471569317
+            ]
+          }
+        }
+      }
+    },
+    "spelling": {
+      "source_form": "[š]u-u-wa-li-iš",
+      "model_segments": [
+        "š",
+        "u",
+        "w",
+        "a",
+        "l",
+        "i"
+      ],
+      "initial": "SU",
+      "result": {
+        "initials": {
+          "semitic": [
+            "A",
+            "JA",
+            "KA",
+            "MI",
+            "TA",
+            "TI"
+          ],
+          "greek": [
+            "DE",
+            "E",
+            "ME",
+            "NE",
+            "O",
+            "WO"
+          ],
+          "anatolian": [
+            "MA",
+            "WI"
+          ],
+          "hurrian": [
+            "SU"
+          ],
+          "egyptian": [
+            "JU",
+            "NA",
+            "SE",
+            "WE"
+          ]
+        },
+        "missing": [],
+        "scores": {
+          "semitic": {
+            "29": {
+              "fixed_gain": -1.5477740892947054,
+              "gain": 7.128614696711737,
+              "share": 0.504711250259735
+            },
+            "29_no_oil": {
+              "fixed_gain": -4.307244283027771,
+              "gain": 3.5069080094245284,
+              "share": 0.40529660256449895
+            },
+            "29_wine": {
+              "fixed_gain": -4.939163049828239,
+              "gain": 0.1259756198849103,
+              "share": 0.12032846813221953
+            },
+            "31": {
+              "fixed_gain": -4.158683195120065,
+              "gain": 6.454170245686398,
+              "share": 0.4645371352899964
+            },
+            "31_no_oil": {
+              "fixed_gain": -6.9181533888531295,
+              "gain": 3.010108593027975,
+              "share": 0.3558596716484749
+            },
+            "31_wine": {
+              "fixed_gain": -7.550072155653599,
+              "gain": 0.03157807902536824,
+              "share": 0.05157969953668873
+            },
+            "no_oil_drop_VIN+RA": {
+              "fixed_gain": -5.189964051138233,
+              "gain": 3.377410309218796,
+              "share": 0.3922967114404786
+            },
+            "no_oil_drop_VIN+KA": {
+              "fixed_gain": -8.741596146437935,
+              "gain": 2.016925425416755,
+              "share": 0.29789318668645126
+            },
+            "no_oil_drop_VIN+SA": {
+              "fixed_gain": -5.189964051138233,
+              "gain": 3.377410309218796,
+              "share": 0.3922967114404786
+            },
+            "no_oil_drop_VIN+TE": {
+              "fixed_gain": -7.3514475145944935,
+              "gain": 2.836699205950305,
+              "share": 0.34244811575208967
+            },
+            "no_oil_drop_VIN+WA": {
+              "fixed_gain": -5.189964051138233,
+              "gain": 3.377410309218796,
+              "share": 0.3922967114404786
+            },
+            "no_oil_drop_VINb+WI": {
+              "fixed_gain": -4.906821468843415,
+              "gain": 3.4032551402152778,
+              "share": 0.39544196927806474
+            },
+            "no_oil_drop_ME-VIN": {
+              "fixed_gain": -6.715023687911803,
+              "gain": 3.07833647724829,
+              "share": 0.3616938597372209
+            },
+            "no_oil_drop_VIN-SU": {
+              "fixed_gain": -4.510373983969098,
+              "gain": 3.4301251736510583,
+              "share": 0.398822520756302
+            },
+            "wine_probability": {
+              "VIN+RA": 0.003010266151754424,
+              "VIN+KA": 0.10496853017978126,
+              "VIN+SA": 0.003010266151754424,
+              "VIN+TE": 0.026141182930296505,
+              "VIN+WA": 0.003010266151754424,
+              "VINb+WI": 0.0022679717164046744,
+              "ME-VIN": 0.013833430105675717,
+              "VIN-SU": 0.0015256772810549259
+            }
+          },
+          "greek": {
+            "29": {
+              "fixed_gain": -25.19954440655054,
+              "gain": 0.05656744117590098,
+              "share": 0.04223405787506007
+            },
+            "29_no_oil": {
+              "fixed_gain": -17.08844847914515,
+              "gain": 0.0498127919420569,
+              "share": 0.04673310180972379
+            },
+            "29_wine": {
+              "fixed_gain": -9.439975512063107,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "31": {
+              "fixed_gain": -25.811277239787586,
+              "gain": 0.2864034330880164,
+              "share": 0.08927623268851403
+            },
+            "31_no_oil": {
+              "fixed_gain": -17.7001813123822,
+              "gain": 0.3140814383069069,
+              "share": 0.10896485768742548
+            },
+            "31_wine": {
+              "fixed_gain": -10.051708345300153,
+              "gain": 0.0010552570510738747,
+              "share": 0.008565155943925373
+            },
+            "no_oil_drop_VIN+RA": {
+              "fixed_gain": -15.278703814529257,
+              "gain": 0.43096180581579646,
+              "share": 0.13369663157437073
+            },
+            "no_oil_drop_VIN+KA": {
+              "fixed_gain": -15.278703814529257,
+              "gain": 0.43096180581579646,
+              "share": 0.13369663157437073
+            },
+            "no_oil_drop_VIN+SA": {
+              "fixed_gain": -15.278703814529257,
+              "gain": 0.43096180581579646,
+              "share": 0.13369663157437073
+            },
+            "no_oil_drop_VIN+TE": {
+              "fixed_gain": -15.958293881698392,
+              "gain": 0.4180491753932719,
+              "share": 0.13089178243347666
+            },
+            "no_oil_drop_VIN+WA": {
+              "fixed_gain": -17.48335351847196,
+              "gain": 0.336004993109466,
+              "share": 0.11353845317160716
+            },
+            "no_oil_drop_VINb+WI": {
+              "fixed_gain": -17.48335351847196,
+              "gain": 0.336004993109466,
+              "share": 0.11353845317160716
+            },
+            "no_oil_drop_ME-VIN": {
+              "fixed_gain": -19.509925976998094,
+              "gain": 0.016517047188898685,
+              "share": 0.025644721231234624
+            },
+            "no_oil_drop_VIN-SU": {
+              "fixed_gain": -15.278703814529257,
+              "gain": 0.43096180581579646,
+              "share": 0.13369663157437073
+            },
+            "wine_probability": {
+              "VIN+RA": 0.001504920897807931,
+              "VIN+KA": 0.001504920897807931,
+              "VIN+SA": 0.001504920897807931,
+              "VIN+TE": 0.002969312380798309,
+              "VIN+WA": 0.013645230425140797,
+              "VINb+WI": 0.013645230425140797,
+              "ME-VIN": 0.10354046471119226,
+              "VIN-SU": 0.001504920897807931
+            }
+          },
+          "anatolian": {
+            "29": {
+              "fixed_gain": -25.420698749513214,
+              "gain": 0.3356584100779035,
+              "share": 0.06849659278648035
+            },
+            "29_no_oil": {
+              "fixed_gain": -12.875594843296959,
+              "gain": 1.099483330383324,
+              "share": 0.17911103904431303
+            },
+            "29_wine": {
+              "fixed_gain": -4.159071987528121,
+              "gain": 1.0060263675876606,
+              "share": 0.24367971807080313
+            },
+            "31": {
+              "fixed_gain": -26.983093078024808,
+              "gain": 0.3568397252677183,
+              "share": 0.07071118413950861
+            },
+            "31_no_oil": {
+              "fixed_gain": -14.43798917180855,
+              "gain": 1.130935905245418,
+              "share": 0.17837862762677548
+            },
+            "31_wine": {
+              "fixed_gain": -5.721466316039711,
+              "gain": 1.0314547826434004,
+              "share": 0.2343835571435232
+            },
+            "no_oil_drop_VIN+RA": {
+              "fixed_gain": -12.591352408374672,
+              "gain": 1.3056057651735902,
+              "share": 0.20273452467727393
+            },
+            "no_oil_drop_VIN+KA": {
+              "fixed_gain": -12.591352408374672,
+              "gain": 1.3056057651735902,
+              "share": 0.20273452467727393
+            },
+            "no_oil_drop_VIN+SA": {
+              "fixed_gain": -12.591352408374672,
+              "gain": 1.3056057651735902,
+              "share": 0.20273452467727393
+            },
+            "no_oil_drop_VIN+TE": {
+              "fixed_gain": -12.043345714202527,
+              "gain": 1.3221384251695327,
+              "share": 0.20529642688868355
+            },
+            "no_oil_drop_VIN+WA": {
+              "fixed_gain": -15.298785885216326,
+              "gain": 0.9266343423821873,
+              "share": 0.15403618256125318
+            },
+            "no_oil_drop_VINb+WI": {
+              "fixed_gain": -17.35267421878031,
+              "gain": 0.03189850657106673,
+              "share": 0.03929958745772766
+            },
+            "no_oil_drop_ME-VIN": {
+              "fixed_gain": -15.27023830090298,
+              "gain": 0.9351639559108754,
+              "share": 0.15499316409926112
+            },
+            "no_oil_drop_VIN-SU": {
+              "fixed_gain": -12.043345714202527,
+              "gain": 1.3221384251695327,
+              "share": 0.20529642688868355
+            },
+            "wine_probability": {
+              "VIN+RA": 0.0026740149556243155,
+              "VIN+KA": 0.0026740149556243155,
+              "VIN+SA": 0.0026740149556243155,
+              "VIN+TE": 0.001545850705822772,
+              "VIN+WA": 0.04008549501229164,
+              "VINb+WI": 0.3125932679378984,
+              "ME-VIN": 0.03895733076249009,
+              "VIN-SU": 0.001545850705822772
+            }
+          },
+          "hurrian": {
+            "29": {
+              "fixed_gain": -20.205566049635856,
+              "gain": 1.1829337653826648,
+              "share": 0.1839587289394139
+            },
+            "29_no_oil": {
+              "fixed_gain": -9.655904297677072,
+              "gain": 1.9686274459111868,
+              "share": 0.29812518011516664
+            },
+            "29_wine": {
+              "fixed_gain": -10.64895507900673,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "31": {
+              "fixed_gain": -19.0552177426381,
+              "gain": 3.0901084336446116,
+              "share": 0.23650433611345945
+            },
+            "31_no_oil": {
+              "fixed_gain": -8.505555990679316,
+              "gain": 4.119660727322382,
+              "share": 0.34230242014239
+            },
+            "31_wine": {
+              "fixed_gain": -9.498606772008975,
+              "gain": 1.3812819755985983,
+              "share": 0.19032708225738693
+            },
+            "no_oil_drop_VIN+RA": {
+              "fixed_gain": -6.080730144178194,
+              "gain": 4.517473277394048,
+              "share": 0.3785868243249647
+            },
+            "no_oil_drop_VIN+KA": {
+              "fixed_gain": -6.080730144178194,
+              "gain": 4.517473277394048,
+              "share": 0.3785868243249647
+            },
+            "no_oil_drop_VIN+SA": {
+              "fixed_gain": -9.980730144178194,
+              "gain": 3.384765072901514,
+              "share": 0.30127409165751307
+            },
+            "no_oil_drop_VIN+TE": {
+              "fixed_gain": -6.080730144178194,
+              "gain": 4.517473277394048,
+              "share": 0.3785868243249647
+            },
+            "no_oil_drop_VIN+WA": {
+              "fixed_gain": -6.080730144178194,
+              "gain": 4.517473277394048,
+              "share": 0.3785868243249647
+            },
+            "no_oil_drop_VINb+WI": {
+              "fixed_gain": -6.080730144178194,
+              "gain": 4.517473277394048,
+              "share": 0.3785868243249647
+            },
+            "no_oil_drop_ME-VIN": {
+              "fixed_gain": -6.080730144178194,
+              "gain": 4.517473277394048,
+              "share": 0.3785868243249647
+            },
+            "no_oil_drop_VIN-SU": {
+              "fixed_gain": -12.080730144178194,
+              "gain": 1.6745060121162354,
+              "share": 0.2617655973631855
+            },
+            "wine_probability": {
+              "VIN+RA": 0.0014998903247104485,
+              "VIN+KA": 0.0014998903247104485,
+              "VIN+SA": 0.07409825543038509,
+              "VIN+TE": 0.0014998903247104485,
+              "VIN+WA": 0.0014998903247104485,
+              "VINb+WI": 0.0014998903247104485,
+              "ME-VIN": 0.0014998903247104485,
+              "VIN-SU": 0.6050989440693629
+            }
+          },
+          "egyptian": {
+            "29": {
+              "fixed_gain": -27.139305307917354,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "29_no_oil": {
+              "fixed_gain": -13.613181291654264,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "29_wine": {
+              "fixed_gain": -4.414542714766398,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "31": {
+              "fixed_gain": -28.443711953689974,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "31_no_oil": {
+              "fixed_gain": -14.917587937426882,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "31_wine": {
+              "fixed_gain": -5.718949360539018,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VIN+RA": {
+              "fixed_gain": -13.002397089017352,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VIN+KA": {
+              "fixed_gain": -13.002397089017352,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VIN+SA": {
+              "fixed_gain": -15.291447181622214,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VIN+TE": {
+              "fixed_gain": -13.239322047458932,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VIN+WA": {
+              "fixed_gain": -15.291447181622214,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VINb+WI": {
+              "fixed_gain": -15.263974321056834,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_ME-VIN": {
+              "fixed_gain": -13.239322047458932,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "no_oil_drop_VIN-SU": {
+              "fixed_gain": -15.291447181622214,
+              "gain": 0.0,
+              "share": 0.0
+            },
+            "wine_probability": {
+              "VIN+RA": 0.0024968426324560853,
+              "VIN+KA": 0.0024968426324560853,
+              "VIN+SA": 0.024632755441759836,
+              "VIN+TE": 0.0031643635493071158,
+              "VIN+WA": 0.024632755441759836,
+              "VINb+WI": 0.0239652345249088,
+              "ME-VIN": 0.0031643635493071158,
+              "VIN-SU": 0.024632755441759836
+            }
+          }
+        },
+        "comparisons": {
+          "29": {
+            "winner": "semitic",
+            "lead": 5.945680931329072,
+            "best_rival": "hurrian",
+            "semitic_margin": 5.945680931329072
+          },
+          "29_no_oil": {
+            "winner": "semitic",
+            "lead": 1.5382805635133416,
+            "best_rival": "hurrian",
+            "semitic_margin": 1.5382805635133416
+          },
+          "29_wine": {
+            "winner": "anatolian",
+            "lead": 0.8800507477027504,
+            "best_rival": "anatolian",
+            "semitic_margin": -0.8800507477027504
+          },
+          "31": {
+            "winner": "semitic",
+            "lead": 3.3640618120417862,
+            "best_rival": "hurrian",
+            "semitic_margin": 3.3640618120417862
+          },
+          "31_no_oil": {
+            "winner": "hurrian",
+            "lead": 1.1095521342944075,
+            "best_rival": "hurrian",
+            "semitic_margin": -1.1095521342944075
+          },
+          "31_wine": {
+            "winner": "hurrian",
+            "lead": 0.34982719295519793,
+            "best_rival": "hurrian",
+            "semitic_margin": -1.3497038965732302
+          },
+          "no_oil_drop_VIN+RA": {
+            "winner": "hurrian",
+            "lead": 1.1400629681752519,
+            "best_rival": "hurrian",
+            "semitic_margin": -1.1400629681752519
+          },
+          "no_oil_drop_VIN+KA": {
+            "winner": "hurrian",
+            "lead": 2.5005478519772932,
+            "best_rival": "hurrian",
+            "semitic_margin": -2.5005478519772932
+          },
+          "no_oil_drop_VIN+SA": {
+            "winner": "hurrian",
+            "lead": 0.007354763682717813,
+            "best_rival": "hurrian",
+            "semitic_margin": -0.007354763682717813
+          },
+          "no_oil_drop_VIN+TE": {
+            "winner": "hurrian",
+            "lead": 1.680774071443743,
+            "best_rival": "hurrian",
+            "semitic_margin": -1.680774071443743
+          },
+          "no_oil_drop_VIN+WA": {
+            "winner": "hurrian",
+            "lead": 1.1400629681752519,
+            "best_rival": "hurrian",
+            "semitic_margin": -1.1400629681752519
+          },
+          "no_oil_drop_VINb+WI": {
+            "winner": "hurrian",
+            "lead": 1.1142181371787703,
+            "best_rival": "hurrian",
+            "semitic_margin": -1.1142181371787703
+          },
+          "no_oil_drop_ME-VIN": {
+            "winner": "hurrian",
+            "lead": 1.439136800145758,
+            "best_rival": "hurrian",
+            "semitic_margin": -1.439136800145758
+          },
+          "no_oil_drop_VIN-SU": {
+            "winner": "semitic",
+            "lead": 1.755619161534823,
+            "best_rival": "hurrian",
+            "semitic_margin": 1.755619161534823
+          }
+        },
+        "matched": {
+          "initials_per_language": 1,
+          "combinations": 288,
+          "semitic_margin_range": {
+            "29": [
+              3.3666925528235376,
+              6.788579472141505
+            ],
+            "29_no_oil": [
+              -0.41463570146130313,
+              2.5065843399152046
+            ],
+            "29_wine": [
+              -1.980055238176646,
+              1.1578105237663632
+            ],
+            "31": [
+              0.854281607293816,
+              3.8482035751616914
+            ],
+            "31_no_oil": [
+              -2.8930266202098993,
+              -0.38359542854361894
+            ],
+            "31_wine": [
+              -1.4907297800380954,
+              -0.5070487705295024
+            ],
+            "no_oil_drop_VIN+RA": [
+              -3.1059170471569724,
+              -0.4936315529270372
+            ],
+            "no_oil_drop_VIN+KA": [
+              -3.1059170471569724,
+              -2.1952883686614375
+            ],
+            "no_oil_drop_VIN+SA": [
+              -1.9732088426644383,
+              0.6390766515654969
+            ],
+            "no_oil_drop_VIN+TE": [
+              -3.1750743065241633,
+              -0.433811990998473
+            ],
+            "no_oil_drop_VIN+WA": [
+              -3.1059170471569724,
+              -0.4936315529270372
+            ],
+            "no_oil_drop_VINb+WI": [
+              -3.0694886337244025,
+              -0.433811990998473
+            ],
+            "no_oil_drop_ME-VIN": [
+              -3.1750743065241633,
+              -0.433811990998473
+            ],
+            "no_oil_drop_VIN-SU": [
+              -0.3481291355267917,
+              2.40915527427934
+            ]
+          }
+        }
+      }
+    }
+  }
+}

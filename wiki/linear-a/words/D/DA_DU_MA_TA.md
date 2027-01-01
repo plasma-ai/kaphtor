@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "dadmatu"
 attestations: ["HT95a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:25Z
 ---
 
 # DA-DU-MA-TA
@@ -50,7 +50,7 @@ HT 95a .1 DA-DU-MA-TA · GRA, heading the grain list DA-ME 10, MI-NU-TE 10, SA-R
 | Akkadian | dadmū pl. tant. 'the inhabited world (settlements and inhabitants)' (CAD D 18) |
 | Ugaritic | ddm, a place, 'settlement', Akk. dadmû, Aleppo; gentilic ddmy, KTU 1.40 (Watson 2001, 114 and n. 63) |
 | Amorite | dadmum, fem. dadmītum (Gelb 1980, 17); PN Da-ad-mi-tum (Gelb 1980, no. 1394) |
-| Phoenician | Punic ʔdmt 'land, country' |
+| Punic | ʔdmt 'land, country' |
 
 ### Source
 

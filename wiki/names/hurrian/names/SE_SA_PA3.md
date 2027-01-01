@@ -8,7 +8,7 @@ form: "SE-SA-PA₃"
 reading: "Zizapa"
 attestations: ["PH2"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # SE-SA-PA₃
@@ -27,6 +27,7 @@ updated: 2026-11-11T23:39:03Z
 | Reading | Zizapa |
 | Meaning | Zizapa (Hurrian personal name), ziz- 'chest' |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/ziz-chest\|ziz- 'chest']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
@@ -45,7 +46,6 @@ Zizapa: Mari Zizap(-)a, zi-za-ba (VHN 277), Zizapān, ziz=a=b=ān (ARM XVI/1, 24
 | Language | Comparison |
 |---|---|
 | Hurrian | Mari Zizap(-)a, zi-za-ba (VHN 277), Zizapān, zi-za-ba-an, ziz=a=b=ān (Sasson 1974, 372; ARM XVI/1, 244); Zizi, ziz=i 'Chest' (Monti 2017, 319) |
-| Amorite | ¹IZIZ-AB, ʿIziz-ab, the rival (Gelb 1980, no. 2677) |
 
 ## Attestations
 

@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "qēpu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:36:46Z
 ---
 
 # QE-PU
@@ -49,10 +49,11 @@ HT 9a and 9b, the wine roster: QE-PU 2 on both faces, one of two entries unchang
 |---|---|
 | Akkadian | qīpu (qēpu) s. 'official; administrator of a region, a city, a temple', from MB on, Ass. qēpu, lex. LÚ qe-e-pu (CAD Q 264); qīpu adj. 'trustworthy, trusted (person)' (CAD Q 263); qiāpu 'to believe, trust' |
 | Nuzi | QĪPU, Ki-pu, slave of the palace (Gelb, Purves, and MacRae 1943, 88) |
+| Eblaite | gi-bu₁₄ qīpu 'trustworthy', PN (Pagan 1998, row 2027) |
 
 ### Source
 
-di Mino; CAD Q
+di Mino; CAD Q; Pagan 1998
 
 ## Attestations
 

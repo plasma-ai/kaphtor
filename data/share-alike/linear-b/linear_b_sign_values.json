@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "description": "Sign-value table for the Linear B signs without a settled transliteration, in the shape of the Linear A table (data/linear-a/sign_values.json). Each record has the value read, its tier, the grounds, the other values on record with their proposers, Judson's position, and the names read with it. The Linear A value of the same sign may differ.",
+  "authors": "di Mino",
+  "resolution_summary": {
+    "_note": "Every value here is proposed. by_tier lists the signs under the tier of their value, no_value the signs for which no value has enough support, and usable the signs whose value a reading may use.",
+    "total": 15,
+    "with_value": 14,
+    "by_tier": {
+      "PROBABLE": [
+        "*22",
+        "*34",
+        "*56",
+        "*63",
+        "*64",
+        "*65",
+        "*66",
+        "*79"
+      ],
+      "CANDIDATE": [
+        "*18",
+        "*19"
+      ],
+      "SPECULATIVE": [
+        "*47",
+        "*49",
+        "*82",
+        "*83"
+      ]
+    },
+    "no_value": [
+      "*86"
+    ],
+    "usable": {
+      "yes": [
+        "*18",
+        "*22",
+        "*34",
+        "*49",
+        "*56",
+        "*64",
+        "*65",
+        "*66",
+        "*79",
+        "*82",
+        "*83"
+      ],
+      "local": [
+        "*47"
+      ],
+      "no": [
+        "*19",
+        "*63",
+        "*86"
+      ]
+    }
+  },
+  "signs": {
+    "*18": {
+      "sign_number": "B 18",
+      "unicode": "U+10050",
+      "unicode_glyph": "𐁐",
+      "primary": {
+        "consonant": "b",
+        "vowel": "o",
+        "value": "bo (po₂)",
+        "sound": "/bo, ᵐbo/",
+        "tier": "CANDIDATE"
+      },
+      "proposed_by": "Melena",
+      "usable": "yes",
+      "alternates": [
+        {
+          "value": "to₂ /sto/",
+          "proposed_by": "Melena"
+        },
+        {
+          "value": "pe₂",
+          "proposed_by": "Judson"
+        }
+      ],
+      "confirmed_by": [
+        "Final -*18 in Knossos names, beside Greek names in -mbos (Melena, Untransliterated)",
+        "bo gives a known name or word in two of the three whole names: *18-to-no and ki-*18-i-so",
+        "Olivier compares the sign with Linear A *333, read bi (1989, 143–145)"
+      ],
+      "judson_2020": "pe₂ or po₂, very tentatively; the vowel is a, e or o (2020, 172)",
+      "note": "Melena prefers to₂ and finds no Linear A ancestor. Judson holds a sign for a voiced stop to be improbable.",
+      "words": [
+        {
+          "word": "*18-to-no",
+          "reading": "Buṭnu 'Terebinth', a woman",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "ki-*18-i-so",
+          "reading": "Kipuya + -so, a man",
+          "language": "hurrian",
+          "tier": "SPECULATIVE"
+        }
+      ]
+    },
+    "*19": {
+      "sign_number": "B 19",
+      "unicode": "U+10051",
+      "unicode_glyph": "𐁑",
+      "primary": {
+        "consonant": "rr",
+        "vowel": "u",
+        "value": "ru₂",
+        "sound": "/rru, llu/",
+        "tier": "CANDIDATE"
+      },
+      "proposed_by": "Melena",
+      "usable": "no",
+      "alternates": [
+        {
+          "value": "twi",
+          "proposed_by": "Witczak"
+        }
+      ],
+      "confirmed_by": [
+        "pi-*19-te (PY An 427) beside pi-ru-te (PY An 519, Cn 3), perhaps one place"
+      ],
+      "judson_2020": "Open: ru₂, or another value in ry-, ty-, ph-, nw- or z- (2020, 172)",
+      "words": []
+    },
+    "*22": {
+      "sign_number": "B 22",
+      "unicode": "U+10052",
+      "unicode_glyph": "𐁒",
+      "primary": {
+        "consonant": "b",
+        "vowel": "i",
+        "value": "bi (pi₂)",
+        "sound": "/bi, ᵐbi/",
+        "tier": "PROBABLE"
+      },
+      "proposed_by": "Melena",
+      "usable": "yes",
+      "alternates": [
+        {
+          "value": "zi",
+          "proposed_by": "Judson"
+        },
+        {
+          "value": "nwi",
+          "proposed_by": "Judson"
+        },
+        {
+          "value": "mi₂",
+          "proposed_by": "Janda"
+        }
+      ],
+      "confirmed_by": [
+        "ko-du-*22-je at Thebes is a dative in -je, so the sign ends in i, and Kolumbis fits the name (Melena, Untransliterated)",
+        "da-*22-to beside a reconstructed *Labinthos, with d for l as in da-pu₂-ri-to, λαβύρινθος (Melena, Untransliterated)",
+        "The sign often stands beside a sign in -i or one with j (Judson 2020, § 3.3)"
+      ],
+      "judson_2020": "zi, pi₂ /pʰi/ or nwi (2020, 150, 237)",
+      "note": "Valério (2016, 202) finds the evidence for pi₂ meager.",
+      "words": [
+        {
+          "word": "ko-du-*22-je",
+          "reading": "Kolumbis (Κολύμβις), a woman",
+          "language": "mycenaean_greek",
+          "tier": "CANDIDATE"
+        },
+        {
+          "word": "*22-ka-ne",
+          "reading": "Bikān, a man: Amorite bi-ka-nu-um, and Pigānu, a witness at Ugarit",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "o-*22-di",
+          "reading": "ʿŌbidī, a man, the name of Hebrew ʿŌbēd",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        }
+      ]
+    },
+    "*34": {
+      "sign_number": "B 34",
+      "unicode": "U+10053",
+      "unicode_glyph": "𐁓",
+      "primary": {
+        "consonant": null,
+        "vowel": "ai",
+        "value": "ai₂",
+        "sound": "/ˈai/",
+        "tier": "PROBABLE"
+      },
+      "proposed_by": "Melena",
+      "usable": "yes",
+      "alternates": [
+        {
+          "value": "zu",
+          "proposed_by": "Judson"
+        },
+        {
+          "value": "e₂ /ei/ or o₂ /oi/",
+          "proposed_by": "Judson"
+        },
+        {
+          "value": "ru₂ /lu/",
+          "proposed_by": "Ruijgh, Duhoux"
+        },
+        {
+          "value": "pra",
+          "proposed_by": "Perpillou"
+        }
+      ],
+      "confirmed_by": [
+        "One Pylos scribe has a₃-ke-u (PY Ta 641) and *34-ke-u (PY Ta 709) for tripods in one inventory"
+      ],
+      "judson_2020": "zu, /ei/ or /oi/ (2020, 150, 237)",
+      "words": [
+        {
+          "word": "*34-ke-ja",
+          "reading": "Aigeiā, a woman",
+          "language": "mycenaean_greek",
+          "tier": "CANDIDATE"
+        },
+        {
+          "word": "au-to-*34-ta-ra",
+          "reading": "Autoaithalās, beside au-to-a₃-ta and a₃-ta-ro",
+          "language": "mycenaean_greek",
+          "tier": "SPECULATIVE"
+        }
+      ]
+    },
+    "*47": {
+      "sign_number": "B 47",
+      "unicode": "U+10054",
+      "unicode_glyph": "𐁔",
+      "primary": {
+        "consonant": "d",
+        "vowel": "a",
+        "value": "da",
+        "sound": "/da/",
+        "tier": "SPECULATIVE"
+      },
+      "proposed_by": "Janda (as da₂)",
+      "usable": "local",
+      "alternates": [
+        {
+          "value": "i₂ or ji",
+          "proposed_by": "Doria, Melena"
+        }
+      ],
+      "confirmed_by": [
+        "*47-so-de beside ]da-so-de, broken at the left, on the Knossos Fh tablets of one hand; no word outside that group supports the value"
+      ],
+      "judson_2020": "/ei/ or /oi/ (2020, 150, 237)",
+      "note": "Judson puts the chances of two such short words sharing a sign by accident as very high (2020, n. 542).",
+      "words": []
+    },
+    "*49": {
+      "sign_number": "B 49",
+      "unicode": "U+10055",
+      "unicode_glyph": "𐁕",
+      "primary": {
+        "consonant": "m",
+        "vowel": "i",
+        "value": "mi₂",
+        "sound": "/mi/ or /mʷi/",
+        "tier": "SPECULATIVE"
+      },
+      "proposed_by": "di Mino",
+      "usable": "yes",
+      "alternates": [
+        {
+          "value": "pta, wa₂ or mbe",
+          "proposed_by": "Melena"
+        }
+      ],
+      "confirmed_by": [
+        "mi gives a known name or word in four Knossos names and in Linear A TO-*49-RE, tōmir 'date palm'",
+        "In Linear A the sign stands after U or O in every word, as suits a rounded m: DA-U-*49, U-*49, TO-*49-RE",
+        "nwa is a parallel, a rounded n inherited from Linear A"
+      ],
+      "judson_2020": "A sign in z- or ph- (2020, 150)",
+      "note": "Hand 103 has plain mi beside it in tu-*49-mi and in sa-mi on one tablet, so it is no mere duplicate of mi. No word is spelled both ways.",
+      "words": [
+        {
+          "word": "*49-wo",
+          "reading": "Egyptian Mjw 'Tomcat', a man",
+          "language": "egyptian",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "*49-sa-ro",
+          "reading": "Miṣr or Muṣr 'Egypt' + Greek -os",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "ta-*49-ro",
+          "reading": "Tamir 'Date palm' + Greek -os",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "tu-*49-mi",
+          "reading": "Tummīm 'Perfection', a woman",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        }
+      ]
+    },
+    "*56": {
+      "sign_number": "B 56",
+      "unicode": "U+10056",
+      "unicode_glyph": "𐁖",
+      "primary": {
+        "consonant": "b",
+        "vowel": "a",
+        "value": "ba (pa₂)",
+        "sound": "/ba, ᵐba/",
+        "tier": "PROBABLE"
+      },
+      "proposed_by": "Melena",
+      "usable": "yes",
+      "alternates": [
+        {
+          "value": "pha (pa₃)",
+          "proposed_by": "Judson; Valério 2016, 202"
+        },
+        {
+          "value": "ko₂",
+          "proposed_by": "Godart, Sacconi"
+        }
+      ],
+      "confirmed_by": [
+        "*56-ra-ku-ja beside pa-ra-ku-ja, both by Hand 116 (KN Ld 587, 575), makes it a lip consonant with a",
+        "pa-we-a and pa-i-to, both with /pʰa/, never have *56"
+      ],
+      "judson_2020": "Very probably pa₃ /pʰa/ (2020, 117–122, 150)",
+      "words": [
+        {
+          "word": "*56-ti",
+          "reading": "Baʿlt- 'Lady'",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "*56-i-ti",
+          "reading": "Baʿlt- 'Lady'",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "*56-ri-to",
+          "reading": "Bāliṭum + Greek -os",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "*56-ru-we",
+          "reading": "Baʿlu, a man, in the Greek dative",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "a-*56-no",
+          "reading": "Abānum + Greek -os",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "ka-*56-no",
+          "reading": "Gabānu or Gabʿānu + Greek -os",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "ka-*56-na-to",
+          "reading": "The base of ka-*56-no + -at- + Greek -os",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "tu-*56-da-ro",
+          "reading": "Tupp(a)-adal + Greek -os",
+          "language": "hurrian",
+          "tier": "SPECULATIVE"
+        }
+      ]
+    },
+    "*63": {
+      "sign_number": "B 63",
+      "unicode": "U+10057",
+      "unicode_glyph": "𐁗",
+      "primary": {
+        "consonant": "dz",
+        "vowel": "i",
+        "value": "zi",
+        "sound": "/dzi/, inside a word /hi/",
+        "tier": "PROBABLE"
+      },
+      "proposed_by": "Melena",
+      "usable": "no",
+      "alternates": [
+        {
+          "value": "A sign in Cw- with a, e or o",
+          "proposed_by": "Judson"
+        },
+        {
+          "value": "kra",
+          "proposed_by": "Plath"
+        }
+      ],
+      "confirmed_by": [
+        "*63-te-ra-de at Thebes as Skhistēra-de 'to the Fork' (Melena, Untransliterated)"
+      ],
+      "judson_2020": "Holds zi to be highly improbable; *63-u-ro points to a vowel a, e or o (2020, 164, 172)",
+      "words": []
+    },
+    "*64": {
+      "sign_number": "B 64",
+      "unicode": "U+10058",
+      "unicode_glyph": "𐁘",
+      "primary": {
+        "consonant": "tw",
+        "vowel": "i",
+        "value": "twi",
+        "sound": "/twi/, later /swi/",
+        "tier": "PROBABLE"
+      },
+      "proposed_by": "Melena",
+      "usable": "yes",
+      "alternates": [
+        {
+          "value": "swi",
+          "proposed_by": "Chadwick"
+        }
+      ],
+      "confirmed_by": [
+        "a-*64-ja and a-*64-jo beside a-si-wi-ja and a-si-wi-jo"
+      ],
+      "judson_2020": "swi has a good chance, without proof from context (2020, 172)",
+      "note": "The two names are read with the later /swi/.",
+      "words": [
+        {
+          "word": "a-*64-ja",
+          "reading": "Aswiai, women of Aššuwa",
+          "language": "anatolian",
+          "tier": "CANDIDATE"
+        },
+        {
+          "word": "a-*64-jo",
+          "reading": "Aswios, 'man of Aššuwa'",
+          "language": "anatolian",
+          "tier": "CANDIDATE"
+        }
+      ]
+    },
+    "*65": {
+      "sign_number": "B 65",
+      "unicode": "U+1000E",
+      "unicode_glyph": "𐀎",
+      "primary": {
+        "consonant": "j",
+        "vowel": "u",
+        "value": "ju",
+        "sound": "/ju/",
+        "tier": "PROBABLE"
+      },
+      "proposed_by": "Palmer, Meriggi",
+      "usable": "yes",
+      "alternates": [
+        {
+          "value": "ja₂",
+          "proposed_by": "Landau"
+        },
+        {
+          "value": "ni₂",
+          "proposed_by": "Georgiev, after Luria"
+        }
+      ],
+      "confirmed_by": [
+        "ri-*65-no beside ri-jo-no and ri-u-no, a place at Knossos",
+        "i-*65 'son' at Pylos"
+      ],
+      "judson_2020": "Very probably ju (2020, 150, 237–238)",
+      "words": [
+        {
+          "word": "di-*65-pa-ta",
+          "reading": "Diuphanta, 'shown by Zeus'",
+          "language": "mycenaean_greek",
+          "tier": "CANDIDATE"
+        }
+      ]
+    },
+    "*66": {
+      "sign_number": "B 66",
+      "unicode": "U+1004B",
+      "unicode_glyph": "𐁋",
+      "primary": {
+        "consonant": "st",
+        "vowel": "a",
+        "value": "ta₂",
+        "sound": "/sta/",
+        "tier": "PROBABLE"
+      },
+      "proposed_by": "Melena",
+      "usable": "yes",
+      "alternates": [
+        {
+          "value": "tja /tya/, the usual view",
+          "proposed_by": "Judson 2020, § 2.3.5"
+        }
+      ],
+      "confirmed_by": [
+        "ko-ro-ta₂ as klōsta, a-re-ta₂ as Arestās (Melena, Untransliterated)"
+      ],
+      "judson_2020": "Not among the undeciphered signs (2020, § 2.3.5)",
+      "note": "The names a-re-ta₂, au-ta₂ and ru-ta₂ are read in -tiās, with the usual /tya/, so none is listed here.",
+      "words": []
+    },
+    "*79": {
+      "sign_number": "B 79",
+      "unicode": "U+10059",
+      "unicode_glyph": "𐁙",
+      "primary": {
+        "consonant": "ṯ",
+        "vowel": "u",
+        "value": "ṯu (zu)",
+        "sound": "/θu/, heard as /tsu/",
+        "tier": "PROBABLE"
+      },
+      "proposed_by": "di Mino",
+      "usable": "yes",
+      "alternates": [
+        {
+          "value": "wo₂",
+          "proposed_by": "Melena"
+        },
+        {
+          "value": "zu",
+          "proposed_by": "Ventris, Chadwick"
+        }
+      ],
+      "confirmed_by": [
+        "ma-*79 beside Linear A MA-ZU",
+        "e-wi-su-*79-ko beside e-wi-su-zo-ko"
+      ],
+      "judson_2020": "Open (2020, 150)",
+      "note": "The Linear A value ṯu is itself compared with ma-*79, so the pair with MA-ZU is not independent support for either.",
+      "words": [
+        {
+          "word": "a-*79",
+          "reading": "ʾaṯṯat-, a woman",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "ma-*79",
+          "reading": "maṯṯ-",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        }
+      ]
+    },
+    "*82": {
+      "sign_number": "B 82",
+      "unicode": "U+1005A",
+      "unicode_glyph": "𐁚",
+      "primary": {
+        "consonant": "sw",
+        "vowel": "a",
+        "value": "swa",
+        "sound": "/swa/",
+        "tier": "SPECULATIVE"
+      },
+      "proposed_by": "Gallavotti, Chadwick",
+      "usable": "yes",
+      "alternates": [
+        {
+          "value": "twa",
+          "proposed_by": "Melena"
+        },
+        {
+          "value": "ja₂",
+          "proposed_by": "Palmer"
+        }
+      ],
+      "confirmed_by": [
+        "ki-ri-*82-jo as Kriswaios; no second spelling of one word proves the value"
+      ],
+      "judson_2020": "The vowel may well be a (2020, 150)",
+      "words": [
+        {
+          "word": "ki-ri-*82-jo",
+          "reading": "Kriswaios, 'man of Krisa'",
+          "language": "mycenaean_greek",
+          "tier": "CANDIDATE"
+        }
+      ]
+    },
+    "*83": {
+      "sign_number": "B 83",
+      "unicode": "U+1005B",
+      "unicode_glyph": "𐁛",
+      "primary": {
+        "consonant": "b",
+        "vowel": "e",
+        "value": "be (pe₂)",
+        "sound": "/be/",
+        "tier": "SPECULATIVE"
+      },
+      "proposed_by": "Witczak",
+      "usable": "yes",
+      "alternates": [
+        {
+          "value": "nwe",
+          "proposed_by": "Melena"
+        },
+        {
+          "value": "te₂",
+          "proposed_by": "Melena"
+        },
+        {
+          "value": "dwi",
+          "proposed_by": "Melena"
+        },
+        {
+          "value": "swe, swo, kwe or kwo",
+          "proposed_by": "Judson"
+        }
+      ],
+      "confirmed_by": [
+        "ru-*83-o and ru-*83-e at Pylos, genitive and dative of one name, point to e or o (Judson 2020, 170–171)",
+        "be completes *56 ba, *22 bi and *18 bo, and can begin a word"
+      ],
+      "judson_2020": "A sign with e or o, perhaps in Cw-, extremely tentatively; pe₂ or po₂ if the sign is inherited (2020, 171–172)",
+      "note": "nwe rests on da-*83-ja beside da-nwa (Melena, reported by Judson 2020, 172 n. 691). No Linear A ancestor is known.",
+      "words": [
+        {
+          "word": "*83-re-te",
+          "reading": "Bēlet-, 'Lady'",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "*83-re-jo-de",
+          "reading": "da-]be-re-jo-de, 'to the shrine of the dabīr'",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        },
+        {
+          "word": "]ri-*83-re-to",
+          "reading": "]ko-be-re-to, Gublīt-, 'of Byblos'",
+          "language": "semitic",
+          "tier": "SPECULATIVE"
+        }
+      ]
+    },
+    "*86": {
+      "sign_number": "B 86",
+      "unicode": "U+1005C",
+      "unicode_glyph": "𐁜",
+      "primary": null,
+      "proposed_by": null,
+      "usable": "no",
+      "alternates": [
+        {
+          "value": "dwa",
+          "proposed_by": "Melena"
+        }
+      ],
+      "confirmed_by": [],
+      "judson_2020": "Open (2020, 150)",
+      "note": "No word has a second spelling without the sign, and the Linear A sign has no value either. It stands in non-Greek names and places.",
+      "words": []
+    }
+  }
+}

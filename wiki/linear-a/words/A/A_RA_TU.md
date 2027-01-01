@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʾarṣ̂u"
 attestations: ["ZA7a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:24Z
 ---
 
 # A-RA-TU
@@ -47,7 +47,6 @@ ZA 7a, a Zakros allocation tablet: A-RA-TU 4, beside A-RE-TU-MI, which words or 
 
 | Language | Comparison |
 |---|---|
-| Proto-Semitic | \*ʾar(V)ṣ̂- "earth" (SRJ #768)—ṣ̂ = voiceless emphatic lateral fricative |
 | Akkadian | erṣetu(m) "earth, land, ground", with the feminine -et- that ʾarṣ̂u lacks |
 | Ugaritic | ʾarṣ "earth" (ṣ̂→ṣ merger), syllabic ar-ṣu /ʔarṣu/ (Huehnergard 2008, 110); ảrṣ w šmm, offered a sheep as šrp (KTU 1.148:5; Pardee 2000, 969) |
 | Hebrew | ʾereṣ (אֶרֶץ) "earth, land" (ṣ̂→ṣ merger) |

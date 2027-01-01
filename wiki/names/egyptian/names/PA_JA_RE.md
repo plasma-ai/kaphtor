@@ -8,7 +8,7 @@ form: "PA-JA-RE"
 reading: "Payare"
 attestations: ["HT8b", "HT29", "HT88", "ZA10b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:26Z
 ---
 
 # PA-JA-RE
@@ -27,6 +27,7 @@ updated: 2026-12-13T14:34:21Z
 | Reading | Payare |
 | Meaning | He (of) Re: Egyptian personal name Pꜣ-Rꜥ (Gordon's Pꜣy-Rꜥ); Linear B pa-ja-ro |
 | Language layer | [[wiki/names/egyptian/_index\|Egyptian]] |
+| Root | [[wiki/names/egyptian/roots/paleph3-he-of\|pꜣ 'he of']] + [[wiki/names/egyptian/roots/rayin-ra\|rꜥ 'Ra']] |
 | Reading's standing | PROBABLE |
 | Standing as a personal name | PROBABLE |
 | Standing of the layer | PROBABLE (lexicon_reading) |

@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["JI-NU-MA-RE", "MA-KA-I-TA", "SI-PI-KI"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:11:03Z
 ---
 
 # ZA5b
@@ -31,6 +31,8 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|ZA Scribe 1]] |
+| Scribe source | GORILA V, 112 |
+| Scribe agreed by | Godart and Sacconi 2025, 51–52 |
 | Edition | GORILA 3 |
 | Series | ZA |
 | SigLA | [ZA 5b](https://sigla.phis.me/document/ZA%205b/) |
@@ -64,7 +66,7 @@ Unicode (Linear A block):
 | 20 | 20 | quantity: 20 units |  |  |
 | [[wiki/linear-a/words/S/SI_PI_KI\|SI-PI-KI]] | šipkī | pourings, libation portions | CANDIDATE | CANDIDATE (lexicon) |
 | 1½ | 1½ | quantity: 1½ units |  |  |
-| [[wiki/linear-a/words/M/MA_KA_I_TA\|MA-KA-I-TA]] | Makīt | Makīt (f.), a recipient, 3 | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/M/MA_KA_I_TA\|MA-KA-I-TA]] | Makīt | Makīt (f.), a recipient, 3 | CANDIDATE | CANDIDATE (lexicon) |
 | 3 | 3 | quantity: 3 units |  |  |
 
 ### Notes

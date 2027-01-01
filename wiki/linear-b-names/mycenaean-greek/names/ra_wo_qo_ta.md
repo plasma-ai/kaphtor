@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ra_wo_qo_ta
 title: "ra-wo-qo-ta"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: λαρο, χόντας). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Lāwokʷʰontās, Λεωφόντης. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ra-wo-qo-ta"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ra-wo-qo-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: λαρο, χόντας, Λειψόφνης) · `𐀨𐀺𐀦𐀲`.
+**Lāwokʷʰontās, Λεωφόντης** · Man's name, 'who slays the host' · `𐀨𐀺𐀦𐀲`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: λαρο, χόντας, Λειψόφνης) 
 | Greek certainty | Unhedged Greek |
 | Greek candidates | λαρο, χόντας, Λειψόφνης |
 | Consonantal skeleton | `r-w-q-t` |
+| Root or stratum | Greek λαός 'host' + \*gʷʰen- 'slay' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 750).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -70,5 +75,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #726, p. 363, certain |
 | Ventris & Chadwick 1956 | p. 425, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973, García Ramón 2011 |
+| Literature | DMic II 235; Killen 2024, 1024; Nakassis 2013, 363 |
 
 <!-- END kaphtor:record -->

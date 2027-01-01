@@ -260,7 +260,7 @@ and analytical codes).
 The pages of this section print DAMOS figures, so `wiki/linear-b-names/` as a whole is under CC BY-NC-SA 4.0, for
 non-commercial use; the parts below that are ours stay available under CC BY 4.0 on their own.
 
-- **CC BY 4.0:** onomasticon schema, comparative tags, and `di Mino` curations (`data/share-alike/linear-b/linear_b_onomasticon_overrides.json`).
+- **CC BY 4.0:** onomasticon schema, comparative tags, and `di Mino` curations (`data/share-alike/linear-b/linear_b_name_etymologies.json`).
 - **CC BY-NC-SA 4.0:** DAMOS occurrence counts, tablet series, administrative domains, scribal hands, and tablet
   attestations—Aurora, F. (2015), "DAMOS (Database of Mycenaean at Oslo). Annotating a fragmentarily attested
   language", *Procedia - Social and Behavioral Sciences* 198, 21–31 (University of Oslo). For non-commercial use."""
@@ -1030,8 +1030,8 @@ def summaries(data_folder: Path) -> dict[str, str]:
         f"without DAMOS site assignments); Knossos personal names show a {kn_pct:.1f}% zero-Greek floor vs. "
         f"{py_pct:.1f}% at Pylos—a {ratio:.2f}× substrate ratio. Compiled as a firewalled control layer from the "
         "five-authority union (DMic I–II, DMic Suplemento 2020, Killen 2024, Ventris & Chadwick 1956, `linearb.xyz`), "
-        "DAMOS telemetry (CC BY-NC-SA 4.0), and Nakassis (2013) Pylos prosopography, with Linear A readings strictly "
-        "quarantined."
+        "DAMOS telemetry (CC BY-NC-SA 4.0), Nakassis (2013) Pylos prosopography, and the corrected Pylos readings of "
+        "*The Palace of Nestor* IV (Bennett et al. 2025), with Linear A readings strictly quarantined."
     )
     by_layer = table(
         ["Layer", "Names", "Compared", "LA overlap", "Chief sites"],

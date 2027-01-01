@@ -19,8 +19,8 @@ The readings follow a Semitic decipherment of Linear A. Each carries a tier (CON
 - [Counts](https://github.com/plasma-ai/kaphtor/blob/main/wiki/linear-a/counts.md): headline counts computed from the data
 - [Semitic roots](https://github.com/plasma-ai/kaphtor/blob/main/wiki/semitic-roots/_index.md): one page per root, with reflexes and sources
 - [Pre-Greek words](https://github.com/plasma-ai/kaphtor/blob/main/wiki/pre-greek/_index.md): one page per Greek word classed as Pre-Greek or as an early Semitic loan, with its sources, features and Semitic comparisons
-- [Linear B names](https://github.com/plasma-ai/kaphtor/blob/main/wiki/linear-b-names/_index.md): firewalled Mycenaean Linear B proper-name control layer (2,558 active intact names by language layer, with strata, morphology, undeciphered signs, compared forms, and read-only Linear A overlaps), backed by the 5,932-document DAMOS inscription corpus (`data/share-alike/linear-b/`)
-- [Aegean scripts](https://github.com/plasma-ai/kaphtor/blob/main/wiki/aegean/_index.md): the Cretan Hieroglyphic reference layer (129 signs numbered as in CHIC p. 17, with exact G-series PUA mappings, sign values with a logogram proposed for 84 of the 96 syllabic signs, 397 CHIC and post-CHIC inscriptions, 306-entry tiered lexicon, 284 tiered translations), the Phaistos Disc (61 sign groups, 45 signs), the Eteocretan inscriptions, and one catalogue page per Cypro-Minoan text with its site, object type, date, script, edition of record and sources, and a translated text's reading word by word
+- [Linear B names](https://github.com/plasma-ai/kaphtor/blob/main/wiki/linear-b-names/_index.md): firewalled Mycenaean Linear B proper-name control layer (2,541 active intact names by language layer, with strata, morphology, undeciphered signs, compared forms, and read-only Linear A overlaps), backed by the 5,932-document DAMOS inscription corpus (`data/share-alike/linear-b/`)
+- [Aegean scripts](https://github.com/plasma-ai/kaphtor/blob/main/wiki/aegean/_index.md): the Cretan Hieroglyphic reference layer (129 signs numbered as in CHIC p. 17, with exact G-series PUA mappings, sign values with a logogram proposed for 89 of the 96 syllabic signs, 397 CHIC and post-CHIC inscriptions, 309-entry tiered lexicon, 284 tiered translations), the Phaistos Disc (61 sign groups, 45 signs), the Eteocretan inscriptions, and one catalogue page per Cypro-Minoan text with its site, object type, date, script, edition of record and sources, and a translated text's reading word by word
 - [Anatolian Hieroglyphs & Monuments](https://github.com/plasma-ai/kaphtor/blob/main/wiki/anatolian/_index.md): all 583 Unicode 18.0.0 Anatolian (Luwian) Hieroglyphic signs (U+14400–U+14646, Laroche categories A–M) and all 163 HMSI Hittite and Neo-Hittite stone monuments (122 Luwian-inscribed), cross-referenced against LuwianSiteAtlas
 
 ## Data and tools
@@ -36,5 +36,6 @@ The readings follow a Semitic decipherment of Linear A. Each carries a tier (CON
 
 - [Ya Diktu](https://doi.org/10.5281/zenodo.21903481): the grammar of the peak sanctuary libation formula
 - [Contributing](https://github.com/plasma-ai/kaphtor/blob/main/CONTRIBUTING.md): readings, rival analyses, falsifications and corrections
+- [Contributors](https://github.com/plasma-ai/kaphtor/blob/main/CONTRIBUTORS.md): the scholars this record rests on, and its contributors
 - [Citation](https://github.com/plasma-ai/kaphtor/blob/main/CITATION.cff)
 - [Zenodo archive](https://doi.org/10.5281/zenodo.24375016): every release, each with its own DOI

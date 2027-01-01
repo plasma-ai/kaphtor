@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*304", "*OLIV+TU", "OLE", "OLE+E", "OLE+KI", "OLE+MI", "OLIV"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T15:10:59Z
 ---
 
 # HT50a
@@ -79,7 +79,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/G/GRA\|GRA]] |  | dagān 'grain, cereal' | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] | kīnu | genuine, standard-grade oil (kīnu) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/O/OLE_plus_MI\|OLE+MI]] | mišḥā | anointing oil (mišḥā) | CANDIDATE | CANDIDATE (lexicon) |
-| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ellu | pure oil (OLE with E) | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ellu | pure oil (OLE with E) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/star/star304\|\*304]] | pidru | fat, tallow (oil/fat-register commodity) | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/O/OLIV\|OLIV]] |  | zayt 'olive (fruit)' | PROBABLE | PROBABLE (lexicon) |
 | [[wiki/linear-a/words/star/starOLIV_plus_TU\|\*OLIV+TU]] |  | olive product qualified by TU (cf. OLE+TU ṭuhūru 'purified') | CANDIDATE | CANDIDATE (lexicon) |

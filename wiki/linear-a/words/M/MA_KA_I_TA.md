@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/M/MA_KA_I_TA
 title: "MA-KA-I-TA"
-desc: "Makīt: personal name (f.), the feminine of Makī (MA-KA-I-SE). Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "personal_name"]
+desc: "Makīt: personal name (f.), the feminine of Makī (MA-KA-I-SE). Lexicon, CANDIDATE (tier 2)."
+tags: ["linear-a", "word", "tier-2", "personal_name"]
 kind: "word"
 form: "MA-KA-I-TA"
 datasets: ["lexicon", "onomasticon"]
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.3
+tier: 2
+confidence: "CANDIDATE"
+confidence_score: 0.4
 reading: "Makīt"
 attestations: ["PK1", "ZA5b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:11:15Z
 ---
 
 # MA-KA-I-TA
@@ -27,7 +27,7 @@ updated: 2026-12-13T14:34:21Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.30
+**CANDIDATE**, tier 2 of 4, score 0.40
 
 | Field | Value |
 |---|---|
@@ -48,7 +48,7 @@ PK 1 MA-KA-I-TA 1 closes a roster of names entered singly (A-DU-ZA, TA₂-TA-RE,
 | Language | Comparison |
 |---|---|
 | Amorite | me-ki-im maqīm 'Established', the masculine (Buck 2019, 307; Gelb 1980 no. 4648 ME-QWIM, no. 4649 ME-KWIN) |
-| Egyptian | mkj·t, women and men, Middle Kingdom (Ranke I, 166.17); mk·t (Ranke I, 166.19); rival |
+| Egyptian | mkj·t, women and men, Middle Kingdom (Ranke I, 166.17); mk·t (Ranke I, 166.19) |
 | Eblaite | /qām, qawm/ 'the standing one, protector': cf. names a-du-ga-mu, a-ḫu-kam₄, ga-ma-bí (GlOS 1, 361–362) |
 
 ### Source
@@ -66,15 +66,15 @@ di Mino; Gelb; Buck; Ranke
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/PK/PK/PK1\|PK1]] | Makīt | Makīt (f.), 1 | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA5b\|ZA5b]] | Makīt | Makīt (f.), a recipient, 3 | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/PK/PK/PK1\|PK1]] | Makīt | Makīt (f.), 1 | CANDIDATE |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA5b\|ZA5b]] | Makīt | Makīt (f.), a recipient, 3 | CANDIDATE |
 
 ## Onomasticon
 
 | Field | Value |
 |---|---|
-| Type | personal name (SPECULATIVE) |
-| Affiliation | semitic (SPECULATIVE) |
+| Type | personal name (CANDIDATE) |
+| Affiliation | semitic (CANDIDATE) |
 | Evidence | lexicon_reading |
 | Entry | manual |
 | Occurrences | 2 in 2 documents |

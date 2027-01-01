@@ -8,7 +8,7 @@ form: "I-KI-RA"
 reading: "ikkara"
 attestations: ["HT25a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:37:00Z
 ---
 
 # I-KI-RA
@@ -32,7 +32,7 @@ updated: 2026-12-13T14:34:21Z
 | Reading's standing | SPECULATIVE |
 | Standing as a title | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; CAD I/J; HALOT |
+| Source | di Mino; CAD I/J; HALOT; Pagan 1998 |
 
 ## Note
 
@@ -49,6 +49,7 @@ HT 25a, a personnel list: Akkadian ikkaru 'plowman, farmer' (CAD I/J 49), Hebrew
 | Akkadian | ikkaru 'plowman, farmer, farm bailiff' (CAD I/J 49) |
 | Hebrew | ʾikkār 'farmer, agricultural worker', bōšû ʾikkārîm 'the farmers were ashamed' (Jer 14:4; HALOT 47) |
 | Syriac | ʾakkārā 'farmer' (HALOT 47) |
+| Eblaite | in-gàr ʾinkar 'farmer', PN (Pagan 1998, row 3087) |
 
 ## Attestations
 

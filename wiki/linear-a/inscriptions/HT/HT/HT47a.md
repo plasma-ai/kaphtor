@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["KI-DA-RO", "KU-PA₃-NA-TU"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T23:54:53Z
 ---
 
 # HT47a
@@ -31,6 +31,7 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 14]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989 |
 | Edition | GORILA 1 |
 | Series | HT |
 | SigLA | [HT 47a](https://sigla.phis.me/document/HT%2047a/) |
@@ -66,7 +67,7 @@ Unicode (Linear A block):
 
 **CANDIDATE**, incomplete (status: incomplete).
 
-> KA\[…\] \[…\]TU+RO: cheese(s)? (KU-PA₃-NA-TU) 20\[…\] \[…\]DU 20\[…\], U\[…\] \[…\]PI 10, KI-DA-RO\[…\] \[…\] \[…\]5, \[…\]-MI-NU-MI.
+> KA\[…\] \[…\]TU+RO: Kubānatu, devotees of Kubaba (KU-PA₃-NA-TU) 20\[…\] \[…\]DU 20\[…\], U\[…\] \[…\]PI 10, KI-DA-RO\[…\] \[…\] \[…\]5, \[…\]-MI-NU-MI.
 
 | Word | Reading | Gloss | Confidence | Lexicon |
 |---|---|---|---|---|
@@ -81,7 +82,7 @@ Unicode (Linear A block):
 
 ### Notes
 
-Administrative allocation list, broken on every line (GORILA I 91). KU-PA₃-NA-TU, cheese(s)? or Kupanatu, carries 20\[ here, broken after, and 7 on HT119. Every other word is broken.
+Administrative allocation list, broken on every line (GORILA I 91). KU-PA₃-NA-TU carries 20\[ here, broken after, and 7 on HT119. Every other word is broken.
 
 ### Source
 

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a3_nu_me_no
 title: "a3-nu-me-no"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: αἴνυμοι). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Ainumenos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a3-nu-me-no"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a3-nu-me-no
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: αἴνυμοι) · `𐁁𐀝𐀕𐀜`.
+**Ainumenos** · Man's name · `𐁁𐀝𐀕𐀜`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: αἴνυμοι) · `𐁁𐀝𐀕𐀜`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | αἴνυμοι |
 | Consonantal skeleton | `n-m-n` |
+| Root or stratum | Greek αἴνυμαι 'seize' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+A member of a council of elders at Pylos (PY An 261).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #136, p. 223, certain |
 | Ventris & Chadwick 1956 | p. 414, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | Killen 2024, 940; Ventris and Chadwick 1956, 414 |
 
 <!-- END kaphtor:record -->

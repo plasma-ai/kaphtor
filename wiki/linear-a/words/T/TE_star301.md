@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "Tēnā"
 attestations: ["HT8a", "HT98a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # TE-*301
@@ -69,7 +69,7 @@ di Mino; HALOT; DULAT
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT8a\|HT8a]] | Tēnā | 'Fig', personal name; recipient of KI-oil 2 | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT8a\|HT8a]] | Tēnā | 'Fig', personal name; recipient of genuine oil 2 | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT98a\|HT98a]] | Tēnā | 'Fig', personal name; recipient of ¾ | CANDIDATE |
 
 ## Onomasticon

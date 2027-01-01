@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Ḫuteya"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T04:37:18Z
 ---
 
 # O-TE-JA
@@ -33,6 +33,7 @@ updated: 2026-12-08T14:15:03Z
 |---|---|
 | Reading | Ḫuteya |
 | Meaning | personal name, Hurrian Ḫutiya |
+| Root | ḫud- 'to praise, exalt' (Hurrian) |
 | Language layer | Hurrian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |

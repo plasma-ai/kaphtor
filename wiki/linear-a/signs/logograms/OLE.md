@@ -10,7 +10,7 @@ sign_number: null
 status: "proposed"
 value: null
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T15:11:10Z
 ---
 
 # OLE
@@ -32,7 +32,7 @@ Evidence: the meaning is given; no SA rider in about 100
 | [[wiki/linear-a/words/O/OLE\|OLE]] |  | PROBABLE |
 | [[wiki/linear-a/words/O/OLE_plus_A\|OLE+A]] | ḫalṣu | SPECULATIVE |
 | [[wiki/linear-a/words/O/OLE_plus_DI\|OLE+DI]] | dišpu | CANDIDATE |
-| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ellu | SPECULATIVE |
+| [[wiki/linear-a/words/O/OLE_plus_E\|OLE+E]] | ellu | CANDIDATE |
 | [[wiki/linear-a/words/O/OLE_plus_KI\|OLE+KI]] | kīnu | CANDIDATE |
 | [[wiki/linear-a/words/O/OLE_plus_KI_plus_ME\|OLE+KI+ME]] | kīnu mesek | SPECULATIVE |
 | [[wiki/linear-a/words/O/OLE_plus_KI_plus_U\|OLE+KI+U]] | kīnu ʿuṣār | SPECULATIVE |

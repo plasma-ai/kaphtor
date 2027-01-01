@@ -8,7 +8,7 @@ form: "KU-DA"
 reading: "Gūda"
 attestations: ["HT122a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T15:11:22Z
 ---
 
 # KU-DA
@@ -32,7 +32,7 @@ updated: 2026-12-08T14:15:02Z
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; Gelb 1980; NPN; GlOS 1; Marcato 2018; Montecchi 2010 |
+| Source | di Mino; Gelb 1980; Pagan 1998; NPN; GlOS 1; Marcato 2018; Montecchi 2010 |
 
 ## Note
 
@@ -49,6 +49,7 @@ HT 122a: KU-DA 1 among men, the one unit that brings the two faces to PO-TO-KU-R
 | Amorite | GUʾUD-A, GU-U₂-DA, an Ur III name (Gelb 1980, no. 1791) |
 | Aramaic | Hatra gdʾ, gdy, gdw 'Gad / Fortune', men's names (Marcato 2018, 46) |
 | Punic | gd 'good luck, fortune' (Krahmalkov 136) |
+| Eblaite | gu₂-da gudda 'good fortune', PN (Pagan 1998, row 2111; ARET 4, 10) |
 
 ## Attestations
 

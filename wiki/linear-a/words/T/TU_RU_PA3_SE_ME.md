@@ -12,7 +12,7 @@ confidence_score: 0.2
 reading: "turbaṣim"
 attestations: ["HT128a"]
 created: 2026-12-08T05:01:03Z
-updated: 2026-12-08T17:01:49Z
+updated: 2027-01-01T23:25:08Z
 ---
 
 # TU-RU-PA₃-SE-ME
@@ -40,7 +40,7 @@ updated: 2026-12-08T17:01:49Z
 
 ### Note
 
-HT 128a .1–2 TỤ-RU-PA₃-SE-ME GRA+\[·\] 10, the first grain entry under \*326 · PA-RA, before WA-TU-MA-RE and MI-TA (GORILA I 221). Its third sign is AB56: the copy draws the three bars, and SigLA reads it so. turbaṣim 'the pen', Akkadian tarbaṣu, Ugaritic trbṣ, with mimation as in MA-RU-ME marūm; the grain feeds the animals of the fold. Weak points: TU-RU writes u where the cognates have tar-; the genitive -im; PA₃ for ba, a proposed value; the slot between two names suits a personal name; one attestation.
+HT 128a .1–2 TỤ-RU-PA₃-SE-ME GRA+\[·\] 10, the first grain entry under \*326 · PA-RA, before WA-TU-MA-RE and MI-TA (GORILA I 221). Its third sign is AB56: the copy draws the three bars, and SigLA reads it so. turbaṣim 'the pen', Akkadian tarbaṣu, Ugaritic trbṣ, with mimation as in MA-RU-ME marūm; the grain feeds the animals of the fold. Against the reading stand the genitive -im, PA₃ for ba, a proposed value, and the slot between two names, which suits a personal name. One attestation.
 
 ### Cognates
 

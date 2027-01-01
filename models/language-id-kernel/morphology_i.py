@@ -241,24 +241,8 @@ def _doc_site_and_tablet(doc_id: str) -> tuple[str, str]:
     return site, tablet
 
 
-def evaluate_provenance_locality(
-    la_docs: list[tuple[str, list[tuple]]],
-    *,
-    n_perm: int = 1000,
-    seed: int = 20261218,
-) -> dict:
-    """Measure same-site and same-tablet co-occurrence of distinct bound-affix relations vs. permutation null."""
-    word_sites: dict[tuple, set[str]] = collections.defaultdict(set)
-    word_tablets: dict[tuple, set[str]] = collections.defaultdict(set)
-    all_words: list[tuple] = []
-    for doc_id, ws in la_docs:
-        site, tab = _doc_site_and_tablet(doc_id)
-        for w in ws:
-            if len(w) >= 2:
-                all_words.append(w)
-                word_sites[w].add(site)
-                word_tablets[w].add(tab)
-
+def relation_pairs(all_words) -> list[tuple[tuple, tuple]]:
+    """One ordered list for both provenance analyses, retaining the original stem floors."""
     types = sorted(set(all_words))
     type_set = set(types)
     pairs: set[tuple[tuple, tuple]] = set()
@@ -284,7 +268,28 @@ def evaluate_provenance_locality(
                 for j in range(i + 1, len(grp)):
                     pairs.add((grp[i], grp[j]))
 
-    pair_list = sorted(pairs)
+    return sorted(pairs)
+
+
+def evaluate_provenance_locality(
+    la_docs: list[tuple[str, list[tuple]]],
+    *,
+    n_perm: int = 1000,
+    seed: int = 20261218,
+) -> dict:
+    """Legacy siglum-based counts for replay. Use --predict for catalogue sites and physical objects."""
+    word_sites: dict[tuple, set[str]] = collections.defaultdict(set)
+    word_tablets: dict[tuple, set[str]] = collections.defaultdict(set)
+    all_words: list[tuple] = []
+    for doc_id, ws in la_docs:
+        site, tab = _doc_site_and_tablet(doc_id)
+        for w in ws:
+            if len(w) >= 2:
+                all_words.append(w)
+                word_sites[w].add(site)
+                word_tablets[w].add(tab)
+
+    pair_list = relation_pairs(all_words)
     obs_site = sum(1 for u, v in pair_list if word_sites[u] & word_sites[v])
     obs_tab = sum(1 for u, v in pair_list if word_tablets[u] & word_tablets[v])
     same_tab_examples = [
@@ -296,7 +301,7 @@ def evaluate_provenance_locality(
     # Frequency-preserving permutation: shuffle word identities within exact tablet-support multiplicity buckets
     rng = random.Random(seed)
     by_support: dict[int, list[tuple]] = collections.defaultdict(list)
-    for w in types:
+    for w in sorted(word_tablets):
         by_support[len(word_tablets[w])].append(w)
 
     null_site: list[int] = []
@@ -933,9 +938,25 @@ def main() -> int:
     ap.add_argument("--mode", choices=("omission", "plene"), default="omission")
     ap.add_argument("--n-perm", type=int, default=1000)
     ap.add_argument("--seed", type=int, default=20261218)
+    ap.add_argument("--predict", action="store_true", help="Predict the removable side and check conditional locality")
     ap.add_argument("--diagnostics", action="store_true", help="Run exact-length Markov null, locality, triliteral, & small-sample power diagnostics")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
+
+    if args.predict:
+        if args.diagnostics or args.n_perm < 1:
+            ap.error("--predict requires positive --n-perm and runs separately from --diagnostics")
+        if not SIGNATURE.is_file():
+            ap.error("Linear A unavailable without SIGNATURE.txt")
+        sys.path.insert(0, str(HERE.parents[1]))
+        import prediction_i
+
+        report = prediction_i.run(args.mode, args.seed, args.n_perm)
+        if args.json:
+            print(json.dumps(report, ensure_ascii=False, indent=2, allow_nan=False))
+        else:
+            prediction_i.display(report)
+        return 0
 
     tables, signs = r.load_tables(), lid.sign_keys()
     sign_table = a.load_signs()

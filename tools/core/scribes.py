@@ -48,6 +48,20 @@ def doubtful(rec: dict, label: str) -> bool:
     return bool(rec.get("scribe_doubt")) and (rec.get("scribe") or "").strip() == label
 
 
+def scribe_source(rec: dict, label: str, registry: dict) -> str:
+    """Where the attribution is printed: the record's own `scribe_source`, which covers each of its scribes, else
+    the source of the scribe in scribes.json."""
+    if rec.get("scribe_source") and label in labels(rec):
+        return rec["scribe_source"]
+    return registry.get(label, {}).get("source") or ""
+
+
+def scribe_cites(rec: dict, label: str, field: str) -> list[str]:
+    """Other scholars on the attribution, from `scribe_agrees` or `scribe_disputes`; both concern the record's
+    first scribe."""
+    return list(rec.get(field) or []) if (rec.get("scribe") or "").strip() == label else []
+
+
 def resolve_scribe(query: str, known: list[str]) -> list[str]:
     """Labels that carry every token of the query, whole tokens only, any case; the word 'scribe' may be left out."""
     want = [t for t in query.upper().split() if t != "SCRIBE"]

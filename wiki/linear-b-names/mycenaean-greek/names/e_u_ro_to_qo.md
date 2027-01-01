@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_u_ro_to_qo
 title: "e-u-ro-to-qo"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Εδτροκνος, Εδτροπος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: A compound in Eu-, its second part unread. Mycenaean Greek, Speculative."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-u-ro-to-qo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "SPECULATIVE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-17T17:41:39Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-u-ro-to-qo
@@ -22,18 +22,23 @@ updated: 2026-12-17T21:48:24Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Εδτροκνος, Εδτροπος, Εδτροφος, έως).
+**A compound in Eu-, its second part unread** · Man's name
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
 | Gender | Male |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Speculative |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Εδτροκνος, Εδτροπος, Εδτροφος, έως, εδτροφος, τρέπω |
 | Consonantal skeleton | `r-t-q` |
+| Root or stratum | Greek εὖ 'well' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 478). The older readings Eutrokʷos and Eutrophos need the sign order e-u-to-ro-qo, and both middle signs are damaged. Nakassis is uncertain.
 
 ## Compared forms
 
@@ -74,5 +79,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. e-u-to-to-qo; Vol. I, p. 265 |
 | Nakassis 2013 | #270, p. 262, certain |
+| Literature | DMic I 265; Nakassis 2013, 262 |
 
 <!-- END kaphtor:record -->

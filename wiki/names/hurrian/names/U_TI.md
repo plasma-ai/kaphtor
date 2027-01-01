@@ -8,7 +8,7 @@ form: "U-TI"
 reading: "Utti"
 attestations: ["HT10b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # U-TI
@@ -27,6 +27,7 @@ updated: 2026-12-08T14:15:02Z
 | Reading | Utti |
 | Meaning | Utti (Hurrian personal name), stem utt- |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/utte-emmer\|utte 'emmer']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
@@ -46,7 +47,6 @@ HT 10b .1 U-TI 1, first entry, before DA-RE 2 and TA-RI-NA 15 (GORILA I 21). Utt
 |---|---|
 | Hurrian | Uttija, Ú-ut-ti-\[i\]a, var. Ú-ti-ia, at Nuzi (NPN 169); the stem ut, utt marked H.? (NPN 273) |
 | Alalakh | Utti, Ú-ti (AlT 414.7,17; Niedorf 2008, 309) and Ú-ut-ti (AlT 341.2,3; Niedorf 2008, 492) |
-| Hittite | Utti (LAMAN 4804, after Laroche, NH 1456), the Anatolian name, the rival |
 
 ## Attestations
 

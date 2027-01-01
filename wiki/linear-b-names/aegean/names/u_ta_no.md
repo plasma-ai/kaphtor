@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-17T17:41:36Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # u-ta-no
@@ -44,6 +44,13 @@ Major central Cretan district paired with the ethnic u-ta-ni-jo (DMic II:393; Ki
 ## Rival readings
 
 - Rival: Cretan Ἴτανος / Ῥιττηνία (speculative; DMic II:393)
+- Rival for the man of KN Dd 1592: Uštanu, a man's name at Ugarit
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Ugarit, Hurrian by Watson | Uštanu, ᵐuš-ta-a-nu | speculative | RS 19.121 rev. 4', PRU 6 75, ORACC P503814. DULAT 116 s.v. ủštyn. Cf. Hurrian Uštanni (Monti 2017, 314, 486) | di Mino | Rival for the shepherd of KN Dd 1592 alone, not for the district. Linear B leaves s before t unwritten, and u-ta-no gives the rest. |
 
 ## Attestations (DAMOS)
 

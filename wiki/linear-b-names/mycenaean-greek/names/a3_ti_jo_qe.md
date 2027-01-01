@@ -1,8 +1,8 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a3_ti_jo_qe
 title: "a3-ti-jo-qe"
-desc: "Linear B personal name at Pylos. Mycenaean Greek; Unhedged Greek."
-tags: ["linear-b-names", "mycenaean-greek", "personal-name", "ethnonym"]
+desc: "Linear B male personal name at Pylos: Aithiokʷei, dative of Aithiokʷs. Mycenaean Greek, Probable."
+tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a3-ti-jo-qe"
 language_affiliation: "mycenaean_greek"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a3-ti-jo-qe
@@ -22,17 +22,22 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Personal name (Unhedged Greek) · `𐁁𐀴𐀍𐀤`.
+**Aithiokʷei, dative of Aithiokʷs (Αἰθίοψ)** · Man's name, 'burnt-face' · `𐁁𐀴𐀍𐀤`
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]], [[wiki/linear-b-names/guide/kinds/peoples\|Ethnonym]] |
-| Gender | Unspecified |
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
+| Gender | Male |
 | Linear B script | `𐁁𐀴𐀍𐀤` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
 | Standing | Probable |
 | Greek certainty | Unhedged Greek |
 | Consonantal skeleton | `t-y-q` |
+| Root or stratum | Greek αἴθω 'burn' + 'face' |
+
+## Note
+
+The landholder of PY Eo 247, whose genitive is a₃-ti-jo-qo.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -66,5 +71,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 940 |
 | Nakassis 2013 | #141, p. 225, certain |
 | linearb.xyz | listed |
+| Literature | Killen 2024, 940; Nakassis 2013, 225 |
 
 <!-- END kaphtor:record -->

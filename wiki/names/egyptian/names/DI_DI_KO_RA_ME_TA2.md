@@ -8,7 +8,7 @@ form: "DI-DI-KO-RA-ME-TA₂"
 reading: "Djed-ka-Re meti"
 attestations: ["ZA11a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:26Z
 ---
 
 # DI-DI-KO-RA-ME-TA₂
@@ -27,7 +27,7 @@ updated: 2026-12-13T14:34:21Z
 | Reading | Djed-ka-Re meti |
 | Meaning | personal name, 'The ka of Re endures, the reliable one' (Egyptian) |
 | Language layer | [[wiki/names/egyptian/_index\|Egyptian]] |
-| Root | [[wiki/names/egyptian/roots/dhd-kaleph3-rayin\|ḏd-kꜣ-rꜥ]] + [[wiki/names/egyptian/roots/mtj\|mtj]] |
+| Root | [[wiki/names/egyptian/roots/dhdj-to-endure\|ḏdj 'to endure']] + [[wiki/names/egyptian/roots/kaleph3-ka\|kꜣ 'ka']] + [[wiki/names/egyptian/roots/rayin-ra\|rꜥ 'Ra']] + [[wiki/names/egyptian/roots/mtj-reliable\|mtj 'reliable']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

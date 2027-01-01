@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "kapa(r)"
 attestations: ["HT6a", "HT8b", "HT94a", "HT102", "HT105", "HT140"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:28Z
 ---
 
 # KA-PA
@@ -53,7 +53,8 @@ KA-PA, with SA-RA₂ and I-KA, goes with grain and shipment, DA-QE-RA with olive
 |---|---|
 | Hebrew | kōper 'open village' (HALOT 495); the vessel kĕpôr 'small metal bowl' (GlOS 1, 315) |
 | Akkadian | kapru A 'village, farm' (CAD K 189) |
-| Old Syrian | kapr 'village' at Ebla, Alalakh VII and Mari; Emar 1 DUG kap-pár-ra 'a kind of vessel' (GlOS 1, 315) |
+| Old Syrian | kapr 'village' at Ebla, Alalakh VII and Mari (GlOS 1, 315) |
+| Emar | 1 DUG kap-pár-ra 'a kind of vessel' (GlOS 1, 315) |
 | Ugaritic | kpr (I) 'village' (DULAT 447) |
 | Phoenician | kpr 'town, village' (Krahmalkov 240) |
 

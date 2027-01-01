@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/I/I_KA
 title: "I-KA"
-desc: "ʾikkār: farmer, plowman (recipient). Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "agriculture", "noun", "occupation", "personnel"]
+desc: "ʾikkār: farmer, plowman (recipient). Lexicon, CANDIDATE (tier 2)."
+tags: ["linear-a", "word", "tier-2", "agriculture", "noun", "occupation", "personnel"]
 kind: "word"
 form: "I-KA"
 datasets: ["lexicon", "onomasticon"]
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.25
+tier: 2
+confidence: "CANDIDATE"
+confidence_score: 0.4
 reading: "ʾikkār"
 attestations: ["HT91", "HT102"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T15:36:43Z
 ---
 
 # I-KA
@@ -27,7 +27,7 @@ updated: 2026-12-08T14:15:03Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.25
+**CANDIDATE**, tier 2 of 4, score 0.40
 
 | Field | Value |
 |---|---|
@@ -50,10 +50,11 @@ HT 91 opens with I-KA over grain and small rations of oil, olives, figs and wine
 | Akkadian | ikkarum 'farmer, farm laborer, plowman' (Huehnergard 1997, glossary) |
 | Hebrew | ʾikkār (אִכָּר) 'farmer, agricultural worker' (HALOT 47) |
 | Syriac | ʾakkārā 'farmer, husbandman, plowman' |
+| Eblaite | in-gàr ʾinkar 'farmer', PN (Pagan 1998, row 3087) |
 
 ### Source
 
-di Mino; CAD I/J; HALOT; Uchitel 2016b
+di Mino; CAD I/J; HALOT; Pagan 1998; Uchitel 2016b
 
 ## Attestations
 
@@ -66,15 +67,15 @@ di Mino; CAD I/J; HALOT; Uchitel 2016b
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | ʾikkār | farmer, plowman (recipient in grain and commodity lists) | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT102\|HT102]] | ʾikkār | farmer(s): 5 | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | ʾikkār | farmer, plowman (recipient in grain and commodity lists) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT102\|HT102]] | ʾikkār | farmer(s): 5 | CANDIDATE |
 
 ## Onomasticon
 
 | Field | Value |
 |---|---|
-| Type | title (SPECULATIVE) |
-| Affiliation | semitic (SPECULATIVE) |
+| Type | title (CANDIDATE) |
+| Affiliation | semitic (CANDIDATE) |
 | Evidence | lexicon_reading |
 | Entry | manual |
 | Occurrences | 2 in 2 documents |

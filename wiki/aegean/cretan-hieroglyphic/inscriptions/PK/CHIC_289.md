@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PK/CHIC_289
 title: "CHIC_289—Four-sided prism #289"
-desc: "Cretan Hieroglyphic inscription CHIC_289 (Prisme à 4 faces (S)), Palaikastro, MM III."
+desc: "Cretan Hieroglyphic inscription CHIC_289 (Prisme à 4 faces (S)), Palaikastro, MR I."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pk"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_289"
 site: "Palaikastro"
-period: "MM III"
+period: "MR I"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-28T22:03:11Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_289—Four-sided prism #289
@@ -32,7 +32,7 @@ updated: 2026-12-28T22:03:11Z
 | Material | Stéatite noire |
 | Site | Palaikastro |
 | Site code | PK |
-| Date | MM III |
+| Date | MR I |
 | Museum | Sit. M 8254 |
 | CMS reference | CMS V, Suppl. 1B, 337 |
 | Edition / page ref | CMS V, Suppl. 1B, 337. |

@@ -3,7 +3,7 @@ name: wiki/semitic-roots
 title: Semitic roots
 desc: One generated page per root, filed by first radical.
 created: 2026-10-22T17:38:31Z
-updated: 2026-12-29T14:25:58Z
+updated: 2027-01-02T15:37:25Z
 ---
 
 # Semitic roots
@@ -82,7 +82,7 @@ from it, language by language: 26,465 forms in 43 languages, led by Arabic (3,37
 Akkadian (1,726), Syriac (1,590), Geʿez (1,340) and Ugaritic (1,287), every form cited to the page that
 prints it, 33,787 citations to 260 works. 2,647 rest on Militarev and Kogan's Semitic Etymological Dictionary
 and its online continuation, and the other 2,546 were built for kaphtor from the dictionaries the Kaphtor
-Dictionary Distillation records. They are the comparanda of the Linear A readings: 628 words of the lexicon
+Dictionary Distillation records. They are the comparanda of the Linear A readings: 635 words of the lexicon
 name their root here.
 <!-- END kaphtor:summary -->
 

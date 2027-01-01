@@ -1,8 +1,8 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ke_ro_ke_re_we_o
 title: "ke-ro-ke-re-we-o"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Σκελο, Χειρο). Mycenaean Greek."
-tags: ["linear-b-names", "mycenaean-greek", "personal-name", "patronymic"]
+desc: "Linear B male personal name at Pylos: Kherroklewehos, genitive of Kherroklewēs. Mycenaean Greek, Probable."
+tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ke-ro-ke-re-we-o"
 language_affiliation: "mycenaean_greek"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ke-ro-ke-re-we-o
@@ -22,11 +22,11 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Σκελο, Χειρο, Χερρο, γέρον) · `𐀐𐀫𐀐𐀩𐀸𐀃`.
+**Kherroklewehos, genitive of Kherroklewēs** · Man's name, 'Famed for his hands' · `𐀐𐀫𐀐𐀩𐀸𐀃`
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]], [[wiki/linear-b-names/guide/kinds/patronymics\|Patronymic]] |
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
 | Gender | Male |
 | Linear B script | `𐀐𐀫𐀐𐀩𐀸𐀃` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
@@ -34,6 +34,15 @@ Male personal name (Unhedged Greek: Σκελο, Χειρο, Χερρο, γέρο
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Σκελο, Χειρο, Χερρο, γέρον, ζήτρο, κλέγης, κλέος, κλῆς |
 | Consonantal skeleton | `k-r-k-r-w` |
+| Root or stratum | Greek χείρ 'hand' + κλέϝος 'fame' |
+
+## Note
+
+On a wheel tablet (PY Sa 487). The second element is certain.
+
+## Rival readings
+
+- Rival: Khēroklewēs (Killen 2024, 973)
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -66,5 +75,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 973 |
 | Nakassis 2013 | #377, p. 286, certain |
 | Ventris & Chadwick 1956 | p. 95, IV.1 Men's names -me-ne / -ke-re-we |
+| Literature | DMic I 350; Killen 2024, 973; Nakassis 2013, 286 |
 
 <!-- END kaphtor:record -->

@@ -1,8 +1,8 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ze_pu2_ro
 title: "ze-pu2-ro"
-desc: "Linear B male personal name (Unhedged Greek: Ζέφυρος, Ξεφύρων). Mycenaean Greek."
-tags: ["linear-b-names", "mycenaean-greek", "personal-name", "place-name"]
+desc: "Linear B male personal name: Dzephuros, Ζέφυρος. Mycenaean Greek, Probable."
+tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ze-pu2-ro"
 language_affiliation: "mycenaean_greek"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: []
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ze-pu2-ro
@@ -22,17 +22,22 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ζέφυρος, Ξεφύρων, ξέφυρος).
+**Dzephuros, Ζέφυρος** · Man's name
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]], [[wiki/linear-b-names/guide/kinds/places\|Place name]] |
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
 | Gender | Male |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
 | Standing | Probable |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ζέφυρος, Ξεφύρων, ξέφυρος |
 | Consonantal skeleton | `z-p-r` |
+| Root or stratum | Greek ζέφυρος 'west wind' |
+
+## Note
+
+A landholder at Pylos (PY Ea 56). pu₂ writes phu.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -62,5 +67,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #960, p. 413, certain |
 | Ventris & Chadwick 1956 | p. 96, IV.1(a) o-stems |
 | linearb.xyz | listed |
+| Literature | DMic II 457; Killen 2024, 104, 1054; Nakassis 2013, 413 |
 
 <!-- END kaphtor:record -->

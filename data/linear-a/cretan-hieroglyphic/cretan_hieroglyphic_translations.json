@@ -37,10 +37,10 @@
       "source": "CHIC 1996; Buck 2019; HALOT; di Mino"
     },
     "ARCHANES_FORMULA": {
-      "site": "Archanes/Phourni (5), Knossos (3), Gouves (1), Moni Odigitria (1), Crete, provenance unrecorded (1)",
+      "site": "Archanes/Phourni (4), Phourne (?) in Mirabello (1), Knossos (3), Gouves (1), Moni Odigitria (1), Crete, provenance unrecorded (1)",
       "support": "seals (10), sealing (1)",
       "material": "ivory, bone, stone, clay",
-      "date": "EM III – MM IA (c. 2100–1900 BCE)",
+      "date": "EM III–MM IA (c. 2000–1900 BCE)",
       "words": [
         "A-SA-SA-RA-NE"
       ],
@@ -48,7 +48,7 @@
       "confidence": "PROBABLE",
       "tier": 3,
       "primary_sources": [
-        "CHIC #179, #202, #203, #205, #251, #252, #292, #313, #315 (Archanes/Phourni, Knossos, Moni Odigitria, Crete) + post-CHIC KN S (4/4) 01, CMS II, 1, 392",
+        "CHIC #179, #202, #203, #205, #251, #252, #292, #313, #315 (Archanes/Phourni, Phourne, Knossos, Moni Odigitria, Crete) + post-CHIC KN S (4/4) 01, CMS II, 1, 392",
         "Linear A parallel: (J)A-SA-SA-RA-ME across 13+ libation tables (IO Za 2, PK Za 11, TL Za 1, etc.)"
       ],
       "symmetric_rivals": "",
@@ -59,7 +59,7 @@
       "site": "Malia",
       "support": "Pastille (I)",
       "material": "clay",
-      "date": "MM II",
+      "date": "MM III",
       "focus_sequence": "042-038 ><",
       "words": [
         "A-JA"
@@ -153,7 +153,7 @@
         "SU-DU-SA-TA* 1",
         "DU-NA*-NA* 12"
       ],
-      "translation": "]ri*-ṣu* 1 | noble (a-du-re, ʾaddūr) 1 ‖ ]•-su-du 1 | issue (wa*-si*-te*, wāṣīt) 1 ‖ ]• [1] | chief (na*-sa-i*, naśīʾ-) 1 ‖ ]ru*-ta* 1 | Šu-Dusad (su-du-sa-ta*, PN) 1 ‖ vats (du-na*-na*) 12",
+      "translation": "]ri*-ṣu* 1 | noble (a-du-re, ʾaddūr) 1 ‖ ]•-su-du 1 | issue (wa*-si*-te*, wāṣīt) 1 ‖ ]• [1] | chief (na*-sa-i*, naśīʾ-) 1 ‖ ]ru*-ta* 1 | Šu-Dusad (su-du-sa-ta*, PN) 1 ‖ estates (du-na*-na*) 12",
       "confidence": "CANDIDATE",
       "tier": 2,
       "primary_sources": [
@@ -165,7 +165,7 @@
         "WA*-SI*-TE*: Akk. āṣītu (wāṣitu) 'outbound contingent, exit' (CAD A/2 355) and ṣītu 'expenditure, debit item' (CAD Ṣ 215); Ug. ṣảt 'issue' (DULAT 764)"
       ],
       "symmetric_rivals": "Rivals: for a-du-re, Ugaritic ảdr (II) 'granary, threshing-floor' (DULAT 21) and Luwian adari- 'to feed' (ACLT s.v.); for na*-sa-i*, Punic nšʾ 'offering' (Hofra 87:2; DNWSI 763), Akkadian nišū 'people … serfs, retainers' (CAD N/2 283), Luwian Anassi and Nannassi, personal names, and anzi(ya)- 'our' (ACLT s.v.), and Egyptian ns 'tongue' (Wb 2, 320.8–17) and nš 'to drive away, expel' (Wb 2, 337.13–338.3); for wa*-si*-te*, Arabic wasaṭ 'middle, midst' (Lane 2941), Luwian hwist(i)- 'cry of (birth)pain (?)' (ACLT s.v.) and Egyptian ws.t 'sawdust' (Wb 1, 358.15).",
-      "notes": "Knossos bar (HM 1297; CHIC 1996, 115). Faces a–d, each broken at the left, keep eight entries of 1; face e has du-na*-na* 12. CHIC prints 009 on c and 092 on d in italics, as doubtful; without 009, na*-sa is the stem of the Myrtos–Pyrgos seal impression.",
+      "notes": "Knossos bar (HM 1297; CHIC 1996, 115). Faces a–d, each broken at the left, keep eight entries of 1; face e, the intact end, has du-na*-na* 12, a total if each face has lost one more entry. CHIC prints 009 on c and 092 on d in italics, as doubtful; without 009, na*-sa is the stem of the Myrtos–Pyrgos seal impression.",
       "source": "CHIC 1996; DULAT; CAD; HALOT; DNWSI; di Mino"
     },
     "CHIC_032": {
@@ -225,7 +225,7 @@
         "CHIC_134 (Knossos), CHIC_135–137 (Samothrace), CHIC_179 (Knossos), CHIC_201–203, CHIC_292, CHIC_315 (14 intact tokens)"
       ],
       "symmetric_rivals": "",
-      "notes": "CHIC (1996, 191): \"Sans doute partie de 042-019/019-095-052 vel sim.\"",
+      "notes": "CHIC (1996, 191): \"Sans doute partie de 042-019/019-095-052 vel sim.\" Jasink (2011, 133 n. 20) finds its signs very doubtful.",
       "source": "CHIC 1996; di Mino"
     },
     "Vrysinas_prism": {
@@ -318,7 +318,7 @@
       "site": "Phaistos",
       "support": "Tablette (Hi)",
       "material": "clay",
-      "date": "[MM II]",
+      "date": null,
       "focus_sequence": "r.1: 038-047-047",
       "words": [
         "JA-KA-KA",
@@ -331,12 +331,13 @@
         "*154 25Σ",
         "*155 25"
       ],
-      "translation": "he allots (ja-ka-ka, yaḥaqq-): wheat (*153, ḥiṭṭ-) 20¼, olive oil (*158, šamn-) 20¼, olives (*154) 20¼, figs (*155) 20¼ ‖ wheat 25 and a fraction, olive oil 25 and a fraction, olives 25 and a fraction, figs 25",
+      "translation": "he allots (ja-ka-ka, yaḥaqq-): wheat (*153, ḥiṭṭ-) 20¼, olive oil (*158, šamn-) 20¼, olives (*154, zayt-) 20¼, figs (*155) 20¼ ‖ wheat 25 and a fraction, olive oil 25 and a fraction, olives 25 and a fraction, figs 25",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 182 (PH Hi 01, HM 1): the only Cretan Hieroglyphic clay tablet from Phaistos, headed 038-047-047",
-        "*158: olive oil (Ferrara, Montecchi and Valério 2021, § 4.1); Ug. šmn 'oil' (DULAT 815–817), Akk. šamnu (CAD Š/1 321–322)"
+        "*158: olive oil (Ferrara, Montecchi and Valério 2021, § 4.1); Ug. šmn 'oil' (DULAT 815–817), Akk. šamnu (CAD Š/1 321–322)",
+        "*154: olives (Palaima 1990, 91); Ug. zt 'olive' (DULAT 984–985), Heb. zayit (HALOT 268–269)"
       ],
       "symmetric_rivals": "ḥ-g-g, 'he keeps the feast' (*ḥagg- 'festival', Eblaite /ḥagg/); kakkaru 'talent, round loaf' (Ugaritic kkr, DULAT 430); a personal name. For *158, cyperus (CHIC 1996, 19).",
       "notes": "Phaistos tablet, HM 1 (CHIC 1996, 182); the verso is blank. CHIC prints both 047 and the four logograms of both rows in italics, as doubtful. The Knossos medallion CHIC_043 has na*-ka-ka before *153 32, its 047-047 upright. Grain, oil, olives and figs stand in the same order on the Linear A tablets HT 44a and HT 91.",
@@ -1152,7 +1153,7 @@
         "*167 Θ",
         "*155 ΔΘ"
       ],
-      "translation": "Ptah, (son of) Titham (pa*-ta*-ḥa*-ti*-ṯ-me*, Ptaḥ Tiṯam PN) 1 · Kase (ka-se* PN) 1 ‖ Reuel (ru*-re, Ruʿ-ʾil PN) 1 · a-qualified oil (*161) ⅛ + oil (*161) 300 · calf (*152) for sacrifice (da*, dabḥ) 1 ‖ WINE (*156) 2½ · butter (*180, ḥemʾat) 32 · calf (*152) 1 · fish (da*-ka, dāg) · pomegranates? (*178, *rummān-) ¼ ‖ piece of bread (pa*-ta*, patt-) 1 · OLIVE OIL (*158, šamn-) ¼ · fig cake (*167, dabl-) ⅛ · FIGS (*155) ⅜",
+      "translation": "Ptah, (son of) Titham (pa*-ta*-ḥa*-ti*-ṯ-me*, Ptaḥ Tiṯam PN) 1 · Kase (ka-se* PN) 1 ‖ Reuel (ru*-re, Ruʿ-ʾil PN) 1 · a-qualified perfumed oil (*161, rVqḥ-) ⅛ + perfumed oil (*161) 300 · calf (*152) for sacrifice (da*, dabḥ) 1 ‖ WINE (*156) 2½ · butter (*180, ḥemʾat) 32 · calf (*152) 1 · fish (da*-ka, dāg) · pomegranates? (*178, *rummān-) ¼ ‖ piece of bread (pa*-ta*, patt-) 1 · OLIVE OIL (*158, šamn-) ¼ · fig cake (*167, dabl-) ⅛ · FIGS (*155) ⅜",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
@@ -1162,10 +1163,11 @@
         "DA*, 089 before *152: Ugaritic dbḥ 'sacrifice', da-ab-ḫu (DULAT 259–260); Hebrew zābaḥ, of a fatted calf (1 Sam 28:24); sa before sacrificial animals on KN C 394 (Hiller 2011, 176)",
         "DA*-KA: Ugaritic dg (I) 'fish' (DULAT 264–265); Hebrew dāg (HALOT 213)",
         "RU*-RE: Heb. Rəʿûʾēl (HALOT 1264–1265), Ug. rʿ 'companion, friend' (DULAT 715–716), Amorite riʿum 'friend' (Gelb 1980, 30), Akk. ruʾu 'friend' (CAD R 439)",
-        "PA*-TA*: Heb. pat 'scrap, piece of bread', JArm. pittā 'bread' (HALOT 983)"
+        "PA*-TA*: Heb. pat 'scrap, piece of bread', JArm. pittā 'bread' (HALOT 983)",
+        "*161: Ugaritic lg šmn rqḥ 'a lg of perfumed oil' (KTU 1.148:21); rqḥ (II) 'perfume, ointment' (DULAT 735)"
       ],
-      "symmetric_rivals": "Rivals: for pa*-ta*-ḥa*-ti*-ṯ-me*, in the Egyptian order, 'Titham, son of Ptah'; for pa*-ta*, Ugaritic pṯt (I) 'linen, linen fabric' (DULAT 677–678), Egyptian pꜣw.t 'bread; cake (as offering)' (Wb 1, 495.6–9) and Hittite pattar '(reed) tray, (wicker) hamper' (Puhvel 2011, 202); for *167, tappūḥ 'apple'; for *180, a unit of measure.",
-      "notes": "Knossos bar (HM 1294+1300; CHIC 1996, 119). Three names open the bar, each after X and counted 1. CHIC notes that X 092-031 1 on b is written leftward, perhaps over an erasure, and that the Δ of c is cut on face d. Its fractions are read Λ (304) ½, Δ (302) ¼ and Θ (303) ⅛. CHIC prints every logogram but the two *152 in italics, as doubtful.",
+      "symmetric_rivals": "Rivals: for pa*-ta*-ḥa*-ti*-ṯ-me*, in the Egyptian order, 'Titham, son of Ptah'; for pa*-ta*, Ugaritic pṯt (I) 'linen, linen fabric' (DULAT 677–678), Egyptian pꜣw.t 'bread; cake (as offering)' (Wb 1, 495.6–9) and Hittite pattar '(reed) tray, (wicker) hamper' (Puhvel 2011, 202); for *161, olive oil; for *167, tappūḥ 'apple'; for *180, a unit of measure.",
+      "notes": "Knossos bar (HM 1294+1300; CHIC 1996, 119). Three names open the bar, each after X and counted 1. CHIC notes that X 092-031 1 on b is written leftward, perhaps over an erasure, and that the Δ of c is cut on face d. Its fractions are read Λ (304) ½, Δ (302) ¼ and Θ (303) ⅛. CHIC prints every logogram but the two *152 in italics, as doubtful. The hundreds on b are open circles, as in Linear A and, beside strokes, in the Malia palace; at Knossos hundreds are mostly oblique strokes (Schoep 2001, 156–157).",
       "source": "CHIC 1996; PNM v6; Gelb, Purves and MacRae 1943; Monti 2017; DULAT; CAD; HALOT; Gelb 1980; Wb; Puhvel 2011; di Mino"
     },
     "CHIC_128": {
@@ -1273,7 +1275,7 @@
       "site": "Crete (exact provenance unrecorded)",
       "support": "Prisme à 3 faces (S)",
       "material": "Jaspe vert sombre",
-      "date": "MM II",
+      "date": null,
       "focus_sequence": "beta: 006-057-092 0 | gamma: 057-023 ><",
       "words": [
         "QA*-DA*-RU*",
@@ -1340,7 +1342,7 @@
       "site": "Malia",
       "support": "Prisme à 3 faces (S)",
       "material": "Stéatite vert olive",
-      "date": "MM II",
+      "date": null,
       "focus_sequence": "alpha: 012-016-062-018 >< | beta: 041-031-011 >< | gamma: 060-044-056 ><",
       "words": [
         "U*-KI-JE*-KA*",
@@ -1409,7 +1411,7 @@
       "site": "Lakonia (Crete)",
       "support": "Prisme à 3 faces (S)",
       "material": "Jaspe vert",
-      "date": "MM II",
+      "date": null,
       "focus_sequence": "alpha: 044-005 | beta: 038-010 | gamma: 006-070 ><",
       "words": [
         "MU*-Ṯ",
@@ -1487,20 +1489,20 @@
         "SU-DU-RU-TA*",
         "JA-TE*"
       ],
-      "translation": "[je*?] Bowl (su-pu*, suppu), vat (du-na*, dunna). You lift up (te-sa, teśśaʾ) my face (pa*-na*-e*, pānē), my (ja-te*, yatt) Shelter (su-du-ru-ta*, sutruta)",
+      "translation": "[je*?] Bowl (su-pu*, suppu). Strength (du-na*, dunna)! You lift up (te-sa, teśśaʾ) my face (pa*-na*-e*, pānē), my (ja-te*, yatt) Shelter (su-du-ru-ta*, sutruta)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 315, 319 (MA/V Ya 01, HM E 415): sixteen signs in one continuous inscription; the sign index on p. 319 cuts the line before 025 and before the second 034, deciding nothing",
         "SU-PU*: Linear A SU-PU 'bowl' (HT 31); Akk. šappu, on stands and for libations (CAD Š/1 479); Heb. sap 'bowl, basin' (HALOT 762)",
-        "DU-NA*: Ug. dn 'vessel, vat' (DULAT 273); Akk. dannu 'vat' (CAD D 98); first on the Malia bar CHIC_118",
+        "DU-NA*: Akk. dunnu 'strength' (CAD D 184), du-na in 'may the Lady of Byblos give strength to the king' (EA 68:4–6); Ug. dn (III) 'strength' (DULAT 273–274); 'estate' on the Malia bar CHIC_118",
         "TE-SA: Ug. nšʾ 'to raise, lift', tšả (DULAT 639–640); Heb. nāśāʾ pānîm 'to lift the face, show favour' (Gen 32:21; Mal 1:8); Akk. pānī abālu 'to forgive, favour' (CAD A/1 18; ARM 1 82:17)",
         "PA*-NA*-E*: Ug. pny, Heb. pānāy 'my face' (DULAT 664; HALOT 938)",
         "SU-DU-RU-TA*: Amorite sitr 'shelter' in names, fem. sí-it-ra-tum (GlOS 2, 209); Heb. sitrâ (Deut 32:38), sēter lî (Ps 32:7); the Mari women's names Eštar-andullī and Bēlet-ekallim-andullī, with andullu 'protection' (Ziegler 1999, 265, 269; CAD A/2 114)",
         "JA-TE*: Akk. jā'u, fem. jattum 'mine' (CAD I/J 330)"
       ],
       "symmetric_rivals": "Rivals: for signs 2–14, su-pu* du-na*-te sa-pa*-na*-e* su-du-ru-ta* 'basin of the strongholds (Akk. dunnāti, CAD D 184–185) of Ṣapān (Ug. ṣpn, DULAT 777); Great Seat (Eg. s.t-wr.t, Wb 4, 7.4–12)'; for su-pu*, su-pu*-du from √s-p-d 'lament' (Akk. sapādu 'to mourn', CAD S 150).",
-      "notes": "Blue limestone offering table from Malia (HM E 415), the longest continuous Cretan Hieroglyphic inscription, sixteen signs without dividers. The line names two vessels and then addresses a deity, in the order of the Linear A ring KN Zf 13, 'You lift up my head, O ʾAyaku'. Lifting the face is the favour shown to one who brings a gift (Gen 32:21; Mal 1:8), and Deut 32:38 has 'shelter' of the gods who drink libations. The first sign is dubious and stays unread. CHIC prints it as 062 (je*) in italics, a flake with its left end having been lost since the discovery, and allows 065 (ma*) in theory. Chapouthier took it in 1937 for a «trait initial», an opening stroke, which may be no sign at all.",
+      "notes": "Blue limestone offering table from Malia (HM E 415), the longest continuous Cretan Hieroglyphic inscription, sixteen signs without dividers. The line names a bowl and strength and then addresses a deity, in the order of the Linear A ring KN Zf 13, 'You lift up my head, O ʾAyaku'. Lifting the face is the favour shown to one who brings a gift (Gen 32:21; Mal 1:8), and Deut 32:38 has 'shelter' of the gods who drink libations. The first sign is dubious and stays unread. CHIC prints it as 062 (je*) in italics, a flake with its left end having been lost since the discovery, and allows 065 (ma*) in theory. Chapouthier took it in 1937 for a «trait initial», an opening stroke, which may be no sign at all.",
       "source": "CHIC 1996; DULAT; HALOT; CAD; GlOS; Wb; Ziegler 1999; di Mino"
     },
     "CHIC_329": {
@@ -1633,7 +1635,7 @@
       "site": "Palaikastro",
       "support": "Prisme à 4 faces (S)",
       "material": "Stéatite noire",
-      "date": "MM III",
+      "date": "MR I",
       "focus_sequence": "gamma: ]•-092-056-034-•[ ><",
       "words": [
         "SI*-DU",
@@ -1830,7 +1832,7 @@
       "site": "Malia (Town)",
       "support": "Prisme à 4 faces (S)",
       "material": "Stéatite blanche",
-      "date": "MM II",
+      "date": "MM III",
       "focus_sequence": "α: {092} 038-010 | β: {092} 044-005 | δ: 036-092",
       "words": [
         "JA-WI*",
@@ -1878,7 +1880,7 @@
       "site": "Crete (exact provenance unrecorded)",
       "support": "Prisme à 3 faces (S)",
       "material": "Cornaline jaune brun",
-      "date": "MM II",
+      "date": null,
       "focus_sequence": "α: X 038-010 | β: 036-092-031 | γ: X 044-049",
       "words": [
         "JA-WI*",
@@ -2098,7 +2100,7 @@
     "CHIC_202": {
       "site": "Archanes (Phourni)",
       "support": "Discoïde (S)",
-      "material": "Ivoire",
+      "material": "Os",
       "date": "MM I",
       "focus_sequence": "α: 042-019 | β: 019-095-052",
       "words": [
@@ -2139,7 +2141,7 @@
       "site": "Crete (exact provenance unrecorded)",
       "support": "Cylindre aplati (S)",
       "material": "Agate grise et blanche",
-      "date": "MM II",
+      "date": "MM II–III",
       "focus_sequence": "α1: X 042-019 | α2: 019-095-052",
       "words": [
         "A-SA-SA-RA-NE"
@@ -2178,7 +2180,7 @@
     "CHIC_313": {
       "site": "Moni Odigitria",
       "support": "Cube (S)",
-      "material": "Ivoire",
+      "material": "Os",
       "date": "MM I",
       "focus_sequence": "α: 042-019 | β: 019-095-052",
       "words": [
@@ -2290,7 +2292,7 @@
         "*153 15",
         "*154 8 ΠΠΠ"
       ],
-      "translation": "Wine: 10; Men: 5; Double-axe: 1 + 3/4 (or 3/8); Wheat: 15; Olives: 8 + 3/4 (or 3/8) [5-man ration / ceremonial banquet ledger]",
+      "translation": "Wine: 10; Men: 5; Double-axe: 1 + 3/4 (or 3/8); Wheat: 15; Olives (*154, zayt-): 8 + 3/4 (or 3/8) [5-man ration / ceremonial banquet ledger]",
       "confidence": "CANDIDATE",
       "tier": 2,
       "primary_sources": [
@@ -2322,15 +2324,16 @@
         "*161 1",
         "*162 1"
       ],
-      "translation": "Vat / storage container (du-na*, dunn-): barley 10 ½, olive oil (*171, šamn-) 1Γ, *172 1[, wheat 1Γ; measure (mi*-da*, middat-): *177 1Γ, *173 2 ¼; figs 4 ¾, wine 20 ½, butter (*179, ḥemʾat) 240; oil vessels *161 1, *162 1",
+      "translation": "Estate (du-na*, dunna): *159 10 ½, olive oil (*171, šamn-) 1Γ, *172 1[, wheat 1Γ; measure (mi*-da*, middat-): *177 1Γ, *173 2 ¼; figs 4 ¾, wine 20 ½, butter (*179, ḥemʾat) 240; perfumed oil (*161, rVqḥ-) 1, perfumed oil (*162) 1",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 170–171 (MA/P Hh (08) 01, HM 1388): 056-070 and 040-057 open faces a and b",
-        "DU-NA*: Ug. dn (II) 'vessel, vat' (DULAT 273; Akk. dannu, CAD D 98); MI*-DA*: Akk. middatu 'measure of capacity' (CAD M/2 46–48); Heb. middāh 'measure' (HALOT 547–548); Ph. mdh 'measure' (DNWSI 595)"
+        "DU-NA*: Akk. dunnu 'fort, fortified house, area' (CAD D 184–185), at Ugarit with a house and its fields (RS 15.85); MI*-DA*: Akk. middatu 'measure of capacity' (CAD M/2 46–48); Heb. middāh 'measure' (HALOT 547–548); Ph. mdh 'measure' (DNWSI 595)",
+        "*161, with *162 as a form of it: Ugaritic rqḥ (II) 'perfume, ointment' (DULAT 735)"
       ],
-      "symmetric_rivals": "*171: Akkadian kiššanu 'vetch' (CAD K 456–457). *179: a unit of measure.",
-      "notes": "Malia Palace bar (HM 1388) with more commodities than any other. Its fractions are read Λ (304) ½ and Δ (302) ¼, giving 10 ½ barley, 2 ¼ *173, 4 ¾ figs and 20 ½ wine. CHIC prints every logogram but *153 in italics, as doubtful.",
+      "symmetric_rivals": "*171: Akkadian kiššanu 'vetch' (CAD K 456–457). *179: a unit of measure. *161: olive oil.",
+      "notes": "Malia Palace bar (HM 1388) with more commodities than any other. Its fractions are read Λ (304) ½ and Δ (302) ¼, giving 10 ½ *159, 2 ¼ *173, 4 ¾ figs and 20 ½ wine. *159, a leafy sprig, is nearest in shape to 025 (te). CHIC prints every logogram but *153 in italics, as doubtful.",
       "source": "CHIC 1996; DULAT; di Mino"
     },
     "CHIC_046": {
@@ -3265,7 +3268,7 @@
       "site": "Hagia Triada",
       "support": "Nodule pendant (I)",
       "material": "clay",
-      "date": "MM III",
+      "date": "MR I B",
       "focus_sequence": "alpha: 054-010 ><",
       "words": [
         "MA-WI*"
@@ -3306,7 +3309,7 @@
       "site": "Knossos",
       "support": "Barre à 4 faces (Hh)",
       "material": "clay",
-      "date": "[MA II]",
+      "date": "[MM II]",
       "focus_sequence": "alpha: ]X 028-049-041-003 | ]•-058-031-056 | beta: ]X *160 170 X *176 160 | gamma: ]• X 016-057-013-074-075[ | delta: ]*160 110[ ]X *176 170[ | epsilon: X 058-002 22",
       "words": [
         "U*-TA*-NU*-MU*",
@@ -4052,18 +4055,20 @@
       "date": "MM III",
       "focus_sequence": "a: ]070-055-057-056[ >< | b: ]*163[",
       "words": [
-        "]NA*-MA*-DA*-DU["
+        "]NA*-MA*-DA*-DU[",
+        "]*163["
       ],
-      "translation": "]measuring vessel[ (na*-ma*-da*-du, namaddu) ‖ ]*163[",
+      "translation": "]measuring vessel[ (na*-ma*-da*-du, namaddu) ‖ ]linen cloth[ (*163, šsr)",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 155 (MA/P He (07) 01, HM 1398): a ]070-055-057-056[ ><; b ]*163[",
-        "]NA*-MA*-DA*-DU[: Akk. namaddu 'measuring vessel' (CAD N/1 206–207)"
+        "]NA*-MA*-DA*-DU[: Akk. namaddu 'measuring vessel' (CAD N/1 206–207)",
+        "*163: Egyptian sšr, šsr, šs 'linen, cloth' (Gardiner 1957, sign-list V 6, V 33)"
       ],
-      "symmetric_rivals": "",
-      "notes": "One side of the medallion is lost. The four signs of face a follow one another with no break between them, and the text is broken before 070 and after 056, so the word may be longer at either end. CHIC prints 056, and *163 on face b, in italics, as doubtful. The direction of reading is open; the other way the signs give du-da*-ma*-na*.",
-      "source": "CHIC 1996; CAD; di Mino"
+      "symmetric_rivals": "*163: plain cloth, with the figure inside it as a woven pattern.",
+      "notes": "One side of the medallion is lost. The four signs of face a follow one another with no break between them, and the text is broken before 070 and after 056, so the word may be longer at either end. CHIC prints 056, and *163 on face b, in italics, as doubtful. The direction of reading is open; the other way the signs give du-da*-ma*-na*. On face b the cloth stands alone, with no numeral left.",
+      "source": "CHIC 1996; CAD; Gardiner 1957; di Mino"
     },
     "CHIC_022": {
       "site": "Knossos",
@@ -4345,7 +4350,7 @@
       "source": "CHIC 1996; CAD; HALOT; di Mino"
     },
     "CHIC_251": {
-      "site": "Archanes (Phourni)",
+      "site": "Phourne (?), Mirabello",
       "support": "« Gable » (S)",
       "material": "Stéatite verte",
       "date": null,
@@ -4361,13 +4366,13 @@
         "A-SA-SA-RA-NE: Eblaite a-sar-a-nu Yašar-ānu 'the just one' (Pagan 1998 database, no. 808); Hebrew Yəšurûn (HALOT 450)"
       ],
       "symmetric_rivals": "",
-      "notes": "The Archanes formula, one half on each of two faces. a-sa is clear; α is very worn, and CHIC prints 095 and 052 in italics, as doubtful. Grumach (1968, 10) saw only a-sa on this seal. Kanta, Palaima and Perna (2022, 77) find on it the stylized human figure of 095, with the same main features as on KN S (4/4) 01. The marks on γ, 094-038 in CHIC, are 'très incertains' and have no reading here. Decorte (2018, 349) lists the findspot as unknown, with Phourni suggested, and the style as MM I.",
+      "notes": "The Archanes formula, one half on each of two faces. a-sa is clear; α is very worn, and CHIC prints 095 and 052 in italics, as doubtful. Grumach (1968, 10) saw only a-sa on this seal. Kanta, Palaima and Perna (2022, 77) find on it the stylized human figure of 095, with the same main features as on KN S (4/4) 01. The marks on γ, 094-038 in CHIC, are 'très incertains' and have no reading here. The findspot is probably the village of Phourne between Elounda and Neapolis, not the hill Phourni near Archanes (CMS VI, no. 14). Decorte (2018, 349) dates the style MM I.",
       "source": "CHIC 1996; Grumach 1968; Decorte 2018; Kanta, Palaima & Perna 2022; Pagan 1998; HALOT; di Mino"
     },
     "CHIC_252": {
       "site": "Archanes (Phourni)",
       "support": "« Gable » (S)",
-      "material": "Ivoire",
+      "material": "Os",
       "date": "MM I A",
       "focus_sequence": "β: 042-019 | α: 019-095-052",
       "words": [
@@ -4808,7 +4813,7 @@
       "site": "Knossos",
       "support": "Scellé (I)",
       "material": "clay",
-      "date": "[MM II]",
+      "date": "[MM III]",
       "focus_sequence": "044-049",
       "words": [
         "MU*-TA*"
@@ -5130,7 +5135,7 @@
       "site": "Lithines",
       "support": "Prisme à 3 faces (S)",
       "material": "Stéatite miel",
-      "date": "MM II",
+      "date": null,
       "focus_sequence": "044-049",
       "words": [
         "MU*-TA*"
@@ -5688,7 +5693,7 @@
     "CR_S_1_1_007": {
       "site": "Crete (provenance unknown)",
       "support": "Petschaft (S 1/1)",
-      "material": "chlorite",
+      "material": "chlorite (?)",
       "date": "MM II",
       "focus_sequence": "042-019",
       "words": [
@@ -5701,7 +5706,7 @@
         "Perna 2019; Anastasiadou 2016 (CR S (1/1) 07, BM GR/R 1947.0926.13)"
       ],
       "symmetric_rivals": "",
-      "notes": "A broken seal, dated by its style and read from the published transcriptions. Perna reads 042-019, as Cretan Hieroglyphic; Anastasiadou reads AB 08-31, as Linear A. Both take it for the start of the Archanes formula.",
+      "notes": "A broken seal, dated by its style and read from the published transcriptions. Perna reads 042-019, as Cretan Hieroglyphic; Anastasiadou reads AB 08-31, as Linear A. Both take it for the start of the Archanes formula. Civitillo (2024b, 518–519) leaves the script open: the shape of the axe and the stone are unusual for Cretan Hieroglyphic, the free alignment and the filling dots for Linear A.",
       "source": "Perna 2019; Anastasiadou 2016; di Mino"
     },
     "CHIC_206": {
@@ -5751,7 +5756,7 @@
       "site": "Petras",
       "support": "Medallion (He)",
       "material": "clay",
-      "date": null,
+      "date": "MM IIB",
       "focus_sequence": "042-023-049",
       "words": [
         "A-RI*-TA*"
@@ -5851,7 +5856,7 @@
       "site": "Knossos",
       "support": "Scellé (I)",
       "material": "clay",
-      "date": "MM II",
+      "date": null,
       "focus_sequence": "1: 042-019 | / 2: 019-095[",
       "words": [
         "A-SA-SA-RA-NE"
@@ -5864,7 +5869,7 @@
         "A-SA-SA-RA-NE: Eblaite a-sar-a-nu Yašar-ānu 'the just one' (Pagan 1998 database, no. 808); Hebrew Yəšurûn (HALOT 450)"
       ],
       "symmetric_rivals": "",
-      "notes": "The Archanes formula in two lines, broken after 095, where 052 is restored. CHIC prints 095 in italics, as doubtful.",
+      "notes": "The Archanes formula in two lines, broken after 095, where 052 is restored. CHIC prints 095 in italics, as doubtful, and Jasink (2011, 133 n. 20) finds the signs very doubtful.",
       "source": "CHIC 1996; Pagan 1998; HALOT; di Mino"
     },
     "CHIC_188": {
@@ -5890,7 +5895,7 @@
     "CHIC_207": {
       "site": "Malia (Necropolis)",
       "support": "Cylindre aplati à base ellipsoïdale (S)",
-      "material": "Ivoire",
+      "material": "Os",
       "date": null,
       "focus_sequence": "α: X 092-073[ | β: X 044-049",
       "words": [
@@ -6040,15 +6045,16 @@
       "words": [
         "]Ṯ-ME*"
       ],
-      "translation": "] ¾ · fig cake (*167, dabl-) ⅝ · figs (*155) ½ ‖ ]-te* ‖ ]-ṯ-me* 1 ‖ ] butter (*182, ḥemʾat) 12 · oil (*161) ⅛",
+      "translation": "] ¾ · fig cake (*167, dabl-) ⅝ · figs (*155) ½ ‖ ]-te* ‖ ]-ṯ-me* 1 ‖ ] butter (*182, ḥemʾat) 12 · perfumed oil (*161, rVqḥ-) ⅛",
       "confidence": "SPECULATIVE",
       "tier": 1,
       "primary_sources": [
         "CHIC 1996, 120–121 (#066, KN Hh (08) 02, HM 1292)",
         "*167: Ugaritic dblt 'dried fig; fig cake' (DULAT 261)",
-        "*182, as a form of *180: Ugaritic ḫmảt 'butter, curd' (DULAT 390)"
+        "*182, as a form of *180: Ugaritic ḫmảt 'butter, curd' (DULAT 390)",
+        "*161: Ugaritic rqḥ (II) 'perfume, ointment' (DULAT 735)"
       ],
-      "symmetric_rivals": "*167: tappūḥ 'apple'. *182: a unit of measure.",
+      "symmetric_rivals": "*161: olive oil. *167: tappūḥ 'apple'. *182: a unit of measure.",
       "notes": "One end is lost on all four faces. The fractions are read Λ (304) ½, Δ (302) ¼ and Θ (303) ⅛. CHIC prints every logogram in italics, as doubtful, and *182 is damaged. On the sister bar CHIC_065 the name Ptaḥ Tiṯam ends in the same two signs as face c, and is also counted 1.",
       "source": "CHIC 1996; di Mino"
     },
@@ -6071,7 +6077,7 @@
         "*156: Ugaritic yn 'wine' (DULAT 954–956); Hebrew yayin (HALOT 409)"
       ],
       "symmetric_rivals": "*171: Akkadian kiššanu 'vetch' (CAD K 456–457). *180: a unit of measure.",
-      "notes": "One end is lost on all four faces. The fractions are read Δ (302) ¼ and Θ (303) ⅛. CHIC doubts the 100 after *171 and prints *155, *156, *171 and *180 in italics. On d stands a trace of one or two signs. Reuel is counted 1 on the sister bar CHIC_065 too.",
+      "notes": "One end is lost on all four faces. The fractions are read Δ (302) ¼ and Θ (303) ⅛. CHIC doubts the 100 after *171, possibly an open circle as on CHIC_065 (Schoep 2001, 157), and prints *155, *156, *171 and *180 in italics. On d stands a trace of one or two signs. Reuel is counted 1 on the sister bar CHIC_065 too.",
       "source": "CHIC 1996; HALOT; DULAT; di Mino"
     },
     "CHIC_177": {

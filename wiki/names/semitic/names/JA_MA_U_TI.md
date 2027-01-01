@@ -8,7 +8,7 @@ form: "JA-MA-U-TI"
 reading: "Yamwuti"
 attestations: ["MA2c"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # JA-MA-U-TI
@@ -49,7 +49,6 @@ Amorite IA-MU-UT-DA-DU, IA-MU-UT-LI-IM (Gelb AS 21 nos. 3370, 3375).
 | Amorite | IA-MU-UT-DA-DU, IA-MU-UT-LI-IM (Gelb 1980, nos. 3370, 3375); bare JA-MWUT-UM, IA₃-A-MU-TUM (no. 3625) |
 | Hebrew | mût 'to die' (HALOT 562) |
 | Ugaritic | mt 'death' (DULAT 589) |
-| Egyptian | mꜣʿt 'Maat' (rival) |
 
 ## Attestations
 

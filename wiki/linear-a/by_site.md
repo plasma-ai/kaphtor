@@ -5,7 +5,7 @@ desc: "Records, documents, translations and lexicon words for every site."
 tags: ["linear-a", "ledger"]
 kind: "ledger"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:05:08Z
+updated: 2027-01-02T04:30:56Z
 ---
 
 # By site
@@ -24,7 +24,7 @@ Every number on this page is computed from the data files.
 | Khania | 226 | 223 | 60 | 101 |
 | Phaistos | 66 | 48 | 16 | 51 |
 | Knossos | 57 | 51 | 21 | 66 |
-| Zakros | 53 | 40 | 12 | 108 |
+| Zakros | 53 | 40 | 13 | 109 |
 | Palaikastro | 25 | 25 | 11 | 41 |
 | Malia | 22 | 11 | 9 | 24 |
 | Thera | 19 | 18 | 5 | 10 |

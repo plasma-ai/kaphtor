@@ -5,7 +5,7 @@ desc: The phonetic values of the Linear A syllabograms, the logograms and the fr
 tags: [data, linear-a, signs]
 license: CC BY 4.0
 created: 2026-10-22T18:19:34Z
-updated: 2026-12-18T17:21:53Z
+updated: 2026-12-30T22:00:00Z
 ---
 
 `sign_values.json` holds `schema_version` (2), `description`, `neutralization_classes`, `linear_b_notes`,
@@ -32,6 +32,7 @@ Each syllabogram record:
 
 | Field | Content |
 | --- | --- |
+| `first_attestation` | the earliest dated inscription with the sign, where one is known: `record` (its key in `corpus.json`) and `period`; `range` where the date is given only within limits, and `earlier_possible` for an older inscription whose sign or date is in doubt. Logogram records carry the same field |
 | `ab_number`, `sign_number` | the sign's AB number, and its number in the sign list |
 | `linear_b` | the Linear B value of the same sign, where there is one |
 | `primary` | the value read: `consonant`, `vowel`, `confidence` |
@@ -45,7 +46,7 @@ Two records (PA₃ and AU) carry `reading`, `ipa`, `consonant`, `vowel`, `confid
 `alternates`, and *310 and *325 carry `reading` and `ipa` beside theirs.
 
 Each logogram record gives its `commodity` and `gloss` (GRA, VIN, OLE, OLIV, A341, A646 and A559 give only a
-`logographic_value`); a tiered logogram has its `tier`, `status` and `confidence`
+`logographic_value`, and *21F gives one beside them for the word it stands for); a tiered logogram has its `tier`, `status` and `confidence`
 (as in the lexicon: CONFIRMED, PROBABLE, CANDIDATE, SPECULATIVE), the proposed `root` and `semitic_term` (*123 gives a `cognates` table by language instead), `standalone_count` and
 `embedded_count` (uses with a numeral and inside words), `sites` and a `note`. Each fraction sign gives its
 `a_number`, `value`, `status`, `tier`, `confidence` and `note`.

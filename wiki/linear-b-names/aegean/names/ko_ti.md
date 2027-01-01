@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # ko-ti
@@ -44,6 +44,7 @@ Core member of the Knossian disyllabic -i shepherd class (94% non-Greek per Firt
 
 ## Rival readings
 
+- Rival: Hurrian Kutti
 - Rival: Greek \*Κράτις / \*Κόντις / \*Κότ(τ)ις (DMic I:389–390 n. 1)
 
 ## Compared forms
@@ -53,6 +54,7 @@ Core member of the Knossian disyllabic -i shepherd class (94% non-Greek per Firt
 | Linear B, Knossos | pa-ti / du-ni / ma-di / mi-ti | control | KN Db 5352, De 1084.b, DAMOS 1778, 991; cf. KN Dd 1281.B, Dd 1201.B, Db 1168.B, Dl(1) 463.B, DAMOS 1180, 1107, 1074, 430. DMic Supl. 2020, 188. Firth 2016, 382, 384, 398 (citing Morpurgo Davies 1999). Civitillo 2025, 14 n. 78 | Morpurgo Davies, Firth, and Civitillo | Hand 117 records ko-ti at ku-ta-to and pa-i-to, and DMic Supl. 2020 (p. 188) adds broken \]ko-ti\[ on KN Dv 9628 as a possible reading. Civitillo (2025, 14 n. 78) groups ko-ti among disyllabic Knossian shepherd names in -i; Firth (2016, 382, 384, 398) finds 6% predicted Greekness (94% non-Greek) for Knossian -i endings and 4–5% for two-sign forms. |
 | Linear B, Knossos | \*56-ti | speculative | KN Fp(1) 15.2, Fh 9077, DAMOS 15, 3389. Melena 2000 (citing Godart) | Godart via Melena | Adduced alongside \*56-so-jo ~ ko-so-jo to test \*56 ~ ko. Unlike Hand 117's shepherd ko-ti, \*56-ti receives oil beside pa-si-te-o-i on Hand 138's Fp(1) 15.2 and competes with Aura Jorro's comparison of \*56-ti to pa-ti in DMic II. |
 | Greek | \*Κράτις / \*Κόντις / \*Κότ(τ)ις | control | DMic I 389–390 nn. 1–2 (citing Ilievski, ŽAnt. 19, 1969, 238; Melena, EM 44, 1976, 432; Landau 1958, 74, 235; Georgiev, Lexique). Killen 2024, 980 | Ilievski, Melena, Landau, and Georgiev via DMic | Rival: three competing Greek transcriptions—\*Κράτις (&lt;\*kṛt-, Ilievski and Melena), \*Κόντις (Landau), and \*Κότ(τ)ις (Georgiev)—each presuppose unwritten liquids, nasals, or geminates. Killen (2024, 980) prints no Greek rendering, and the dense Knossian -i shepherd class weighs against an exclusively Greek origin. |
+| Hurrian | Kutti, Ku-ut-ti, ku-ud-di | speculative | NPN 93. Monti 2017, 264. MARV 2, 15 rev. 4′, ORACC P281908 | di Mino | A whole name at Nuzi, Mari and Aššur, analysed kutt=i. The double t suits the t- sign. Two signs are too few to settle the language. |
 
 ## Attestations (DAMOS)
 

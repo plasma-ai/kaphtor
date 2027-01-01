@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T19:33:56Z
 ---
 
 # ki-ri-ta-de
@@ -44,7 +44,7 @@ Mycenaean Greek allative -de formation parallel to di-ka-ta-de and a-mi-ni-so-de
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Aegean toponym in Mycenaean Greek context | ki-ri-ta-i | candidate | KN Od 5003.A, DAMOS 1564. KN Ws(1) 8493.βa and X 8768, DAMOS 3078 and 3267. DMic I 362–363. Killen 2024 p. 975 | Olivier, DMic and Killen on the allative and locative pair | On Ws(1) 8493.βa, ki-ri-ta-de stands above te LANA do-ke and below se-to-i-ja, marking a destination with the Greek allative enclitic -de. Wool tablet Od 5003.A records ki-ri-ta-i, which Aura Jorro (DMic I 363) takes as either the dative-locative plural of that toponym or a feminine form of the cloth adjective ki-ri-ta. |
+| Linear B | ki-ri-ta-i | candidate | KN Od 5003.A, DAMOS 1564. KN Ws(1) 8493.βa and X 8768, DAMOS 3078 and 3267. DMic I 362–363. Killen 2024 p. 975 | Olivier, DMic and Killen on the allative and locative pair | On Ws(1) 8493.βa, ki-ri-ta-de stands above te LANA do-ke and below se-to-i-ja, marking a destination with the Greek allative enclitic -de. Wool tablet Od 5003.A records ki-ri-ta-i, which Aura Jorro (DMic I 363) takes as either the dative-locative plural of that toponym or a feminine form of the cloth adjective ki-ri-ta. |
 | Mycenaean Greek | ki-ri-ta | control | KN F 820.1 and Ld(2) 785.1, DAMOS 753 and 718. DMic I 362. Killen 2024 p. 975 | DMic homograph separation | Two Knossos appellatives share the bare stem: kritʰā 'barley' on F 820.1 and the textile adjective on Ld(2) 785.1, read as khrista 'anointed' or krita 'chosen'. Neither explains the directional enclitic -de on Ws(1) 8493.βa, which calls for a toponymic base. |
 
 ## Attestations (DAMOS)

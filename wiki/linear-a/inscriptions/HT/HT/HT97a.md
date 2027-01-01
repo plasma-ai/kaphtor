@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["*307+*307", "*327", "DI", "KA-NU-TI", "KA-RU", "MA-DI", "NA-TI", "PA-I-TO", "TA-TI", "VIR+KA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:10:59Z
 ---
 
 # HT97a
@@ -31,6 +31,8 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 7]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 85: 7 HT |
+| Scribe agreed by | Montecchi 2019, 68; Raison and Pope 1971, in Packard 1974, 66 (or hand iii) |
 | Scribe in GORILA V | 7 HT |
 | Edition | GORILA 1 |
 | Series | HT |
@@ -91,7 +93,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/P/PA_I_TO\|PA-I-TO]] | Paito | Phaistos, 6 | CONFIRMED | CONFIRMED (lexicon) |
 | [[wiki/linear-a/words/D/DI\|DI]] |  | roster entry (abbreviation), 4 | SPECULATIVE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/N/NA_TI\|NA-TI]] | naṭʿ | the Plantation (place name), 4 | SPECULATIVE | SPECULATIVE (lexicon) |
-| [[wiki/linear-a/words/M/MA_DI\|MA-DI]] | Maʾdi | place name, 5; rival the Hurrian personal name Madi | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/M/MA_DI\|MA-DI]] | Maʾdi | place name, 5; rival the Hurrian personal name Madi | CANDIDATE | CANDIDATE (lexicon) |
 | [[wiki/linear-a/words/J/JU\|JU]] |  | roster entry (abbreviation), 15 | SPECULATIVE |  |
 | [[wiki/linear-a/words/K/KI\|KI]] |  | roster entry (abbreviation), 3 | SPECULATIVE | CANDIDATE (lexicon) |
 | ZU\[ |  |  | SPECULATIVE |  |

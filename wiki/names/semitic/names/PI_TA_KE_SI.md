@@ -8,7 +8,7 @@ form: "PI-TA-KE-SI"
 reading: "Bīt-kissi"
 attestations: ["HT87"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T15:37:00Z
 ---
 
 # PI-TA-KE-SI
@@ -32,11 +32,11 @@ updated: 2026-11-11T23:39:03Z
 | Reading's standing | SPECULATIVE |
 | Standing as a title | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; CAD K; Laroche 1980 |
+| Source | di Mino; CAD K; GlOS 1; Laroche 1980 |
 
 ## Note
 
-HT 87 PI-TA-KE-SI 1, first of six one-unit entries under MA-KA-RI-TE in a roster of men. bīt-kissi, construct + genitive, as Akk. bīt kussî 'royal property, royal service' (CAD K 593): '(man) of the throne-house', as the šūt GIŠ.GU.ZA 'those of the throne' of an Old Akkadian roster of men (CAD K 592). The house itself heads HT 21 as PI-TA-KA-SE. Rival: Hurrian Pidi-kešḫi, kešḫi 'throne' (Laroche 1980, 143–44) with pidi/u- unglossed (1980, 200).
+HT 87 PI-TA-KE-SI 1, first of six one-unit entries under MA-KA-RI-TE in a roster of men. bīt-kissi, construct + genitive, as Akk. bīt kussî 'royal property, royal service' (CAD K 593): '(man) of the throne-house', as the šūt GIŠ.GU.ZA 'those of the throne' of an Old Akkadian roster of men (CAD K 592). The house itself heads HT 21 as PI-TA-KA-SE. Rival: Hurrian Pidi-kešḫi, kešḫi 'throne', ki-iš-hi = Akk. kussû (Laroche 1980, 143–44) with pidi/u- unglossed (1980, 200).
 
 ## As a name
 
@@ -47,8 +47,9 @@ HT 87 PI-TA-KE-SI 1, first under MA-KA-RI-TE 'merchants'. bīt-kissi, genitive o
 | Language | Comparison |
 |---|---|
 | Akkadian | bīt kussî, É.GIŠ.GU.ZA, '1. royal property (real estate), 2. royal service' (CAD K 593); PN and PN ša GIŠ.GU.ZA 'belonging to the crown' (Alalakh 7:26; CAD K 592) |
-| Ugaritic | ksu 'seat, throne'; Emar /kissu/ (DULAT 456) |
-| Hurrian | kešḫi 'siège, trône', ki-iš-hi = Akk. kussû (Laroche 1980, 143–44), rival |
+| Ugaritic | ksu 'seat, throne' (DULAT 456) |
+| Emar | /kissu/ 'seat, throne' (DULAT 456) |
+| Eblaite | gú-za, gú-zi 'throne', in names (GlOS 1, 322) |
 
 ## Attestations
 

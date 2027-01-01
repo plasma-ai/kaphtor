@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/te_ra_wo
 title: "te-ra-wo"
-desc: "Linear B male personal name at Mycenae (Unhedged Greek: Τελών, Τελάφων). Mycenaean Greek."
+desc: "Linear B male personal name at Mycenae: Telāwōn, cf. Τελέων. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "te-ra-wo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["MY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # te-ra-wo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Τελών, Τελάφων, Τελά) · `𐀳𐀨𐀺`.
+**Telāwōn, cf. Τελέων** · Man's name · `𐀳𐀨𐀺`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: Τελών, Τελάφων, Τελά) · `�
 | Gender | Male |
 | Linear B script | `𐀳𐀨𐀺` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Τελών, Τελάφων, Τελά |
 | Consonantal skeleton | `t-r-w` |
+| Root or stratum | Greek τελα- 'bear, carry' |
+
+## Note
+
+A man on tablets of personnel at Mycenae (MY Au 102, 653, 657). Killen queries the reading.
 
 ## Attestations (DAMOS)
 
@@ -55,5 +60,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. te-ra-wo; Vol. II, p. 336 |
 | Killen 2024 | Glossary, p. 1037 |
 | Ventris & Chadwick 1956 | p. 426, Appendix II: Index of Personal Names |
+| Literature | DMic II 336; Killen 2024, 1037 |
 
 <!-- END kaphtor:record -->

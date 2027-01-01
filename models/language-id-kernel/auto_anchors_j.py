@@ -1,13 +1,9 @@
-"""Kernel J: Zero-Curation Automated Dictionary Audit of Pre-Linguistic Anchors.
+"""Test J. Automated dictionary audit of contextually assigned meanings.
 
-Eliminates researcher degrees of freedom in synset curation by extracting EVERY matching
-headword automatically from independent open JSONL dictionaries (Akkadian, Ugaritic,
-Hebrew, Greek LSJ, Anatolian, Hurrian, Egyptian) using fixed English concept regexes on
-the `meaning` field alone—zero hand-picked words, zero project-lexicon inputs.
-
-Scores each language by marginal log-likelihood over all auto-extracted candidates
-(naturally penalizing bloated synsets via 1/|C|), calibrated on Linear B (must identify
-Greek and reject Semitic) and tested against 5,000–10,000 consonant-series grid permutations.
+The original commands average edit similarities over automatically selected forms.
+--direct-margin normalizes each candidate over legal outputs, compares dictionaries
+on identical words and reselects the strongest competitor on each reassignment.
+The labels, extraction rules and choice of lexica remain research decisions.
 
 Attribution: di Mino
 """
@@ -1204,8 +1200,32 @@ def main() -> int:
         action="store_true",
         help="Run the 6-family exact-null audit (BA Semitic, Akkadian, Greek, Anatolian, Hurrian, Sumerian, Egyptian abjad) with exact 40,320 COMMON8 and side-by-side cap-40 / uncapped ledgers",
     )
+    ap.add_argument(
+        "--leave-one-out",
+        action="store_true",
+        help="With --hardened: also score LA_VESSEL_CLEAN_8 with each of its eight words left out in turn",
+    )
+    ap.add_argument(
+        "--direct-margin", action="store_true",
+        help="Exact normalized best-rival comparison on CLEAN_8, including common coverage and controls",
+    )
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
+    if args.direct_margin:
+        if any(token not in ("--direct-margin", "--json") for token in sys.argv[1:]):
+            ap.error("--direct-margin runs fixed exact settings. Only --json can be combined with it.")
+        try:
+            import margin_j
+            audit = margin_j.run(include_linear_a=SIGNATURE.is_file())
+        except (ImportError, ValueError) as exc:
+            ap.error(str(exc))
+        if args.json:
+            print(json.dumps(audit, indent=2, ensure_ascii=False, allow_nan=False))
+        else:
+            margin_j.display(audit)
+        return 0
+    if args.leave_one_out and not args.hardened:
+        ap.error("--leave-one-out needs --hardened")
 
     tables, signs = r.load_tables(), lid.sign_keys()
     sign_table = a.load_signs()
@@ -1326,6 +1346,18 @@ def main() -> int:
             out_h["linear_a_vessel_clean_10"] = run_battery(
                 LA_VESSEL_CLEAN_10, synsets, sign_table, n_perm=args.n_perm, seed=args.seed, beta=args.beta
             )
+            if args.leave_one_out:
+                out_h["linear_a_vessel_clean_8_leave_one_out"] = {
+                    word: run_battery(
+                        [x for x in LA_VESSEL_CLEAN_8 if x[0] != word],
+                        synsets,
+                        sign_table,
+                        n_perm=args.n_perm,
+                        seed=args.seed,
+                        beta=args.beta,
+                    )
+                    for word, _ in LA_VESSEL_CLEAN_8
+                }
         if args.json:
             print(json.dumps(out_h, indent=2))
             return 0
@@ -1354,6 +1386,12 @@ def main() -> int:
                     f"  {l:<12} LL={d['ll']:+8.3f}  p_perm={d['p_perm']:.5f}  "
                     f"p_c8={d['p_perm_common8']:.5f}{c_str}"
                 )
+        for word, b in out_h.get("linear_a_vessel_clean_8_leave_one_out", {}).items():
+            d = b["languages"][b["winner"]]
+            print(
+                f"  without {word:<9} {b['winner']} ΔLL={b['delta_ll']:+.3f} vs {b['runner_up']:<9} "
+                f"p_c8={d['p_perm_common8']:.5f}  p_concept={d['p_concept']:.5f} (n={d['n_concept_perms']})"
+            )
         return 0
 
     cal_lb = run_battery(LB_ANCHORS, synsets, sign_table, n_perm=args.n_perm, seed=args.seed, beta=args.beta)

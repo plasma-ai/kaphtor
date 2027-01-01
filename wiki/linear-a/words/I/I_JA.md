@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "ʾiya"
 attestations: ["KNZa10", "CRZf1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:26Z
 ---
 
 # I-JA
@@ -49,7 +49,8 @@ CR Zf 1 A-MA-WA-SI · KA-NI-JA-MI · I-JA · QA-KI-SE-NU-TI · A-TA-DE: I-JA com
 |---|---|
 | Hebrew | ʾî (אִי) 'island, coastland', šəʾērît ʾî Kaptôr 'the remnant of the island of Caphtor' (Jer 47:4) |
 | Ugaritic | ỉht (pl. cstr.) 'islands, coastal region' (KTU 1.3 VI 8; DULAT 31; GlOS 1, 60) |
-| Phoenician | ʾy, var. y 'island' (Krahmalkov 2000, 45): ʾy ʾlšy 'the Island of Alasia \[Cyprus\]' (BASOR 238, 2–3, Qubur al-Walayda, ca. 1200 BC; Krahmalkov 2000, 56); Punic place names ʾybšm Ebusus (Ibiza), ʾynṣm Enosim, ʾyrnm Cossyra |
+| Phoenician | ʾy, var. y 'island' (Krahmalkov 2000, 45): ʾy ʾlšy 'the Island of Alasia \[Cyprus\]' (BASOR 238, 2–3, Qubur al-Walayda, ca. 1200 BC; Krahmalkov 2000, 56) |
+| Punic | place names ʾybšm Ebusus (Ibiza), ʾynṣm Enosim, ʾyrnm Cossyra (Krahmalkov 2000, s.vv.) |
 
 ### Source
 

@@ -1,14 +1,14 @@
 ---
 name: wiki/names/semitic/names/SE_KU_TU
 title: "SE-KU-TU"
-desc: "Šakūtu: personal name, 'Calm, at rest'. Semitic, SPECULATIVE."
+desc: "Ẓil-Gudu: personal name, 'the Kid is protection'. Semitic, SPECULATIVE."
 tags: ["names", "personal-name", "semitic"]
 kind: "name"
 form: "SE-KU-TU"
-reading: "Šakūtu"
+reading: "Ẓil-Gudu"
 attestations: ["HT115a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:37:00Z
 ---
 
 # SE-KU-TU
@@ -19,36 +19,34 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-**Šakūtu** · personal name, 'Calm, at rest'
+**Ẓil-Gudu** · personal name, 'the Kid is protection'
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/names/guide/kinds/people\|Personal name]] |
-| Reading | Šakūtu |
-| Meaning | personal name, 'Calm, at rest' |
+| Reading | Ẓil-Gudu |
+| Meaning | personal name, 'the Kid is protection' |
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
-| Root | [[wiki/names/semitic/roots/sh-k-t\|š-k-t]] |
-| Proto-Semitic | \*škt (#3250) |
+| Root | [[wiki/names/semitic/roots/zz-l-l\|ẓ-l-l]] + [[wiki/names/semitic/roots/g-d-y\|g-d-y]] |
+| Proto-Semitic | \*ṯ̣il(l)- (#959), \*gady- (#1834) |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; HALOT; CAD S; Huffmon 1965; Pagan 1998 |
+| Source | di Mino; Pagan 1998; ARET 8; CAD S |
 
 ## Note
 
-HT 115a .3 SE-KU-TU ½, between NA-\*21F-NE-MI-NA 1 and PA-RA-NE 1, a recipient (GORILA I 188–189). šakūt-u, a qatūl adjective of √š-k-t 'be quiet, rest' (semitic_roots 3250), on primary values: Hebrew hasket 'be quiet' (Deut 27:9; HALOT 756), Akkadian sakātu 'be silent' (CAD S 74). Rival: Zakūtu 'pure, innocent', the Ebla name za-ku-tu (Pagan 1998, row 5026) and the Neo-Assyrian queen Zakūtu, which needs SE for ḏ where z is written with the Z signs. One witness.
+HT 115a .3 SE-KU-TU ½, between NA-\*21F-NE-MI-NA 1 and PA-RA-NE 1, a recipient (GORILA I 188–189). It matches sign for sign the Ebla man's name zi-ku-tu (ARET 8, 542 v. 3:16), ẓi(l)-Gudu 'Gudu is protection', where Pagan glosses Gudu 'kid' (1998, row 5127); SE writes ẓi, the l unwritten as at Ebla, and KU writes gu. Pagan also allows 'come out, Gudu!' (1998, row 5126). Rivals: the Ebla name za-ku-tu 'innocent' (Pagan 1998, row 5026); Šakūtu 'Calm', Akk. sakātu 'to be silent' (CAD S 74). One witness.
 
 ## As a name
 
-HT 115a .3 SE-KU-TU ½, a recipient (GORILA I 188–189). Šakūtu 'Calm', √š-k-t 'be quiet, rest' (Akk. sakātu, CAD S 74). Rival: Zakūtu 'pure', Ebla za-ku-tu (Pagan 1998, row 5026). One witness.
+HT 115a .3 SE-KU-TU ½, a recipient (GORILA I 188–189). The Ebla man's name zi-ku-tu, ẓi(l)-Gudu 'Gudu is protection', Gudu 'kid' (Pagan 1998, row 5127; ARET 8, 542 v. 3:16), sign for sign. Rivals: za-ku-tu 'innocent' (Pagan 1998, row 5026); Šakūtu 'Calm', Akk. sakātu (CAD S 74). One witness.
 
 ## Cognates
 
 | Language | Comparison |
 |---|---|
-| Akkadian | sakātu 'to be silent' (CAD S 74) |
-| Amorite | Ya-ās-qī-iṭ-AN, 'rest' in a name, where Huffmon allows skt 'be calm' (Huffmon, APNM 253) |
-| Eblaite | za-ku-tu /ḏakūtu/ 'innocent' (Pagan 1998, row 5026), rival, PS \*zVkVy- (no. K0462) |
+| Eblaite | zi-ku-tu ẓi(l)-Gudu 'Gudu is protection', PN (Pagan 1998, row 5127; ARET 8, 542 v. 3:16); ku-tu, PN (Pagan 1998, row 3389) |
 
 ## Attestations
 

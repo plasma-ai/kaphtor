@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/pe_ta_ro
 title: "pe-ta-ro"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Πέταλος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Petalos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "pe-ta-ro"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # pe-ta-ro
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Πέταλος) · `𐀟𐀲𐀫`.
+**Petalos** · Man's name · `𐀟𐀲𐀫`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Πέταλος) · `𐀟𐀲𐀫`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Πέταλος |
 | Consonantal skeleton | `p-t-r` |
+| Root or stratum | Greek πέταλον 'leaf' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 310). Πέταλος is a later Greek name.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -70,5 +75,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #624, p. 340, certain |
 | Ventris & Chadwick 1956 | p. 423, Appendix II: Index of Personal Names |
 | linearb.xyz | listed |
+| Literature | DMic II 115; Killen 2024, 1008; Nakassis 2013, 340 |
 
 <!-- END kaphtor:record -->

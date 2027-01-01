@@ -8,7 +8,7 @@ form: "SI-MA"
 reading: "Šima"
 attestations: ["PHZb4"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # SI-MA
@@ -48,9 +48,10 @@ PH Zb 4 SI-MA 𐄁 I-JA-TE, on a clay vessel: šima ʾiyyate 'name of the island
 |---|---|
 | Hebrew | šēm (שֵׁם) "name, renown" (BDB 1027); personal name Shem (Gen 5:32) |
 | Ugaritic | šm "name" |
-| Akkadian | šumu "name, offspring, progeny" (CAD Š/III 281); Amorite PN element: Sumu-abum "Progeny of the Father" (founder of 1st Dynasty of Babylon, c. 1894 BCE), Sumu-la-El "Progeny of God" |
+| Akkadian | šumu "name, offspring, progeny" (CAD Š/III 281) |
 | Phoenician | šm "name" (KAI) |
 | Arabic | ism "name" |
+| Amorite | name element in Sumu-abum "Progeny of the Father" (founder of 1st Dynasty of Babylon, c. 1894 BCE), Sumu-la-El "Progeny of God" |
 
 ## Linear B
 

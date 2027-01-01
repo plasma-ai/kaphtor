@@ -41,7 +41,7 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-HT 1 .2–3 DI-DI-ZA-KE 52, the first DI dotted, between ZU-SU 70 and KU-PA₃-NU 109 under QE-RA₂-U, where the other three parties are names (GORILA I 3). Dīdī-zakī 'My beloved is pure': DI-DI the kin term with -ī 'my', ZA-KE zak- 'pure, innocent', a name element at Mari (Huffmon 1965, 186). In Amorite a kin term stands before it: ʿAmmī-zakkum, ʿAmmī-zakkuhu (Gelb 1980, nos. 755, 1904). One attestation.
+HT 1 .2–3 DI-DI-ZA-KE 52, the first DI dotted, between ZU-SU 70 and KU-PA₃-NU 109 under QE-RA₂-U, where the other three parties are names (GORILA I 3). Dīdī-zakī 'My beloved is pure': DI-DI the kin term with -ī 'my', ZA-KE zak- 'pure, innocent', a name element at Mari (Huffmon 1965, 186). In Amorite a kin term stands before it: ʿAmmī-zakkum, ʿAmmī-zakkuhu (Gelb 1980, nos. 755, 1904). Old Akkadian names have the same build, 'my' and then -za-ki: Be-lí-za-ki and A-bí-za-\[ki\]?, under zakjum? 'pure' (Gelb 1957, 307). One attestation.
 
 ### Cognates
 
@@ -53,7 +53,7 @@ HT 1 .2–3 DI-DI-ZA-KE 52, the first DI dotted, between ZU-SU 70 and KU-PA₃-N
 
 ### Source
 
-di Mino; Huffmon 1965; Gelb 1980
+di Mino; Huffmon 1965; Gelb 1980; Gelb 1957
 
 ## Attestations
 
@@ -81,6 +81,6 @@ di Mino; Huffmon 1965; Gelb 1980
 
 ### Note
 
-HT 1 .2–3 DI-DI-ZA-KE 52, the first DI dotted, between ZU-SU 70 and KU-PA₃-NU 109 (GORILA I 3). Dīdī-zakī 'My beloved is pure': zak- 'pure' (Huffmon 1965, 186), as Amorite ʿAmmī-zakkum (Gelb 1980, no. 755).
+HT 1 .2–3 DI-DI-ZA-KE 52, the first DI dotted, between ZU-SU 70 and KU-PA₃-NU 109 (GORILA I 3). Dīdī-zakī 'My beloved is pure': zak- 'pure' (Huffmon 1965, 186), as Amorite ʿAmmī-zakkum (Gelb 1980, no. 755) and Old Akkadian Be-lí-za-ki (Gelb 1957, 307).
 
 <!-- END kaphtor:record -->

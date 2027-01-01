@@ -8,10 +8,10 @@ form: "ru-ta2-no"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # ru-ta2-no
@@ -35,6 +35,14 @@ Female personal name (Footnote only) · `𐀬𐁋𐀜`.
 | Greek candidates | Αυτ, Εργ, αυνώ |
 | Consonantal skeleton | `r-t-n` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Linear B, Knossos | ru-ta₂ | candidate | KN Db 5272. DMic II 271 | di Mino | A man. The two names may have the same base. |
+| Greek | \*Λυταινώ | weak | DMic II 271 | Georgiev | It has a woman's ending, compared with Ἐργαινώ. |
+| Ugaritic | ltn | weak | Astour 1965, 343. DULAT 502 | Astour | 'Dragon', given with 'perhaps' and a question mark; also a personal name. It leaves ta₂, tya, unexplained. |
 
 ## Attestations (DAMOS)
 

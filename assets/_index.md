@@ -17,7 +17,7 @@ updated: 2026-12-08T01:17:49Z
 
 [[assets/fonts/_index|fonts/]]: Noto Sans fonts for Linear A, Linear B, Cypro-Minoan and Anatolian Hieroglyphs, and JetBrains Mono for the README badges, under the SIL Open Font License 1.1.
 
-[[assets/language-id-kernel-banner.png|language-id-kernel-banner.png]]: The 1280×640 README banner and social preview card for the Ten-Kernel Probabilistic Language Identification Suite (models/language-id-kernel/README.md), summarizing the 2026-11-23 kaphtor v1.3.0 run.
+[[assets/language-id-kernel-banner.png|language-id-kernel-banner.png]]: The 1280×640 README banner and social preview card for the Ten-Kernel Probabilistic Language Identification Suite (models/language-id-kernel/README.md), summarizing the 2026-11-23 kaphtor v1.3.0 run. Its figures are of that date; the current ones are in the suite's README.
 
 ***
 

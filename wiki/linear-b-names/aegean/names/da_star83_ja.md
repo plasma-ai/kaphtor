@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T17:30:39Z
 ---
 
 # da-*83-ja
@@ -51,6 +51,7 @@ Well-attested Knossian toponym/sanctuary with allative da-\*83-ja-de, dat.-loc. 
 | Linear B, Knossos | da-\*83-jo | candidate | KN Dc 1419.B, V(3) 479 v.2, Ve 7517, DAMOS 1293, 443, 2455. DMic I 162; Killen 2024, 943; Judson 2020, 170 | Lejeune and Ruijgh apud DMic I; Killen 2024 | Masculine personal name da-\*83-jo recurs across three Knossian tablets as an ethnic derivative paired with the feminine plural toponym da-\*83-ja. |
 | Linear B, Pylos | ru-\*83-o / ru-\*83-e (\*83 vowel -e or -o) | control | PY En 74.1, Eo 276.2–8, DAMOS 4558, 4568. Ruijgh 1972, 101; Melena 1985, 476–477; Judson 2020, 170–172 | Ruijgh; Melena; Judson 2020 | Unlike \*22, \*47, and \*56, syllabogram \*83 has no known Linear A antecedent. Pylian s-stem inflections ru-\*83-o and ru-\*83-e indicate an -e or -o vowel, leaving CwV values such as kwe, kwo, swe, swo or inherited pe₂, po₂ open without deciphering da-\*83-ja (Judson 2020, 170–172). |
 | Greek | /Daseai/ (δάσος) / da-te-we-ja / /Dandwiai/ (\*83 = swe, twe, dwi) | speculative | KN Db 1086.B, Fp(2) 363.2, DAMOS 993, 344. Merlingen 1959, 15; Gallavotti 1958c, 64; Melena 2000, 38; Judson 2020, 171 n. 689 | Merlingen, Gallavotti, and Melena; assessed by Judson | Rival: Merlingen reads \*83 = swe for /Daseai/ from δάσος 'copse', Gallavotti equates da-\*83-ja with da-te-we-ja via \*83 = twe/sse, and Melena proposes \*83 = dwi for /Dandwiai/ beside Argive Δάνδες. Judson (2020, 171 n. 689) rules out twe because Linear B already possesses a dedicated sign for that cluster and affrication had not begun; the remaining proposals lack independent support. |
+| Ugaritic | dby | speculative | KTU 4.64 IV 10. DULAT 262 | di Mino | A man's name, compared through da-\*83-jo with \*83 = be. No place of this form is known. |
 
 ## Attestations (DAMOS)
 

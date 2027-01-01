@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "qaṭara(re)"
 attestations: ["HT96b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-11T18:10:16Z
+updated: 2027-01-02T04:30:31Z
 ---
 
 # QA-*118-RA-RE
@@ -59,7 +59,6 @@ Rival: with \*118 = d, qadar- '(a container)', as the Ugaritic 2 qā-da-ru-ma in
 | Amorite | qaṭarum 'smoke; incense' (Hoch 1994, 305) |
 | Egyptian | qdrt, qu₄-da-ru₂-ta 'incense', a Semitic loan (P. Harris I 64c, 10; Hoch 1994, 305, no. 440) |
 | Punic | qṭrt 'incense' (KAI 76 B 6; Krahmalkov 426) |
-| Ugaritic (rival) | qā-da-ru-ma '(containers)' (PRU 6 158:12; Huehnergard 2008, 172–173) |
 
 ### Source
 

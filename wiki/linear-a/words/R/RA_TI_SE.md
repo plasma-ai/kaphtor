@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "Ratis"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:37:21Z
 ---
 
 # RA-TI-SE
@@ -33,7 +33,7 @@ updated: 2026-10-24T16:17:50Z
 |---|---|
 | Reading | Ratis |
 | Meaning | Ratis (Egyptian personal name rdj⸗s, the name RE-DI-SE), 'the one she has given' |
-| Root | rdj |
+| Root | rdj 'to give' (Egyptian) |
 | Language layer | Middle Egyptian |
 | Tags | hapax, personal_name |
 | Semantic field | personal_name |
@@ -47,7 +47,6 @@ HT 6b .2 RA-TI-SE 1, after WA-DU-NI-MI 3 and a fraction, on a face written over 
 | Language | Comparison |
 |---|---|
 | Egyptian | rdj⸗s, r:D37-s, r:di s, m. and f., 11th Dyn. to SIP (PNM: Cairo CG 23045, Louvre C 31, Berlin ÄM 1190, RILN 10) |
-| Safaitic | rds PN, Ar. radasa 'to stone, break' (Harding 1971, 275) |
 
 ### Source
 

@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/di_so
 title: "di-so"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: δισσός, δριχος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Dissos. Mycenaean Greek, Speculative."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "di-so"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "SPECULATIVE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # di-so
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: δισσός, δριχος, Δίπνος, δίπνος) · `𐀇𐀰`.
+**Dissos** · Man's name · `𐀇𐀰`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: δισσός, δριχος, Δίπνος, δ
 | Gender | Male |
 | Linear B script | `𐀇𐀰` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Speculative |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | δισσός, δριχος, Δίπνος, δίπνος, δρι |
 | Consonantal skeleton | `d-s` |
+| Root or stratum | Greek δισσός 'double' |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Note
+
+A man at Knossos (KN Sc 255). Ventris and Chadwick have the reading. DMic and Killen doubt it, for δισσός once had kh, which so does not write.
 
 ## Attestations (DAMOS)
 
@@ -56,5 +61,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. di-so; Vol. I, p. 178 |
 | Killen 2024 | Glossary, p. 946 |
 | Ventris & Chadwick 1956 | p. 417, Appendix II: Index of Personal Names |
+| Literature | DMic I 178; Killen 2024, 946; Ventris and Chadwick 1956, 417 |
 
 <!-- END kaphtor:record -->

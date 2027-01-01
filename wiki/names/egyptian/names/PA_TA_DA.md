@@ -8,7 +8,7 @@ form: "PA-TA-DA"
 reading: "Patada"
 attestations: ["PH(?)31a", "HTZb160"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:26Z
 ---
 
 # PA-TA-DA
@@ -27,6 +27,7 @@ updated: 2026-12-13T14:34:21Z
 | Reading | Patada |
 | Meaning | personal name; Egyptian Ptḥ-dj(⸗f) 'Ptah gives' |
 | Language layer | [[wiki/names/egyptian/_index\|Egyptian]] |
+| Root | [[wiki/names/egyptian/roots/pthh-ptah\|ptḥ 'Ptah']] + [[wiki/names/egyptian/roots/rdj-to-give\|rdj 'to give']] |
 | Reading's standing | CANDIDATE |
 | Standing as a personal name | CANDIDATE |
 | Standing of the layer | CANDIDATE (lexicon_reading) |
@@ -45,7 +46,6 @@ Egyptian ptḥ-dj⸗f 'Ptah gives', a man's name under Thutmose IV–Amenhotep I
 | Language | Comparison |
 |---|---|
 | Egyptian | ptḥ-dj⸗f, a man's name (PNM v6, personal_names_id 142614558) |
-| Ugaritic | pṭḏ PN, Hurrian (DULAT 676), the rival |
 
 ## Attestations
 

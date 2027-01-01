@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/KN/KN/KN22c
 title: "KN22c"
-desc: "Lames (short thin tablet), Knossos. Translation: none."
+desc: "Lames (short thin tablet), Knossos, LMIA. Translation: none."
 tags: ["linear-a", "inscription", "translation-none", "lames-(short-thin-tablet)"]
 kind: "inscription"
 id: "KN22c"
 site: "Knossos"
 support: "Lames (short thin tablet)"
-period: ""
+period: "LMIA"
 translation: "none"
 words: []
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # KN22c
@@ -29,7 +29,7 @@ updated: 2026-10-24T16:17:50Z
 | Site | Knossos |
 | Findspot |  |
 | Support | Lames (short thin tablet) |
-| Period |  |
+| Period | LMIA |
 | Scribe |  |
 | Edition | GORILA 1 |
 | Series | KN |

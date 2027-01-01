@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-02T15:42:13Z
 ---
 
 # te-tu-ru-we
@@ -39,7 +39,7 @@ Place name (No Greek etymology) · `𐀳𐀶𐀬𐀸`.
 |---|---|---|---|---|---|
 | Linear B, Pylos | te-ta-ra-ne | held | PY Na 1054.B, Nn 228.7, DAMOS 4877, 4888, hand 1. PY An 1.5, An 610.9, DAMOS 4323, 4350, hand 1. Docs. 149; Docs.² 585; DMic II 343, PDF 170; Killen 2024, 1038 | Ventris, Chadwick, and Killen | Ventris, Chadwick (Docs. 149; Docs.² 585), and Killen (2024, 1038) query whether te-tu-ru-we is the same Hither Province place as te-ta-ra-ne, also recorded by Hand 1 on An 1.5 and An 610.9. Both share te-t-r-, yet te-tu-ru-we exhibits u-vocalism and a -u-we locative ending rather than -a-ne. |
 | Linear B, Pylos and Knossos | ma-ra-ne-nu-we / si-ja-du-we / i-ja-pu₂-we | control | PY Na 1054.B, Nn 228.7, DAMOS 4877, 4888. Bartoněk 2003, 278; DMic II 343, PDF 170 | Bartoněk | Bartoněk (2003, 278) groups Pylian te-tu-ru-we and ma-ra-ne-nu-we with Knossian si-ja-du-we and i-ja-pu₂-we as -u-we (/-uwei/) locative toponyms. That Aegean morphological class accounts for the ending while leaving base te-tu-r- unexplained. |
-| Linear A | TE-TU | control | PY Na 1054.B, Nn 228.7, DAMOS 4877, 4888. HT 7a.5, HT 13.3, HT 85b.2–3 (TE-TU\[), GORILA I 15, 27, 133. Linear A onomasticon and lexicon s.v. TE-TU | di Mino | Haghia Triada tablets record TE-TU as a short personal name. TE-TU agrees only with the first two signs of four-sign Messenian toponym te-tu-ru-we, leaving -ru-we without a Linear A counterpart. Project reading (SPECULATIVE, personal_name): Tetu—personal name; Ugaritic tt, syllabic te-et-te, tu-tu (di Mino, data/linear-a/onomasticon.json s.v. TE-TU, data/lexicon.json s.v. TE-TU) |
+| Linear A | TE-TU | control | PY Na 1054.B, Nn 228.7, DAMOS 4877, 4888. HT 7a.5, HT 13.3, HT 85b.2–3 (TE-TU\[), GORILA I 15, 27, 133. Linear A onomasticon and lexicon s.v. TE-TU | di Mino | Haghia Triada tablets record TE-TU as a short personal name. TE-TU agrees only with the first two signs of four-sign Messenian toponym te-tu-ru-we, leaving -ru-we without a Linear A counterpart. Project reading (CANDIDATE, personal_name): Tetu—personal name; Ugaritic tt, syllabic te-et-te, tu-tu (di Mino, data/linear-a/onomasticon.json s.v. TE-TU, data/lexicon.json s.v. TE-TU) |
 
 ## Attestations (DAMOS)
 

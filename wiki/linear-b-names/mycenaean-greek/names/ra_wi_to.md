@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ra_wi_to
 title: "ra-wi-to"
-desc: "Linear B male personal name at Thebes (Unhedged Greek: Λάριτος, Λήπος). Mycenaean Greek."
+desc: "Linear B male personal name at Thebes: Lāwitos, Λήιτος. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ra-wi-to"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ra-wi-to
@@ -22,18 +22,23 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Λάριτος, Λήπος, Λήιτος).
+**Lāwitos, Λήιτος** · Man's name
 
 | Field | Value |
 |---|---|
 | Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
 | Gender | Male |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Λάριτος, Λήπος, Λήιτος |
 | Consonantal skeleton | `r-w-t` |
+| Root or stratum | Greek λαός 'host' + -itos |
 | Morphology | [[wiki/linear-b-names/guide/morphology/aegean_to_so_alternation\|Aegean -to / -so alternation]] |
+
+## Note
+
+A recipient of grain at Thebes, in the dative (TH Fq 194). Leitos leads the Boeotians in Iliad 2.494. Killen queries the match.
 
 ## Attestations (DAMOS)
 
@@ -54,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic Supl. 2020 | s.v. ra-wi-to; p. 309; addition |
 | Killen 2024 | Glossary, p. 1024 |
+| Literature | DMic Supl. 309; Killen 2024, 1024 |
 
 <!-- END kaphtor:record -->

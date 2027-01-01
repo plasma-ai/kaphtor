@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ra_wo_qo_no
 title: "ra-wo-qo-no"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: λαρο, χόνος). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Lāwokʷʰonos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ra-wo-qo-no"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ra-wo-qo-no
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: λαρο, χόνος) · `𐀨𐀺𐀦𐀜`.
+**Lāwokʷʰonos** · Man's name, 'who slays the host' · `𐀨𐀺𐀦𐀜`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: λαρο, χόνος) · `𐀨𐀺𐀦𐀜`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | λαρο, χόνος |
 | Consonantal skeleton | `r-w-q-n` |
+| Root or stratum | Greek λαός 'host' + \*gʷʰen- 'slay' |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_collectors\|Knossos collectors]] |
+
+## Note
+
+One of a list of men at Knossos (KN B 798, X 9333). ra-wo-qo-ta has the same two parts.
 
 ## Attestations (DAMOS)
 
@@ -57,5 +62,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1024 |
 | Ventris & Chadwick 1956 | p. 97, IV.1(a) compounds |
 | linearb.xyz | Aura Jorro 1999, Chadwick & Ventris 1973 |
+| Literature | DMic II 235; Killen 2024, 1024 |
 
 <!-- END kaphtor:record -->

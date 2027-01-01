@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Bīt-kissē"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:36:45Z
 ---
 
 # PI-TA-KA-SE
@@ -48,12 +48,14 @@ HT 21 PI-TA-KA-SE · TE · GRA 161, then OLE+U 11, OLE+E 3¾, \*304 7¾, OLIV 1�
 | Language | Comparison |
 |---|---|
 | Akkadian | bīt kussî, É.GIŠ.GU.ZA, '1. royal property (real estate), 2. royal service' (CAD K 593); grain to PN ša GIŠ.GU.ZA (CAD K 592) |
-| Ugaritic | ksu 'seat, throne'; Emar /kissu/ (DULAT 456) |
+| Ugaritic | ksu 'seat, throne' (DULAT 456) |
+| Emar | /kissu/ 'seat, throne' (DULAT 456) |
 | Hebrew | kissēʾ כִּסֵּא 'throne' (Gen 41:40) |
+| Eblaite | gú-za, gú-zi 'throne', in names (GlOS 1, 322) |
 
 ### Source
 
-di Mino; CAD K
+di Mino; CAD K; GlOS 1
 
 ## Attestations
 

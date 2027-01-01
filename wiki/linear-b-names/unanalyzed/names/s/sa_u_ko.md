@@ -8,10 +8,10 @@ form: "sa-u-ko"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
-created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+created: 2027-01-01T04:52:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # sa-u-ko
@@ -35,6 +35,13 @@ Male personal name (Footnote only) · `𐀭𐀄𐀒`.
 | Greek candidates | Συρακοῦσιο, εὐαφίγος, ξηρόν, σαυκόν |
 | Consonantal skeleton | `s-k` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_rct\|Knossos Room of the Chariot Tablets]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hurrian, Nuzi | Ar-Šawuška | speculative | Gelb, Purves and MacRae 1943, 32 | di Mino | Shares the name of the goddess Šauška only. The š before k is supplied, and no man with the bare name of the goddess is on record. |
+| Greek | σαυκός | speculative | Hesychius, via Landau, Namen 127, in DMic II 285 | Landau via DMic | 'Dry', a Syracusan word. It is not on record as a name. |
 
 ## Attestations (DAMOS)
 

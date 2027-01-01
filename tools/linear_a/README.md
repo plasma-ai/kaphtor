@@ -22,6 +22,7 @@ it looked for and exits 2. Outputs, caches and saved runs go to `--out` or the u
 | `lq.py` | DuckDB SQL over the data: raw queries, and `word`, `root`, `inscription`, `site`, `xref`, `field`, `tier`, `stats`, `audit`, `unread`, `scribe` (the scribes with their record counts, or one scribe's records and the words they share), and `lb-overlap` (read-only Linear A ↔ Linear B onomasticon overlaps via `linear_b_onomasticon`, plus `linear_b_documents` and `linear_b_tokens` SQL views). A view whose file is not in the checkout is left out, and a query that uses it names the file. Needs the `sql` extra | `lexicon.json`, `onomasticon.json`, `corpus.json`, `translations.json`, `unread_words.json`, `sign_values.json`, `semitic_roots.json`, `data/contact/`, `data/share-alike/linear-b/` (`linear_b_onomasticon.json`, `linear_b_documents.jsonl`, `linear_b_tokens.jsonl`) |
 | `onomasticon_lookup.py` | The corpus onomasticon: one token, or entries by affiliation, type or provenance, and its counts | `onomasticon.json` |
 | `phaistos_disc_lookup.py` | The Phaistos Disc: signs, groups, sides, patterns, positions, neighbours | `phaistos_disc.json`, `phaistos_disc_sign_map.json` |
+| `pon4_query.py` | *Palace of Nestor* IV (Bennett et al. 2025), the edition of the Pylos tablets: `doc` (a tablet by any number it has had), `word` (each hit with its state of preservation), `text`, `hand`, `findspot`, `page`, `status`; `--json`. The book is under CC BY-NC 4.0 and not shipped; `build_pon4_index.py` indexes your own copy | `CACHE/pon4/pon4.sqlite`, or `PON4_INDEX_PATH` |
 | `semitic_roots_lookup.py` | Whether a root is already in `semitic_roots.json`, or one close to it: give a root or headword (`ʔ-s-d`, `'*ʔasad-'`, `knš`) and get the records whose keys match it exactly, share its consonant classes (ś/š/s, ḳ/k/g, ḥ/ḫ/ʿ), or are one consonant off, each ranked by a distance over the actual radicals; `--meaning lion` adds the records whose meaning has the word (`--glosses`: the reflexes' glosses too), `--json` for the full rows. Build the index first (`build_root_index.py --allow-missing`) | the root index |
 | `sign_lookup.py` | One sign by AB number, phonetic value or codepoint, with each reading's status, polyphony and evolution | `sign-registry.json` |
 
@@ -36,6 +37,7 @@ it looked for and exits 2. Outputs, caches and saved runs go to `--out` or the u
 | `context_search.py` | Where a word, syllabic pattern or root occurs, with co-occurrence | as `cognate_search.py` |
 | `hypothesis_test.py` | Cross-validated decode candidates tested against site, slot and neighbour evidence, with an optional null model | saved runs, `lexicon.json`, `corpus.json`, `linear-a-phrase-grammar/` |
 | `logogram_analyzer.py` | Fifteen-section analysis of one logogram, or an audit of all | `sign_values.json`, `sign-registry.json`, `corpus.json`, `lexicon.json`; `site_language_profiles.json` when present (not shipped yet) |
+| `build_pon4_index.py` | Builds the index `pon4_query.py` reads from the two PDFs of *Palace of Nestor* IV, free from Lockwood Press (address and file names in its docstring), and swaps it in only when it agrees with the book's own concordance and indices of classes and hands; `--check-only` checks the one in place. Run with `uv run --with pymupdf` | the PDFs in `CACHE/pon4/`, or `PON4_PDF_DIR` |
 | `build_root_index.py` | Builds, checks or diffs Shoresh's root index in the user cache (`CACHE/root_index.sqlite`). Five of the eleven contact lexica it reads ship, so build with `--allow-missing` | `semitic_roots.json`, `data/contact/` |
 | `build_sigla_db.py` | Decodes SigLA's own database file into `sigla_db.json`, matching each document to its corpus.json record; `--dry-run` reports and writes nothing, and the old file is backed up to `tools.paths.BACKUPS` first | `sigla/database.js`, `sigla/corpus_key_overrides.json`, `corpus.json` |
 | `build_sign_positions.py` | Builds the sign-position model in the user cache (`CACHE/linear-a/sign_positions.jsonl`, or `--out`): one row per sign, keyed record/token/sign, with its registry codes, damage, glyph and SigLA's reading of the same place with its match class; `--report` writes the corpus-against-SigLA disagreement report to a new file; `--dry-run` writes no data, and the old files are backed up to `tools.paths.BACKUPS` first | `corpus.json`, `sigla_db.json`, `sign-registry.json`, `sign_crosswalk_overrides.json` |
@@ -61,13 +63,9 @@ install a run; the file it replaces is backed up first). By default outputs go t
 `root_match_phase0.py` (the Shoresh gold set and baselines; its `gold*` and `baseline*` commands write fixtures),
 `shoresh_v2_checks.py` (Shoresh v2 A8 calibration, A9 five-family planted power and bounded-vs-exhaustive retrieval exactness), the database and guttural audits (`db_composition_audit.py`,
 `guttural_audit.py`, `guttural_compression_analysis.py`), `hapax_analysis.py`, `blind_corpus_test.py`,
-`meaning_shuffle.py` (the meaning-shuffle test, refused without its signed pre-registration, `--prereg`),
-`meaning_shuffle_power.py` (that test's calibration and power on fabricated and planted words; writes `--out`),
 `hattic_layer_null.py` (the chance rate of the classifier's Hattic layer against scrambled keys; prints only),
-`d7_structural_controls.py` and `d7_s3_linear_a.py` (D7's controls and its S3 on Linear A; each writes `--out`),
-`paradigm_b.py` (verifies the frozen paradigm B test against its hashes and reproduces its numbers),
-`protocol_c.py` (verifies Protocol C's C0 and C1 record against its hashes and reruns its C1 checks), and
-`check_unread_words.py`, which reports drift between `unread_words.json` and the corpus and writes nothing,
+`check_unread_words.py` and `check_unread_signs.py`, which report drift between `unread_words.json`,
+`unread_signs.json` and the corpus and write nothing,
 `check_scribes.py`, which checks the corpus scribe fields against `scribes.json` and writes nothing, and
 `check_linear_b_onomasticon.py`, which verifies `data/share-alike/linear-b/` integrity, MANIFEST SHA-256 pins, Linear A ↔ Linear B firewall rules, and the absence of the authority fields that would carry closed-source prose.
 `--save` runs go through `tools/core/run_saver.py`, so `ventris_runs.py` lists them.
@@ -94,16 +92,8 @@ no language, and the ranking tools (`cognate_search.py`, `sign_proposer.py`, the
   gold run). Per-word p-values are uncorrected across words, default readings include proposed values beyond Linear B
   (use `--conventional-values` for Linear B values alone), and `ba_attested` keeps vocalized Proto-Luwian
   (`reconstructed` provenance) beside attested Semitic/Hurrian/Hattic and abjad Egyptian.
-- `meaning_shuffle.py`: the pre-registration is unsigned and the test has not run. The registered values include
-  proposed sign values, so `--conventional-values` (Linear B values only) is the check that no proposed value carries
-  the result.
 - `logogram_analyzer.py`: complementary distribution is a left-tail Fisher test per full form, uncorrected. Tablets are
   not independent, and site and genre confound it.
-- `paradigm_b.py`: verifies and reproduces the paradigm B test (`docs/paradigm-b-preregistration.md`). Its calibration
-  gate failed, so it gives no probability for any language (`docs/paradigm-b-result.md`).
-- `protocol_c.py`: verifies Protocol C's record (`docs/protocol-c-preregistration.md`) and reruns its C1 checks. The
-  protocol is signed and its six blind inventories are built, but nothing has been rendered or scored, so it gives no
-  result for any language.
 - Rankings, not tests: `hypothesis_test.py` (a per-candidate p < 0.05 gate with no correction, and a neighbour axis
   that counts the project's own CONFIRMED and PROBABLE readings) and `analysis/wy_isogloss_sweep.py` (run in the
   saturated band, uncorrected across its cells).

@@ -12,7 +12,7 @@ confidence_score: 0.4
 reading: "Kaptār"
 attestations: ["LMP 7,4 (Egyptian)"]
 created: 2026-12-23T04:19:26Z
-updated: 2026-12-23T04:19:26Z
+updated: 2027-01-02T04:30:28Z
 ---
 
 # K3-F-TJW
@@ -57,7 +57,8 @@ Rival: 'un mot étranger à la fois aux langues asiatiques et à l'égyptien', V
 | Akkadian | Kaptara, a land beyond the Upper Sea (Mari; KAV 92:41; Astour 1965, 327 n. 4); kaptarū, fem. kaptarītu 'coming from Crete' (Mari; CAD K 191); at Ugarit KUR DUGUD-ri (RS 16.238:10; DULAT 448), \*Kaptūru (RGTC 12/2, 152); kupputu 'to form a pellet, pill', adj. 'lump-shaped, in a block' (CAD K 552); kupatinnu, at Mari kuptattinnu, 'pill, pellet' (CAD K 549) |
 | Ugaritic | kptr, kptrh 'Crete', residence of kṯr w ḫss (KTU 1.3 VI 14; 1.1 III 18; 1.100:46; DULAT 448) |
 | Hebrew | I Kaptôr 'Caphtor' (Amos 9:7; Jer 47:4; Deut 2:23; HALOT 495); II kaptôr 'knob of a lampstand' (Exod 25:31–36), 'capital of a pillar' (Amos 9:1; Zeph 2:14; HALOT 496) |
-| Aramaic | Syriac kəpaṯ 'form into a knot'; Biblical Aramaic kpt 'to bind' (semitic_roots no. K0101) |
+| Aramaic | Biblical Aramaic kpt 'to bind' (semitic_roots no. K0101) |
+| Syriac | kəpaṯ 'form into a knot' (semitic_roots no. K0101) |
 | Arabic | kafata 'to draw to oneself, gather up' (Kazimirski 2, 912) |
 
 ### Source

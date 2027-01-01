@@ -1,9 +1,8 @@
 # View tests
 
 Tests for the record wiki's builder in `tools/views/`. Most run on a fixture written to a temporary folder. The
-nine live tests read the eight files `model.load` reads from `data/linear-a/`, one data test reads the shipped
-Pre-Greek lexicon and the root database, one the Linear A data and the root database (`test_stats.py`), and one runs
-plasma-wiki's `wiki` command and is skipped when it is not installed.
+six live tests read the eight files `model.load` reads from `data/linear-a/`, 14 data tests read the other shipped
+data, and one runs plasma-wiki's `wiki` command and is skipped when it is not installed.
 
 | Test | Covers |
 |---|---|
@@ -15,5 +14,7 @@ plasma-wiki's `wiki` command and is skipped when it is not installed.
 | `test_census_doc.py` | `census_doc`: `--check` writes nothing, `--write` fills only the blocks after a copy, the class table and its total, the GORILA V check summing to its total, the copy going to the backups folder by default, refusal of a missing or unknown block; live, the doc is current and its data counts sit only in blocks; no model name or private path in the doc |
 | `test_badges.py` | `badges`: the same counts drawn to the same bytes twice; a count that gains a digit widened by a digit and a comma; a count of zero drawn; the alt text naming the unit the badge leaves out, and a fixed badge unlit; the corpus tablet's broken edge pinned to its five points; markup in the alt text escaped in the `<title>` and the `aria-label`; a character with no glyph stopping and named; badge *n* carrying sign *n* of IO Za 2 with the divider before the second word; more badges than signs, and a count that is not a whole number, refused; the gate badge before the eighth; a README without one pair of markers refused; on a fixture checkout, `--check` by default writing nothing and naming each stale file, `--write` after a backup and current after it, a badge the manifest does not name moved to the backups, exit 2 for a missing count or marker, `--print` touching no file; with fontTools installed, the glyph table equal to what the fonts in `assets/fonts/` give |
 | `test_stats.py` | `counts`: the lexicon's tiers by label, and the sign values resolved and proposed with the fractions apart; `stats`: every key of schema 1 from a fixture whose counts differ within each block, so a swapped count fails; refusal of a confidence outside the four tiers, of a resolved total that is not its phonemic values and logograms, and of a sign counter that is not the length of its list, naming its block (resolved or proposed); exit 2 naming the file or the cause for a data file missing or not JSON, a key missing or a refused invariant; `--data .` from inside the data folder; `--check` by default and writing nothing, naming each stale count, "formatting only" or the whole file (missing, not JSON) and the command that rewrites it; `--write` after a copy to the backups folder, two writes in one second keeping both copies; `--print` touching no file; live (data), the counts the README badges show, computed alike |
+| `test_hieroglyph_wikis.py` | the Cretan Hieroglyphic, Phaistos Disc and Anatolian pages: counts, links between scripts, no process wording, and no pages where the data is absent |
+| `test_linear_b_names.py` | `linear_b_names` and `linear_b_map`: one page per active intact name, counts against the manifest, the same bytes twice, and the map refusing an unknown site |
 
 Run with `PYTHONDONTWRITEBYTECODE=1 uv run --with pytest python -m pytest tests/views`.

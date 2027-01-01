@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Unuḫu"
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:50:45Z
 ---
 
 # U-NU-*21F
@@ -33,20 +33,24 @@ updated: 2026-10-24T16:17:50Z
 |---|---|
 | Reading | Unuḫu |
 | Meaning | (the men of) Unuḫu, a town named in a text from Ugarit (RS 17.251), location unknown |
-| Root | Unuḫu |
+| Root | n-w-ḫ |
+| Proto-Semitic | \*nVwVḫ- (#1723) |
 | Language layer | Semitic |
 | Tags | hapax, loanword, toponym, toponym_foreign |
 | Semantic field | toponym |
 
 ### Note
 
-HT 26a .3–4 U-NU-\*21F 5\[, whole and undotted, the numeral broken after (GORILA I 47): the last surviving entry under the cup heading \*406VAS+KE · \*312-TE-TE, after TA-TI 21 and MI-KI-SE-NA 15; side b counts men (VIR) under the same heading. \*21F writes the guttural: U-NU-\*21F spells ᵘʳᵘÚ-nu-ḫi, the town of the witness Pilariya, 'man of Unuḫu', in a legal text from Ugarit (RS 17.251 \[PRU 4 236f.\]:19f.; RGTC 12/2, 324, location unknown). Rival: Egyptian wnḫ.w 'clothing' (Wb 1, 324.4), after MI-KI-SE-NA 'coverings' 15, with U for w.
+HT 26a .3–4 U-NU-\*21F 5\[, whole and undotted, the numeral broken after (GORILA I 47): the last surviving entry under the cup heading \*406VAS+KE · \*312-TE-TE, after TA-TI 21 and MI-KI-SE-NA 15; side b counts men (VIR) under the same heading. \*21F writes the guttural: U-NU-\*21F spells ᵘʳᵘÚ-nu-ḫi, the town of the witness Pilariya, 'man of Unuḫu', in a legal text from Ugarit (RS 17.251 \[PRU 4 236f.\]:19f.; RGTC 12/2, 324, location unknown). The name is on √n-w-ḫ 'to rest', as Yānôaḥ, the name of two Hebrew towns (HALOT 416). Rival: Egyptian wnḫ.w 'clothing' (Wb 1, 324.4), after MI-KI-SE-NA 'coverings' 15, with U for w.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
 | Akkadian (Ugarit) | ᵘʳᵘÚ-nu-ḫi 'Unuḫu', LÚ ᵘʳᵘÚ-nu-ḫi 'man of Unuḫu' (RS 17.251 \[PRU 4 236f.\]:19f.; RGTC 12/2, 324) |
+| Hebrew | יָנוֹחַ Yānôaḥ, a town in Ephraim and a town in Galilee, on nwḥ 'to settle down, rest' (HALOT 416, 679) |
+| Ugaritic | nḫ 'to rest' (DULAT 620) |
+| Amorite | janūḫ, nāḫum, on nwḫ 'rest' (Gelb AS 21, 28) |
 
 ### Source
 

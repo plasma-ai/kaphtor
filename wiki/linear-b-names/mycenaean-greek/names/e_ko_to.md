@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_ko_to
 title: "e-ko-to"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ἔκτωρ, Εκτω). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Hektōr. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-ko-to"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-ko-to
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἔκτωρ, Εκτω) · `𐀁𐀒𐀵`.
+**Hektōr (Ἕκτωρ)** · Man's name, 'holder' · `𐀁𐀒𐀵`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Ἔκτωρ, Εκτω) · `𐀁𐀒𐀵`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἔκτωρ, Εκτω |
 | Consonantal skeleton | `k-t` |
+| Root or stratum | Greek ἔχω 'hold' |
+
+## Note
+
+A servant of the god and a landholder at Pylos (PY Eb 913, En 74, Eo 247). The name is in Iliad 1.242.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #208, p. 246, certain |
 | Ventris & Chadwick 1956 | p. 417, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I 214; Killen 2024, 952; Nakassis 2013, 246; Ventris and Chadwick 1956, 417 |
 
 <!-- END kaphtor:record -->

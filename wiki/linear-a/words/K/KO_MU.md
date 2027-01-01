@@ -12,7 +12,7 @@ confidence_score: 0.25
 reading: "qōmu"
 attestations: ["ZAZb34"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T15:36:44Z
 ---
 
 # KO-MU
@@ -49,11 +49,11 @@ ZA Zb 34, a pithos fragment from Zakros (GORILA IV 114): \]PU₂-RE-JẠ · KỌ
 |---|---|
 | Hebrew | qûm 'rise, stand up' (HALOT 1086); qûmî ʾôrî 'arise, shine' (Isa 60:1); qûmâ YHWH (Num 10:35) |
 | Ugaritic | /q-m/ 'to stand up' (DULAT 692) |
-| Akkadian | (rival) kummu A 'cella, private room (of a temple or palace)' (CAD K 533) |
+| Eblaite | gú-um qūm 'rise!', PN (Pagan 1998, row 2160) |
 
 ### Source
 
-di Mino; HALOT; DULAT; Tropper 2000; CAD K; Davis 2026b; Tugendhaft 2018
+di Mino; HALOT; DULAT; Tropper 2000; CAD K; Davis 2026b; Tugendhaft 2018; Pagan 1998
 
 ## Attestations
 

@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-a/inscriptions/HS/HSZg/HSZg1
 title: "HSZg1"
-desc: "Stone object, Haghios Stephanos. Translation: complete (CANDIDATE)."
+desc: "Stone object, Haghios Stephanos, MHIII-LHI. Translation: complete (CANDIDATE)."
 tags: ["linear-a", "inscription", "translation-complete", "stone-object"]
 kind: "inscription"
 id: "HSZg1"
 site: "Haghios Stephanos"
 support: "Stone object"
-period: ""
+period: "MHIII-LHI"
 translation: "complete"
 words: ["A-MA"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2026-12-30T21:46:22Z
 ---
 
 # HSZg1
@@ -29,7 +29,7 @@ updated: 2026-10-24T16:17:50Z
 | Site | Haghios Stephanos |
 | Findspot |  |
 | Support | Stone object |
-| Period |  |
+| Period | MHIII-LHI |
 | Scribe |  |
 | Edition | GORILA 5 |
 | Series | HSZg |

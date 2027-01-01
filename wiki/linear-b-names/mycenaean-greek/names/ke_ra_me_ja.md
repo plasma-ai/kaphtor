@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ke_ra_me_ja
 title: "ke-ra-me-ja"
-desc: "Linear B female personal name at Knossos (Unhedged Greek: κεραμεύς). Mycenaean Greek."
+desc: "Linear B female personal name at Knossos: Kerameia. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ke-ra-me-ja"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ke-ra-me-ja
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Female personal name (Unhedged Greek: κεραμεύς) · `𐀐𐀨𐀕𐀊`.
+**Kerameia** · Woman's name, 'Potter' · `𐀐𐀨𐀕𐀊`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Female personal name (Unhedged Greek: κεραμεύς) · `𐀐𐀨𐀕𐀊`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | κεραμεύς |
 | Consonantal skeleton | `k-r-m-y` |
+| Root or stratum | Greek κεραμεύς 'potter' |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_ap\|Knossos Ap textile women]] |
+
+## Note
+
+A woman at Knossos (KN Ap 639).
 
 ## Attestations (DAMOS)
 
@@ -57,5 +62,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 972 |
 | Ventris & Chadwick 1956 | p. 420, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic Supl. 165; Killen 2024, 972 |
 
 <!-- END kaphtor:record -->

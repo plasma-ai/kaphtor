@@ -76,6 +76,10 @@ Ugarit Texts Database (data/ane/ugarit-texts-database/)
 ELiSiR Eblaite lexicon (data/ane/elisir-eblaite/)
   Erica Scarpa, ELISIR, Zenodo, doi:10.5281/zenodo.17051643, CC BY 4.0.
 
+CDLI transliterations of Ebla, Old Akkadian and Mari texts, and token lists (data/ane/cdli-ebla-oakk/)
+  Cuneiform Digital Library Initiative (https://cdli.earth), public domain as its terms of use state for
+  transliterations and annotations. No images.
+
 IG XV 1, Cypriot syllabic inscriptions (data/ane/ig-xv-1-cypriot/)
   Inscriptiones Graecae XV 1, digital edition, Berlin-Brandenburgische Akademie der Wissenschaften
   (https://telota.bbaw.de/ig/), CC BY 4.0. Text records only.
@@ -130,6 +134,10 @@ ORACC 2nd-Millennium Bronze Age Administrative Semitic Lexicon (data/share-alike
   ORACC JSON archives state CC0 1.0 and project pages state CC BY-SA 3.0; the stricter CC BY-SA 3.0 terms are followed
   here. Anything derived from these files carries the same terms.
 
+ORACC lexical texts from Ebla (data/share-alike/oracc-dcclt-ebla/)
+  The DCCLT Project, DCCLT/Ebla, texts edited by Marco Bonechi and prepared for ORACC by Niek Veldhuis (https://oracc.museum.upenn.edu/dcclt/ebla/),
+  CC BY-SA 3.0 as the project's pages state. Anything derived from these files carries the same terms.
+
 ORACC Hurro-Urartian Glossary (data/share-alike/oracc-hurro-urartian/)
   1,029 lemmatized Hurrian (154 unique xhu across dcclt, aemw/amarna, and aemw/ugarit plus 121 dcclt/signlists
   mirrors) and Urartian (754 xur/xur-944/xur-946 from ecut) ORACC glossary entries: Digital Corpus of Cuneiform
@@ -181,7 +189,8 @@ Linear B corpus (DAMOS), Pylos/Knossos tokens & Linear B onomasticon (data/share
   checked tablet by tablet against DAMOS. For non-commercial use; anything derived from linear_b_documents.jsonl,
   linear_b_tokens.jsonl, or from the DAMOS figures in linear_b_onomasticon.json (site counts, tablet series,
   administrative domains, scribal hands, attestations, source_verified_count), carries CC BY-NC-SA 4.0. The
-  onomasticon schema, analytical tags, and linear_b_onomasticon_overrides.json are di Mino, CC BY 4.0. The closed
+  onomasticon schema, analytical tags, linear_b_name_etymologies.json, and linear_b_sign_values.json (the values
+  proposed for the signs without a settled transliteration) are di Mino, CC BY 4.0. The closed
   handbooks (DMic I-II, DMic Suplemento 2020, Killen 2024, Nakassis 2013, Ventris & Chadwick 1956) and the web site
   linearb.xyz, which states no licence, are cited strictly by work, lemma, printed page, and structured analytical
   codes; no verbatim prose from them ships.

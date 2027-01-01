@@ -12,7 +12,7 @@ confidence_score: 0.85
 reading: "suppu"
 attestations: ["HT31"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T05:48:37Z
+updated: 2027-01-02T04:30:33Z
 ---
 
 # SU-PU
@@ -54,8 +54,9 @@ Gordon connected su-pu with Hebrew sap, Ugaritic sp, and Akkadian šappu (EML §
 | Eblaite | zu-bù, zú-bù /supp/ 'a type of glass' (GlOS 2, 203) |
 | Hebrew | sap (סַף) 'basin, bowl', the Temple's bowls (1 Kgs 7:50; Jer 52:19) (HALOT 762) |
 | Ugaritic | sp 'bowl', counted by the piece: arbʿ spm 'four bowls' (KTU 2.87:6) (DULAT 753) |
-| Phoenician | sp 'bowl, basin'; Punic spm šnm 'two bowls' (KAI 137.6) (DNWSI 796) |
-| Old Syrian | Mari sà-ap-pu, sà-pu-um /sapp/ 'a type of bowl'; GAL sà-ap-pu ZABAR 'a large bronze bowl' (GlOS 2, 203) |
+| Phoenician | sp 'bowl, basin' (DNWSI 796) |
+| Punic | spm šnm 'two bowls' (KAI 137.6; DNWSI 796) |
+| Mari | sà-ap-pu, sà-pu-um /sapp/ 'a type of bowl'; GAL sà-ap-pu ZABAR 'a large bronze bowl' (GlOS 2, 203) |
 | Akkadian | šappu 'a container', on stands and for libations (CAD Š/1 479); Old Assyrian sà-pu (CAD S 166) |
 
 ### Source

@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.45
 reading: "(logogram)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:25Z
 ---
 
 # GAL
@@ -49,7 +49,8 @@ A pointed form over a hanging loop, alone on the Khania roundel KH Wc 2028, a se
 | Hebrew | kôbaʿ, qôbaʿ 'helmet' (HALOT 463) |
 | Geʿez | qobeʿ (HALOT 463) |
 | Syriac | qubbʿā 'cap, hood' (HALOT 463) |
-| Hittite | kupaḫi- 'headgear, headcloth': kupaḫin tarnai 'doffs the headgear' (KBo 5.1 II 10; Puhvel, HED 4, 257); Hurrian kuwaḫi, Teššub's headdress (ibid.) |
+| Hittite | kupaḫi- 'headgear, headcloth': kupaḫin tarnai 'doffs the headgear' (KBo 5.1 II 10; Puhvel, HED 4, 257) |
+| Hurrian | kuwaḫi, Teššub's headdress (Puhvel, HED 4, 257) |
 
 ### Source
 

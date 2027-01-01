@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/di_wi_je_we
 title: "di-wi-je-we"
-desc: "Linear B personal name at Pylos. Mycenaean Greek; Unhedged Greek."
+desc: "Linear B personal name at Pylos: Diwiēwei, dative of Diwieus. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "di-wi-je-we"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # di-wi-je-we
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Personal name (Unhedged Greek) · `𐀇𐀹𐀋𐀸`.
+**Diwiēwei, dative of Diwieus** · Man's name, 'to Diwieus' · `𐀇𐀹𐀋𐀸`
 
 | Field | Value |
 |---|---|
@@ -33,7 +33,12 @@ Personal name (Unhedged Greek) · `𐀇𐀹𐀋𐀸`.
 | Standing | Probable |
 | Greek certainty | Unhedged Greek |
 | Consonantal skeleton | `d-w-y-w` |
+| Root or stratum | Greek Diw-, the stem of Zeus |
 | Strata | [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+He receives grain on the Es tablets of Pylos, and is on PY Cn 3. The nominative is di-wi-je-u.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 947 |
 | Nakassis 2013 | #176, p. 233, certain |
 | Ventris & Chadwick 1956 | p. 207, VII.4, 76=Cn22 |
+| Literature | DMic I 183; Killen 2024, 947; Nakassis 2013, 233 |
 
 <!-- END kaphtor:record -->

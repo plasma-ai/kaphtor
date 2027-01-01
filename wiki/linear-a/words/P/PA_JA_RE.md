@@ -12,7 +12,7 @@ confidence_score: 0.7
 reading: "Payare"
 attestations: ["HT8b", "HT29", "HT88", "ZA10b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:19Z
 ---
 
 # PA-JA-RE
@@ -33,6 +33,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Reading | Payare |
 | Meaning | He (of) Re: Egyptian personal name Pꜣ-Rꜥ (Gordon's Pꜣy-Rꜥ); Linear B pa-ja-ro |
+| Root | pꜣ 'he of' + rꜥ 'Ra' (Egyptian) |
 | Language layer | Middle Egyptian |
 | Tags | compound, personal_name |
 | Semantic field | personal_name |
@@ -59,7 +60,7 @@ di Mino; Gordon 1966a; Ilin-Tomich 2025; DMic II; Davis 2026; Hess 1993
 | [[wiki/linear-a/inscriptions/HT/HT/HT8b\|HT8b]] | Haghia Triada | Tablet | complete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT29\|HT29]] | Haghia Triada | Tablet | incomplete |
 | [[wiki/linear-a/inscriptions/HT/HT/HT88\|HT88]] | Haghia Triada | Tablet | complete |
-| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | incomplete |
+| [[wiki/linear-a/inscriptions/ZA/ZA/ZA10b\|ZA10b]] | Zakros | Tablet | complete |
 
 ## In translations
 

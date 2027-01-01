@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_no_me_de
 title: "a-no-me-de"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ἀνδρομήδης, Ανδρομήδης). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Anormēdēs or Anomēdēs. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-no-me-de"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-no-me-de
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἀνδρομήδης, Ανδρομήδης, Ανομήδης, Ανορμήδης) · `𐀀𐀜𐀕𐀆`.
+**Anormēdēs or Anomēdēs** · Man's name · `𐀀𐀜𐀕𐀆`
 
 | Field | Value |
 |---|---|
@@ -30,12 +30,17 @@ Male personal name (Unhedged Greek: Ἀνδρομήδης, Ανδρομήδης,
 | Gender | Male |
 | Linear B script | `𐀀𐀜𐀕𐀆` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἀνδρομήδης, Ανδρομήδης, Ανομήδης, Ανορμήδης, απρ, ἀνά, ἀνὴρ, Ἀναπέσθος |
 | Consonantal skeleton | `n-m-d` |
+| Root or stratum | Greek ἀνήρ 'man', or ἀνά, + -μήδης |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
 | Morphology | [[wiki/linear-b-names/guide/morphology/greek_poetic_compound\|Greek poetic compounds]] |
+
+## Note
+
+A smith at Pylos (PY Jn 706). DMic has both forms, comparing Ἀνδρομήδης, and Killen queries them.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 929 |
 | Nakassis 2013 | #60, p. 204, certain |
 | Ventris & Chadwick 1956 | p. 95, IV.1 Men's names -me-de |
+| Literature | DMic I 68; Killen 2024, 929 |
 
 <!-- END kaphtor:record -->

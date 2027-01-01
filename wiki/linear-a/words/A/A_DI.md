@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "ʿadi"
 attestations: ["KNZc6"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:24Z
 ---
 
 # A-DI
@@ -48,7 +48,7 @@ KN Zc 6 .2 opens with A-DI after .1 QI-TI-RI and governs DA-KI-TI: ʿadi Daqqiti
 | Language | Comparison |
 |---|---|
 | Ugaritic | ʿd /ʿad(ē)/ 'up to, as far as, until' (Huehnergard 2012) |
-| Hebrew | ʿad (עַד) 'up to, until, as far as' (HALOT 786–787); ʿad ʾăšer dāq 'until it was fine' (Exod 32:20, Deut 9:21) |
+| Hebrew | ʿad (עַד) 'up to, until, as far as' (HALOT 786–787) |
 | Phoenician | ʿd 'as far as, up to', Phoenician and Punic (Krahmalkov 2000, 360) |
 | Akkadian | adi 'up to, as far as', of space, and 'until', of time (CAD A/1 115) |
 

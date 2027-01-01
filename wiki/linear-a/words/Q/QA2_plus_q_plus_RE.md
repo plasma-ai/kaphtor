@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.5
 reading: null
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:31Z
 ---
 
 # QA2+[?]+RE
@@ -51,7 +51,9 @@ RE denotes what was measured and has no reading; it is not a grade of PU's produ
 | Language | Comparison |
 |---|---|
 | Hebrew | qab (קַב) 'kab, measure of capacity', rōbaʿ haq-qab 'a quarter of a qab' (2 Kgs 6:25; HALOT 1060) |
-| Aramaic | EgArm. qb; JArm., Syr. qabbā (HALOT 1060) |
+| Egyptian Aramaic | qb (HALOT 1060) |
+| Judaic Aramaic | qabbā (HALOT 1060) |
+| Syriac | qabbā (HALOT 1060) |
 
 ### Source
 

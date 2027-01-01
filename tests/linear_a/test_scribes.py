@@ -59,3 +59,19 @@ def test_scribe_part_gives_the_part_each_scribe_wrote():
     assert scribes.scribe_part(TWO_HANDS['HT6b'], 'HT Scribe 17') == 'lines 1–3'
     assert scribes.scribe_part(TWO_HANDS['HT6b'], 'HT Scribe 18') == 'lines 4–6'
     assert scribes.scribe_part(TWO_HANDS['HT6a'], 'HT Scribe 17') == ''
+
+
+def test_a_record_s_own_source_covers_both_its_scribes():
+    registry = {'HT Scribe 18': {'source': 'Younger 2023'}}
+    rec = dict(TWO_HANDS['HT6b'], scribe_source='GORILA V, 83')
+    assert scribes.scribe_source(rec, 'HT Scribe 17', registry) == 'GORILA V, 83'
+    assert scribes.scribe_source(rec, 'HT Scribe 18', registry) == 'GORILA V, 83'
+    assert scribes.scribe_source(TWO_HANDS['HT6b'], 'HT Scribe 18', registry) == 'Younger 2023'
+    assert scribes.scribe_source(rec, 'HT Scribe 9', registry) == ''          # a scribe who did not write the record
+
+
+def test_other_scholars_agreement_and_dispute_belong_to_the_first_scribe():
+    rec = dict(TWO_HANDS['HT6b'], scribe_agrees=['Montecchi 2019, 68'])
+    assert scribes.scribe_cites(rec, 'HT Scribe 17', 'scribe_agrees') == ['Montecchi 2019, 68']
+    assert scribes.scribe_cites(rec, 'HT Scribe 18', 'scribe_agrees') == []
+    assert scribes.scribe_cites(rec, 'HT Scribe 17', 'scribe_disputes') == []

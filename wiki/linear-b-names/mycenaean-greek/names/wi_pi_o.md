@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/wi_pi_o
 title: "wi-pi-o"
-desc: "Linear B male personal name at Knossos (Unhedged Greek: Ἰφίων). Mycenaean Greek."
+desc: "Linear B male personal name at Knossos: Wīphiōn, Ἰφίων. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "wi-pi-o"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # wi-pi-o
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἰφίων) · `𐀹𐀠𐀃`.
+**Wīphiōn, Ἰφίων** · Man's name · `𐀹𐀠𐀃`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,15 @@ Male personal name (Unhedged Greek: Ἰφίων) · `𐀹𐀠𐀃`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἰφίων |
 | Consonantal skeleton | `w-p` |
+| Root or stratum | Greek ἶφι 'with might' + -iōn |
+
+## Note
+
+A man with flax at Knossos (KN Nc 5103).
+
+## Rival readings
+
+- Rival: Greek Wīphihos, a short name
 
 ## Attestations (DAMOS)
 
@@ -55,5 +64,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. wi-pi-o; Vol. II, p. 433 |
 | Killen 2024 | Glossary, p. 1051 |
 | Ventris & Chadwick 1956 | p. 427, Appendix II: Index of Personal Names |
+| Literature | DMic II 433; Killen 2024, 1051 |
 
 <!-- END kaphtor:record -->

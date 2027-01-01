@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "qāti"
 attestations: ["HT7a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:31Z
 ---
 
 # QE-TI
@@ -41,13 +41,13 @@ updated: 2026-12-13T14:34:21Z
 
 ### Note
 
-HT 7a: QE-TI · VIR+\[?\] heads a list of five men with numbers. Akk. qātu 'list', the word that opens Old Babylonian lists before the thing listed: qāti ERÍN.ḪUN.GÁ 'list of hired men' (PBS 13 56:1), qāti ŠE 'list of barley' (CAD Q 197); so QE-TI · VIR 'list of men'. QE writes qa as in QE-SU-PU qaššāpu. HT 85a has A-DU · \*307+\*307 · VIR+\[?\] in the same slot. Cf. QẸ-TI-RA-DU · VIR+\[?\] (HT 58), in the same slot, QE dotted. Rivals: qāti 'in the charge of' (CAD Q 183, 190), where the Akkadian idiom requires the holder's name and none follows here; a personal name, as Ebla ga-ti qāti 'hand' (Pagan 1998, row 1975). One attestation. See KA-TI and QE-TI-RA-DU.
+HT 7a: QE-TI · VIR+\[?\] heads a list of five men with numbers. Akk. qātu 'list', the word that opens Old Babylonian lists before the thing listed: qāti ERÍN.ḪUN.GÁ 'list of hired men' (PBS 13 56:1), qāti ŠE 'list of barley' (CAD Q 197); so QE-TI · VIR 'list of men'. QE writes qa as in QE-SU-PU qaššāpu. HT 85a has A-DU · \*307+\*307 · VIR+\[?\] in the same slot. Cf. QẸ-TI-RA-DU · VIR+\[?\] (HT 58), in the same slot, QE dotted. Rivals: qāti 'in the charge of' (CAD Q 183), as awīlū ul ša qātika 'are the men not under your jurisdiction?' (CAD Q 190), where the Akkadian idiom requires the holder's name and none follows here; a personal name, as Ebla ga-ti qāti 'hand' (Pagan 1998, row 1975). One attestation. See KA-TI and QE-TI-RA-DU.
 
 ### Cognates
 
 | Language | Comparison |
 |---|---|
-| Akkadian | qātu 'list', in headings of lists: qāti ERÍN.ḪUN.GÁ 'list of hired men' (PBS 13 56:1; CAD Q 197); 'hand; authority, custody, charge' (CAD Q 183); (rival) awīlū ul ša qātika 'are the men not under your jurisdiction?' (CAD Q 190) |
+| Akkadian | qātu 'list', in headings of lists: qāti ERÍN.ḪUN.GÁ 'list of hired men' (PBS 13 56:1; CAD Q 197); 'hand; authority, custody, charge' (CAD Q 183) |
 | Ugaritic | qt 'handle' (DULAT 708) |
 
 ### Source

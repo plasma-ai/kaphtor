@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/star
 desc: "Words that open with a sign known by its number, such as *306."
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-23T04:19:26Z
+updated: 2027-01-02T15:11:20Z
 ---
 
 # wiki/linear-a/words/star
@@ -15,7 +15,7 @@ updated: 2026-12-23T04:19:26Z
 
 [[wiki/linear-a/words/star/star118_MI_broken_both|star118_MI_broken_both]]: Unread (unread): no role; 1 occurrence(s).
 
-[[wiki/linear-a/words/star/star131B|star131B]]: tirōšu: must, new wine (unfermented or partially fermented grape juice) — commodity logogram. Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/star/star131B|star131B]]: tirōšu: must, new wine (unfermented or partially fermented grape juice) — commodity logogram. Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/star/star131C|star131C]]: (logogram): vinegar (commodity logogram). Lexicon, CANDIDATE (tier 2).
 
@@ -255,7 +255,7 @@ updated: 2026-12-23T04:19:26Z
 
 [[wiki/linear-a/words/star/star401|star401]]: ruqqû: aromatic preparation, compounded ointment—commodity ideogram for perfumed/refined oil products. Lexicon, PROBABLE (tier 3).
 
-[[wiki/linear-a/words/star/star401_plus_RA|star401_plus_RA]]: raqḥ: spiced ointment (*401 with RA). Lexicon, SPECULATIVE (tier 1).
+[[wiki/linear-a/words/star/star401_plus_RA|star401_plus_RA]]: raqḥ: spiced ointment (*401 with RA). Lexicon, CANDIDATE (tier 2).
 
 [[wiki/linear-a/words/star/star401_plus_RU|star401_plus_RU]]: ruqqû-ru 'aromatic preparation (with phonetic complement RU confirming /ru-/ onset)'. Lexicon, CANDIDATE (tier 2).
 

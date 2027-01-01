@@ -1,12 +1,12 @@
 ---
 name: wiki/names/semitic/roots/d-w-d
 title: "d-w-d"
-desc: "6 names: DA-DU-MI-NE, DE-DI, DI-DI-ZA-KE, DU-DA-MA, I-DA-DA, RU-JA-TA-DI."
+desc: "7 names: DA-DU-MI-NE, DE-DI, DI-DI-ZA-KE, DU-DA-MA, I-DA-DA, RU-JA-TA-DI and 1 more."
 tags: ["names", "root", "semitic"]
 kind: "name_root"
 id: "semitic:d-w-d"
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:50:53Z
 ---
 
 # d-w-d
@@ -21,7 +21,7 @@ updated: 2026-11-11T23:39:03Z
 |---|---|
 | Language layer | [[wiki/names/semitic/_index\|Semitic]] |
 | Proto-Semitic | \*dawid- (#19) |
-| Names | 6 |
+| Names | 7 |
 
 ## Names from this root
 
@@ -33,5 +33,6 @@ updated: 2026-11-11T23:39:03Z
 | [[wiki/names/semitic/names/DU_DA_MA\|DU-DA-MA]] | Dūdāma | Beloved (personal name, √d-w-d + -ma) | 1 |
 | [[wiki/names/semitic/names/I_DA_DA\|I-DA-DA]] | dādā | O Beloved!—vocative of the reduplicative divine epithet (with i- prosthesis) | 1 |
 | [[wiki/names/semitic/names/RU_JA_TA_DI\|RU-JA-TA-DI]] | Ruya-dādī | personal name, Ruya + dādī 'my beloved'; Ruya alone on KN Wc 26 | 1 |
+| [[wiki/names/semitic/names/TA_TI\|TA-TI]] | Tati | personal name | 2 |
 
 <!-- END kaphtor:record -->

@@ -50,6 +50,17 @@ def test_every_name_has_one_page_under_its_layer():
     assert sum("/names/" in p.removeprefix("wiki/names/") for p in pages) == 5
 
 
+def test_a_name_read_in_no_known_language_is_not_called_unread():
+    data = build([name("KU-PA-ZU", affiliation="unknown", reading="Kubazu"),
+                  name("*306-TU", affiliation="unknown", ref=False, reading=None, meaning=None)],
+                 [entry("KU-PA-ZU", None)])
+    pages = names.pages(data)
+    page = pages["wiki/names/language-unknown/names/KU_PA_ZU"]
+    assert "Language unknown" in page and "Unread" not in page
+    assert "wiki/names/unread/names/star306_TU" in pages
+    assert "Language unknown 1" in names_map.svg(names.Names(data))
+
+
 def test_root_parts_drop_remarks_and_affixes():
     assert names.root_parts("ḏ + š-r-r (king), a title") == [("ḏ", ""), ("š-r-r", "king")]
     assert names.root_parts("Kubaba (Sumerian Kug-Baba, Haas 1994, 406) + -ān-") == [

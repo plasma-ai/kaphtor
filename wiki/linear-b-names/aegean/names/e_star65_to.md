@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-28T03:50:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-*65-to
@@ -40,16 +40,11 @@ updated: 2026-12-28T03:50:10Z
 
 Well-attested Pylian MN with \*65 = ju (e-ju-to; DMic I:270; Judson 2020; Jiménez Delgado 2024:440).
 
-## Rival readings
-
-- Rival: Greek \*Ἔρνεσ-το- / \*e-ni-to (rejected; invalidated by \*65 = ju; DMic I:270)
-
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Mycenaean Greek context | e-ju-to | control | PY En 74.9, En 609.7, Eo 211.4, Eo 276.8, DAMOS 4558, 4560, 4563, 4568. DMic I 270. Palmer, Interpr. p. 415. Ephron, Minos 7 (1961) p. 69. Killen 2024 p. 961. Nakassis 2013 no. 280. Jiménez Delgado 2024 pp. 438, 440 | Palmer, Interpr. p. 415; Ephron, Minos 7 (1961) p. 69; Jiménez Delgado 2024 pp. 438, 440 | Reading \*65 as ju yields e-ju-to for this Pylian te-o-jo do-e-ro at pa-ki-ja-ne across four landholding tablets by Hands 1 and 41. Neither Palmer nor Nakassis (2013, no. 280) assigns a Greek etymology; Jiménez Delgado (2024, 438, 440) places e-\*65-to among Pre-Greek -to anthroponyms outside Knossos. |
-| Greek | \*Ἔρνεσ-το- / \*Ἔρνιτος (\*e-ni-to) | rejected | PY En 74.9, DAMOS 4558. DMic I 270 n. 1 (citing Georgiev apud Landau, Namen p. 56) | Georgiev apud Landau, Namen p. 56, via DMic I 270 n. 1 | Georgiev derived the name from ἔρνος 'sprout' under an obsolete reading \*65 = ni (\*e-ni-to). Once Ephron (1961, 69) and later scholarship established \*65 = ju, that Greek interpretation lost its phonological basis. |
 
 ## Pylos prosopography (Nakassis 2013)
 

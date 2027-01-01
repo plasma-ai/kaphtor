@@ -10,7 +10,7 @@ sign_number: "AB41"
 status: "conventional"
 value: "si"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T15:36:42Z
 ---
 
 # SI
@@ -88,7 +88,7 @@ No CH ancestor—Linear A innovation, possibly from MM scorpion motif (Ferrara e
 | [[wiki/linear-a/words/S/SI_plus_SE_RA_plus_KA\|SI+SE-RA+KA]] | šeraka | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_star516\|SI-\*516]] | si-SIPRU | CANDIDATE |
 | [[wiki/linear-a/words/S/SI_CYP\|SI-CYP]] | šay | SPECULATIVE |
-| [[wiki/linear-a/words/S/SI_DA_RE\|SI-DA-RE]] | Siddāri | SPECULATIVE |
+| [[wiki/linear-a/words/S/SI_DA_RE\|SI-DA-RE]] | Siddāri | CANDIDATE |
 | [[wiki/linear-a/words/S/SI_DA_RO\|SI-DA-RO]] | siddāru | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_DA_TE\|SI-DA-TE]] | ṣēdat | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_DI_star301\|SI-DI-\*301]] | Ṣidna | SPECULATIVE |
@@ -106,7 +106,7 @@ No CH ancestor—Linear A innovation, possibly from MM scorpion motif (Ferrara e
 | [[wiki/linear-a/words/S/SI_RU_MA_RI_TA2\|SI-RU-MA-RI-TA₂]] | šīru marʾitā | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_RU_TE\|SI-RU-TE]] | šīrūt | PROBABLE |
 | [[wiki/linear-a/words/S/SI_TE\|SI-TE]] | Ṣīt | CANDIDATE |
-| [[wiki/linear-a/words/S/SI_TE_TU\|SI-TE-TU]] | šetātu | SPECULATIVE |
+| [[wiki/linear-a/words/S/SI_TE_TU\|SI-TE-TU]] | siti(l)tu | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_TU\|SI-TU]] | šītu | CANDIDATE |
 | [[wiki/linear-a/words/S/SI_TU_RA2\|SI-TU-RA₂]] | šitla | SPECULATIVE |
 | [[wiki/linear-a/words/S/SUS_plus_SI_plus_RE\|SUS+SI+RE]] | šiʾr | SPECULATIVE |

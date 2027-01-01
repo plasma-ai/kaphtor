@@ -8,7 +8,7 @@ form: "KU-KU-DA-RA"
 reading: "Kukkadal"
 attestations: ["HT117a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # KU-KU-DA-RA
@@ -27,6 +27,7 @@ updated: 2026-11-11T23:39:03Z
 | Reading | Kukkadal |
 | Meaning | Kukkadal (Hurrian personal name), kukk- + adal 'strong' |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/kukk\|kukk-]] + [[wiki/names/hurrian/roots/adal-strong\|adal 'strong']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

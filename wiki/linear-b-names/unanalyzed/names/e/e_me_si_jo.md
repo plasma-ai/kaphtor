@@ -8,10 +8,10 @@ form: "e-me-si-jo"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:42Z
+updated: 2026-12-30T21:46:20Z
 ---
 
 # e-me-si-jo
@@ -35,6 +35,14 @@ Male personal name (Footnote only) · `𐀁𐀕𐀯𐀍`.
 | Greek candidates | Ερμήσιος |
 | Consonantal skeleton | `m-s-y` |
 | Strata | [[wiki/linear-b-names/guide/strata/kn_da_dg\|Knossos Da–Dg shepherds]], [[wiki/linear-b-names/guide/strata/kn_collectors\|Knossos collectors]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Akkadian, Old Babylonian | el-me-šum | weak | CAD E 107 s.v. elmešu. FM VI 350 (Elmêsum, Mari) | di Mino | Elmēšum, from a precious stone. With Greek -os it gives e-me-so, so the -i- is unexplained. After the Old Babylonian period the name is very rare. |
+| Amorite | E-ME-ZUM | weak | Gelb 1980, no. 1624. Cf. Ugaritic ʿms, KTU 4.335:3, DULAT 163 | di Mino | ʿEmesum, from ʿ-m-s 'to carry'. With Greek -os it gives e-me-so, so the -i- is unexplained. |
+| Greek | Hermēsios | weak | Civitillo 2025 | Civitillo | 'Of Hermes'. The god is e-ma-a₂ in Linear B, with ma where this name has me. |
 
 ## Attestations (DAMOS)
 

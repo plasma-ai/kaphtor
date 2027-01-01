@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/de_ki_si_wo_jo
 title: "de-ki-si-wo-jo"
-desc: "Linear B personal name at Pylos. Mycenaean Greek; Unhedged Greek."
+desc: "Linear B personal name at Pylos: Deksiwoio, genitive of Deksiwos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "de-ki-si-wo-jo"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # de-ki-si-wo-jo
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Personal name (Unhedged Greek) · `𐀆𐀑𐀯𐀺𐀍`.
+**Deksiwoio, genitive of Deksiwos** · Man's name, 'of Deksiwos' · `𐀆𐀑𐀯𐀺𐀍`
 
 | Field | Value |
 |---|---|
@@ -33,6 +33,11 @@ Personal name (Unhedged Greek) · `𐀆𐀑𐀯𐀺𐀍`.
 | Standing | Probable |
 | Greek certainty | Unhedged Greek |
 | Consonantal skeleton | `d-k-s-w-y` |
+| Root or stratum | Greek δεξιός 'on the right' |
+
+## Note
+
+On PY Vn 34. The nominative is de-ki-si-wo.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -63,5 +68,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 944 |
 | Nakassis 2013 | #161, p. 230, certain |
 | Ventris & Chadwick 1956 | p. 417, Appendix II: Index of Personal Names |
+| Literature | DMic I 165; Killen 2024, 944 |
 
 <!-- END kaphtor:record -->

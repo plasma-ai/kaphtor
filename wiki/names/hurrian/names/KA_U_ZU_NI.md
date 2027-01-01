@@ -8,7 +8,7 @@ form: "KA-U-ZU-NI"
 reading: "Kawṯuni"
 attestations: ["HT26b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:41Z
 ---
 
 # KA-U-ZU-NI
@@ -34,18 +34,18 @@ updated: 2026-12-13T14:34:21Z
 
 ## Note
 
-HT 26b .2–3 KA-U-ZU-NI 4, a count of men under VIR+\[?\] 9, between \]-RO-NI 3 and KI+MU 12 (GORILA I 47). ka-u-ṯu-ni: Hurrian kaw (NPN 224) + -šuni (Awa-šuni, NPN 208), the Hurrian š in ZU = ṯu as at Ugarit ảủpš is also written ảủpṯ (DULAT 4). Same base as KA-U-DE-TA Kaw-tatta. Rival: Kawṯān, the place name kṯn, Heb. Kûšān (DULAT 467; Hab 3:7). One witness.
+HT 26b .2–3 KA-U-ZU-NI 4, a count of men under VIR+\[?\] 9, between \]-RO-NI 3 and KI+MU 12 (GORILA I 47). ka-u-ṯu-ni: Hurrian kaw (NPN 224) + -šuni (Awa-šuni, NPN 208), the Hurrian š in ZU = ṯu as at Ugarit ảủpš is also written ảủpṯ (DULAT 4). Rival: Kawṯān, the place name kṯn, Heb. Kûšān, and the personal name kṯn, syll. ku-ši-nu (DULAT 467; Hab 3:7). One witness.
 
 ## As a name
 
-Kawṯuni: Hurrian kaw (NPN 224) + -šuni (Awa-šuni, NPN 208), Hurrian š written ṯ as Ugaritic ảủpṯ for ảủpš (DULAT 4), four men on HT 26b. Same base as KA-U-DE-TA Kaw-tatta. Rival: Kawṯān, Heb. Kûšān (DULAT 467).
+Kawṯuni: Hurrian kaw (NPN 224) + -šuni (Awa-šuni, NPN 208), Hurrian š written ṯ as Ugaritic ảủpṯ for ảủpš (DULAT 4), four men on HT 26b. Rival: Kawṯān, Heb. Kûšān (DULAT 467).
 
 ## Cognates
 
 | Language | Comparison |
 |---|---|
 | Hurrian | kaw (NPN 224); Kawiya, kav=i=ya (Monti 2017, 346); -šuni in Awa-šuni, A-wa-šu-ni (NPN 208) |
-| Ugaritic | Hurrian ảủpš, var. ảủpṯ, ảủpṯn, syll. a-up-šu (DULAT 4); kṯn PN, ku-ši-nu; kṯn TN, cf. Heb. kwšn (DULAT 467) |
+| Ugaritic | Hurrian ảủpš, var. ảủpṯ, ảủpṯn, syll. a-up-šu (DULAT 4) |
 
 ## Attestations
 

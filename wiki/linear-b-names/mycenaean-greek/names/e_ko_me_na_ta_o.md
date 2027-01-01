@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_ko_me_na_ta_o
 title: "e-ko-me-na-ta-o"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ἐρχομενός, Ερχομενάτος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Erkhomenātāo, genitive. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "e-ko-me-na-ta-o"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-ko-me-na-ta-o
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἐρχομενός, Ερχομενάτος, Ερχομενός) · `𐀁𐀒𐀕𐀙𐀲𐀃`.
+**Erkhomenātāo, genitive** · Man's name, 'of the man from Erkhomenos' · `𐀁𐀒𐀕𐀙𐀲𐀃`
 
 | Field | Value |
 |---|---|
@@ -34,7 +34,12 @@ Male personal name (Unhedged Greek: Ἐρχομενός, Ερχομενάτος,
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἐρχομενός, Ερχομενάτος, Ερχομενός |
 | Consonantal skeleton | `k-m-n-t` |
+| Root or stratum | The place name Ἐρχομενός |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+The head of a coastguard command at Pylos (PY An 661), also on PY Aq 218. The place is e-ko-me-no.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 952 |
 | Nakassis 2013 | #207, p. 245, certain |
 | Ventris & Chadwick 1956 | p. 417, Appendix II: Index of Personal Names |
+| Literature | DMic I 213; Killen 2024, 952; Nakassis 2013, 245; Ventris and Chadwick 1956, 417 |
 
 <!-- END kaphtor:record -->

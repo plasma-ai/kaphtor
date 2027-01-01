@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "none"
 words: ["*305"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T01:19:53Z
 ---
 
 # HT57b
@@ -31,6 +31,8 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 14]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 84: 15 HT |
+| Scribe agreed by | Montecchi 2019, 68 |
 | Scribe in GORILA V | 15 HT |
 | Edition | GORILA 1 |
 | Series | HT |

@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "baqarāti"
 attestations: ["HT8a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # PA₃-KA-RA-TI
@@ -65,6 +65,6 @@ di Mino; GlOS 1; Schrijver 2014; Uchitel 2016b
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT8a\|HT8a]] | baqarāti | cattle, heifers (fem. pl.) | CONFIRMED |
+| [[wiki/linear-a/inscriptions/HT/HT/HT8a\|HT8a]] | baqarāti | cattle, heifers (fem. pl.) | CANDIDATE |
 
 <!-- END kaphtor:record -->

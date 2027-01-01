@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "ʾataʿinā dēka"
 attestations: ["ZAZb3"]
 created: 2026-11-17T14:06:48Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:24Z
 ---
 
 # A-TA-I-*301-DE-KA
@@ -54,7 +54,7 @@ The family: A-TA-I-\*301-WA-JA (√n-w-y) and TA-NA-I-\*301-U-TI-NU (√ʿ-n-y).
 | Hebrew | הִתְעַנָּה (hitʿannâ), t-stem of II ענה: 'to submit' (Gen 16:9), 'to bow humbly' before God (Dan 10:12, Ezra 8:21; HALOT 852–54) |
 | Ugaritic | ʿnw 'to be / remain depressed, humbled' (DULAT 168–69) |
 | Arabic | ʿanā (عنا) 'to be humbled': ʿanati l-wujūhu 'faces are humbled' (Q 20:111) |
-| Aramaic | Old Aramaic ʿnh 'humble', in ʾš ʿnh ʾnh 'I am a humble man' (Zakkur; DNWSI 874) |
+| Old Aramaic | ʿnh 'humble', in ʾš ʿnh ʾnh 'I am a humble man' (Zakkur; DNWSI 874) |
 | Sabaic | ʿnw 'be humble, abase one's self' (Biella 1982, 373); 'be distressed, troubled' (Beeston 1982, 17) |
 
 ### Source

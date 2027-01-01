@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_155
 title: "CHIC_155—Pendules #155"
-desc: "Cretan Hieroglyphic inscription CHIC_155 (Pendules (I)), Hagia Triada, [MM III]."
+desc: "Cretan Hieroglyphic inscription CHIC_155 (Pendules (I)), Hagia Triada, MR I B."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_155"
 site: "Hagia Triada"
-period: "[MM III]"
+period: "MR I B"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-11T18:10:16Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_155—Pendules #155
@@ -32,7 +32,7 @@ updated: 2026-12-11T18:10:16Z
 | Material | clay |
 | Site | Hagia Triada |
 | Site code | HT |
-| Date | \[MM III\] |
+| Date | MR I B |
 | Museum | HM 556 (1-4), 599, 600 |
 | CMS reference | CMS II, 6, • |
 | Edition / page ref | Levi 25-26, 2. |

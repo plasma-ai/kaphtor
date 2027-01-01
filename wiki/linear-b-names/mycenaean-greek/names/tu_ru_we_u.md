@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/tu_ru_we_u
 title: "tu-ru-we-u"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Θρύον, Θρυ). Mycenaean Greek."
-tags: ["linear-b-names", "mycenaean-greek", "personal-name", "place-name"]
+desc: "Linear B male personal name at Pylos: Thruweus, cf. Θρύον. Mycenaean Greek, Candidate."
+tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "tu-ru-we-u"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # tu-ru-we-u
@@ -22,19 +22,24 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Θρύον, Θρυ, εός) · `𐀶𐀬𐀸𐀄`.
+**Thruweus, cf. Θρύον** · Man's name · `𐀶𐀬𐀸𐀄`
 
 | Field | Value |
 |---|---|
-| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]], [[wiki/linear-b-names/guide/kinds/places\|Place name]] |
+| Kind | [[wiki/linear-b-names/guide/kinds/people\|Personal name]] |
 | Gender | Male |
 | Linear B script | `𐀶𐀬𐀸𐀄` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Θρύον, Θρυ, εός |
 | Consonantal skeleton | `t-r-w` |
+| Root or stratum | Greek θρύον 'rush', or the town Θρύον, + -eus |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]], [[wiki/linear-b-names/guide/strata/py_cn\|Pylos Cn livestock]] |
+
+## Note
+
+A man of the council and a herder at Pylos (PY An 261, Cn 254). DMic and Killen query the match.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -70,5 +75,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #874, p. 393, certain |
 | Ventris & Chadwick 1956 | p. 426, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic II 380; Killen 2024, 1044; Nakassis 2013, 393 |
 
 <!-- END kaphtor:record -->

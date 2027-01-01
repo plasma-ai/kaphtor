@@ -12,7 +12,7 @@ confidence: "CANDIDATE"
 confidence_score: 0.4
 reading: "bitt(u)"
 created: 2026-11-12T00:26:03Z
-updated: 2026-12-07T02:51:06Z
+updated: 2027-01-02T04:30:37Z
 ---
 
 # *312
@@ -49,10 +49,9 @@ Rival: ZO. Melena finds it "suggestive" that A 312 is the ancestor of Linear B z
 
 | Language | Comparison |
 |---|---|
-| Ugaritic | bt (III) '"length, piece" (?)' of cloth (KTU 3.13:16; DULAT 247–248) |
+| Ugaritic | bt (III) '"length, piece" (?)' of cloth (KTU 3.13:16; DULAT 247–248); bt (I) 'daughter', written bi-it-ta at Ras Shamra (DULAT 241–243) |
 | Hebrew | bat, pl. bāttîm 'woven dress', a conjectured reading (2 Kgs 23:7; HALOT 166) |
 | Arabic | batt 'a garment' (DULAT 247) |
-| Ugaritic (daughter) | bt (I) 'daughter', written bi-it-ta at Ras Shamra (DULAT 241–243) |
 
 ### Source
 

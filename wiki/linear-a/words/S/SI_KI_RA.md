@@ -12,7 +12,7 @@ confidence_score: 0.3
 reading: "Śikira"
 attestations: ["HT8a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:33Z
 ---
 
 # SI-KI-RA
@@ -48,7 +48,7 @@ HT 8a: JE-DI · OLE+KI 10, then PA₃-KA-RA-TI 1½, PA 3½, TE-\*301 2, QA-\*310
 | Language | Comparison |
 |---|---|
 | Ugaritic | /š-k-r/ (I) 'to hire out' (DULAT 804) |
-| Hebrew | śākîr 'hired labourer' (HALOT 1327); śākār 'wages, reward' (HALOT 1331); šēkār 'intoxicating drink, beer' (HALOT 1501), the rival |
+| Hebrew | śākîr 'hired labourer' (HALOT 1327); śākār 'wages, reward' (HALOT 1331) |
 | Amorite | Sa-ki-rum, Mari (Huffmon 1965, 54), under škr 'hire, reward, favor' (Huffmon 1965, 245) |
 
 ### Source
@@ -65,7 +65,7 @@ di Mino
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT8a\|HT8a]] | Śikira | personal name, 'Hired' (√ś-k-r); recipient of KI-oil ¼; rival šēkār 'strong drink' | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT8a\|HT8a]] | Śikira | personal name, 'Hired' (√ś-k-r); recipient of genuine oil ¼; rival šēkār 'strong drink' | SPECULATIVE |
 
 ## Onomasticon
 

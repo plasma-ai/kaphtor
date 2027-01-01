@@ -4,7 +4,7 @@ title: Ancient Near East data
 desc: "Open-licence and public-domain ANE & Aegean datasets: Akkadian, Anatolian/Egyptian hieroglyphs (Unikemet 18.0.0, JSesh), HPDB hieratic, Kilani group writing, DRAT ritual texts, ORAEC Coptic etymologies, Egyptology databases, IE-CoR, HMSI, TLHdig 0.4, Sturtevant, LuwianSiteAtlas, PALaC, CMS CHIC, DIANA I–II, PNM v6, ProM, Gauthier, Kassite, Pleiades, Ugarit, ELiSiR, IG XV 1, Cypro-Minoan, I.Sicily, Palmyra, and Hatra."
 tags: [data, ane]
 created: 2026-10-22T18:14:10Z
-updated: 2026-12-01T18:28:41Z
+updated: 2027-01-01T03:28:51Z
 ---
 
 # Ancient Near East data
@@ -21,6 +21,8 @@ updated: 2026-12-01T18:28:41Z
 
 [[data/ane/anatolian-lexica/_index|anatolian-lexica/]]: Open CC BY 4.0 comparative Anatolian lexical datasets: IE-CoR v1.1 core vocabulary (79 Luvian and 137 Hittite forms with cognate sets and loan flags) and Molina & Uvarova (2026) Emotion Vocabulary in Anatolian Languages (72 etymological entries across Luwian, Hittite, Palaic, Lydian, Lycian A/B, and Carian); CC BY 4.0.
 
+[[data/ane/cdli-ebla-oakk/_index|cdli-ebla-oakk/]]: Targeted Public Domain CDLI ATF transliteration slices for Ebla (1618 blocks; 1359 qeb), Old Akkadian (8454 blocks; 1509 akk / 5923 sux), and Mari (2214 blocks), plus CDLI Generated Token Lists for periods 9 and 10 (41947 rows), Public Domain.
+
 [[data/ane/cms-chic-seals/_index|cms-chic-seals/]]: Metadata index of 339 Cretan Hieroglyphic seals and sealings (268 georeferenced) harvested from the DAI iDAI.objects Arachne REST API (CMS Heidelberg), with findspot coordinates and Arachne entity URLs only (zero images redistributed).
 
 [[data/ane/cypro-minoan/_index|cypro-minoan/]]: The 263 Cypro-Minoan texts (Valério's Appendix A and 9 outside it), keyed by siglum with site, object type, edition, date, script, subcorpus, and cited metadata, plus di Mino's readings of 98 texts (sign groups of read words only) and read-word grammar, lexicon, onomasticon, and 72-sign grid; CC BY 4.0.
@@ -35,7 +37,7 @@ updated: 2026-12-01T18:28:41Z
 
 [[data/ane/egyptology-databases/_index|egyptology-databases/]]: 209 catalogued digital Egyptological databases, corpora, sign lists, and lexical datasets compiled by Alexander Ilin-Tomich and Tobias Konrad (Zenodo doi:10.5281/zenodo.10691757); CC0 1.0.
 
-[[data/ane/elisir-eblaite/_index|elisir-eblaite/]]: The 37 published entries of Erica Scarpa's ELiSiR, a linked-data lexicon of Eblaite, each with its forms, senses and editorial note, CC BY 4.0.
+[[data/ane/elisir-eblaite/_index|elisir-eblaite/]]: The 31 published entries, with 81 forms, of Erica Scarpa's ELiSiR (51 entries and 113 forms with drafts), a linked-data lexicon of Eblaite, each with its forms, senses and editorial note, CC BY 4.0.
 
 [[data/ane/gauthier-dng/_index|gauthier-dng/]]: 7,443 entries, cross-references and addenda of Gauthier's Dictionnaire des noms géographiques, t. 1–6 (1925–1929), read from the scans' OCR text layer as a page finder, public domain.
 

@@ -87,3 +87,21 @@ def test_training_concept_shuffle_exact_multiset_count():
     assert res["exact"] is True
     assert res["n_distinct_total"] == 210
     assert res["n_evaluated"] == 210
+
+
+def test_predictive_lead_on_linear_b_passes_greek_and_fails_both_wrong_targets():
+    res = tm.prediction_report(calibration_only=True)
+    assert "linear_a" not in res
+    control = res["control"]
+    greek = control["greek_to_greek"]
+    assert greek["nominal"] is True
+    assert greek["margin"] > 0
+    assert greek["p"] == max(row["p"] for row in greek["nulls"].values()) < 0.05
+    for name in ("greek_to_semitic", "ba_sem_to_semitic"):
+        wrong = control[name]
+        assert wrong["target"] == "semitic"
+        assert wrong["gain"]["semitic"] > 0  # A gain alone would let the wrong target through
+        assert wrong["margin"] < 0
+        assert wrong["p"] > 0.05
+        assert wrong["nominal"] is False
+    assert res["calibrated"] is True

@@ -2,7 +2,7 @@
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/KN
 desc: "Cretan Hieroglyphic inscriptions from Knossos."
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-28T22:03:11Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # wiki/aegean/cretan-hieroglyphic/inscriptions/KN
@@ -135,7 +135,7 @@ updated: 2026-12-28T22:03:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_063|CHIC_063]]: Cretan Hieroglyphic inscription CHIC_063 (Barre à 4 faces (Hh)), Knossos, [MM II].
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_064|CHIC_064]]: Cretan Hieroglyphic inscription CHIC_064 (Barre à 4 faces (Hh)), Knossos, [MM III].
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_064|CHIC_064]]: Cretan Hieroglyphic inscription CHIC_064 (Barre à 4 faces (Hh)), Knossos, [MM II].
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_065|CHIC_065]]: Cretan Hieroglyphic inscription CHIC_065 (Barre à 4 faces (Hh)), Knossos, [MM II].
 
@@ -145,7 +145,7 @@ updated: 2026-12-28T22:03:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_068|CHIC_068]]: Cretan Hieroglyphic inscription CHIC_068 (Tablette (Hi)), Knossos, [MM II].
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_069|CHIC_069]]: Cretan Hieroglyphic inscription CHIC_069 (Tablette (Hi)), Knossos, MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_069|CHIC_069]]: Cretan Hieroglyphic inscription CHIC_069 (Tablette (Hi)), Knossos, [MM II].
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_123|CHIC_123]]: Cretan Hieroglyphic inscription CHIC_123 (Nodule (I)), Knossos, [MM II].
 
@@ -175,7 +175,7 @@ updated: 2026-12-28T22:03:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_156|CHIC_156]]: Cretan Hieroglyphic inscription CHIC_156 (Boulette (I)), Knossos, [MM II].
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_157|CHIC_157]]: Cretan Hieroglyphic inscription CHIC_157 (Scellé (I)), Knossos, [MM II].
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_157|CHIC_157]]: Cretan Hieroglyphic inscription CHIC_157 (Scellé (I)), Knossos, [MM III].
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_158|CHIC_158]]: Cretan Hieroglyphic inscription CHIC_158 (Nodule (I)), Knossos, [MM II].
 
@@ -203,15 +203,15 @@ updated: 2026-12-28T22:03:11Z
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_170|CHIC_170]]: Cretan Hieroglyphic inscription CHIC_170 (Scellé (I)), Knossos, [MR].
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_176|CHIC_176]]: Cretan Hieroglyphic inscription CHIC_176 (Nodule (I)), Knossos, MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_176|CHIC_176]]: Cretan Hieroglyphic inscription CHIC_176 (Nodule (I)), Knossos, [MM II].
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_177|CHIC_177]]: Cretan Hieroglyphic inscription CHIC_177 (Boulette aplatie (I)), Knossos, [MM III].
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_178|CHIC_178]]: Cretan Hieroglyphic inscription CHIC_178 (Scellé (I)), Knossos, MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_178|CHIC_178]]: Cretan Hieroglyphic inscription CHIC_178 (Scellé (I)), Knossos, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_179|CHIC_179]]: Cretan Hieroglyphic inscription CHIC_179 (Scellé (I)), Knossos, MM II.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_179|CHIC_179]]: Cretan Hieroglyphic inscription CHIC_179 (Scellé (I)), Knossos, date unspecified.
 
-[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_203|CHIC_203]]: Cretan Hieroglyphic inscription CHIC_203 (Discoïde (S)), Knossos, MM I A.
+[[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/CHIC_203|CHIC_203]]: Cretan Hieroglyphic inscription CHIC_203 (Discoïde (S)), Knossos, date unspecified.
 
 [[wiki/aegean/cretan-hieroglyphic/inscriptions/KN/KN_S_4_4_001|KN_S_4_4_001]]: Cretan Hieroglyphic inscription KN_S_4_4_001 (Four-faced seal in glass paste or steatite (Ephorie inv. D 3702), found August 2016 by Athanasia Kanta at Bougada Met…), Knossos, date unspecified.
 

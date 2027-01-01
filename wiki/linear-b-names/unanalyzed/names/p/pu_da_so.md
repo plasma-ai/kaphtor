@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2026-12-31T18:10:22Z
 ---
 
 # pu-da-so
@@ -41,9 +41,7 @@ Male personal name (Footnote only) · `𐀢𐀅𐀰`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Anatolian (Hittite) | Špudaḫšu | rejected | BoHa 22.9, HPN 0.1 no. 2291 (hieroglyphic TONITRUS-REX); LAMAN 3764. KN Dc 5677.B, DAMOS 1944, hand 117; KN V(3) 431.2, DAMOS 399, hand 115 | di Mino (corpus evaluation) | Equating Špudaḫšu with pu-da-so deletes both initial š- and medial fricative -ḫ- from the Anatolian -aḫšu compound while shifting final -u to -o. HPN 0.1 no. 2291 cites only a logographic seal (TONITRUS-REX), and Civitillo (2025, 12 n. 13) places pu-da-so among forty Knossian shepherd names carrying the non-Greek -σσος suffix. |
 | Aegean (Knossian shepherd series) | qa-da-so / du-ta-so | control | KN Db 1297.B, DAMOS 1196; KN Db 1159.B, DAMOS 1065 (both hand 117). Civitillo 2025 p. 12 n. 13 | di Mino (corpus evaluation), following Civitillo | Hand 117 records both qa-da-so and du-ta-so alongside pu-da-so in the Knossos sheep tablets. Together with thirty-seven other -σσος shepherds listed by Civitillo (2025, 12 n. 13), they anchor pu-da-so inside a productive local Cretan suffix class. |
-| Greek | Πύρασος | rejected | Il. 11.491, superseded reading in DMic II 167 n. 1 citing Godart Minos 24 (1989) 219 | Obsolete reading corrected by Godart via DMic | Identification with Homeric Πύρασος rested on the superseded reading pu-ra-so at KN Dc 5677.B. Godart (1989, 219) established the sign as da, ruling out Πύρασος and confirming pu-da-so. |
 
 ## Attestations (DAMOS)
 

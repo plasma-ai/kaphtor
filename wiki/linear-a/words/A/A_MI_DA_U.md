@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "ʿAmmī-dāʿ(u)"
 attestations: ["ZA10a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T04:30:24Z
 ---
 
 # A-MI-DA-U
@@ -49,7 +49,6 @@ ZA 10a: among personal names, quantity 1. A sentence name, ʿammī 'my kinsman',
 |---|---|
 | Eblaite | ʿamm-ī-ʾIl 'ʾIl is my uncle'; yādaʿ-ʾabu 'father knows' (Pagan 1998, rows 718, 538) |
 | Amorite | noun-ī + dāʿ: Śamī-dāʿum, Śamšī-dāʿī; Yadaʿ-ʿammu (Gelb 1980, nos. 5450, 6272, 3172) |
-| Ugaritic | rival ʿmyd, i-mi-da-nu, 'Supported' (Watson 2016, 338) |
 
 ### Source
 

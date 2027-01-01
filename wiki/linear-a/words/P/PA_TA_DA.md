@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "Patada"
 attestations: ["PH(?)31a", "HTZb160"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:19Z
 ---
 
 # PA-TA-DA
@@ -33,6 +33,7 @@ updated: 2026-12-13T14:34:21Z
 |---|---|
 | Reading | Patada |
 | Meaning | personal name; Egyptian Ptḥ-dj(⸗f) 'Ptah gives' |
+| Root | ptḥ 'Ptah' + rdj 'to give' (Egyptian) |
 | Language layer | Middle Egyptian |
 | Tags | compound, personal_name |
 | Semantic field | personal_name |
@@ -46,7 +47,6 @@ PH(?) 31a .3 PA-TA-DA\[, after KU-PA₃-NU SUS+SI+RE 1, broken after DA at the l
 | Language | Comparison |
 |---|---|
 | Egyptian | ptḥ-dj⸗f, a man's name (PNM v6, personal_names_id 142614558) |
-| Ugaritic | pṭḏ PN, Hurrian (DULAT 676), the rival |
 
 ### Source
 

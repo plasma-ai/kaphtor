@@ -145,6 +145,8 @@ Only Linear A words whose semantic domain is established *independently of any S
 ## 6. Joint Aggregator, Output Ledger & Public CLI (`kaphtor-kernel`)
 
 ### 6.1 Hierarchical Combination Without Double-Counting
+*(As designed. Kernels A and B in fact share their words and training corpora, so the joint statistic is reported as descriptive, with no p-value: [multiple-testing.md](multiple-testing.md).)*
+
 Because Kernels A, B, C, and D operate on **distinct, non-overlapping statistical summaries** (A: all-corpus word-internal CV n-grams; B: cross-document Kober stem-affix transitions; C: peak-sanctuary formula liturgical TF-IDF cohesion; D: arithmetic/vessel pre-linguistic anchors), we report:
 1. **Each kernel's standalone margin, $Z_{\text{perm}}$, and permutation $p$-value** (so no single channel can hide behind an aggregate).
 2. **Combined Fisher / Stouffer meta-statistic** across calibrated kernels that passed their own gate:

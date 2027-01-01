@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:41Z
+updated: 2026-12-31T17:46:14Z
 ---
 
 # da-zo
@@ -38,6 +38,7 @@ Male personal name (No Greek etymology) · `𐀅𐀿`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
+| Eblaite | da-a-zu₂ | weak | ARET 3 881 v. 4′, 9′; ARET 12 220 r. 1, 6′, EbDA | di Mino | A personal name. Both signs fit, with o for u. No meaning is recorded, and nothing on the Knossos tablets points to a foreigner. |
 | Linear B, Knossos | di-zo | control | KN Ra 1547, As 5549.2, DAMOS 1379, 1880. Killen 2024, 943. KN V 479.1, DAMOS 443. Davis 2026b, 130 n. 480. Killen 2024, 947 | Killen on di-zo, comparison by di Mino | Killen proposes Ditsos for di-zo. At As 5549 ḍạ-zo precedes VIR 2. A common last sign alone cannot establish a suffix. |
 
 ## Attestations (DAMOS)

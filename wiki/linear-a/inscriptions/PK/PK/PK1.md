@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "incomplete"
 words: ["A-DU-ZA", "KA-QA", "MA-KA-I-TA", "MA-TI-ZA-I-TE", "O-KA-MI-ZA-SI-I-NA", "O-TE-JA", "RA-NA-TU-SU", "TA₂-TA-RE", "TA₂-TI-TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T05:48:37Z
+updated: 2027-01-02T15:11:02Z
 ---
 
 # PK1
@@ -103,7 +103,7 @@ Unicode (Linear A block):
 | [[wiki/linear-a/words/T/TU_SU\|TU-SU]] |  | personal name (unread), 1 |  | unread |
 | [[wiki/linear-a/words/M/MA_TI_ZA_I_TE\|MA-TI-ZA-I-TE]] | Matiʿ-zayti | Protector of the olive trees (personal name), 1; rival Hurrian mat- | SPECULATIVE | SPECULATIVE (lexicon) |
 | [[wiki/linear-a/words/M/MA_TE_TI\|MA-TE-TI]] |  | personal name (unread), 1 |  | unread |
-| [[wiki/linear-a/words/M/MA_KA_I_TA\|MA-KA-I-TA]] | Makīt | Makīt (f.), 1 | SPECULATIVE | SPECULATIVE (lexicon) |
+| [[wiki/linear-a/words/M/MA_KA_I_TA\|MA-KA-I-TA]] | Makīt | Makīt (f.), 1 | CANDIDATE | CANDIDATE (lexicon) |
 
 ### Notes
 

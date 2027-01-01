@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-26T04:17:13Z
-updated: 2026-12-26T04:17:13Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ma-no
@@ -22,7 +22,7 @@ updated: 2026-12-26T04:17:13Z
 
 <!-- BEGIN kaphtor:record -->
 
-**ʾAman- + Greek -os** · Personal name · `𐀀𐀔𐀜`
+**ʾAman- + Greek -os** · Man's name, 'true' · `𐀀𐀔𐀜`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,7 @@ updated: 2026-12-26T04:17:13Z
 | Greek certainty | Hedged Greek |
 | Greek candidates | ἀνωρ, ἄμα, Ἀμαδρόδες |
 | Consonantal skeleton | `m-n` |
+| Root or stratum | Amorite ʾ-m-n 'to be true' (Gelb 1980, 13) |
 
 ## Note
 
@@ -49,6 +50,7 @@ A man listed under Amnisos. DMic finds the Greek proposals 'not satisfactory'.
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Amorite | a-ma-nu-um | candidate | Gelb 1980, no. 403 | di Mino | ʾAmanum. Greek -os takes the place of -um, and every sign is explained. |
+| Amorite | ḫa-ma-nu | speculative | Gelb 1980, nos. 2119–2120 | di Mino, on Gelb's analysis | Gelb takes both entries as ʾAmanu, the same name with ʾ spelled ḫa. |
 | Hurrian, Mari | am-ma-an-na | weak | Monti 2017, 224 | di Mino | Rival: Ammanna, 'He/She arrived', with a different last vowel. |
 
 ## Attestations (DAMOS)

@@ -8,10 +8,10 @@ form: "a-me-to"
 language_affiliation: "unknown"
 confidence_tier: "UNANALYZED"
 greek_certainty: "footnote_only"
-substantive: false
+substantive: true
 sites: ["PY"]
-created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+created: 2027-01-01T04:52:10Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-me-to
@@ -35,6 +35,12 @@ Male personal name (Footnote only) · `𐀀𐀕𐀵`.
 | Greek candidates | αίος, εἰνωρ, εἰτος |
 | Consonantal skeleton | `m-t` |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Compared forms
+
+| Language | Form | Status | Source | Attribution | Note |
+|---|---|---|---|---|---|
+| Hebrew | ʾĂmittay | speculative | 2 Kgs 14:25. HALOT 69 | di Mino | The father of Jonah, a short name with ʾemet 'faithfulness'. Greek -os would replace the -ay, and e stands for i. a-me-to is a smith at Pylos (PY Jn 693), and DMic I 55 has no satisfactory Greek reading. |
 
 ## Pylos prosopography (Nakassis 2013)
 

@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/wa_tu_wa_o_ko
 title: "wa-tu-wa-o-ko"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: πολιόχος, πολιήχος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Wastuwāhokhos, a longer form of wa-tu-o-ko. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "wa-tu-wa-o-ko"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T17:41:39Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # wa-tu-wa-o-ko
@@ -22,7 +22,7 @@ updated: 2026-12-17T17:41:39Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: πολιόχος, πολιήχος, πολιᾶχοι, ραστινόδος) · `𐀷𐀶𐀷𐀃𐀒`.
+**Wastuwāhokhos, a longer form of wa-tu-o-ko** · Man's name, 'who holds the town' · `𐀷𐀶𐀷𐀃𐀒`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: πολιόχος, πολιήχος, πολι
 | Gender | Male |
 | Linear B script | `𐀷𐀶𐀷𐀃𐀒` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | πολιόχος, πολιήχος, πολιᾶχοι, ραστινόδος, πολιόδος, πολίδος |
 | Consonantal skeleton | `w-t-w-k` |
+| Root or stratum | Greek ἄστυ 'town' + ἔχω 'hold' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_an\|Pylos An personnel]] |
+
+## Note
+
+An officer of the coast guard at Pylos (PY An 519). Killen queries the form.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -69,5 +74,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1047 |
 | Nakassis 2013 | #915, p. 401, certain |
 | Ventris & Chadwick 1956 | p. 426, Appendix II: Index of Personal Names |
+| Literature | DMic II 410; Killen 2024, 1047; Nakassis 2013, 401 |
 
 <!-- END kaphtor:record -->

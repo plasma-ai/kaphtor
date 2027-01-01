@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.25
 reading: "ḥipru nawā"
 created: 2026-11-12T00:26:03Z
-updated: 2026-11-12T00:26:03Z
+updated: 2027-01-02T15:36:43Z
 ---
 
 # I+*301
@@ -50,10 +50,11 @@ Rival: I as a syllable, the pair a word I-\*301.
 |---|---|
 | Akkadian | ipru 'barley ration (distributed by the administration of a temple, palace, etc.)' (CAD I/J 166–67) |
 | Ugaritic | ḥpr 'ration(s), supplies' (DULAT 362) |
+| Eblaite | a-bar ḥapar 'ration, supply' (GlOS 1, 247) |
 
 ### Source
 
-di Mino; CAD I/J; DULAT
+di Mino; CAD I/J; DULAT; GlOS 1
 
 ## Attestations
 

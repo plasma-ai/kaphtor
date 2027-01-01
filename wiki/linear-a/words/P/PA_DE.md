@@ -1,18 +1,18 @@
 ---
 name: wiki/linear-a/words/P/PA_DE
 title: "PA-DE"
-desc: "Padī: personal name 'redeemer' (p-d-y); recipient of wine. Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "personal_name"]
+desc: "Padī: personal name 'redeemer' (p-d-y); recipient of wine. Lexicon, CANDIDATE (tier 2)."
+tags: ["linear-a", "word", "tier-2", "personal_name"]
 kind: "word"
 form: "PA-DE"
 datasets: ["lexicon", "onomasticon"]
-tier: 1
-confidence: "SPECULATIVE"
-confidence_score: 0.3
+tier: 2
+confidence: "CANDIDATE"
+confidence_score: 0.4
 reading: "Padī"
 attestations: ["HT9a", "HT9b", "HT122a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-02T15:11:17Z
 ---
 
 # PA-DE
@@ -27,7 +27,7 @@ updated: 2026-10-24T16:17:50Z
 
 ## Lexicon
 
-**SPECULATIVE**, tier 1 of 4, score 0.30
+**CANDIDATE**, tier 2 of 4, score 0.40
 
 | Field | Value |
 |---|---|
@@ -47,13 +47,13 @@ HT 9a SA-RO · TE · VIN · PA-DE · 5¾, the first entry of the wine roster; HT
 
 | Language | Comparison |
 |---|---|
-| Eblaite | ba-ti pādī 'ransomer', ba-ti-a (Pagan 1998, rows 1132–1133) |
+| Eblaite | ba-ti pādī 'ransomer', ba-ti-a, PN (Pagan 1998, rows 1132–1133; GlOS 2, 123), ba-ti in eight texts (EbDA) |
 | Ugaritic | pdy (II), a name, syll. pa-di/dì-ya, etym. unc. (DULAT 653); pādiy 'redeemer, ransomer' (GlOS 2, 123) |
 | Amorite | japdī 'redeem' (Gelb AS 21, 28) |
 
 ### Source
 
-di Mino; Gordon 1966; DULAT; DMic II; RINAP 3; Pagan 1998; GlOS 2
+di Mino; Gordon 1966; DULAT; DMic II; RINAP 3; Pagan 1998; EbDA; GlOS 2
 
 ## Attestations
 
@@ -67,16 +67,16 @@ di Mino; Gordon 1966; DULAT; DMic II; RINAP 3; Pagan 1998; GlOS 2
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT9a\|HT9a]] | Padī | personal name (cf. Padi of Ekron) | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT9b\|HT9b]] | Padī | personal name (cf. Padi of Ekron) | SPECULATIVE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Padī | Padī (personal name) | SPECULATIVE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT9a\|HT9a]] | Padī | personal name (cf. Padi of Ekron) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT9b\|HT9b]] | Padī | personal name (cf. Padi of Ekron) | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT122a\|HT122a]] | Padī | Padī (personal name) | CANDIDATE |
 
 ## Onomasticon
 
 | Field | Value |
 |---|---|
-| Type | personal name (SPECULATIVE) |
-| Affiliation | semitic (SPECULATIVE) |
+| Type | personal name (CANDIDATE) |
+| Affiliation | semitic (CANDIDATE) |
 | Evidence | lexicon_reading |
 | Entry | manual |
 | Occurrences | 3 in 3 documents |

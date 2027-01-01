@@ -299,6 +299,12 @@ def doc_page(model: Model, key: str) -> tuple[str, str]:
                 ["Series", esc(series(key)[1])]]
         if rec.get("scribe_gorila"):
             rows.insert(5, ["Scribe in GORILA V", esc(rec["scribe_gorila"])])
+        sources = dict.fromkeys(scribes.scribe_source(rec, label, model.scribes) for label in scribes.labels(rec))
+        for head, field in (("Scribe disputed by", "scribe_disputes"), ("Scribe agreed by", "scribe_agrees")):
+            if rec.get(field):
+                rows.insert(5, [head, esc("; ".join(rec[field]))])
+        if any(sources):
+            rows.insert(5, ["Scribe source", esc("; ".join(s for s in sources if s))])
         sigla = rec.get("sigla")
         if isinstance(sigla, dict) and sigla.get("id"):
             rows.append(["SigLA", f"[{esc(sigla['id'])}]({sigla['url']})" if sigla.get("url") else esc(sigla["id"])])

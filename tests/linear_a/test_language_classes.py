@@ -13,13 +13,14 @@ from tools.paths import LINEAR_A_DATA
 
 pytestmark = pytest.mark.data
 
-LAYERS = ("Semitic", "Hurrian", "Middle Egyptian", "Anatolian", "Indo-European", "Sumerian", "Aegean", "logogram")
+LAYERS = ("Semitic", "Hurrian", "Middle Egyptian", "Anatolian", "Indo-European", "Sumerian", "Aegean", "Unknown",
+          "logogram")
 FAMILY_OF_LAYER = {"Semitic": {"Semitic"}, "Hurrian": {"Hurro-Urartian"}, "Middle Egyptian": {"Egyptian"},
                    "Indo-European": {"Indo-European"}, "Anatolian": {"Semitic", "Indo-European"},
-                   "Sumerian": {"Sumerian"}, "Aegean": {None}, "logogram": {None}}
+                   "Sumerian": {"Sumerian"}, "Aegean": {None}, "Unknown": {None}, "logogram": {None}}
 AFFILIATION_OF_LAYER = {"Semitic": "semitic", "Hurrian": "hurrian", "Middle Egyptian": "egyptian",
                         "Anatolian": "anatolian", "Indo-European": "indo_european", "Sumerian": "sumerian",
-                        "Aegean": "aegean", "logogram": "unknown"}
+                        "Aegean": "aegean", "Unknown": "unknown", "logogram": "unknown"}
 AFFILIATIONS = ("semitic", "hurrian", "egyptian", "anatolian", "indo_european", "sumerian", "aegean", "unknown")
 
 

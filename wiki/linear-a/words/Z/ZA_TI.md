@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "zāt"
 attestations: ["KNZc7"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:37Z
 ---
 
 # ZA-TI
@@ -47,10 +47,9 @@ Fills the gap Gordon (1966 §156) marked between A-KA-NU and DU-RA-RE. ZA-TI wri
 
 | Language | Comparison |
 |---|---|
-| Moabite | zʾt 'this' (f.sg.), after its noun: hbmt zʾt 'this high place' (Mesha 3) |
 | Hebrew | zō(ʾ)t 'this' (f.sg.), from an earlier interdental demonstrative base; closest lexical parallel (Huehnergard 2023, 46) |
+| Moabite | zʾt 'this' (f.sg.), after its noun: hbmt zʾt 'this high place' (Mesha 3) |
 | Phoenician | ʾGN n.f. 'bowl'; FK D 35 hʾgn hz 'this bowl,' with a postposed demonstrative (Krahmalkov 2000, 31) |
-| Ugaritic/Arabic | dāti/ḏāti is an inflected genitive relative/possessive form with a phonemic final /i/; it is retained only as the rejected rival analysis |
 
 ### Source
 

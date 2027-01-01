@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ma_ka_ta
 title: "ma-ka-ta"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Μαχάτας, Μαχάτᾱς). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Makhātās. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ma-ka-ta"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ma-ka-ta
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Μαχάτας, Μαχάτᾱς) · `𐀔𐀏𐀲`.
+**Makhātās (Μαχάτας)** · Man's name, 'Fighter' · `𐀔𐀏𐀲`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Μαχάτας, Μαχάτᾱς) · `𐀔�
 | Gender | Male |
 | Linear B script | `𐀔𐀏𐀲` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Μαχάτας, Μαχάτᾱς |
 | Consonantal skeleton | `m-k-t` |
+| Root or stratum | Greek μάχομαι 'fight' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 725). Killen takes him as the ma-ka-wo of PY Jn 658 and asks which spelling is correct.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -70,5 +75,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Nakassis 2013 | #459, p. 304, certain |
 | Ventris & Chadwick 1956 | p. 421, Appendix II: Index of Personal Names |
 | linearb.xyz | Chadwick & Ventris 1973 |
+| Literature | DMic I 419; Killen 2024, 985; Nakassis 2013, 304 |
 
 <!-- END kaphtor:record -->

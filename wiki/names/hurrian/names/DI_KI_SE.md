@@ -8,7 +8,7 @@ form: "DI-KI-SE"
 reading: "Dikise"
 attestations: ["HT87", "HT117b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # DI-KI-SE
@@ -27,6 +27,7 @@ updated: 2026-11-11T23:39:03Z
 | Reading | Dikise |
 | Meaning | Dikise, personal name, Hurrian tagiše 'beauty' |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/tagi-beautiful\|tagi 'beautiful']] |
 | Reading's standing | CANDIDATE |
 | Standing as a personal name | CANDIDATE |
 | Standing of the layer | CANDIDATE (lexicon_reading) |

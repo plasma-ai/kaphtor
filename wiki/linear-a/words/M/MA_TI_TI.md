@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "mattitt(u)"
 attestations: ["HTZd155", "HTZd157+156"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:29Z
 ---
 
 # MA-TI-TI
@@ -49,7 +49,7 @@ HT Zd 155 and HT Zd 157, each time right before A319 with no divider before MA; 
 |---|---|
 | Hebrew | mattat 'gift' &lt; \*mattant (1 Kgs 13:7; Prov 25:14; Eccl 3:13; 5:18; Ezek 46:5, 11; HALOT 656) |
 | Phoenician | mtt 'gift' (HALOT 656) |
-| Aramaic | JArm. מתנא 'gift' (HALOT 654) |
+| Judaic Aramaic | מתנא 'gift' (HALOT 654) |
 | Emar | mu-ta-at-te-e muttat 'gift', a name element (GlOS 2, 79) |
 | Eblaite | ma-da-nu mātanu 'gift', a name (Pagan 1998, row 3564) |
 | Amorite | MATAN-I, MA-AT-TA-NI (Gelb 1980, no. 4445); Tuttul ma-ta-an 'Gift' (Buck 2018, 342) |

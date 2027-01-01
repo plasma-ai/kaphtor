@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/other/CHIC_122
 title: "CHIC_122—Tablet #122"
-desc: "Cretan Hieroglyphic inscription CHIC_122 (Tablette (Hi)), Phaistos, [MM II]."
+desc: "Cretan Hieroglyphic inscription CHIC_122 (Tablette (Hi)), Phaistos, date unspecified."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "other"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_122"
 site: "Phaistos"
-period: "[MM II]"
+period: null
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-07T22:45:49Z
+updated: 2026-12-31T15:22:00Z
 ---
 
 # CHIC_122—Tablet #122
@@ -32,7 +32,6 @@ updated: 2026-12-07T22:45:49Z
 | Material | clay |
 | Site | Phaistos |
 | Site code | PH |
-| Date | \[MM II\] |
 | Museum | HM 1 |
 | Edition / page ref | SM I, P. 121. |
 | Transcription confidence | MEDIUM |
@@ -57,7 +56,7 @@ updated: 2026-12-07T22:45:49Z
 | Tier | Tier 1 (SPECULATIVE) |
 | Focus sequence | r.1: 038-047-047 |
 | Words | JA-KA-KA, \*153 20∆, \*158 20∆, \*154 20∆, \*155 20∆, \*153 25∆Σ, \*158 25∆Σ, \*154 25Σ, \*155 25 |
-| Gloss | he allots (ja-ka-ka, yaḥaqq-): wheat (\*153, ḥiṭṭ-) 20¼, olive oil (\*158, šamn-) 20¼, olives (\*154) 20¼, figs (\*155) 20¼ ‖ wheat 25 and a fraction, olive oil 25 and a fraction, olives 25 and a fraction, figs 25 |
+| Gloss | he allots (ja-ka-ka, yaḥaqq-): wheat (\*153, ḥiṭṭ-) 20¼, olive oil (\*158, šamn-) 20¼, olives (\*154, zayt-) 20¼, figs (\*155) 20¼ ‖ wheat 25 and a fraction, olive oil 25 and a fraction, olives 25 and a fraction, figs 25 |
 | Notes | Phaistos tablet, HM 1 (CHIC 1996, 182); the verso is blank. CHIC prints both 047 and the four logograms of both rows in italics, as doubtful. The Knossos medallion CHIC_043 has na\*-ka-ka before \*153 32, its 047-047 upright. Grain, oil, olives and figs stand in the same order on the Linear A tablets HT 44a and HT 91. |
 
 ## Lexicon entries attested
@@ -66,6 +65,7 @@ updated: 2026-12-07T22:45:49Z
 |---|---|---|---|
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/JA_KA_KA\|JA-KA-KA]] | `038-047-047` | Tier 1 (SPECULATIVE) | he allots, it is allotted |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/153\|\*153]] | `\*153` | Tier 1 (SPECULATIVE) | wheat |
+| [[wiki/aegean/cretan-hieroglyphic/lexicon/154\|\*154]] | `\*154` | Tier 2 (CANDIDATE) | olives |
 | [[wiki/aegean/cretan-hieroglyphic/lexicon/158\|\*158]] | `\*158` | Tier 1 (SPECULATIVE) | olive oil |
 
 ## External viewers and seal records

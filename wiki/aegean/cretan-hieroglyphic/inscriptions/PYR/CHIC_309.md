@@ -1,15 +1,15 @@
 ---
 name: wiki/aegean/cretan-hieroglyphic/inscriptions/PYR/CHIC_309
 title: "CHIC_309—Four-sided prism #309"
-desc: "Cretan Hieroglyphic inscription CHIC_309 (Prisme à 4 faces (S)), Myrtos-Pyrgos, date unspecified."
+desc: "Cretan Hieroglyphic inscription CHIC_309 (Prisme à 4 faces (S)), Myrtos-Pyrgos, MM II."
 tags: ["aegean", "cretan-hieroglyphic", "inscription", "pyr"]
 kind: "cretan_hieroglyphic_inscription"
 id: "CHIC_309"
 site: "Myrtos-Pyrgos"
-period: null
+period: "MM II"
 status: "SOURCE_BACKED"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-30T15:25:41Z
+updated: 2026-12-31T03:41:38Z
 ---
 
 # CHIC_309—Four-sided prism #309
@@ -32,6 +32,7 @@ updated: 2026-12-30T15:25:41Z
 | Material | Jaspe vert |
 | Site | Myrtos-Pyrgos |
 | Site code | PYR |
+| Date | MM II |
 | Museum | HM 2595 |
 | CMS reference | CMS II, Suppl. 1, • |
 | Edition / page ref | CMS II, Suppl. 1, •. |

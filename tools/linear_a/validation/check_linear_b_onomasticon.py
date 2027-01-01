@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -60,6 +61,7 @@ VALID_LANGUAGE_AFFILIATIONS = {
 }
 VALID_CONFIDENCE_TIERS = {"CONFIRMED", "PROBABLE", "CANDIDATE", "SPECULATIVE", "UNANALYZED"}
 VALID_PROVENANCE = {"auto_seeded", "override_curated", "adjudicated"}
+RIVAL_LABEL = re.compile(r"Rival\b[^:]*:")
 VALID_DMIC_FAMILIES = {"anatolian", "semitic", "egyptian", "cypriot", "hurrian", "aegean"}
 VALID_LA_MATCH_TYPES = {"exact", "exact_lexicon", "stem_variant"}
 LANDMARK_EXACT_OVERLAPS = {"pa-i-to", "se-to-i-ja", "su-ki-ri-ta", "da-i-pi-ta", "pa-de"}
@@ -366,6 +368,14 @@ def check_payload(
     )
 
     overrides = ov_data.get("overrides", {})
+    unlabelled = [
+        tok
+        for tok, ov in overrides.items()
+        for rival in (ov.get("etymology") or {}).get("rivals") or []
+        if not RIVAL_LABEL.match(rival)
+    ]
+    add("rivals_labelled", not unlabelled, "all labelled" if not unlabelled else f"bad={unlabelled[:5]}")
+
     comp_errors: list[str] = []
     comp_count = 0
     for tok, entry in by_tok.items():
@@ -498,7 +508,7 @@ def check_manifest_counts(
 def main() -> int:
     try:
         ono_path = require(LINEAR_B_DATA / "linear_b_onomasticon.json", "linear_b_onomasticon.json")
-        ov_path = require(LINEAR_B_DATA / "linear_b_onomasticon_overrides.json", "linear_b_onomasticon_overrides.json")
+        ov_path = require(LINEAR_B_DATA / "linear_b_name_etymologies.json", "linear_b_name_etymologies.json")
         la_ono_path = require(LINEAR_A_DATA / "onomasticon.json", "onomasticon.json")
         la_lex_path = require(LINEAR_A_DATA / "lexicon.json", "lexicon.json")
         manifest_path = require(LINEAR_B_DATA / "MANIFEST.json", "linear-b MANIFEST.json")

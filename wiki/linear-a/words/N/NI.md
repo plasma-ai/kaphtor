@@ -12,7 +12,7 @@ confidence_score: 0.85
 reading: null
 attestations: ["HT30", "HT6a", "HT27a", "HT28a", "HT28b", "HT44a", "HT44b", "HT51a", "HT67", "HT88", "HT89", "HT90", "HT91", "HT94a", "HT96a", "HT96b", "HT99a", "HT99b", "HT100", "HT103", "HT110a", "HT110b", "HT111a", "HT111b", "HT114a", "HT121", "HT125b", "HT129", "HT130", "HT131a", "HT131b", "HT12", "HT18", "HT70", "HT147", "HT154e", "KH1", "KH5", "KH8", "KH9", "KH11", "KH14", "KH15", "KH17", "KH20", "KH21", "KH26", "KH27", "KH30", "KH34", "KH55", "KH58", "KH65", "KH73", "KH75", "KH88", "KH91", "KHZb98", "KNZb35", "KNZb<39>", "KNZg57a", "PH14a", "PH1b", "ZA1a", "ZA8", "CRZg3", "TELZb1"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T00:04:16Z
+updated: 2027-01-02T04:50:43Z
 ---
 
 # NI
@@ -32,6 +32,7 @@ updated: 2026-12-08T00:04:16Z
 | Field | Value |
 |---|---|
 | Meaning | figs—commodity ideogram (FIC) |
+| Root | \*nikuleon 'fig' (Pre-Greek, Cretan νικύλεον) |
 | Language layer | Aegean |
 | Tags | abbreviation, commodity, foodstuff, logogram |
 | Semantic field | commodity |

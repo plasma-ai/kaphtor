@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["*86+*188", "*188", "KA-PA", "PA-JA-RE", "PA₃-*188", "QA-*310-I", "SU-PU₂-*188"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-10-24T16:17:50Z
+updated: 2027-01-01T01:19:53Z
 ---
 
 # HT8b
@@ -31,6 +31,9 @@ updated: 2026-10-24T16:17:50Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 2]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989; GORILA V, 83: 2 HT |
+| Scribe agreed by | Raison and Pope 1971, in Packard 1974, 65 |
+| Scribe disputed by | Montecchi 2019, 68 (hand 2.bis) |
 | Scribe in GORILA V | 2 HT |
 | Edition | GORILA 1 |
 | Series | HT |

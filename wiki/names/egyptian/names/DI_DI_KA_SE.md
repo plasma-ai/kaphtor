@@ -8,7 +8,7 @@ form: "DI-DI-KA-SE"
 reading: "Djed-ka(.s)"
 attestations: ["ZAZb3"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:37:26Z
 ---
 
 # DI-DI-KA-SE
@@ -27,7 +27,7 @@ updated: 2026-12-08T14:15:02Z
 | Reading | Djed-ka(.s) |
 | Meaning | personal name, 'Her Ka endures' (Egyptian) |
 | Language layer | [[wiki/names/egyptian/_index\|Egyptian]] |
-| Root | [[wiki/names/egyptian/roots/dhd-kaleph3\|ḏd-kꜣ]] |
+| Root | [[wiki/names/egyptian/roots/dhdj-to-endure\|ḏdj 'to endure']] + [[wiki/names/egyptian/roots/kaleph3-ka\|kꜣ 'ka']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

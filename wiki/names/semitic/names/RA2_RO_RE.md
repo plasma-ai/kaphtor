@@ -8,7 +8,7 @@ form: "RA₂-RO-RE"
 reading: "Lallor"
 attestations: ["ZA10b"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-08T14:15:02Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # RA₂-RO-RE
@@ -47,8 +47,6 @@ Akkadian lallaru 'mourner, wailer', a name at OB Nippur, ᵐLa-al-la-r\[u\] (CAD
 | Language | Comparison |
 |---|---|
 | Akkadian | lallaru 'mourner, wailer', PN ᵐLa-al-la-r\[u\], OB Nippur (CAD L 48) |
-| Amorite | Li-la-ru, Li-lu-ri, root LLR (Gelb 1980, nos. 4365, 4367) |
-| Hurrian | lallari-, meaning unknown (Laroche, GLH s.v.) |
 
 ## Attestations
 

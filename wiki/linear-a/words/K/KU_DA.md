@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "Gūda"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T14:15:03Z
+updated: 2027-01-02T15:11:14Z
 ---
 
 # KU-DA
@@ -50,10 +50,11 @@ HT 122a, after KU-RO 31: KU-DA 1, the one man that brings the two faces to PO-TO
 | Amorite | GUʾUD-A, GU-U₂-DA, an Ur III name (Gelb 1980, no. 1791) |
 | Aramaic | Hatra gdʾ, gdy, gdw 'Gad / Fortune', men's names (Marcato 2018, 46) |
 | Punic | gd 'good luck, fortune' (Krahmalkov 136) |
+| Eblaite | gu₂-da gudda 'good fortune', PN (Pagan 1998, row 2111; ARET 4, 10) |
 
 ### Source
 
-di Mino; Gelb 1980; NPN; GlOS 1; Marcato 2018; Montecchi 2010
+di Mino; Gelb 1980; Pagan 1998; NPN; GlOS 1; Marcato 2018; Montecchi 2010
 
 ## Attestations
 

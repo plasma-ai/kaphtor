@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ta_na_wo
 title: "ta-na-wo"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Τάναρος, ταναός). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Tanawos. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ta-na-wo"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ta-na-wo
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Τάναρος, ταναός, τανυ) · `𐀲𐀙𐀺`.
+**Tanawos** · Man's name, 'tall' · `𐀲𐀙𐀺`
 
 | Field | Value |
 |---|---|
@@ -30,11 +30,16 @@ Male personal name (Unhedged Greek: Τάναρος, ταναός, τανυ) · `
 | Gender | Male |
 | Linear B script | `𐀲𐀙𐀺` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Τάναρος, ταναός, τανυ |
 | Consonantal skeleton | `t-n-w` |
+| Root or stratum | Greek ταναός 'long, thin' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A smith at Pylos (PY Jn 693). The adjective is ta-na-wa on the tablets. Killen queries the name.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic I–II | s.v. ta-na-wo; Vol. II, p. 312 |
 | Killen 2024 | Glossary, p. 1034 |
 | Nakassis 2013 | #800, p. 378, certain |
+| Literature | DMic II 312; Killen 2024, 1034; Nakassis 2013, 378 |
 
 <!-- END kaphtor:record -->

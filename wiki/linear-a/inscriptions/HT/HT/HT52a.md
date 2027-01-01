@@ -11,7 +11,7 @@ period: "LMIB"
 translation: "complete"
 words: ["SA-MA", "TE"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T01:19:53Z
 ---
 
 # HT52a
@@ -31,6 +31,8 @@ updated: 2026-12-13T14:34:21Z
 | Support | Tablet |
 | Period | LMIB |
 | Scribe | [[wiki/linear-a/by_scribe\|HT Scribe 23]] |
+| Scribe source | Younger 2023, Haghia Triada, after Militello 1989 (reported in Montecchi 2019, 67 n. 271) |
+| Scribe disputed by | Montecchi 2019, 67–68 (not certain enough) |
 | Edition | GORILA 1 |
 | Series | HT |
 | SigLA | [HT 52a](https://sigla.phis.me/document/HT%2052a/) |

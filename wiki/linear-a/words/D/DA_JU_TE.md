@@ -12,7 +12,7 @@ confidence_score: 0.5
 reading: "dalut"
 attestations: ["HT34"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:30:25Z
 ---
 
 # DA-JU-TE
@@ -49,7 +49,8 @@ HT 34 .1 DA-JU-TE · SI-\*516 ·, the heading of a mixed-goods tablet, with no n
 |---|---|
 | Ugaritic | dlt "door" (Huehnergard 2012) |
 | Hebrew | dēlet דֶּלֶת; ktbty ʿl hdlt 'I have written on the dlt' (Lachish 4:3; AHI 1.004); dĕlātôt 'columns of a scroll' (Jer 36:23; HALOT 223–24) |
-| Phoenician | dlt 'door panel; plaque; writing tablet; column of a document', hdlt hnḥšt 'this bronze tablet' (KAI 43:12–13); Punic spr hdlht 'scribe of the tablets' (CIS i 3104; Krahmalkov 2000, 149) |
+| Phoenician | dlt 'door panel; plaque; writing tablet; column of a document', hdlt hnḥšt 'this bronze tablet' (KAI 43:12–13; Krahmalkov 2000, 149) |
+| Punic | spr hdlht 'scribe of the tablets' (CIS i 3104; Krahmalkov 2000, 149) |
 | Greek | δέλτος 'writing tablet', Cypriot δάλτος, a loan from this word (Masson 1967, 61–65) |
 | Akkadian | daltu |
 

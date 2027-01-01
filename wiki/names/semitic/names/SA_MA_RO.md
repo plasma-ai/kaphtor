@@ -8,7 +8,7 @@ form: "SA-MA-RO"
 reading: "Samarō"
 attestations: ["HT88"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-11-11T23:39:03Z
+updated: 2027-01-02T04:30:43Z
 ---
 
 # SA-MA-RO
@@ -32,15 +32,15 @@ updated: 2026-11-11T23:39:03Z
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |
-| Source | di Mino; Huffmon 1965; Gelb 1980 |
+| Source | di Mino; Huffmon 1965; Gelb 1980; Archi and Spada 2018 |
 
 ## Note
 
-HT 88, one of six one-unit entries in the KI-RO roster. √š-m-r 'guard', the Amorite name element samar (Huffmon 1965, 251). Rival: Egyptian smr 'courtier'. One witness.
+HT 88, one of six one-unit entries in the KI-RO roster. √š-m-r 'guard', the Amorite name element samar (Huffmon 1965, 251). Ebla has the personal name Ša-ma-ru₁₂ (Archi and Spada 2018, 242). Rival: Egyptian smr 'courtier' (ORAEC). One witness.
 
 ## As a name
 
-HT88 KI-RO roster. √š-m-r 'guard', the Amorite name element samar (Huffmon 1965, 251). Rival: Egyptian smr 'courtier'.
+HT88 KI-RO roster. √š-m-r 'guard', the Amorite name element samar (Huffmon 1965, 251); Ebla name Ša-ma-ru₁₂ (Archi and Spada 2018, 242). Rival: Egyptian smr 'courtier'.
 
 ## Cognates
 
@@ -48,7 +48,6 @@ HT88 KI-RO roster. √š-m-r 'guard', the Amorite name element samar (Huffmon 19
 |---|---|
 | Hebrew | šmr 'to guard' (HALOT 1581) |
 | Amorite | samar, a name element 'guard, watch' (Huffmon 1965, 251); bare ŚAMAR-A, SA-MA-RA (Gelb 1980, no. 5437); ʾAbī-Śamar (no. 134) |
-| Egyptian | smr 'courtier' (ORAEC) |
 
 ## Attestations
 

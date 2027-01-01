@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ma-tu-na
@@ -39,8 +39,7 @@ Personal name (Footnote only) · `𐀀𐀔𐀶𐀙`.
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
-| Greek proposal | ἄμητος / ἄματος | rejected | PY Fn 187.11, DAMOS 4611. DMic I 54 n. 2. Stella, Civiltà 188 n. 61. Gérard, Mentions 31 | Stella via DMic | Stella connected a-ma-tu-na to Greek ἄμητος or ἄματος 'harvest', and Palmer (Gnomon 34, 1962, 711) posited a cult attendant of u-po-jo-po-ti-ni-ja. Neither proposal accounts for the -u-na ending; Gérard (Mentions 31) and Aura Jorro (DMic I 54) reject both as lacking plausible Greek derivation. DMic I 54 reads ἄμητος. |
-| Egyptian | Mṯn-Ꞽnꞽ | control | PY Fn 187.11, DAMOS 4611. TLA v18. Compare PNM v6 s.v. mꜣj-m-ṯnj | di Mino (corpus evaluation) | Egyptian personal names that share the consonants m-t-n lack initial a- and come from multi-element compounds unrelated to the single Pylian dative. Agreement in three bare consonants alone arises by chance. |
+| Egyptian | Mṯn-Ꞽnꞽ | control | PY Fn 187.11, DAMOS 4611. TLA v18. Compare PNM v6 s.v. mꜣj-m-ṯnj | di Mino | Egyptian personal names that share the consonants m-t-n lack initial a- and come from multi-element compounds unrelated to the single Pylian dative. Agreement in three bare consonants alone arises by chance. |
 | Ugarit, Hurrian (?) | am-ma-da-na | weak | RS 16.257 III 38. Kinlaw 1967, 20. DULAT s.v. ảmḍn | di Mino | Ammadana, a father's name, 'Hurr. (?)' in DULAT. It has a for u, and d for t. |
 
 ## Pylos prosopography (Nakassis 2013)

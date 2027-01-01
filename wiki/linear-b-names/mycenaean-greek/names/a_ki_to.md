@@ -1,17 +1,17 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/a_ki_to
 title: "a-ki-to"
-desc: "Linear B male personal name at Pylos, Thebes (Unhedged Greek: Ἀλκίθος, Ἀλγιόθος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos, Thebes: Alkithos, in the dative. Mycenaean Greek, Candidate."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "a-ki-to"
 language_affiliation: "mycenaean_greek"
-confidence_tier: "PROBABLE"
+confidence_tier: "CANDIDATE"
 greek_certainty: "unhedged"
 substantive: true
 sites: ["PY", "TH"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # a-ki-to
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ἀλκίθος, Ἀλγιόθος) · `𐀀𐀑𐀵`.
+**Alkithos, in the dative** · Man's name · `𐀀𐀑𐀵`
 
 | Field | Value |
 |---|---|
@@ -30,10 +30,15 @@ Male personal name (Unhedged Greek: Ἀλκίθος, Ἀλγιόθος) · `𐀀
 | Gender | Male |
 | Linear B script | `𐀀𐀑𐀵` |
 | Language layer | [[wiki/linear-b-names/mycenaean-greek/_index\|Mycenaean Greek]] |
-| Standing | Probable |
+| Standing | Candidate |
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἀλκίθος, Ἀλγιόθος |
 | Consonantal skeleton | `k-t` |
+| Root or stratum | Greek ἀλκή 'strength' |
+
+## Note
+
+He receives barley and olives at Pylos (PY Fn 79), and the word recurs at Thebes (TH Gp 122). Killen queries the reading, and Nakassis has it as probable. The genitive is a-ki-to-jo.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -66,5 +71,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | DMic Supl. 2020 | s.v. a-ki-to; p. 38; modification |
 | Killen 2024 | Glossary, p. 925 |
 | Nakassis 2013 | #39, p. 198, certain |
+| Literature | DMic I 45; Killen 2024, 925; Nakassis 2013, 198 |
 
 <!-- END kaphtor:record -->

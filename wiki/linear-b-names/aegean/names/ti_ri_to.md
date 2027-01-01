@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-17T21:48:24Z
+updated: 2027-01-01T19:33:56Z
 ---
 
 # ti-ri-to
@@ -41,6 +41,10 @@ updated: 2026-12-17T21:48:24Z
 
 Table 1 pre-Greek Cretan -to toponym (Jiménez Delgado 2024:436-437).
 
+## Rival readings
+
+- Rival: Akkadian ṭērītu 'silt, mud', for a district by a river
+
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
@@ -48,6 +52,7 @@ Table 1 pre-Greek Cretan -to toponym (Jiménez Delgado 2024:436-437).
 | Greek | Τρίτα / Τρίτων | candidate | Hsch. s.v. Τρίτα· οὕτως ἡ Κνωσσὸς ὠνομάζετο; IC I viii 54. KN Da 1238.B, Dn 1095.1, L(3) 869.B, Mc 4462.B, Uf(3) 835.b, V(2) 159.3, DAMOS 1143, 1002, 801, 1535, 768, 150. DMic II 354–355; Killen 2024 p. 1040 | Ventris and Chadwick, Docs. p. 147; Guarducci, IC I viii 54; Melena 1976 pp. 148–149 via DMic | Hesychius preserves Τρίτα as an older name of Knossos, while Τρίτων is the name of the nearby Giophyros river in central Crete. Pairing with qa-ra on KN Dn 1095.1 and with ru-ki-to, qa-mo, and su-ri-mo on KN E 749 and Og 833 places ti-ri-to in Wilson’s Group III (Firth 2016, 389 table 11) near Knossos. Linear B spelling accommodates \*Trit(t)os or \*Triton, both Pre-Greek -to formations (Jiménez Delgado 2024, 436–437). |
 | Mycenaean Greek context | ti-ri-ti-jo / ti-ri-ti-ja | candidate | KN E 749.3, Og 833.3, Ga(5) 1385, DAMOS 684, 766, 1271. DMic II 354; DMic Supl. 2020 p. 360; Killen 2024 p. 1040 | Standard ethnic derivative across DMic and Killen | KN E 749.3 and Og 833.3 record ti-ri-ti-jo inside the recurring Wilson Group III ethnic roster, while KN Ga(5) 1385 (corrected from X 1385 in DMic Supl. 2020, 360) has ti-ri-ti-ja / ki-ta-no\[. Unassibilated -ti- follows the regular Cretan toponymic pattern. |
 | Mycenaean Greek context | ti-ri-to (Τρίτος / Τρίτων) | control | KN Dv 1386.b, DAMOS 1272. DMic II 354 s.v. ti-ri-to 2; Killen 2024 p. 1040 s.v. ti-ri-to² | Palmer, Interpr. p. 458; Landau, Namen p. 138; Killen 2024 p. 1040 | On KN Dv 1386.b, ti-ri-to stands in the shepherd-name slot before the broken toponym qa\[. Aura Jorro (DMic) and Killen separate this homonymous man’s name—read as Greek Τρίτος or Τρίτων—from the thirty-one Knossos occurrences of the district toponym. |
+| Akkadian | ṭērītu | speculative | ARM 14 14:11 ti-ri-tam, of a canal filled with silt up to its banks. CAD Ṭ 102 | di Mino | Rival: 'silt, mud', spelled at Mari with the same vowels as ti-ri-to. The sense suits a district by the river Triton. It is a common noun, and no place has it as a name. |
 
 ## Attestations (DAMOS)
 
@@ -68,6 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | Killen 2024 | Glossary, p. 1040 |
 | linearb.xyz | third |
-| Literature | Jiménez Delgado 2024:436-437; Killen 2024 |
+| Literature | Jiménez Delgado 2024:436-437; Killen 2024; CAD Ṭ 102 |
 
 <!-- END kaphtor:record -->

@@ -8,7 +8,7 @@ form: "A-RU-DA-RA"
 reading: "Arum-adal"
 attestations: ["HT28a"]
 created: 2026-11-11T23:39:03Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-02T04:37:27Z
 ---
 
 # A-RU-DA-RA
@@ -27,6 +27,7 @@ updated: 2026-12-13T14:34:21Z
 | Reading | Arum-adal |
 | Meaning | Arum-adal (Hurrian personal name), ar=o=m-adal 'The Strong one gave him' |
 | Language layer | [[wiki/names/hurrian/_index\|Hurrian]] |
+| Root | [[wiki/names/hurrian/roots/ar-to-give\|ar- 'to give']] + [[wiki/names/hurrian/roots/adal-strong\|adal 'strong']] |
 | Reading's standing | SPECULATIVE |
 | Standing as a personal name | SPECULATIVE |
 | Standing of the layer | SPECULATIVE (lexicon_reading) |

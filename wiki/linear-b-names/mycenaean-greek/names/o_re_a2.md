@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/o_re_a2
 title: "o-re-a2"
-desc: "Linear B male personal name at Pylos (Unhedged Greek: Ορέης, ὄρος). Mycenaean Greek."
+desc: "Linear B male personal name at Pylos: Orehās. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "o-re-a2"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # o-re-a2
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Male personal name (Unhedged Greek: Ορέης, ὄρος, Ὀρεήας, Ὀρεής) · `𐀃𐀩𐁀`.
+**Orehās** · Man's name · `𐀃𐀩𐁀`
 
 | Field | Value |
 |---|---|
@@ -34,6 +34,11 @@ Male personal name (Unhedged Greek: Ορέης, ὄρος, Ὀρεήας, Ὀρ�
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ορέης, ὄρος, Ὀρεήας, Ὀρεής |
 | Consonantal skeleton | `r` |
+| Root or stratum | Greek ὄρος 'mountain', stem orehes- + -ās |
+
+## Note
+
+A servant of the god with land at Pylos (PY Ep 705). a₂ writes the h of the stem. DMic has the reading as unanimous.
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -68,5 +73,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 998 |
 | Nakassis 2013 | #569, p. 327, certain |
 | Ventris & Chadwick 1956 | p. 422, Appendix II: Index of Personal Names |
+| Literature | DMic II 47; Killen 2024, 998; Nakassis 2013, 327 |
 
 <!-- END kaphtor:record -->

@@ -5,7 +5,7 @@ desc: "What the language layers, Greek certainty grades, strata, firewall, and d
 tags: ["linear-b-names", "guide"]
 kind: "lb_guide"
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2026-12-31T16:13:53Z
 ---
 
 # How to read a Linear B name page
@@ -56,7 +56,7 @@ and analytical codes).
 The pages of this section print DAMOS figures, so `wiki/linear-b-names/` as a whole is under CC BY-NC-SA 4.0, for
 non-commercial use; the parts below that are ours stay available under CC BY 4.0 on their own.
 
-- **CC BY 4.0:** onomasticon schema, comparative tags, and `di Mino` curations (`data/share-alike/linear-b/linear_b_onomasticon_overrides.json`).
+- **CC BY 4.0:** onomasticon schema, comparative tags, and `di Mino` curations (`data/share-alike/linear-b/linear_b_name_etymologies.json`).
 - **CC BY-NC-SA 4.0:** DAMOS occurrence counts, tablet series, administrative domains, scribal hands, and tablet
   attestations—Aurora, F. (2015), "DAMOS (Database of Mycenaean at Oslo). Annotating a fragmentarily attested
   language", *Procedia - Social and Behavioral Sciences* 198, 21–31 (University of Oslo). For non-commercial use.

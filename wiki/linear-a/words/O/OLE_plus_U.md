@@ -12,7 +12,7 @@ confidence_score: 0.35
 reading: "ʿuṣār"
 attestations: ["HT2", "HT21", "HT28a", "HT42+59", "HT44a", "HT58", "HT91", "HT96b", "HT100", "HT101", "HT125a", "HT140", "TY3a"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-30T18:37:35Z
+updated: 2027-01-02T04:37:18Z
 ---
 
 # OLE+U
@@ -48,7 +48,8 @@ OLE with the adjunct U, 22 tokens on 13 documents from Haghia Triada and Tylisso
 | Language | Comparison |
 |---|---|
 | Arabic | ʿaṣara 'he pressed it so as to force out its juice, honey, oil' (Lane 2061); ʿuṣārat, coll. ʿuṣār, 'expressed juice' (Lane 2062) |
-| Aramaic | Syriac ʿṣar 'tread, press out; crush' (Payne Smith 423); JArm. maʿṣartā 'press' (Tg. Ps.-J. Num 18:27) |
+| Judaic Aramaic | maʿṣartā 'press' (Tg. Ps.-J. Num 18:27) |
+| Syriac | ʿṣar 'tread, press out; crush' (Payne Smith 423) |
 | Geʿez | ʿaṣara 'press out, press, squeeze, wring out' (LGz. 75) |
 
 ### Source
@@ -79,11 +80,11 @@ di Mino; Lane; Payne Smith; CAD U/W
 |---|---|---|---|
 | [[wiki/linear-a/inscriptions/HT/HT/HT2\|HT2]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT21\|HT21]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE |
-| [[wiki/linear-a/inscriptions/HT/HT/HT42_plus_59\|HT42+59]] | šamnu U | U-grade oil (highest-frequency OLE compound, 22 att.; specific grade TBD). 7 + 2 + \[qty lost\] units | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT42_plus_59\|HT42+59]] | ʿuṣār | pressed oil (ʿuṣār). 7 + 2 + \[qty lost\] units | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT44a\|HT44a]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT58\|HT58]] | ʿuṣār | pressed oil | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT91\|HT91]] | ʿuṣār | pressed oil (ʿuṣār) |  |
-| [[wiki/linear-a/inscriptions/HT/HT/HT96b\|HT96b]] | olive oil (U-type) | olive oil variant | CANDIDATE |
+| [[wiki/linear-a/inscriptions/HT/HT/HT96b\|HT96b]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT100\|HT100]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT140\|HT140]] | ʿuṣār | pressed oil: 3, 1, 2, 6½ | CANDIDATE |
 | [[wiki/linear-a/inscriptions/TY/TY/TY3a\|TY3a]] | ʿuṣār | pressed oil (ʿuṣār) | CANDIDATE |

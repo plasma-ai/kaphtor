@@ -10,7 +10,7 @@ sign_number: "AB04"
 status: "conventional"
 value: "te"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-08T15:45:56Z
+updated: 2027-01-02T15:36:42Z
 ---
 
 # TE
@@ -87,7 +87,7 @@ updated: 2026-12-08T15:45:56Z
 | [[wiki/linear-a/words/S/SI_DA_TE\|SI-DA-TE]] | ṣēdat | SPECULATIVE |
 | [[wiki/linear-a/words/S/SI_RU_TE\|SI-RU-TE]] | šīrūt | PROBABLE |
 | [[wiki/linear-a/words/S/SI_TE\|SI-TE]] | Ṣīt | CANDIDATE |
-| [[wiki/linear-a/words/S/SI_TE_TU\|SI-TE-TU]] | šetātu | SPECULATIVE |
+| [[wiki/linear-a/words/S/SI_TE_TU\|SI-TE-TU]] | siti(l)tu | SPECULATIVE |
 | [[wiki/linear-a/words/S/SU_KI_RI_TE_I_JA\|SU-KI-RI-TE-I-JA]] | Sukritēya | SPECULATIVE |
 | [[wiki/linear-a/words/T/TA_NA_RA_TE_U_TI_NU\|TA-NA-RA-TE-U-TI-NU]] | tan-raṣē-u-tī-n(u) | PROBABLE |
 | [[wiki/linear-a/words/T/TA_NA_TE\|TA-NA-TE]] | Tanāt | CANDIDATE |
@@ -100,11 +100,11 @@ updated: 2026-12-08T15:45:56Z
 | [[wiki/linear-a/words/T/TE_AROM\|TE-AROM]] | terûmā | SPECULATIVE |
 | [[wiki/linear-a/words/T/TE_JA_RE\|TE-JA-RE]] | Teyar | CANDIDATE |
 | [[wiki/linear-a/words/T/TE_KE\|TE-KE]] | Tegi | SPECULATIVE |
-| [[wiki/linear-a/words/T/TE_KI\|TE-KI]] | Tegi | SPECULATIVE |
+| [[wiki/linear-a/words/T/TE_KI\|TE-KI]] | Tegi | CANDIDATE |
 | [[wiki/linear-a/words/T/TE_RI\|TE-RI]] | tēri | CANDIDATE |
 | [[wiki/linear-a/words/T/TE_RI_MU\|TE-RI-MU]] | tarīmu | SPECULATIVE |
 | [[wiki/linear-a/words/T/TE_SU_DE_SE_KE_I\|TE-SU-DE-SE-KE-I]] | tesʾad šeqī | SPECULATIVE |
-| [[wiki/linear-a/words/T/TE_TU\|TE-TU]] | Tetu | SPECULATIVE |
+| [[wiki/linear-a/words/T/TE_TU\|TE-TU]] | Tetu | CANDIDATE |
 | [[wiki/linear-a/words/T/TELA_plus_TE\|TELA+TE]] | (logogram) | SPECULATIVE |
 | [[wiki/linear-a/words/T/TI_DI_TE_QA_TI\|TI-DI-TE-QA-TI]] | tidī teqaʿti | SPECULATIVE |
 | [[wiki/linear-a/words/T/TI_MA_RU_WI_TE\|TI-MA-RU-WI-TE]] | Tīmar-l(e)wīt | SPECULATIVE |

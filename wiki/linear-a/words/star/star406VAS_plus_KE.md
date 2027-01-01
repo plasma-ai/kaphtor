@@ -12,7 +12,7 @@ confidence_score: 0.45
 reading: "kās"
 attestations: ["HT26a", "HT26b"]
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-07T02:51:06Z
+updated: 2027-01-01T23:54:52Z
 ---
 
 # *406VAS+KE
@@ -41,7 +41,7 @@ updated: 2026-12-07T02:51:06Z
 
 ### Note
 
-HT 26 (Haghia Triada, Villa Magazine, LM IB): a vessel ideogram with the phonetic complement KE, heading both faces. \*406VAS draws a vessel and is a compound or ligature component, and KE narrows it to one type, as Linear B vessel ideograms take phonetic complements. Akk. kāsu, Heb. kōs, Arab. kaʾs, Ebla ga-sa-a-tum kāsāt 'cups' (GlOS 1, 322): KE writes its first syllable, E for a. KA-SI (skeleton k-s) on HT Wa 1027, a nodule from the same site, is a candidate for the word in syllables. HT 93a has the bare \*406-VS beside DA-RI-DA with quantity 2, a vessel-class commodity sign on a second tablet. HT 26b opens with \*406VAS+KE, then VIR+\[?\] 9 and named allocations (RO-NI 3, KA-U-ZU-NI 4, KI+MU 12): personnel and commodities distributed by vessel type. Weak point: KE writes the a of kās with E.
+HT 26 (Haghia Triada, Villa Magazine, LM IB): a vessel ideogram with the phonetic complement KE, heading both faces. \*406VAS draws a vessel and is a compound or ligature component, and KE narrows it to one type, as Linear B vessel ideograms take phonetic complements. Akk. kāsu, Heb. kōs, Arab. kaʾs, Ebla ga-sa-a-tum kāsāt 'cups' (GlOS 1, 322): KE writes its first syllable, E for a. KA-SI (skeleton k-s) on HT Wa 1027, a nodule from the same site, is a candidate for the word in syllables. HT 93a has the bare \*406-VS beside DA-RI-DA with quantity 2, a vessel-class commodity sign on a second tablet. HT 26b opens with \*406VAS+KE, then VIR+\[?\] 9 and named allocations (RO-NI 3, KA-U-ZU-NI 4, KI+MU 12): personnel and commodities distributed by vessel type.
 
 ### Cognates
 
@@ -67,7 +67,7 @@ di Mino; Puhvel 1997
 
 | Document | Reading there | Gloss there | Confidence |
 |---|---|---|---|
-| [[wiki/linear-a/inscriptions/HT/HT/HT26a\|HT26a]] | (logogram) | vessel sign with KE |  |
+| [[wiki/linear-a/inscriptions/HT/HT/HT26a\|HT26a]] | kās | cup, drinking vessel (commodity ideogram with KE phonetic complement) | CANDIDATE |
 | [[wiki/linear-a/inscriptions/HT/HT/HT26b\|HT26b]] | kās | cup, drinking vessel (commodity ideogram with KE phonetic complement) | CANDIDATE |
 
 <!-- END kaphtor:record -->

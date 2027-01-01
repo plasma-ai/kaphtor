@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/e_re_i
 title: "e-re-i"
-desc: "Linear B place name at Pylos (Unhedged Greek: Ἔλος). Mycenaean Greek."
+desc: "Linear B place name at Pylos: Helehi, locative of Helos. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "place-name"]
 kind: "lb_name"
 form: "e-re-i"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # e-re-i
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Place name (Unhedged Greek: Ἔλος) · `𐀁𐀩𐀂`.
+**Helehi, locative of Helos (Ἕλος)** · Place name, 'at the Marsh' · `𐀁𐀩𐀂`
 
 | Field | Value |
 |---|---|
@@ -33,7 +33,12 @@ Place name (Unhedged Greek: Ἔλος) · `𐀁𐀩𐀂`.
 | Greek certainty | Unhedged Greek |
 | Greek candidates | Ἔλος |
 | Consonantal skeleton | `r` |
+| Root or stratum | Greek ἕλος 'marsh' |
 | Strata | [[wiki/linear-b-names/guide/strata/py_jn\|Pylos Jn bronzesmiths]] |
+
+## Note
+
+A town of the Further Province of Pylos (PY Jn 829). The other spelling is e-re-e.
 
 ## Attestations (DAMOS)
 
@@ -54,5 +59,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. e-re-i; Vol. I, p. 240 |
 | Killen 2024 | Glossary, p. 956 |
+| Literature | DMic I 240; Killen 2024, 956 |
 
 <!-- END kaphtor:record -->

@@ -1,7 +1,7 @@
 ---
 name: wiki/linear-b-names/mycenaean-greek/names/ta_ra_ma_ta_o
 title: "ta-ra-ma-ta-o"
-desc: "Linear B personal name at Pylos. Mycenaean Greek; Unhedged Greek."
+desc: "Linear B personal name at Pylos: Thalamātāo, genitive of ta-ra-ma-ta. Mycenaean Greek, Probable."
 tags: ["linear-b-names", "mycenaean-greek", "personal-name"]
 kind: "lb_name"
 form: "ta-ra-ma-ta-o"
@@ -11,7 +11,7 @@ greek_certainty: "unhedged"
 substantive: true
 sites: ["PY"]
 created: 2026-12-13T14:02:17Z
-updated: 2026-12-13T14:34:21Z
+updated: 2027-01-01T04:52:10Z
 ---
 
 # ta-ra-ma-ta-o
@@ -22,7 +22,7 @@ updated: 2026-12-13T14:34:21Z
 
 <!-- BEGIN kaphtor:record -->
 
-Personal name (Unhedged Greek) · `𐀲𐀨𐀔𐀲𐀃`.
+**Thalamātāo, genitive of ta-ra-ma-ta** · Man's name, 'of the man of Thalamai' · `𐀲𐀨𐀔𐀲𐀃`
 
 | Field | Value |
 |---|---|
@@ -33,6 +33,11 @@ Personal name (Unhedged Greek) · `𐀲𐀨𐀔𐀲𐀃`.
 | Standing | Probable |
 | Greek certainty | Unhedged Greek |
 | Consonantal skeleton | `t-r-m-t` |
+| Root or stratum | Place name Θαλάμαι + Greek -tās |
+
+## Note
+
+A landholder and owner of cattle at Pylos (PY Ae 108, Ea 821).
 
 ## Pylos prosopography (Nakassis 2013)
 
@@ -67,5 +72,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 | Killen 2024 | Glossary, p. 1034 |
 | Nakassis 2013 | #803, p. 378, certain |
 | Ventris & Chadwick 1956 | p. 425, Appendix II: Index of Personal Names |
+| Literature | DMic II 315; Killen 2024, 1034; Nakassis 2013, 378 |
 
 <!-- END kaphtor:record -->
