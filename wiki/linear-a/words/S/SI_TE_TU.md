@@ -2,7 +2,7 @@
 name: wiki/linear-a/words/S/SI_TE_TU
 title: "SI-TE-TU"
 desc: "siti(l)tu: pendant, an ornament worn with dress. Lexicon, SPECULATIVE (tier 1)."
-tags: ["linear-a", "word", "tier-1", "commodity", "hapax", "noun", "textile"]
+tags: ["linear-a", "word", "tier-1", "commodity", "hapax", "noun"]
 kind: "word"
 form: "SI-TE-TU"
 datasets: ["lexicon"]
@@ -12,7 +12,7 @@ confidence: "SPECULATIVE"
 confidence_score: 0.3
 reading: "siti(l)tu"
 created: 2026-10-24T16:17:50Z
-updated: 2027-01-02T15:36:48Z
+updated: 2027-01-02T16:07:18Z
 ---
 
 # SI-TE-TU
@@ -35,8 +35,8 @@ updated: 2027-01-02T15:36:48Z
 | Meaning | pendant, an ornament worn with dress |
 | Root | s-d-l |
 | Language layer | Semitic |
-| Tags | commodity, hapax, noun, textile |
-| Semantic field | textile |
+| Tags | commodity, hapax, noun |
+| Semantic field | commodity |
 
 ### Note
 

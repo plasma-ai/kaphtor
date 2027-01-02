@@ -5,7 +5,7 @@ desc: "The Phaistos Disc: 61 sign groups, by sign number."
 tags: ["aegean", "phaistos-disc"]
 kind: "phaistos_disc"
 created: 2026-11-30T18:47:11Z
-updated: 2026-12-28T22:16:11Z
+updated: 2027-01-02T16:07:26Z
 ---
 
 # Phaistos Disc
@@ -22,7 +22,7 @@ updated: 2026-12-28T22:16:11Z
 |---|---|
 | Site | Phaistos palace, room 8, building 101 |
 | Date | MM III–LM IA (c. 1700–1600 BC) |
-| Other dates | MM II–IIIB, or 1900–1700 BCE in the Aegean high chronology (Davis 2026, 22); MM IIIA as the most likely date (Meissner & Salgarella 2024, 142) |
+| Other dates | MM II–IIIB, or 1900–1700 BCE in the Aegean high chronology (Davis 2026b, 22); MM IIIA as the most likely date (Meissner & Salgarella 2024, 142) |
 | Material | fired clay, stamped |
 | Diameter (cm) | 16 |
 | Technique | individual sign punches pressed into soft clay before firing |

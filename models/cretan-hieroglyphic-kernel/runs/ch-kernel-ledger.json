@@ -21,13 +21,13 @@
       },
       "ch_sign_values": {
         "path": "data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_sign_values.json",
-        "bytes": 218792,
-        "sha256": "bf57b74511add7a71ccd9acd75fc4ba0cc9650c0eb1820e7851cf84219152c32"
+        "bytes": 218807,
+        "sha256": "e9e5e1e418c16c2cdd3966ef2bfed38c2d234dc2c5e0e4b8fe540bddc35d8742"
       },
       "linear_a_corpus": {
         "path": "data/linear-a/corpus.json",
-        "bytes": 2367520,
-        "sha256": "d680fa34c543b0c9148a76f0db597af2973574702ffa9f18203a75f300f0dc75"
+        "bytes": 2367521,
+        "sha256": "420b5f15374ca91bac671c2640a969b7f4bbe460ad7bf192b41a08004fc3909e"
       },
       "linear_b_tokens": {
         "path": "data/share-alike/linear-b/linear_b_tokens.jsonl",
@@ -72,7 +72,7 @@
     },
     "optional_ane_inputs": {}
   },
-  "generated_at_utc": "2027-01-02T15:20:56Z",
+  "generated_at_utc": "2027-01-02T16:06:19Z",
   "seed": 20261203,
   "parameters": {
     "perms": 5000,
@@ -1848,5 +1848,5 @@
       }
     }
   },
-  "elapsed_seconds": 23.72
+  "elapsed_seconds": 23.28
 }

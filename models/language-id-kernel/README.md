@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/README
-title: "Thirteen-Test Probabilistic Language Identification Suite (Tests A–M)"
-desc: "Summary, scoreboard, replication commands and documentation index for the thirteen tests of what language Linear A records."
+title: "Linear A language identification · Tests A–M and exploratory Test R"
+desc: "Results and replication commands for Tests A–M and the separate exploratory Test R on three-sign spellings in Linear A and the Ebla archives."
 tags: [linear-a, probabilistic-model, language-identification, readme]
 created: 2026-11-23T20:42:00Z
-updated: 2027-01-02T15:42:35Z
+updated: 2027-01-02T16:05:04Z
 ---
 
-# Thirteen-Test Probabilistic Language Identification Suite (Tests A–M)
+# Linear A language identification · Tests A–M and exploratory Test R
 
 ## Summary
 
@@ -53,6 +53,10 @@ For more—including the `2026-11-24` Test K & L analysis, a five-command advers
 
 **[Test E](kernels/e-verbal-frames.md)** also asks whether a preceding pronoun helps predict a hidden verb ending on an unseen root. In an exploratory follow-up, weighting cues by their reliability in training improved predictions over spelling alone by 0.446 bits per ending in Hebrew and 0.319 in Arabic (plene). The Linear A score above still measures word edges.
 
+### Exploratory Test R · [Three-sign spellings in Linear A and Ebla](kernels/r-ebla-spellings.md)
+
+With vowels fixed, **17 of 225** Linear A spellings match the expanded Ebla collection. Preserving adjacent sign pairs gives **9.23 expected** (Holm `p = .0389` across R’s 70 comparisons). Seven matches need no consonant substitutions. The direct lead over Linear B is inconclusive (`p = .307`), and the spelling excess alone cannot distinguish borrowing from shared ancestry.
+
 ### Replicate the Top Results in Minutes (Fresh Clone, Zero External Folders)
 
 ```bash
@@ -93,13 +97,16 @@ uv run --no-sync python models/language-id-kernel/kaphtor_kernel.py ablate model
 # 4. Correct the p-values for the number of tests, and drop each Test J word in turn
 uv run --no-sync python models/language-id-kernel/multiple_testing.py
 uv run --no-sync python models/language-id-kernel/auto_anchors_j.py --leave-one-out
+
+# 5. Recompute the exploratory spelling comparisons from the shipped tables
+python3 -I -B models/language-id-kernel/spelling_r.py --check
 ```
 
 ---
 
 ## Safeguards Against Circularity
 
-- **Zero project-lexicon leakage:** No script here reads `lexicon.json`, `translations.json`, or `onomasticon.json`. Every Linear A target comes strictly from `data/linear-a/corpus.json` (GORILA/SigLA transliterations).
+- **Zero project-lexicon leakage:** No script here reads `lexicon.json`, `translations.json`, or `onomasticon.json`. Tests A–M use the project transcription and fixed word lists. Test R uses derived tables from SigLA and the project transcription, without proposed meanings or name labels.
 - **Strict Linear B values only:** Only agreed Linear B syllabogram values (`render/series.json`, `render/signs-a5-proposed.json`) are used. None of the 38 proposed Linear A-only sign values enter the suite.
 - **Known-language calibration gates:** Primary and high-impact tests must first identify real Mycenaean Linear B tablets (Pylos and Knossos, DAMOS-verified) as **Greek** and reject **Semitic** before scoring Linear A behind `SIGNATURE.txt`.
 - **Orthogonal nulls:** Every consonant-specific claim is tested against consonant-series grid swaps, discriminative margin permutations, exact concept-label shuffling, or Monte Carlo sign-value corruption curves.

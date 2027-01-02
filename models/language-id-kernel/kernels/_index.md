@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/kernels
-title: "Individual Test Reference Docs (Tests A–M)"
-desc: "One page for each of the thirteen tests (A–M), with its method, data, calibration, Linear A results and limits."
+title: "Individual test references · A–M and exploratory R"
+desc: "Methods, data, controls and limits for Tests A–M and the exploratory comparison of three-sign spellings with Ebla."
 tags: [linear-a, probabilistic-model, kernels, reference]
 created: 2026-11-23T19:35:00Z
-updated: 2027-01-02T15:42:23Z
+updated: 2027-01-02T16:05:04Z
 ---
 
-# Individual Test Reference Docs (Tests A–M)
+# Individual test references · A–M and exploratory R
 
 [[models/language-id-kernel/_index|..]]
 
@@ -39,6 +39,8 @@ updated: 2027-01-02T15:42:23Z
 
 [[models/language-id-kernel/kernels/m-transfer|m-transfer]]: Cross-domain posterior transfer from Test J's anchors to Test F″'s ligatures, a dictionary-free QAP companion, and a retrospective comparison of the predictive lead across five target families under four nulls.
 
+[[models/language-id-kernel/kernels/r-ebla-spellings|r-ebla-spellings]]: Three-sign Linear A spellings compared with the Ebla texts and 13 other collections, against an exact count of the spellings that keep the same neighboring signs.
+
 ***
 
 Each page covers one test in `models/language-id-kernel/`, recording its exact script, statistical model, shipped reference corpora, known-language calibration gate, Linear A results and limits. All thirteen tests run deterministically with zero LLMs, zero project-lexicon inputs, and strict Linear B sign values alone.
@@ -58,3 +60,4 @@ Each page covers one test in `models/language-id-kernel/`, recording its exact s
 | Metrology | [[models/language-id-kernel/kernels/k-fractions|Test K: Fractions and Tablet Arithmetic]] | `fractions_k.py` | Seven held-out `KU-RO` totals. Direct language comparison uncalibrated. |
 | Robustness | [[models/language-id-kernel/kernels/l-homomorph|Test L: Backward-Projection Audit]] | `homomorph_l.py` | **Adversarial stress-test & negative controls** |
 | Cross-Domain Transfer | [[models/language-id-kernel/kernels/m-transfer|Test M: Cross-Domain Transfer & QAP]] | `transfer_m.py` | Conditional on J and F″. Fails correction. Exploratory QAP. |
+| Spelling overlap | [Test R · Ebla spellings](r-ebla-spellings.md) | `spelling_r.py` | Exploratory spelling excess. Lead over Linear B inconclusive. |

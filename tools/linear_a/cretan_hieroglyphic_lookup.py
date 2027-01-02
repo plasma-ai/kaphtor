@@ -36,7 +36,7 @@ PD_FIELD = "phaistos_disc_correspondences"
 AH_OVERLAP_FIELD = "anatolian_hieroglyphic_overlaps"
 PROJECT_BRIDGE_SOURCE = "di Mino sign bridge"  # the source the CH data gives the project's own sign bridge
 TABLE_7_1_SOURCE = "Meissner & Salgarella 2024 Table 7.1"
-DAVIS_2026_SOURCE = "Davis 2026 Table 8.2 & Table 9.2"
+DAVIS_2026_SOURCE = "Davis 2026b Table 8.2 & Table 9.2"
 SCHOLARLY_PD_SOURCES = (TABLE_7_1_SOURCE, DAVIS_2026_SOURCE)
 
 # Civitillo (2023) / Palaima (1990) / Finlayson (2018) 8-class administrative support taxonomy

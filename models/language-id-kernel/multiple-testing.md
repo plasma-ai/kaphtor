@@ -4,7 +4,7 @@ title: "Multiple Testing & Shared Data"
 desc: "The p-values of the suite corrected together, and a table of the words, dictionaries and texts that the tests share."
 tags: [linear-a, statistics, multiple-testing, limitations]
 created: 2027-01-01T18:45:00Z
-updated: 2027-01-02T04:07:56Z
+updated: 2027-01-02T16:05:04Z
 ---
 
 # Multiple Testing & Shared Data
@@ -17,6 +17,8 @@ Two questions stand behind a suite of thirteen tests: how many would pass by cha
 
 - **Script:** `models/language-id-kernel/multiple_testing.py` (unit test: `tests/test_multiple_testing.py`)
 - **Command:** `uv run --no-sync python models/language-id-kernel/multiple_testing.py`
+
+[Exploratory Test R](kernels/r-ebla-spellings.md) reuses Linear A spellings and compares archival collections. Its Holm adjustment covers its own 70 comparisons. It contributes no independent language-identification result to the A–M calculation below.
 
 ## 1. Across the Tests (`m = 11`)
 

@@ -135,7 +135,7 @@
         },
         {
           "entry": "*325=DO",
-          "evidence": "two spelling variants, one of them a single scribe's pair. HT Scribe 9 writes U-*325-ZA on HT 85a and U-DE-ZA on HT 122a, each directly before DA-SI-*118 in rosters that list the same units (Montecchi 2010, 22), and A-*325-ZA (PE 2) and A-DU-ZA (PK 1) spell one name; the d-series lacks only DO. Against: the vowel rests on that gap alone, *325 shares no feature of shape with DE, DU or Linear B do, and Davis lists it among the Linear A signs not attested in Linear B (2026, 96 n. 387)"
+          "evidence": "two spelling variants, one of them a single scribe's pair. HT Scribe 9 writes U-*325-ZA on HT 85a and U-DE-ZA on HT 122a, each directly before DA-SI-*118 in rosters that list the same units (Montecchi 2010, 22), and A-*325-ZA (PE 2) and A-DU-ZA (PK 1) spell one name; the d-series lacks only DO. Against: the vowel rests on that gap alone, *325 shares no feature of shape with DE, DU or Linear B do, and Davis lists it among the Linear A signs not attested in Linear B (2026b, 96 n. 387)"
         }
       ],
       "logograms": [
@@ -2687,7 +2687,7 @@
         ]
       },
       "sign_number": "AB86",
-      "note": "Syllabically unvalued (retired from working na, confidence 0.0; logogram SHIP and *86+*188 'terebinth carried by ship' remain T2 CANDIDATE in lexicon.json). Linear A preserves zero clean intact syllabic words with *86: 16 of 24 tokens are standalone logograms or *86+*188 ligatures, HT 26b .4 is a damaged logogram pair, KH Wa 1013–1016 place *86 and RO on separate nodule faces (GORILA III 108), and MIL Zb 4 and HT 140 .1/.2 are unread. Linear B *86 (6 tokens at Knossos and Pylos, Judson 2020, §3.9, 148–150) descends from CH 040 (boat) alongside B 06 = na and B 73 = mi, excluding plain na and plain mi. Davis (2026, Table 8.2 trio 8, 318; Table 9.2 trio 21, 343) pairs AB *86 with PD 25 and CH 040 on boat shape alone (zero clean syllabotactic pair hits in either table)."
+      "note": "Syllabically unvalued (retired from working na, confidence 0.0; logogram SHIP and *86+*188 'terebinth carried by ship' remain T2 CANDIDATE in lexicon.json). Linear A preserves zero clean intact syllabic words with *86: 16 of 24 tokens are standalone logograms or *86+*188 ligatures, HT 26b .4 is a damaged logogram pair, KH Wa 1013–1016 place *86 and RO on separate nodule faces (GORILA III 108), and MIL Zb 4 and HT 140 .1/.2 are unread. Linear B *86 (6 tokens at Knossos and Pylos, Judson 2020, §3.9, 148–150) descends from CH 040 (boat) alongside B 06 = na and B 73 = mi, excluding plain na and plain mi. Davis (2026b, Table 8.2 trio 8, 318; Table 9.2 trio 21, 343) pairs AB *86 with PD 25 and CH 040 on boat shape alone (zero clean syllabotactic pair hits in either table)."
     },
     "JU": {
       "first_attestation": {
@@ -3380,7 +3380,7 @@
         "Orthography: V-CV-CV, the script's default",
         "Allographs: the 4 incised tokens are one grapheme"
       ],
-      "note": "CANDIDATE /do/, not resolved: two spelling variants set the consonant, and the one open slot of the d-series sets the vowel. Against: *325 shares no feature of shape with DE, DU or Linear B do. Davis lists *325 among the Linear A signs not attested in Linear B (2026, 96 n. 387), and borrowers of a syllabary 'almost invariably borrow any syllabogram that might be useful' (96), yet Linear B do has no Linear A source. Rival: /bu/, ʾubūs 'stall, storehouse'; /ḫu/, ʾuḫuzza(t) 'holding' (Heb. ʾăḥuzzâ, HALOT 32), which needs ZA for PS *ḏ."
+      "note": "CANDIDATE /do/, not resolved: two spelling variants set the consonant, and the one open slot of the d-series sets the vowel. Against: *325 shares no feature of shape with DE, DU or Linear B do. Davis lists *325 among the Linear A signs not attested in Linear B (2026b, 96 n. 387), and borrowers of a syllabary 'almost invariably borrow any syllabogram that might be useful' (96), yet Linear B do has no Linear A source. Rival: /bu/, ʾubūs 'stall, storehouse'; /ḫu/, ʾuḫuzza(t) 'holding' (Heb. ʾăḥuzzâ, HALOT 32), which needs ZA for PS *ḏ."
     },
     "*301": {
       "first_attestation": {
@@ -3403,7 +3403,7 @@
         "A-TA-I-*301-DE-KA (ZAZb3)—Zakros variant",
         "*301 consistently occupies the NA position in the libation formula word across all site-specific variants"
       ],
-      "note": "Allograph of NA (AB06). Second sign writing /na/. Davis (2026b, 129) aligns ]-NU · PA₃-E on PK Za 8 with A-TA-I-*301-WA-E on PK Za 11 and suggests the syllable of *301 'might begin with [n]'; the alignment restores PK Za 8's lost opening and is unconfirmed, since ]-NU can also end a form in -U-TI-NU (IO Za 6, IO Za 2). 288 corpus occurrences (240 standalone across 4 sites: 233 HT, 5 KH, 1 KN, 1 ZA; 229 on HT nodules). 29 written forms, broken ones included. Identified from peak sanctuary libation formula evidence: *301 always fills the NA slot in A-TA-I-*301-WA-JA and its variants. Two signs for one syllable are known from Maya, a deciphered logosyllabic script, which has 'signs with the same reading (homophones)' and in which 'different signs of equal phonetic value might be used variably throughout a text' (Kettunen and Helmke 2020, 8, 17). Grube (1994, 8–9) traces how they arose. A logogram lends its syllable once a weak final consonant is dropped, so that the female head NAʾ 'woman' becomes a second syllabic na, as deer chih gives chi and torch tah gives ta. *301 does the same, the logogram nawā 'dwelling' lending na. Cretan Hieroglyphic CH 046 is its likely forerunner (Docs², 33, fig. 6, apud Davis 2026b, 342 n. 824; Younger; Salgarella 2020, 341).",
+      "note": "Allograph of NA (AB06). Second sign writing /na/. Davis (2026b, 129) aligns ]-NU · PA₃-E on PK Za 8 with A-TA-I-*301-WA-E on PK Za 11 and suggests the syllable of *301 'might begin with [n]'; the alignment restores PK Za 8's lost opening and is unconfirmed, since ]-NU can also end a form in -U-TI-NU (IO Za 6, IO Za 2). 287 corpus occurrences (240 standalone across 4 sites: 233 HT, 5 KH, 1 KN, 1 ZA; 229 on HT nodules). 29 written forms, broken ones included. Identified from peak sanctuary libation formula evidence: *301 always fills the NA slot in A-TA-I-*301-WA-JA and its variants. Two signs for one syllable are known from Maya, a deciphered logosyllabic script, which has 'signs with the same reading (homophones)' and in which 'different signs of equal phonetic value might be used variably throughout a text' (Kettunen and Helmke 2020, 8, 17). Grube (1994, 8–9) traces how they arose. A logogram lends its syllable once a weak final consonant is dropped, so that the female head NAʾ 'woman' becomes a second syllabic na, as deer chih gives chi and torch tah gives ta. *301 does the same, the logogram nawā 'dwelling' lending na. Cretan Hieroglyphic CH 046 is its likely forerunner (Docs², 33, fig. 6, apud Davis 2026b, 342 n. 824; Younger; Salgarella 2020, 341).",
       "linear_b": null,
       "sign_number": "A301"
     },
@@ -4052,7 +4052,7 @@
       },
       "rebus_hypothesis": "*301 logogram yields phonetic /na/ from initial radical of √n-w-y. Logograms can represent any sound within their source word.",
       "standalone_count": 256,
-      "embedded_count": 32,
+      "embedded_count": 31,
       "embedded_contexts": [
         "A-TA-I-*301-WA-JA (libation formula verb, 11 att., 5 peak sanctuary sites)",
         "TA-NA-I-*301-U-TI-NU (2fs + 1cp object, IOZa6)",

@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2026-12-31T15:53:52Z
-updated: 2026-12-31T15:53:52Z
+updated: 2027-01-02T16:07:21Z
 ---
 
 # na-ki-zo
@@ -48,7 +48,7 @@ On a sealing at Knossos (KN Ws 8499), with pi-mo-no and pa-wo 'cloth'. The r bef
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Aegean / Greek | Νάρκισσος | speculative | KN Ws(1) 8499.β, DAMOS 3084 (Hand 103). Milani, RIL 103 (1969), 644; Ilievski, ŽAnt. 19 (1969), 149 and Acta 2ª Coll. Aeg. Pr. 100; Melena, Companion 3, 52 via DMic Supl. 2020, 224. Beekes, EDG 997; Pre-Greek 2014, 69. Killen 2024, 991 | Milani; Ilievski; Melena via DMic Supl. 2020 | Aura Jorro, in the rewritten lemma of DMic Supl. 2020 (p. 224), queries masculine Νάρκισσος (with omitted preconsonantal -r- and -zo rendering the affricate behind -σσος), citing Milani, Ilievski, and Melena, whereas Killen (2024, 991) leaves the sealing name uninterpreted and rejects Ilievski's feminine \*Νάρκισσα (Killen, Coll. Myc. 175). Beekes (EDG 997; Pre-Greek 2014, 69) classifies νάρκισσος as certain Pre-Greek. |
-| Linear B, Knossos | ki-zo | control | KN Ws(1) 8499.β, DAMOS 3084. KN Ap 5748.1, DAMOS 1984 (Hand 103). Melena, Studies 136 and n. 2 via DMic I 369, Supl. 2020, 224. Davis 2026, 131 n. 480 | Melena via DMic Supl. 2020; Davis 2026 | Melena compares ki-zo on KN Ap 5748.1—also written by Hand 103 in a textile record—and Davis (2026, 131 n. 480) places both na-ki-zo and ki-zo in the Knossian -zo personal-name series beside da-zo, di-zo, pu-zo, and \*34-zo. Recurrence of -zo within Hand 103's archive offers a local Aegean structural parallel competing with external etymologies. |
+| Linear B, Knossos | ki-zo | control | KN Ws(1) 8499.β, DAMOS 3084. KN Ap 5748.1, DAMOS 1984 (Hand 103). Melena, Studies 136 and n. 2 via DMic I 369, Supl. 2020, 224. Davis 2026b, 131 n. 480 | Melena via DMic Supl. 2020; Davis 2026b | Melena compares ki-zo on KN Ap 5748.1—also written by Hand 103 in a textile record—and Davis (2026b, 131 n. 480) places both na-ki-zo and ki-zo in the Knossian -zo personal-name series beside da-zo, di-zo, pu-zo, and \*34-zo. Recurrence of -zo within Hand 103's archive offers a local Aegean structural parallel competing with external etymologies. |
 
 ## Attestations (DAMOS)
 

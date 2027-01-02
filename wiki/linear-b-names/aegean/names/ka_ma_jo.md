@@ -11,7 +11,7 @@ greek_certainty: "none"
 substantive: true
 sites: ["KN"]
 created: 2027-01-01T04:52:10Z
-updated: 2027-01-01T04:52:10Z
+updated: 2027-01-02T16:07:20Z
 ---
 
 # ka-ma-jo
@@ -40,14 +40,14 @@ Transparent Greek -aios ethnic formation parallel to e-ra-jo and qa-mi-jo on Cre
 
 ## Rival readings
 
-- Rival: Linear A KU-MA-JU (speculative; Davis 2026:162–163 notes lack of contextual overlap)
+- Rival: Linear A KU-MA-JU (speculative; Davis 2026b:162–163 notes lack of contextual overlap)
 
 ## Compared forms
 
 | Language | Form | Status | Source | Attribution | Note |
 |---|---|---|---|---|---|
 | Linear B, Knossos | ka-ma | candidate | KN Am(1) 5882 + 5902, DAMOS 2043. KN L 520.2, DAMOS 476; KN Ap(1) 637.1, DAMOS 580; KN Xe 5546.3, DAMOS 1877; KN Am(1) 568, 600, 601, DAMOS 519, 548, 549. DMic I 309–311; DMic Supl. 2020, 147; Killen 2024, 739, 966 | Aura Jorro, DMic I 311; Killen 2024, 739, 966 | On KN Am(1) 5882 + 5902 (Hand 103: \]-so / ka-ma-jo , VIR 16\[), ka-ma-jo occupies the ethnic slot matched by da-wi-jo (Am(1) 568), ko-no-si-jo (Am(1) 600), and a-mi-ni-si-jo (Am(1) 601). Aura Jorro and Killen derive it as the masculine plural Greek ethnic (-aioi) of Cretan place name ka-ma (intact on KN L 520.2 between do-ti-ja and sa-mu-ta-jo; broken ka-ṃạ\[ on Ap(1) 637.1 and Xe 5546.3 per DMic Supl. 2020, 147), separate from the Pylian landholding noun ka-ma² (cf. Hsch. καμάν· τὸν ἀγρόν, Κρῆτες). |
-| Linear A, Haghia Triada | KU-MA-JU | speculative | KN Am(1) 5882 + 5902, DAMOS 2043. HT 20.1–2, GORILA I 37. Davis 2026, 162–163 Tables 3.59–3.60, n. 616 | Davis 2026, 162–163 | Davis (2026, 162–163, Tables 3.59–3.60) pairs Linear A KU-MA-JU on HT 20.1–2 (GORILA I 37, three whole undotted signs) with Linear B ka-ma-jo under his rule mapping unstressed Minoan ⟨u⟩ before a labial consonant to Linear B ⟨a⟩, while characterizing nos. 6–8 as less defensible for lacking contextual support. Parsing ka-ma-jo as a Greek -aios ethnic built on Cretan place name ka-ma (KN L 520.2) diverges morphologically from the Linear A personal-name reading Qumalu. Project reading (SPECULATIVE, personal_name): Qumalu—Qumalu 'Louse' (personal name) (di Mino, data/linear-a/onomasticon.json s.v. KU-MA-JU, data/lexicon.json s.v. KU-MA-JU) |
+| Linear A, Haghia Triada | KU-MA-JU | speculative | KN Am(1) 5882 + 5902, DAMOS 2043. HT 20.1–2, GORILA I 37. Davis 2026b, 162–163 Tables 3.59–3.60, n. 616 | Davis 2026b, 162–163 | Davis (2026b, 162–163, Tables 3.59–3.60) pairs Linear A KU-MA-JU on HT 20.1–2 (GORILA I 37, three whole undotted signs) with Linear B ka-ma-jo under his rule mapping unstressed Minoan ⟨u⟩ before a labial consonant to Linear B ⟨a⟩, while characterizing nos. 6–8 as less defensible for lacking contextual support. Parsing ka-ma-jo as a Greek -aios ethnic built on Cretan place name ka-ma (KN L 520.2) diverges morphologically from the Linear A personal-name reading Qumalu. Project reading (SPECULATIVE, personal_name): Qumalu—Qumalu 'Louse' (personal name) (di Mino, data/linear-a/onomasticon.json s.v. KU-MA-JU, data/lexicon.json s.v. KU-MA-JU) |
 
 ## Attestations (DAMOS)
 
@@ -68,6 +68,6 @@ The figures above are DAMOS's (Database of Mycenaean at Oslo, F. Aurora, Univers
 |---|---|
 | DMic I–II | s.v. ka-ma-jo; Vol. I, p. 311 |
 | Killen 2024 | Glossary, p. 966 |
-| Literature | DMic I:311; Killen 2024; Davis 2026:162-163 |
+| Literature | DMic I:311; Killen 2024; Davis 2026b:162-163 |
 
 <!-- END kaphtor:record -->

@@ -1,17 +1,17 @@
 ---
 name: models/language-id-kernel
 title: "Linear A Multi-Test Probabilistic Language Identification Suite"
-desc: "Replicable, zero-LLM thirteen-test probabilistic framework (Tests A–M: word-shape LID, Kober trios, liturgical cohesion, pre-linguistic anchors, verbal frames, ligature acrophony, dialect coherence, roster onomastics & continuity, bound-affix morphology, zero-curation dictionary audit, Corazza–Ferrara fractions, backward-projection stress-testing, and cross-domain posterior transfer / QAP) with permutation and corruption controls."
+desc: "Thirteen language-identification tests (A–M) and a separate exploratory comparison of three-sign Linear A spellings with Ebla (R)."
 tags: [linear-a, probabilistic-model, language-identification, preregistration]
 created: 2026-11-22T00:00:00Z
-updated: 2027-01-02T15:42:35Z
+updated: 2027-01-02T16:05:04Z
 ---
 
 # Linear A Multi-Test Probabilistic Language Identification Suite
 
 [[models/_index|..]]
 
-[[models/language-id-kernel/README|README]]: Summary, scoreboard, replication commands and documentation index for the thirteen tests of what language Linear A records.
+[[models/language-id-kernel/README|README]]: Results and replication commands for Tests A–M and the separate exploratory Test R on three-sign spellings in Linear A and the Ebla archives.
 
 [[models/language-id-kernel/SIGNATURE.txt|SIGNATURE.txt]]: ...
 
@@ -47,7 +47,7 @@ updated: 2027-01-02T15:42:35Z
 
 [[models/language-id-kernel/kernel-specs|kernel-specs]]: Design specification for the multi-kernel suite: each kernel's inputs, statistic, null and calibration gate.
 
-[[models/language-id-kernel/kernels/_index|kernels/]]: One page for each of the thirteen tests (A–M), with its method, data, calibration, Linear A results and limits.
+[[models/language-id-kernel/kernels/_index|kernels/]]: Methods, data, controls and limits for Tests A–M and the exploratory comparison of three-sign spellings with Ebla.
 
 [[models/language-id-kernel/kober_b.py|kober_b.py]]: ...
 
@@ -79,13 +79,13 @@ updated: 2027-01-02T15:42:35Z
 
 [[models/language-id-kernel/render/_index|render/]]: Frozen Linear B syllabary tables and the forward-spelling and alignment helpers the tests read.
 
-[[models/language-id-kernel/replication-guide|replication-guide]]: Master scoreboard, objectivity audit, shipped reference inputs, and fresh-clone reproduction instructions for all thirteen probabilistic language-identification tests.
+[[models/language-id-kernel/replication-guide|replication-guide]]: Calibration, shipped inputs and reproduction commands for Tests A–M and the exploratory Test R spelling comparison.
 
 [[models/language-id-kernel/results-significance-2026-11-23|results-significance-2026-11-23]]: Timestamped analytical report explaining what each of the ten probabilistic tests (A–J) establishes, why its null model matters, how rival languages behaved, and where the honest methodological limits stand.
 
 [[models/language-id-kernel/results-significance-2026-11-24|results-significance-2026-11-24]]: Timestamped analytical report covering Test K (Corazza–Ferrara 2021 fraction verification and blind KU-RO discovery), Test L (backward-projection stress-testing and calibrated negative controls), and the twelve-test synthesis.
 
-[[models/language-id-kernel/runs/_index|runs/]]: JSON ledgers of the Linear A runs, their known-language controls, stress tests and exploratory sensitivity studies.
+[[models/language-id-kernel/runs/_index|runs/]]: Linear A run ledgers, controls and sensitivity studies, including the input tables and exact distributions for Test R.
 
 [[models/language-id-kernel/sensitivity_d_prime.py|sensitivity_d_prime.py]]: ...
 
@@ -93,11 +93,13 @@ updated: 2027-01-02T15:42:35Z
 
 [[models/language-id-kernel/sensitivity_luwian_steelman.py|sensitivity_luwian_steelman.py]]: ...
 
+[[models/language-id-kernel/spelling_r.py|spelling_r.py]]: ...
+
 [[models/language-id-kernel/steelman_ligature_synsets.json|steelman_ligature_synsets.json]]: ...
 
 [[models/language-id-kernel/stress_test_cd.py|stress_test_cd.py]]: ...
 
-[[models/language-id-kernel/tests/_index|tests/]]: Unit and regression tests for Tests B–M, the kaphtor_kernel.py command line, the multiple-testing correction and the sensitivity studies.
+[[models/language-id-kernel/tests/_index|tests/]]: Unit and regression tests for Tests B–M, exploratory Test R, the command line, multiple testing and sensitivity studies.
 
 [[models/language-id-kernel/transfer_m.py|transfer_m.py]]: ...
 
@@ -142,6 +144,7 @@ In response, we built a **100% deterministic, zero-LLM, forward-spelled thirteen
 | `fractions_k.py` | **Test K**—Fractions and accounting | Unicode entries and editorial marks from `corpus.json`. Separate J dictionary inputs for K2. | `--predict` hides quantities and holds out objects. `--direct-margin` tests calibration before scoring the pair. |
 | `homomorph_l.py` | **Test L**—Backward-projection stress-testing & negative controls | `anchors_d.py`, `auto_anchors_j.py`, `morphology_i.py`, `kaphtor_kernel.py` | L1 homomorph-core & contested-series drops (`drop Q+Z M=+44.11 p=0.0020`, `drop T` collapses `p=0.263`), L2 L1SO jackknife (`8/8` D, `7/7` J on `p_perm`, J `p_concept` `3/7`), L3 Steele–Meißner corruption curve (`100%` Semitic rank-1 at `ε=0.2`), L4 calibrated nulls (A/B `p_perm>0.05`, CH→LA acrophony `3/20`, live LB single-sign open-dict ligature saturation `p=0.395`) |
 | `transfer_m.py` | **Test M**—Cross-domain posterior transfer (M3) & dictionary-free QAP (`--qap`) | `auto_anchors_j.py` uncapped synsets, `steelman_ligature_synsets.json`, shipped 7-family running-text corpora | Conditional supporting evidence transferring Test J's exact `40,320` posterior onto Test F″ ligatures with left/right grids, conditional domain shuffles, exact training-concept refits, and LODO audit, paired with a zero-anchor `perm_then_res` QAP exploratory diagnostic (`runs/transfer-m-2026-12-21.json`) |
+| `spelling_r.py` | [Test R · Ebla spellings](kernels/r-ebla-spellings.md) | `runs/r-spelling-blocks.json` | Exact spelling overlap and paired differences against 13 rivals |
 | `sensitivity_d_prime.py` | Exploratory Test D′ sensitivity runner | `anchors_d.py` (its `SYNSETS`, pinned by SHA-256) | Reproduces `runs/kernel-d-sensitivity-2026-11-27.json` (`n=8->13` zero-`KA-PA` ladder, `~237,000–15.7M:1`, plus strict-LB `no-loans`/`drop-K` and quarantined `KA-PA` row) |
 | `sensitivity_f_prime.py` | Exploratory Tests F′ & F″ ligature runner | Frozen `acrophony_f.py` + `steelman_ligature_synsets.json` (`380` verified entries) + `SIGNATURE.txt` | Reproduces `runs/kernel-f-sensitivity-2026-12-08.json` (`n=10->36` ligature ladder, `18`-item LB Greek calibration, exact `Z_59`/`Z_3481` normalization, `13`-series + `59`-sign + domain-shuffle + Uniform-59 nulls, LODO, `beta`, and Protocol C controls) without altering signed Test F |
 | `sensitivity_luwian_steelman.py` | Exploratory Luwian steelman sensitivity runner | Shipped `BONUS_SCRIBA`, `HDN`, `TLHdig 0.4` lemmas, `Sturtevant 1936`, `IE-CoR`, `Molina–Uvarova`, and isolated `Luw` `tlhdig_docs.jsonl` | Reproduces `runs/luwian-steelman-sensitivity-2026-11-30.json` fortifying Luwian/Anatolian across Tests H, J, E, and C without altering any frozen baseline |

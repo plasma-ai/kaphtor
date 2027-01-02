@@ -456,7 +456,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB79",
-          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 17, p. 343)",
+          "basis": "Davis 2026b syllabotactic homomorph analysis (Table 9.2, trio 17, p. 343)",
           "confidence": "HIGH",
           "notes": "Appendix 1 of Ferrara, Montecchi & Valério (2022, 96) gives the comparison from Evans 1921, Documents², Davis 1964, CHIC, Perna 2016, Soldani 2013 and Younger 2000–2020. Davis tests the 21 trios as a set; no trio has a statistic of its own."
         }
@@ -567,7 +567,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB48",
-          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 19, p. 343)",
+          "basis": "Davis 2026b syllabotactic homomorph analysis (Table 9.2, trio 19, p. 343)",
           "confidence": "HIGH",
           "notes": "Evans 1921, CHIC, Perna 2016 and Younger 2000–2020 make the comparison, and Soldani 2013 sets 006 beside AB 48 and A 342 (Ferrara, Montecchi & Valério 2022, Appendix 1, 96). Davis tests the 21 trios as a set; no trio has a statistic of its own. nwa is a rare CV value."
         }
@@ -683,7 +683,7 @@
         },
         {
           "linear_a_sign": "AB73",
-          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 5, p. 343)",
+          "basis": "Davis 2026b syllabotactic homomorph analysis (Table 9.2, trio 5, p. 343)",
           "confidence": "MEDIUM",
           "notes": "ALTERNATIVE to Ferrara 2022 CH 007→AB09 (se). Davis identifies CH 007 as homomorph of AB73/mi. Discrepancy between Ferrara palaeographic and Davis syllabotactic methods."
         }
@@ -2035,7 +2035,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB85",
-          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 18, p. 343)",
+          "basis": "Davis 2026b syllabotactic homomorph analysis (Table 9.2, trio 18, p. 343)",
           "confidence": "HIGH",
           "notes": "Ferrara, Montecchi & Valério (2022, Appendix 1, 97) list the comparison from CHIC, Soldani 2013, Perna 2016 and Younger 2000–2020. Davis tests the 21 trios as a set; no trio has a statistic of its own."
         }
@@ -2437,7 +2437,7 @@
           "pd_sign": "PD 34",
           "pd_name": "BEE",
           "la_sign": "AB39/pi",
-          "basis": "Active CH 020 = pi (SPECULATIVE) converges with PD 34 BEE = pi (Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 3), superseding rejected CH 021 moth in Table 7.1",
+          "basis": "Active CH 020 = pi (SPECULATIVE) converges with PD 34 BEE = pi (Duhoux 1983, 34 n. 2; Davis 2026b, Table 8.2 trio 3), superseding rejected CH 021 moth in Table 7.1",
           "confidence": "MEDIUM",
           "source": "di Mino sign bridge"
         }
@@ -2498,7 +2498,7 @@
           "target_label": "BEE (in Table 7.1, PD 34 corresponds to CH 021 moth; in the project bridge, to CH 020 bee)",
           "relationship_type": "indirect_scholarly_control",
           "source_label": "Meissner & Salgarella 2024, Table 7.1; di Mino sign bridge",
-          "source_locator": "Meissner & Salgarella 2024, ch. 7 Table 7.1, p. 145 (assigning PD 34 BEE to CH 021); Duhoux 1983, 34 n. 2; Davis 2026, Table 8.2 trio 3, p. 318",
+          "source_locator": "Meissner & Salgarella 2024, ch. 7 Table 7.1, p. 145 (assigning PD 34 BEE to CH 021); Duhoux 1983, 34 n. 2; Davis 2026b, Table 8.2 trio 3, p. 318",
           "confidence": "MEDIUM",
           "notes": "Published Table 7.1 paired PD 34 BEE with CH 021 (moth, rejected in CH); active CH 020 (bee) = pi (SPECULATIVE) converges with PD 34 BEE = pi as a project sign-bridge entry rather than a direct Table 7.1 claim.",
           "source_access_status": "local",
@@ -4873,7 +4873,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB86",
-          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 21, p. 343)",
+          "basis": "Davis 2026b syllabotactic homomorph analysis (Table 9.2, trio 21, p. 343)",
           "confidence": "MEDIUM",
           "notes": "Phonetic value unresolved: LA *86 has no syllabic value (no clean syllabic Linear A word), and Linear B already writes na with B 06 and mi with B 73. CH 040 keeps mi (SPECULATIVE); PD 25 keeps mi? as an alternate."
         }
@@ -4895,9 +4895,9 @@
           "pd_sign": "PD 25",
           "pd_name": "SHIP",
           "la_sign": "AB86",
-          "basis": "Davis 2026 pairs both PD 25 (Table 8.2 trio 8, 318) and CH 040 (Table 9.2 trio 21, 343) with LA AB86",
+          "basis": "Davis 2026b pairs both PD 25 (Table 8.2 trio 8, 318) and CH 040 (Table 9.2 trio 21, 343) with LA AB86",
           "confidence": "MEDIUM",
-          "source": "Davis 2026 Table 8.2 & Table 9.2",
+          "source": "Davis 2026b Table 8.2 & Table 9.2",
           "note": "Shared LA *86 homomorph across CH and Phaistos Disc"
         }
       ]
@@ -4995,9 +4995,9 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB54",
-          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 16, p. 343)",
+          "basis": "Davis 2026b syllabotactic homomorph analysis (Table 9.2, trio 16, p. 343)",
           "confidence": "HIGH",
-          "notes": "Alternative to Ferrara 2022 CH 037→AB54. Davis identifies CH 041 as the homomorph. FMV 2022 and Davis 2026 derive AB 54 from distinct CH sign variants (037 vs. 041)."
+          "notes": "Alternative to Ferrara 2022 CH 037→AB54. Davis identifies CH 041 as the homomorph. FMV 2022 and Davis 2026b derive AB 54 from distinct CH sign variants (037 vs. 041)."
         }
       ],
       "sources": [
@@ -6000,7 +6000,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB37",
-          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 15, p. 343)",
+          "basis": "Davis 2026b syllabotactic homomorph analysis (Table 9.2, trio 15, p. 343)",
           "confidence": "HIGH",
           "notes": "Ferrara, Montecchi & Valério list the pair in Appendix 1 (98) and model 049 > AB 37 in Appendix 2 (106), under their tendency e, dots at the edges of strokes discarded (84). Davis tests the 21 trios as a set; no trio has a statistic of its own."
         }
@@ -6343,7 +6343,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB24",
-          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 7, p. 343)",
+          "basis": "Davis 2026b syllabotactic homomorph analysis (Table 9.2, trio 7, p. 343)",
           "confidence": "HIGH",
           "notes": "The comparison goes back to CHIC, Brice 1991, Soldani 2013, Perna 2016 and Younger 2000–2020 (Ferrara, Montecchi & Valério 2022, Appendix 1, 99). Davis tests the 21 trios as a set; no trio has a statistic of its own."
         }
@@ -7930,7 +7930,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB76",
-          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 20, p. 343)",
+          "basis": "Davis 2026b syllabotactic homomorph analysis (Table 9.2, trio 20, p. 343)",
           "confidence": "MEDIUM",
           "notes": "Phonetic value unresolved in both LA and LB. Graphic correspondence validated by Davis syllabotactic method."
         }
@@ -8042,7 +8042,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB02",
-          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 11, p. 343)",
+          "basis": "Davis 2026b syllabotactic homomorph analysis (Table 9.2, trio 11, p. 343)",
           "confidence": "HIGH",
           "notes": "Evans 1921, Documents², Davis 1964, CHIC, Soldani 2013, Perna 2016 and Younger 2000–2020 all set 070 beside AB 02 (Ferrara, Montecchi & Valério 2022, Appendix 1, 99). Davis tests the 21 trios as a set; no trio has a statistic of its own."
         }
@@ -9543,7 +9543,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB26",
-          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 12, p. 343)",
+          "basis": "Davis 2026b syllabotactic homomorph analysis (Table 9.2, trio 12, p. 343)",
           "confidence": "HIGH",
           "notes": "Ferrara, Montecchi and Valério (2022, Appendix 1, 100) list the comparison from Evans 1921, Documents², Davis 1964, CHIC, Perna 2016 and Younger 2000–2020, with A 361 beside AB 26 in Soldani 2013, and derive LA 26 from 092 by their tendency e, dots at the edges of strokes discarded (84–85). Meissner and Salgarella give the same pair and read the picture as a lyre (2024, Table 7.2, 153). Davis tests the 21 trios as a set; no trio has a statistic of its own."
         }
@@ -9696,9 +9696,9 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB38",
-          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 2, p. 343)",
+          "basis": "Davis 2026b syllabotactic homomorph analysis (Table 9.2, trio 2, p. 343)",
           "confidence": "HIGH",
-          "notes": "Alternative to Ferrara 2022 CH 028→AB38; Davis identifies CH 094 as the homomorph of AB38/e. FMV 2022 and Davis 2026 link AB 38 to distinct CH signs (028 vs. 094)."
+          "notes": "Alternative to Ferrara 2022 CH 028→AB38; Davis identifies CH 094 as the homomorph of AB38/e. FMV 2022 and Davis 2026b link AB 38 to distinct CH signs (028 vs. 094)."
         }
       ],
       "sources": [
@@ -9768,7 +9768,7 @@
       "linear_a_correspondences": [
         {
           "linear_a_sign": "AB60",
-          "basis": "Davis 2026 syllabotactic homomorph analysis (Table 9.2, trio 8, p. 343)",
+          "basis": "Davis 2026b syllabotactic homomorph analysis (Table 9.2, trio 8, p. 343)",
           "confidence": "HIGH",
           "notes": "Brice 1965, Godart 1999, Perna 2019 and Younger 2000–2020 compare 095 with AB 60, and Soldani 2013 with AB 13 (Ferrara, Montecchi & Valério 2022, Appendix 1, 100). Davis tests the 21 trios as a set; no trio has a statistic of its own."
         }

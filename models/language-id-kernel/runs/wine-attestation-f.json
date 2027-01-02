@@ -3,7 +3,7 @@
   "promotion_allowed": false,
   "domain": "WINE",
   "source": "runs/acrophony-f-mixture.json",
-  "reference_sha256": "bb6b3ffe38936f8e94d4d1d9219148bb2147a1e0131495188494d8bf02c48d08",
+  "reference_sha256": "3594b5e2b5d335587885a3a15cafcfe527e71552e2156b23df51ef2d9c3b3715",
   "script_sha256": "cb3c6cd4253301e3c38d29065d9bf5820e23f3231f9090d8a88d7099cfc909bb",
   "linear_b_n": 18,
   "linear_b_wine": 0,

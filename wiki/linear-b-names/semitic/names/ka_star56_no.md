@@ -11,7 +11,7 @@ greek_certainty: "footnote_only"
 substantive: true
 sites: ["KN"]
 created: 2026-12-31T15:53:52Z
-updated: 2026-12-31T15:53:52Z
+updated: 2027-01-02T16:07:23Z
 ---
 
 # ka-*56-no
@@ -54,7 +54,7 @@ A shepherd at \*56-ko-we, KN Df 1219. With \*56 as pa₃, for ba, every sign agr
 | Akkadian context at Ugarit | Gabānu ({m}gab₂-a-nu) | speculative | RS 16.269:6, 8, ORACC P503470. Kinlaw 1967, 60 | di Mino | A man to whom king Niqmaddu gives a house, fields and a vineyard. The ORACC translation has Gabʿanu, with a guttural that Linear B would leave unwritten. DULAT has the name under gby(n). |
 | Eblaite | ga-ba-nu | speculative | Pagan 1998, Ebla names database. HALOT 174 | di Mino | A man's name, 'hunchbacked', from g-b-n. |
 | Hurrian onomastic context, Karana | Kapannu (ka-ba-an-nu) | speculative | Monti 2017, 389 | di Mino | Rival: every sign agrees here too. The bearer's sex is not given. |
-| Linear A | KU-PA₃-NU | candidate | HT 117a.3, HT 88.5 and HT 122a.6–7, GORILA I 197, 139 and 207. KN Df 1219.B, DAMOS 1125. DMic I 334 | Davis and Valério 2020 pp. 24–25, tables 2–4. Davis 2026 table 3.59 | AB56 stands before NU in Linear A and NO at Knossos. The longer pair repeats the initial KU to ka and final u to o changes. The short form occurs twice on HT 122a. The spelling alone cannot distinguish a name from a designation shared by different people. Project reading (PROBABLE, personal_name): Kubānu—devotee of Kubaba (Kubaba + -ān-), personal name or title (di Mino, data/linear-a/onomasticon.json and data/linear-a/lexicon.json s.v. KU-PA₃-NU) |
+| Linear A | KU-PA₃-NU | candidate | HT 117a.3, HT 88.5 and HT 122a.6–7, GORILA I 197, 139 and 207. KN Df 1219.B, DAMOS 1125. DMic I 334 | Davis and Valério 2020 pp. 24–25, tables 2–4. Davis 2026b table 3.59 | AB56 stands before NU in Linear A and NO at Knossos. The longer pair repeats the initial KU to ka and final u to o changes. The short form occurs twice on HT 122a. The spelling alone cannot distinguish a name from a designation shared by different people. Project reading (PROBABLE, personal_name): Kubānu—devotee of Kubaba (Kubaba + -ān-), personal name or title (di Mino, data/linear-a/onomasticon.json and data/linear-a/lexicon.json s.v. KU-PA₃-NU) |
 | Mycenaean Greek context | ka-\*56-na-to | candidate | KN As(2) 1516.16, DAMOS 1352. KN Df 1219.B, DAMOS 1125 | Jiménez Delgado 2024 pp. 439–440 | The Knossos spellings support a common ka-\*56-n- base. VIR 1 directly follows the longer name. Whether -to is a local extension or part of an inherited stem remains open. |
 | Amorite | KU-UB-BA-NU-UM | speculative | Gelb AS 21 pp. 139 and 615, no. 4148, B 45, PDF 155 and 631 | di Mino (corpus evaluation), on KUBB-AN-UM via KU-PA₃-NU | The full Amorite name fits the earlier sequence if PA₃ has di Mino's value ba, gemination is unwritten and final m is omitted. Initial ka and final no still need adaptation in Linear B. Gelb’s stem table clarifies the imperfectly printed UB in the index. In neither place does Gelb derive the name from a goddess. |
 | Akkadian context at Ugarit | ku-wa-na | control | RS 17.0077:3, ORACC P503545 o 3. DULAT 423 and 469, ku-PI-na | di Mino (corpus evaluation), on the proposed syllabic parallel | ORACC reads Kuwana. Del Olmo Lete and Sanmartín (DULAT) compare this one spelling under both kbn and kwn. It cannot independently confirm a medial b or the vocalization Kubānu. |

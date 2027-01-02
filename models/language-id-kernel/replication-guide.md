@@ -1,13 +1,13 @@
 ---
 name: models/language-id-kernel/replication-guide
-title: "Replication & Objectivity Guide (Tests A–M)"
-desc: "Master scoreboard, objectivity audit, shipped reference inputs, and fresh-clone reproduction instructions for all thirteen probabilistic language-identification tests."
+title: "Replication guide · Tests A–M and exploratory Test R"
+desc: "Calibration, shipped inputs and reproduction commands for Tests A–M and the exploratory Test R spelling comparison."
 tags: [linear-a, probabilistic-model, replication, preregistration]
 created: 2026-11-23T00:00:00Z
-updated: 2027-01-02T04:19:34Z
+updated: 2027-01-02T16:05:04Z
 ---
 
-# Replication & Objectivity Guide (Tests A–M)
+# Replication guide · Tests A–M and exploratory Test R
 
 [[models/language-id-kernel/_index|..]]
 
@@ -49,6 +49,8 @@ This guide covers the thirteen Linear A comparisons, their calibration criteria 
 
 The thirteen Linear A comparisons use shipped inputs. For J’s direct comparison use Python 3.12 or later with the project’s NumPy dependency. For Test E, `--context` displays [saved results](runs/verbal-context-e.json). [Refitting the known-language controls](kernels/e-verbal-frames.md#reproduction) also requires the Hebrew lemma-to-root index, segmented Arabic text and original Latin paradigm tables.
 
+[Exploratory Test R](kernels/r-ebla-spellings.md) recomputes exact distributions from the shipped tables using only the Python standard library. Rebuilding those tables from the original readings requires the cited editions.
+
 ```bash
 # 1. Full kernel unit test suite + shipped-input count guards
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=models/language-id-kernel uv run --no-sync python -m pytest -q models/language-id-kernel/tests/ tests/test_kernel_shipped_inputs.py
@@ -82,7 +84,8 @@ uv run --no-sync python models/language-id-kernel/fractions_k.py --n-perm 5000
 uv run --no-sync python models/language-id-kernel/homomorph_l.py --stage all --n-perm 1000 --trials 300
 uv run --no-sync python models/language-id-kernel/transfer_m.py --check models/language-id-kernel/runs/transfer-m-2026-12-21.json
 
-# 5. Exploratory post-registration sensitivity runners
+# 5. Exploratory Test R and post-registration sensitivities
+python3 -I -B models/language-id-kernel/spelling_r.py --check
 uv run --no-sync python models/language-id-kernel/sensitivity_d_prime.py --check models/language-id-kernel/runs/kernel-d-sensitivity-2026-11-27.json
 uv run --no-sync python models/language-id-kernel/sensitivity_f_prime.py --check models/language-id-kernel/runs/kernel-f-sensitivity-2026-12-08.json
 uv run --no-sync python models/language-id-kernel/sensitivity_luwian_steelman.py --check models/language-id-kernel/runs/luwian-steelman-sensitivity-2026-11-30.json

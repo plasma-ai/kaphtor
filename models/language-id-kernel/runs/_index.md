@@ -1,10 +1,10 @@
 ---
 name: models/language-id-kernel/runs
 title: runs
-desc: "JSON ledgers of the Linear A runs, their known-language controls, stress tests and exploratory sensitivity studies."
+desc: "Linear A run ledgers, controls and sensitivity studies, including the input tables and exact distributions for Test R."
 tags: [linear-a, probabilistic-model, runs]
 created: 2026-11-22T00:00:00Z
-updated: 2027-01-02T04:39:21Z
+updated: 2027-01-02T16:05:04Z
 ---
 
 # runs
@@ -61,6 +61,10 @@ updated: 2027-01-02T04:39:21Z
 
 [[models/language-id-kernel/runs/morphology-i-robustness-2026-11-23.json|morphology-i-robustness-2026-11-23.json]]: ...
 
+[[models/language-id-kernel/runs/r-spelling-blocks.json|r-spelling-blocks.json]]: ...
+
+[[models/language-id-kernel/runs/r-spelling-results.json|r-spelling-results.json]]: ...
+
 [[models/language-id-kernel/runs/stress-test-cd-2026-11-22.json|stress-test-cd-2026-11-22.json]]: ...
 
 [[models/language-id-kernel/runs/stress-test-cd-2027-01-01.json|stress-test-cd-2027-01-01.json]]: ...
@@ -82,3 +86,5 @@ Timestamped, SHA-256-referenced JSON ledgers from the signed Linear A multi-test
 [Test J’s direct margins](auto-anchors-j-direct.json) record the normalized scores, shared coverage, exact reassignment counts, omissions and loan sensitivities.
 
 The [Test K prediction ledger](accounting-k-predictions.json) records every eligible row, omissions and reassignments. The [direct comparison](accounting-k-direct.json) records the failed Linear B control.
+
+[Test R](../kernels/r-ebla-spellings.md) ships [derived spelling tables](r-spelling-blocks.json) and [exact distributions](r-spelling-results.json) for all 70 comparisons.

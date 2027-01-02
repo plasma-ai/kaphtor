@@ -12,7 +12,7 @@ reading: "ḥayyā"
 attestations: 5
 status: "CANDIDATE"
 created: 2026-12-03T00:51:40Z
-updated: 2026-12-28T22:03:10Z
+updated: 2027-01-02T16:07:11Z
 ---
 
 # A-JA (042-038)
@@ -62,6 +62,6 @@ updated: 2026-12-28T22:03:10Z
 
 ## Notes
 
-Four seals and a sealing: the Malia pastille CHIC_154, prisms CHIC_224 (broken before 042), CHIC_276 (Pinakiano) and CHIC_310 (Sitia), and the jasper prism VRY S (4/4) 01 from the Mt. Vrysinas peak sanctuary, face d (Davis 2026, 345 n. 828). In Linear A the word closes the libation formula at Syme (SY Za 2). Egyptian has the same title, ꜥnḫ.t 'the living one', for Hathor-Isis (Wb 1, 201.9). At Alalakh the names a-ia-AN and a-ia-a-bi, spelled without a sign for ḥ, are read ḥayya-ʾilu and ḥayya-ʾabī (Buck 2018, 322).
+Four seals and a sealing: the Malia pastille CHIC_154, prisms CHIC_224 (broken before 042), CHIC_276 (Pinakiano) and CHIC_310 (Sitia), and the jasper prism VRY S (4/4) 01 from the Mt. Vrysinas peak sanctuary, face d (Davis 2026b, 345 n. 828). In Linear A the word closes the libation formula at Syme (SY Za 2). Egyptian has the same title, ꜥnḫ.t 'the living one', for Hathor-Isis (Wb 1, 201.9). At Alalakh the names a-ia-AN and a-ia-a-bi, spelled without a sign for ḥ, are read ḥayya-ʾilu and ḥayya-ʾabī (Buck 2018, 322).
 
 <!-- END kaphtor:record -->

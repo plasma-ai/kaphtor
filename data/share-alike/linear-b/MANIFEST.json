@@ -44,17 +44,17 @@
       "sha256": "cf3e6c1289e648b3307d21f05e5338442f944d47b227a3f299d29389e389b2b6"
     },
     "linear_b_onomasticon.json": {
-      "bytes": 10129511,
-      "sha256": "fe14b63660801efada8ad6b1b72bf6d826576d5828b5d6fba00ff87949464d7e"
+      "bytes": 10129531,
+      "sha256": "bf6f0e798d8318751de05d514c07641b6afd8fcdcefc2c73b18ae05cc79656f5"
     },
     "linear_b_name_etymologies.json": {
-      "bytes": 3556913,
-      "sha256": "8c9a6a549a5da3806fecf7f543739a1dbc00443ae5ee9c128da21d5ca254e7d0"
+      "bytes": 3556933,
+      "sha256": "3695e2182614b5cf05c0dd08639f95239afbd9b0e102438c478656a404e054f7"
     },
     "linear_b_sign_values.json": {
       "bytes": 19157,
       "sha256": "eef7d8e9cc2dcc2e624d6b496d0f56bfea0c048e5f0c9f8e32a6dbb9d3e02e61"
     }
   },
-  "updated_at": "2027-01-02T15:41:51Z"
+  "updated_at": "2027-01-02T16:05:56Z"
 }

@@ -3,7 +3,7 @@ name: wiki/linear-a
 title: Linear A
 desc: Inscriptions, words and signs, with the generated ledgers.
 created: 2026-10-22T18:14:10Z
-updated: 2027-01-02T15:37:20Z
+updated: 2027-01-02T16:07:37Z
 ---
 
 # Linear A
@@ -42,7 +42,7 @@ database, so a reading runs from the tablet to its cognates.
 
 The tier carries the doubt. 19 readings are CONFIRMED, where logogram, sound and arithmetic agree; 80
 are PROBABLE, 294 CANDIDATE and 412 SPECULATIVE, and a reading rises one tier at a time, on new
-evidence. The words are filed by field: personal names (259), commodities (163), administrative
+evidence. The words are filed by field: personal names (259), commodities (164), administrative
 terms (81), personnel (67), ritual (69), toponyms (46) and divine names
 (38). Beside them stand one page for every inscription, 592 of 716 translations, the
 398 names of the onomasticon, the signs with their 43 resolved and proposed values, and the 350

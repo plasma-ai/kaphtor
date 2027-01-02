@@ -12,7 +12,7 @@ reading: "Atteṣṣi"
 attestations: 1
 status: "SPECULATIVE"
 created: 2026-12-12T16:14:37Z
-updated: 2026-12-28T22:03:10Z
+updated: 2027-01-02T16:07:11Z
 ---
 
 # A-TE*-ṢU*-SI* (042-029-032-011)
@@ -52,6 +52,6 @@ updated: 2026-12-28T22:03:10Z
 
 ## Notes
 
-Knossos four-sided bar CHIC_057, face a, counted 10 (HM 1288; CHIC 1996, 110), the one face without the initial cross; CHIC queries an erasure under 011. Faces b and c list i\*-ṣu\*-ra ʿIṣṣūr 20 and ja-ma-su Yaʿmasu 20, and face d has si\*-te\*-wa\* 50, the sum of the three.  Atteṣṣi (Hurrian woman's name), on att(a)=a=šše 'patrimonio; paternità(?)' (Giorgieri 2000, 203), Laroche's attašši 'patrimoine' (1980, 64). At Mari one kezertum is written at-ta-az-za, at-ta-an-za, at-ta-za and at-ta-az-zi (FM IV 6 ii 31′; Ziegler 1999, 263), Sasson's Atta-z(z)a (1974, 359). Monti lists Attazze, at-ta-az-ze, 'Paternity?' (VHN 90), Attizzi, at-ti-zi, and \[A\]ttezuya, \[a\]t-te-zu-ia (VHN 91), all women (2017, 217, 231–232). ṣu\* closes the first syllable, its vowel dead before si\*, as in at-ta-az-zi, and the Mari scribes' Z signs write ṣ as well as z (Huehnergard 2011, 2). te\* has the e of \[a\]t-te-zu-ia. Cf. Linear A KU-PA-ZU Kapizzi. One witness.
+Knossos four-sided bar CHIC_057, face a, counted 10 (HM 1288; CHIC 1996, 110), the one face without the initial cross; CHIC queries an erasure under 011. Faces b and c list i\*-ṣu\*-ra ʿIṣṣūr 20 and ja-ma-su Yaʿmasu 20, and face d has si\*-te\*-wa\* 50, the sum of the three.  Atteṣṣi (Hurrian woman's name), on att(a)=a=šše 'patrimonio; paternità(?)' (Giorgieri 2000, 203), Laroche's attašši 'patrimoine' (1980, 64). At Mari one kezertum is written at-ta-az-za, at-ta-an-za, at-ta-za and at-ta-az-zi (FM IV 6 ii 31′; Ziegler 1999, 263), Sasson's Atta-z(z)a (1974, 359). Monti lists Attazze, at-ta-az-ze, 'Paternity?' (VHN 90), Attizzi, at-ti-zi, and \[A\]ttezuya, \[a\]t-te-zu-ia (VHN 91), all women (2017, 217, 231–232). ṣu\* closes the first syllable, its vowel dead before si\*, as in at-ta-az-zi, and the Mari scribes' Z signs write ṣ as well as z (Huehnergard 2011, 2). te\* has the e of \[a\]t-te-zu-ia. One witness.
 
 <!-- END kaphtor:record -->

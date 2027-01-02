@@ -1,10 +1,10 @@
 ---
 name: models/language-id-kernel/tests
 title: tests
-desc: "Unit and regression tests for Tests B–M, the kaphtor_kernel.py command line, the multiple-testing correction and the sensitivity studies."
+desc: "Unit and regression tests for Tests B–M, exploratory Test R, the command line, multiple testing and sensitivity studies."
 tags: [linear-a, probabilistic-model, tests]
 created: 2026-11-22T00:00:00Z
-updated: 2027-01-02T04:39:21Z
+updated: 2027-01-02T16:05:04Z
 ---
 
 # tests
@@ -47,6 +47,8 @@ updated: 2027-01-02T04:39:21Z
 
 [[models/language-id-kernel/tests/test_sensitivity_luwian_steelman.py|test_sensitivity_luwian_steelman.py]]: ...
 
+[[models/language-id-kernel/tests/test_spelling_r.py|test_spelling_r.py]]: ...
+
 [[models/language-id-kernel/tests/test_transfer_m.py|test_transfer_m.py]]: ...
 
 [[models/language-id-kernel/tests/test_verbs_e.py|test_verbs_e.py]]: ...
@@ -55,4 +57,4 @@ updated: 2027-01-02T04:39:21Z
 
 ***
 
-Tests covering Tests B–M, including [Test E’s calibration and hidden endings](test_verbs_e.py), [Test J’s direct comparison](test_margin_j.py), [Test K’s arithmetic and calibration](test_accounting_k.py), `kaphtor_kernel.py`, `multiple_testing.py`, and exploratory sensitivity runners (`test_sensitivity_d_prime.py`, `test_sensitivity_f_prime.py`, `test_sensitivity_luwian_steelman.py`). Eight shipped-input guards live in `tests/test_kernel_shipped_inputs.py`.
+Tests cover B–M and [R’s exact counts and paired differences](test_spelling_r.py). They include [Test E’s calibration and hidden endings](test_verbs_e.py), [Test J’s direct comparison](test_margin_j.py), [Test K’s arithmetic and calibration](test_accounting_k.py), `kaphtor_kernel.py`, `multiple_testing.py`, and exploratory sensitivity runners (`test_sensitivity_d_prime.py`, `test_sensitivity_f_prime.py`, `test_sensitivity_luwian_steelman.py`). Eight shipped-input guards live in `tests/test_kernel_shipped_inputs.py`.

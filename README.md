@@ -347,6 +347,9 @@ The repository ships two complementary, zero-LLM, deterministic frameworks:
     (`p_dom = 0.65–0.89`). Companion `--qap` (zero dictionaries, zero anchors, `perm_then_res`, `0/482` Semitic FP,
     Linear B → Greek `p_maxM = 0.0089–0.0205`) ranks `ba_semitic` `#1` across all five Linear A slices (exploratory,
     `p_maxM = 0.042` HT / `0.129–0.141` All).
+- **[Test R · Ebla spellings](models/language-id-kernel/kernels/r-ebla-spellings.md)** is exploratory. With vowels fixed,
+  17 of 225 three-sign Linear A forms match the Ebla collection against 9.23 expected (Holm `p = .0389` across 70
+  comparisons). The direct lead over Linear B is inconclusive.
 - **Shoresh v2 (`tools/core/shoresh_v2/`, `tools/linear_a/shoresh_v2.py`):** directional Aegean-CV cognate matcher for
   Linear A and Cretan Hieroglyphic (`--script CH`), scoring five comparative families (`Semitic`, `Luwian`, `Egyptian`,
   `Hurrian`, `Hattic`) with normalized Forward/Viterbi DP (`Z ≤ 1.0`), Null G / T / V calibration, and a fail-closed

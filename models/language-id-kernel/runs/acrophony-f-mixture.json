@@ -3,7 +3,7 @@
   "promotion_allowed": false,
   "beta": 6.0,
   "input_sha256": {
-    "../../data/linear-a/corpus.json": "d680fa34c543b0c9148a76f0db597af2973574702ffa9f18203a75f300f0dc75",
+    "../../data/linear-a/corpus.json": "420b5f15374ca91bac671c2640a969b7f4bbe460ad7bf192b41a08004fc3909e",
     "../../data/linear-a/sigla_db.json": "23c609fc858e0d17fc023aa400f6d0c79861b2521f496ef6c92cdc38a2190182",
     "acrophony_f.py": "c01ff2ed5a025b3577ec8cd3722e328c5b8daeb40bfb9c9c600c16154855c4b8",
     "sensitivity_f_prime.py": "113d78a12eb61c6bb826038a1a2c002027318df4eb5eea76481d970240bd7d22",

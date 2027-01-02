@@ -10,7 +10,7 @@ sign_number: null
 status: "proposed"
 value: "do"
 created: 2026-10-24T16:17:50Z
-updated: 2026-12-18T17:28:40Z
+updated: 2027-01-02T16:07:17Z
 ---
 
 # *325
@@ -23,7 +23,7 @@ updated: 2026-12-18T17:28:40Z
 
 **Status: proposed.** A proposed value.
 
-Evidence: two spelling variants, one of them a single scribe's pair. HT Scribe 9 writes U-\*325-ZA on HT 85a and U-DE-ZA on HT 122a, each directly before DA-SI-\*118 in rosters that list the same units (Montecchi 2010, 22), and A-\*325-ZA (PE 2) and A-DU-ZA (PK 1) spell one name; the d-series lacks only DO. Against: the vowel rests on that gap alone, \*325 shares no feature of shape with DE, DU or Linear B do, and Davis lists it among the Linear A signs not attested in Linear B (2026, 96 n. 387)
+Evidence: two spelling variants, one of them a single scribe's pair. HT Scribe 9 writes U-\*325-ZA on HT 85a and U-DE-ZA on HT 122a, each directly before DA-SI-\*118 in rosters that list the same units (Montecchi 2010, 22), and A-\*325-ZA (PE 2) and A-DU-ZA (PK 1) spell one name; the d-series lacks only DO. Against: the vowel rests on that gap alone, \*325 shares no feature of shape with DE, DU or Linear B do, and Davis lists it among the Linear A signs not attested in Linear B (2026b, 96 n. 387)
 
 ## Phonetic value
 
@@ -53,7 +53,7 @@ Evidence: two spelling variants, one of them a single scribe's pair. HT Scribe 9
 
 ### Note
 
-CANDIDATE /do/, not resolved: two spelling variants set the consonant, and the one open slot of the d-series sets the vowel. Against: \*325 shares no feature of shape with DE, DU or Linear B do. Davis lists \*325 among the Linear A signs not attested in Linear B (2026, 96 n. 387), and borrowers of a syllabary 'almost invariably borrow any syllabogram that might be useful' (96), yet Linear B do has no Linear A source. Rival: /bu/, ʾubūs 'stall, storehouse'; /ḫu/, ʾuḫuzza(t) 'holding' (Heb. ʾăḥuzzâ, HALOT 32), which needs ZA for PS \*ḏ.
+CANDIDATE /do/, not resolved: two spelling variants set the consonant, and the one open slot of the d-series sets the vowel. Against: \*325 shares no feature of shape with DE, DU or Linear B do. Davis lists \*325 among the Linear A signs not attested in Linear B (2026b, 96 n. 387), and borrowers of a syllabary 'almost invariably borrow any syllabogram that might be useful' (96), yet Linear B do has no Linear A source. Rival: /bu/, ʾubūs 'stall, storehouse'; /ḫu/, ʾuḫuzza(t) 'holding' (Heb. ʾăḥuzzâ, HALOT 32), which needs ZA for PS \*ḏ.
 
 ## Lexicon words written with this sign
 

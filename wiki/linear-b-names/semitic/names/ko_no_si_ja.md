@@ -11,7 +11,7 @@ greek_certainty: "hedged"
 substantive: true
 sites: ["KN"]
 created: 2027-01-01T04:52:10Z
-updated: 2027-01-01T04:52:10Z
+updated: 2027-01-02T16:07:23Z
 ---
 
 # ko-no-si-ja
@@ -45,7 +45,7 @@ Transparent Greek -iā ethnic formation on ko-no-so, parallel to qa-mi-ja (DMic 
 |---|---|---|---|---|---|
 | Mycenaean Greek context, Cretan place name | ko-no-so / Κνωσός | candidate | KN As(2) 1516.2, DAMOS 1352. KN E 777.1, DAMOS 710. KN Bg 834, DAMOS 767. KN Le 641.4, DAMOS 584. KN Ak(1) 626.1, DAMOS 571. DMic I 378–379. Killen 2024, 978. Hom. Il. 2.646 | DMic and Killen | Unanimously identified parent toponym ko-no-so (\*Knōsos, Κνωσός), from which the Mycenaean Greek feminine ethnic ko-no-si-ja (\*Knōsiā / Knōsiai) is derived in -ios/-ia. On KN E 777.1–3 (DAMOS 710), ko-no-si-ja heads the sequence above a-mi-ni-si-ja and pa-i-ti-ja with identical grain rations (LUNA 1 GRA 100); the origin of the Cretan toponym ko-no-so is separate from its Greek ethnic inflection. |
 | Mycenaean Greek | ko-no-si-jo | candidate | KN Am(1) 600.b, DAMOS 548. KN B 1055.1, DAMOS 962. KN V(1) 56.a, DAMOS 53. KN V(4) 831.8, DAMOS 764. KN Ap(1) 5868.1, DAMOS 2036. DMic I 378; DMic Supl. 2020, 184. Killen 2024, 978 | DMic and Killen | Masculine counterpart \*Knōsios / Knōsioi, qualifying e-qe-ta (KN B 1055.1) and VIR 25 (KN Am 600.b) and functioning as a personal name (KN V 831.8). DMic Supl. 2020 (p. 184) adds fragmentary ?ko-\]ṇọ-ṣị-ja on KN Ap(1) 5868.1 (DAMOS 2036). |
-| Egyptian transcription of an Aegean place name | ku-nu-šꜣ / ku-n-ju-š(a,u) | control | Kom el-Hetan, Aegean list of Amenhotep III, no. 10. Astour 1966, 314–315. Kyriakidis 2002, 217. Davis 2026, Table 2.24. Killen 2024, 978 | Kitchen, Astour, Kyriakidis and Killen | Late Bronze Age Egyptian group-writing transcription of Knossos (ko-no-so) directly preceding ʾa-m-ni-š (Amnisos) and ri-ka-ta (Lyktos) on Amenhotep III's Kom el-Hetan statue base. This supplies an external witness to the Cretan place name behind the Greek ethnic without implying Egyptian origin. |
+| Egyptian transcription of an Aegean place name | ku-nu-šꜣ / ku-n-ju-š(a,u) | control | Kom el-Hetan, Aegean list of Amenhotep III, no. 10. Astour 1966, 314–315. Kyriakidis 2002, 217. Davis 2026b, Table 2.24. Killen 2024, 978 | Kitchen, Astour, Kyriakidis and Killen | Late Bronze Age Egyptian group-writing transcription of Knossos (ko-no-so) directly preceding ʾa-m-ni-š (Amnisos) and ri-ka-ta (Lyktos) on Amenhotep III's Kom el-Hetan statue base. This supplies an external witness to the Cretan place name behind the Greek ethnic without implying Egyptian origin. |
 
 ## Attestations (DAMOS)
 

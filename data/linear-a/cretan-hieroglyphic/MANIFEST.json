@@ -72,8 +72,8 @@
   },
   "files": {
     "cretan_hieroglyphic_ch_la_correspondences.json": {
-      "bytes": 58720,
-      "sha256": "dd2a5649442a616aba1722a42c4524da95928484c2aba3d12d640855bf86331f"
+      "bytes": 58762,
+      "sha256": "d97bf48b619182efea49102155eaa9c90d0c7983520e4b893cdd13223e5bfd43"
     },
     "cretan_hieroglyphic_chic_italics.json": {
       "bytes": 8536,
@@ -88,8 +88,8 @@
       "sha256": "17fb65c00d1ef7204e22f8032aa0f8b8ed30c0bc773242c7e5dfcc8712ff2a2f"
     },
     "cretan_hieroglyphic_lexicon.json": {
-      "bytes": 680444,
-      "sha256": "c06eed44aa04266af89d253c06f997ba5bce018fd682c58037897d7f0cb73780"
+      "bytes": 680415,
+      "sha256": "4a2360576a4957578d54277f4d9ac25c72813d887dbd04d023664381d721dc67"
     },
     "cretan_hieroglyphic_missing_sound_values.json": {
       "bytes": 33335,
@@ -100,20 +100,20 @@
       "sha256": "ce8845ad290b84110af05969ec3f71e98d325a75ea2d0da4321a12310fe907c0"
     },
     "cretan_hieroglyphic_sign_values.json": {
-      "bytes": 218792,
-      "sha256": "bf57b74511add7a71ccd9acd75fc4ba0cc9650c0eb1820e7851cf84219152c32"
+      "bytes": 218807,
+      "sha256": "e9e5e1e418c16c2cdd3966ef2bfed38c2d234dc2c5e0e4b8fe540bddc35d8742"
     },
     "cretan_hieroglyphic_signs.json": {
-      "bytes": 368878,
-      "sha256": "ab747fb0413362ac868b0567a33d95fb459454d3bfcba0b51eb8d21d2e296448"
+      "bytes": 368897,
+      "sha256": "f6e94d3eb0929036b866a26a1279eae8329e4d7fefedd74e746dfd9492d041d3"
     },
     "cretan_hieroglyphic_source_manifest.json": {
       "bytes": 31066,
       "sha256": "b97eaaac0b1b1f062a053fe66d5aafeb4a8a9c7bd1b38de27295997997e87cb8"
     },
     "cretan_hieroglyphic_translations.json": {
-      "bytes": 337997,
-      "sha256": "ff646ebc2be0e6566faf1a62131ae1f3b2766f111dd470555f3d8a56aba378ab"
+      "bytes": 337999,
+      "sha256": "4e422d37d3313bad4fb5078babdbc02d4a683bd73e039ceb3b8c990cdffdea52"
     },
     "cretan_regional_sign_matrix.json": {
       "bytes": 167207,
